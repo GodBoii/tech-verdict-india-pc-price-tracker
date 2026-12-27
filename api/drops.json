@@ -302,6 +302,30 @@
    ]
   },
   {
+   "part": "DeepCool CH160 Plus White M-ATX Mini Tower Case",
+   "category": "Cabinet",
+   "brand": "DeepCool",
+   "specs": "Mini-tower White, M-ATX/Mini-ITX, mesh, GPU max 342mm, cooler max 164mm, 240mm top radiator, model R-CH160-WHNGM0-G",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cases/CH160_PLUS_WH/Overview/01.png?fm=webp&q=60",
+   "cheapest_inr": 5625,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/deepcool-ch160-plus-white-mini-tower-cabinet-r-ch160-whngm0-g",
+   "stock": "in stock",
+   "last_checked": "2026-12-27",
+   "lowest_recorded_inr": 5625,
+   "highest_recorded_inr": 6999,
+   "records": 5,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 5625,
+     "day": "2026-12-27",
+     "url": "https://mdcomputers.in/product/deepcool-ch160-plus-white-mini-tower-cabinet-r-ch160-whngm0-g",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "3200D RS ARGB",
    "category": "Cabinet",
    "brand": "Corsair",
@@ -311,15 +335,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/corsair-3200d-rs-argb-mid-tower-cabinet-cc-9011344-ww",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 6350,
    "highest_recorded_inr": 7899,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 6350,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://mdcomputers.in/product/corsair-3200d-rs-argb-mid-tower-cabinet-cc-9011344-ww",
      "stock": "in stock"
     }
@@ -473,15 +497,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/thermaltake-toughpower-gold-modular-smps-ps-tpd1650fnfagd-4",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 29900,
    "highest_recorded_inr": 35000,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 29900,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://mdcomputers.in/product/thermaltake-toughpower-gold-modular-smps-ps-tpd1650fnfagd-4",
      "stock": "in stock"
     }
@@ -548,15 +572,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-prime-h610m-cs-d4-motherboard",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 6400,
    "highest_recorded_inr": 7405,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 6400,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://mdcomputers.in/product/asus-prime-h610m-cs-d4-motherboard",
      "stock": "in stock"
     }
@@ -780,15 +804,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/adata-legend-800-2000gb-nvme-ssd-aleg-800-2000gcs",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 28640,
    "highest_recorded_inr": 31899,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 28640,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://mdcomputers.in/product/adata-legend-800-2000gb-nvme-ssd-aleg-800-2000gcs",
      "stock": "in stock"
     }
@@ -1533,6 +1557,37 @@
    ]
   },
   {
+   "part": "AMD Ryzen 7 9800X3D",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": {
+    "Cache": "104MB L2+L3",
+    "Cores": "8",
+    "Integrated Graphics": "AMD Radeon Graphics",
+    "Max Boost": "up to 5.2 GHz",
+    "Socket": "AM5",
+    "Threads": "16"
+   },
+   "image": "https://shop.clarioncomputers.in/storage/media/cOT4At75qoty8vqzs4ipQ7mfAmnKbOYztzcMKlQH.jpg.webp",
+   "cheapest_inr": 45600,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-7-9800x3d-100-1000001084wof-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-27",
+   "lowest_recorded_inr": 45600,
+   "highest_recorded_inr": 48295,
+   "records": 8,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 45600,
+     "day": "2026-12-27",
+     "url": "https://mdcomputers.in/product/amd-ryzen-7-9800x3d-100-1000001084wof-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Intel Core i5-12400F",
    "category": "CPU",
    "brand": "Intel",
@@ -1542,15 +1597,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-i5-12400f-bx8071512400f-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 13700,
    "highest_recorded_inr": 14490,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 13700,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://mdcomputers.in/product/intel-i5-12400f-bx8071512400f-desktop-processor",
      "stock": "in stock"
     }
@@ -1616,15 +1671,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/samsung-990-evo-plus-1tb-nvme-ssd-mz-v9s1t0bw",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 22100,
    "highest_recorded_inr": 23560,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 22340,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://mdcomputers.in/product/samsung-990-evo-plus-1tb-nvme-ssd-mz-v9s1t0bw",
      "stock": "in stock"
     }
@@ -1793,37 +1848,6 @@
    ]
   },
   {
-   "part": "AMD Ryzen 7 9800X3D",
-   "category": "CPU",
-   "brand": "AMD",
-   "specs": {
-    "Cache": "104MB L2+L3",
-    "Cores": "8",
-    "Integrated Graphics": "AMD Radeon Graphics",
-    "Max Boost": "up to 5.2 GHz",
-    "Socket": "AM5",
-    "Threads": "16"
-   },
-   "image": "https://shop.clarioncomputers.in/storage/media/cOT4At75qoty8vqzs4ipQ7mfAmnKbOYztzcMKlQH.jpg.webp",
-   "cheapest_inr": 46000,
-   "cheapest_store": "MDComputers",
-   "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-7-9800x3d-100-1000001084wof-desktop-processor",
-   "stock": "in stock",
-   "last_checked": "2026-12-26",
-   "lowest_recorded_inr": 46000,
-   "highest_recorded_inr": 48295,
-   "records": 7,
-   "stores": [
-    {
-     "store": "MDComputers",
-     "price_inr": 46000,
-     "day": "2026-12-26",
-     "url": "https://mdcomputers.in/product/amd-ryzen-7-9800x3d-100-1000001084wof-desktop-processor",
-     "stock": "in stock"
-    }
-   ]
-  },
-  {
    "part": "Lian Li O11 Vision-M M-ATX Mini Tower Case",
    "category": "Cabinet",
    "brand": "Lian Li",
@@ -1838,15 +1862,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-o11-vision-m-mini-tower-cabinet-g99-o11vmx-in",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 7150,
    "highest_recorded_inr": 7500,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 7150,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://mdcomputers.in/product/lian-li-o11-vision-m-mini-tower-cabinet-g99-o11vmx-in",
      "stock": "in stock"
     }
@@ -1939,15 +1963,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/deepcool-ak-series-cpu-air-cooler-r-ak620-bknnmt-g",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 5300,
    "highest_recorded_inr": 5550,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 5300,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://mdcomputers.in/product/deepcool-ak-series-cpu-air-cooler-r-ak620-bknnmt-g",
      "stock": "in stock"
     }
@@ -1987,15 +2011,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-5-5600-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 12772,
    "highest_recorded_inr": 13690,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 13079,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://mdcomputers.in/product/amd-ryzen-5-5600-desktop-processor",
      "stock": "in stock"
     }
@@ -2110,15 +2134,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-vector-v150-inf-mini-tower-cabinet-g99-v150infx-in",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 7950,
    "highest_recorded_inr": 8300,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 7950,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://mdcomputers.in/product/lian-li-vector-v150-inf-mini-tower-cabinet-g99-v150infx-in",
      "stock": "in stock"
     }
@@ -2158,15 +2182,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/nvidia-workstation-gpu-rtx-pro-4500-blackwell-900-5g147-2550-000",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 548999,
    "highest_recorded_inr": 572210,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 548999,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://mdcomputers.in/product/nvidia-workstation-gpu-rtx-pro-4500-blackwell-900-5g147-2550-000",
      "stock": "in stock"
     }
@@ -2509,49 +2533,25 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-ram-t-force-vulcan-flbd516g6000hc38a01?sort=p.sort_order&order=ASC&page=494",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 27880,
    "highest_recorded_inr": 28839,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 27880,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://mdcomputers.in/product/teamgroup-ram-t-force-vulcan-flbd516g6000hc38a01?sort=p.sort_order&order=ASC&page=494",
-     "stock": "in stock"
-    }
-   ]
-  },
-  {
-   "part": "ASUS Prime RTX 5080 EVO OC 16GB GDDR7 Graphics Card",
-   "category": "GPU",
-   "brand": "ASUS",
-   "specs": "RTX 5080, 16GB GDDR7, 10752 CUDA cores, triple fan",
-   "image": "https://p.jarcomputers.com/1000x1000/65/asus-gf-rtx-5080-prime-vcrasus90yv0lx4m0na00_1000x1000.webp",
-   "cheapest_inr": 244999,
-   "cheapest_store": "MDComputers",
-   "cheapest_url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5080-o16g-evo",
-   "stock": "in stock",
-   "last_checked": "2026-12-26",
-   "lowest_recorded_inr": 236840,
-   "highest_recorded_inr": 253256,
-   "records": 7,
-   "stores": [
-    {
-     "store": "MDComputers",
-     "price_inr": 244999,
-     "day": "2026-12-26",
-     "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5080-o16g-evo",
      "stock": "in stock"
     }
    ]
   }
  ],
- "records": 7373,
+ "records": 7500,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 668,
+  "checked_today": 795,
   "oldest_last_checked": "2026-12-19"
  }
 }

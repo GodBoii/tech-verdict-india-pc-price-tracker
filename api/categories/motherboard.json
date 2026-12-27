@@ -507,15 +507,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-prime-b850-plus-wifi-csm-motherboard",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 18200,
    "highest_recorded_inr": 18200,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 18200,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://mdcomputers.in/product/asus-prime-b850-plus-wifi-csm-motherboard",
      "stock": "in stock"
     }
@@ -608,15 +608,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-prime-h610m-cs-d4-motherboard",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 6400,
    "highest_recorded_inr": 7405,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 6400,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://mdcomputers.in/product/asus-prime-h610m-cs-d4-motherboard",
      "stock": "in stock"
     }
@@ -2024,15 +2024,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/msi-b550-gaming-wifi6e?search=MSI%20B550%20Gaming%20WiFi6E",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 15640,
    "highest_recorded_inr": 15800,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 15640,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://www.vedantcomputers.com/msi-b550-gaming-wifi6e?search=MSI%20B550%20Gaming%20WiFi6E",
      "stock": "in stock"
     }
@@ -3560,10 +3560,10 @@
    ]
   }
  ],
- "records": 7373,
+ "records": 7500,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 668,
+  "checked_today": 795,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Motherboard"

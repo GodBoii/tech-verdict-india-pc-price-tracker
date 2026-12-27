@@ -921,15 +921,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/corsair-ram-vengeance-16gb-cmk16gx5m1e6000z36",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 25498,
    "highest_recorded_inr": 27999,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 27999,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://mdcomputers.in/product/corsair-ram-vengeance-16gb-cmk16gx5m1e6000z36",
      "stock": "in stock"
     }
@@ -1119,15 +1119,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-8gb-8gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk8gx4m1e3200c16",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 6930,
    "highest_recorded_inr": 6930,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 6930,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-8gb-8gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk8gx4m1e3200c16",
      "stock": "in stock"
     }
@@ -1405,15 +1405,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/evm-ram-16gb-ddr4-evmt16g3200u88p",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 9280,
    "highest_recorded_inr": 9295,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 9280,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://mdcomputers.in/product/evm-ram-16gb-ddr4-evmt16g3200u88p",
      "stock": "in stock"
     }
@@ -2534,15 +2534,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-laptop-ram-classic-32gb-ctccd532g5600hc46a-s01",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 44680,
    "highest_recorded_inr": 44680,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 44680,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://mdcomputers.in/product/teamgroup-laptop-ram-classic-32gb-ctccd532g5600hc46a-s01",
      "stock": "in stock"
     }
@@ -2606,15 +2606,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-t-create-expert-ram-96gb-ctced596g6400hc32adc01",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 176499,
    "highest_recorded_inr": 176499,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 176499,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://mdcomputers.in/product/teamgroup-t-create-expert-ram-96gb-ctced596g6400hc32adc01",
      "stock": "in stock"
     }
@@ -2707,15 +2707,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-white-ctcwd532g6000hc30dc01?page=500",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 60799,
    "highest_recorded_inr": 61299,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 60799,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-white-ctcwd532g6000hc30dc01?page=500",
      "stock": "in stock"
     }
@@ -3029,15 +3029,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-ram-t-force-vulcan-flbd516g6000hc38a01?sort=p.sort_order&order=ASC&page=494",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-27",
    "lowest_recorded_inr": 27880,
    "highest_recorded_inr": 28839,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 27880,
-     "day": "2026-12-26",
+     "day": "2026-12-27",
      "url": "https://mdcomputers.in/product/teamgroup-ram-t-force-vulcan-flbd516g6000hc38a01?sort=p.sort_order&order=ASC&page=494",
      "stock": "in stock"
     }
@@ -3284,10 +3284,10 @@
    ]
   }
  ],
- "records": 7373,
+ "records": 7500,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 668,
+  "checked_today": 795,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "RAM"
