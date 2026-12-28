@@ -1,7 +1,7 @@
 {
  "name": "Tech Verdict India Open PC Price API",
  "license": "MIT",
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "parts": [
   {
    "part": "205 Mini Air ARGB White",
@@ -37,7 +37,7 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/corsair-3200d-rs-argb-mid-tower-cabinet-cc-9011344-ww",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 6350,
    "highest_recorded_inr": 7899,
    "records": 8,
@@ -45,7 +45,7 @@
     {
      "store": "MDComputers",
      "price_inr": 6350,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/corsair-3200d-rs-argb-mid-tower-cabinet-cc-9011344-ww",
      "stock": "in stock"
     }
@@ -107,21 +107,21 @@
     "Form factor": "M-ATX Mid Tower"
    },
    "image": "https://dlcdnwebimgs.asus.com/gain/8e428e2c-d8b6-4ba1-923b-56d2202193ae/",
-   "cheapest_inr": 6000,
+   "cheapest_inr": 10895,
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/products/asus-prime-ap202-argb-matx-mid-tower-cabinet-black",
-   "stock": "out of stock",
-   "last_checked": "2026-12-24",
+   "stock": "in stock",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 6000,
-   "highest_recorded_inr": 6000,
-   "records": 2,
+   "highest_recorded_inr": 10895,
+   "records": 3,
    "stores": [
     {
      "store": "EliteHubs",
-     "price_inr": 6000,
-     "day": "2026-12-24",
+     "price_inr": 10895,
+     "day": "2026-12-28",
      "url": "https://elitehubs.com/products/asus-prime-ap202-argb-matx-mid-tower-cabinet-black",
-     "stock": "out of stock"
+     "stock": "in stock"
     }
    ]
   },
@@ -184,18 +184,18 @@
    "image": "https://img.modxcomputers.com/modx/1753705187055-205-Mini-6F-Black.png",
    "cheapest_inr": 3390,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
+   "cheapest_url": "https://www.modxcomputers.com/product-category/pc-components/cabinets/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 3390,
    "highest_recorded_inr": 3390,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 3390,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
+     "day": "2026-12-28",
+     "url": "https://www.modxcomputers.com/product-category/pc-components/cabinets/",
      "stock": "in stock"
     }
    ]
@@ -210,15 +210,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/ant-esports-250-air-argb-atx-mid-tower-cabinet-white/",
    "stock": "out of stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 3650,
    "highest_recorded_inr": 3650,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 3650,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://www.primeabgb.com/online-price-reviews-india/ant-esports-250-air-argb-atx-mid-tower-cabinet-white/",
      "stock": "out of stock"
     }
@@ -236,18 +236,18 @@
    "image": "https://img.modxcomputers.com/modx-images/1795614110096-01_5fa2f85a-5f22-48dd-8bb5-5ef2eff9c604_1200x.webp",
    "cheapest_inr": 2490,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
+   "cheapest_url": "https://www.modxcomputers.com/product-category/pc-components/cabinets/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 2490,
    "highest_recorded_inr": 2490,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 2490,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
+     "day": "2026-12-28",
+     "url": "https://www.modxcomputers.com/product-category/pc-components/cabinets/",
      "stock": "in stock"
     }
    ]
@@ -264,18 +264,18 @@
    "image": "https://img.modxcomputers.com/modx-images/1795611162180-ant_esports_cabinet_transparent_1200x.webp",
    "cheapest_inr": 5590,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=date",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 5590,
    "highest_recorded_inr": 5590,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 5590,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
+     "day": "2026-12-28",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=date",
      "stock": "in stock"
     }
    ]
@@ -428,19 +428,19 @@
    "image": "https://img.modxcomputers.com/modx/1753701968022-Crystal-ARC-01.jpg",
    "cheapest_inr": 7490,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
-   "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?max_price=45990&min_price=6000",
+   "stock": "",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 7490,
    "highest_recorded_inr": 7490,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 7490,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
-     "stock": "in stock"
+     "day": "2026-12-28",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?max_price=45990&min_price=6000",
+     "stock": ""
     }
    ]
   },
@@ -482,7 +482,7 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/ant-esports-crystal-x6-mini-argb-cabinet",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 4100,
    "highest_recorded_inr": 4192,
    "records": 4,
@@ -490,7 +490,7 @@
     {
      "store": "MDComputers",
      "price_inr": 4100,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/ant-esports-crystal-x6-mini-argb-cabinet",
      "stock": "in stock"
     }
@@ -506,15 +506,15 @@
    "cheapest_store": "KRG Kart",
    "cheapest_url": "https://krgkart.com/product/ant-esports-crystal-x7-argb-tempered-glass-mid-tower-atx-pc-cabinet-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 5200,
    "highest_recorded_inr": 5200,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "KRG Kart",
      "price_inr": 5200,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://krgkart.com/product/ant-esports-crystal-x7-argb-tempered-glass-mid-tower-atx-pc-cabinet-black/",
      "stock": "in stock"
     }
@@ -629,7 +629,7 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/ant-esports-elite-1100-mid-tower-cabinet",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 2578,
    "highest_recorded_inr": 2850,
    "records": 8,
@@ -637,7 +637,7 @@
     {
      "store": "MDComputers",
      "price_inr": 2850,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/ant-esports-elite-1100-mid-tower-cabinet",
      "stock": "in stock"
     }
@@ -806,15 +806,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/ant-esports-ice-410tg-white-mid-tower-cabinet",
    "stock": "out of stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 4602,
    "highest_recorded_inr": 4602,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 4602,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/ant-esports-ice-410tg-white-mid-tower-cabinet",
      "stock": "out of stock"
     }
@@ -833,15 +833,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/ant-esports-si25-mid-tower-cabinet/cabinet/case-under-inr-3500?sort=p.sort_order&order=ASC",
    "stock": "out of stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 2150,
    "highest_recorded_inr": 2150,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 2150,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/ant-esports-si25-mid-tower-cabinet/cabinet/case-under-inr-3500?sort=p.sort_order&order=ASC",
      "stock": "out of stock"
     }
@@ -907,19 +907,19 @@
    "image": "https://img.modxcomputers.com/modx/1753705231377-cx800-argb-bk-image-main0.jpg",
    "cheapest_inr": 5490,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=tag_antec",
-   "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=antec",
+   "stock": "",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 5490,
    "highest_recorded_inr": 5490,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 5490,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=tag_antec",
-     "stock": "in stock"
+     "day": "2026-12-28",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=antec",
+     "stock": ""
     }
    ]
   },
@@ -961,15 +961,15 @@
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/products/antec-torque-white-e-atx-mid-tower-cabinet",
    "stock": "out of stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 34999,
    "highest_recorded_inr": 34999,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "EliteHubs",
      "price_inr": 34999,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://elitehubs.com/products/antec-torque-white-e-atx-mid-tower-cabinet",
      "stock": "out of stock"
     }
@@ -1109,7 +1109,7 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/cooler-master-haf-mid-tower-cabinet-h500-wgnn-s00",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 10900,
    "highest_recorded_inr": 10900,
    "records": 8,
@@ -1117,7 +1117,7 @@
     {
      "store": "MDComputers",
      "price_inr": 10900,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/cooler-master-haf-mid-tower-cabinet-h500-wgnn-s00",
      "stock": "in stock"
     }
@@ -1136,7 +1136,7 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/cooler-master-hafII-500-full-tower-cabinet-h500g2-kgnn-s00",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 17600,
    "highest_recorded_inr": 17600,
    "records": 8,
@@ -1144,7 +1144,7 @@
     {
      "store": "MDComputers",
      "price_inr": 17600,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/cooler-master-hafII-500-full-tower-cabinet-h500g2-kgnn-s00",
      "stock": "in stock"
     }
@@ -1212,15 +1212,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/cooler-master-masterbox-td500-mesh-v2-mid-tower-atx-cabinet-white-td500v2-wgnn-s00/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 8250,
    "highest_recorded_inr": 8250,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 8250,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://sclgaming.in/product/cooler-master-masterbox-td500-mesh-v2-mid-tower-atx-cabinet-white-td500v2-wgnn-s00/",
      "stock": "in stock"
     }
@@ -1260,15 +1260,15 @@
    "cheapest_store": "PCStudio",
    "cheapest_url": "https://www.pcstudio.in/product/corsair-3500x-rs-r-argb-white-e-atx-mid-tower-cabinet/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 9300,
    "highest_recorded_inr": 9300,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "PCStudio",
      "price_inr": 9300,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://www.pcstudio.in/product/corsair-3500x-rs-r-argb-white-e-atx-mid-tower-cabinet/",
      "stock": "in stock"
     }
@@ -1284,15 +1284,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/corsair-4000d-airflow-mid-tower-cabinet-cc-9011200-ww",
    "stock": "out of stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 6760,
    "highest_recorded_inr": 6760,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 6760,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/corsair-4000d-airflow-mid-tower-cabinet-cc-9011200-ww",
      "stock": "out of stock"
     }
@@ -1308,15 +1308,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/corsair-5000d-airflow-atx-mid-tower-case-white-cc-9011211-ww/",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 15350,
    "highest_recorded_inr": 15350,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 15350,
-     "day": "2026-12-26",
+     "day": "2026-12-28",
      "url": "https://sclgaming.in/product/corsair-5000d-airflow-atx-mid-tower-case-white-cc-9011211-ww/",
      "stock": "in stock"
     }
@@ -1332,15 +1332,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/cabinet/full-tower-cabinet/corsair-7000d-airflow-full-tower-cabinet-cc-9011218-ww?sort=p.price",
    "stock": "out of stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 24500,
    "highest_recorded_inr": 24500,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 24500,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/cabinet/full-tower-cabinet/corsair-7000d-airflow-full-tower-cabinet-cc-9011218-ww?sort=p.price",
      "stock": "out of stock"
     }
@@ -1356,15 +1356,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/corsair-carbide-series-spec-01-led-mid-tower-gaming-case-red-cc-9011050-ww",
    "stock": "out of stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 2965,
    "highest_recorded_inr": 2965,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 2965,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://www.vedantcomputers.com/corsair-carbide-series-spec-01-led-mid-tower-gaming-case-red-cc-9011050-ww",
      "stock": "out of stock"
     }
@@ -1409,18 +1409,18 @@
    "cheapest_inr": 8990,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
-   "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "stock": "",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 8990,
    "highest_recorded_inr": 8990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 8990,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
-     "stock": "in stock"
+     "stock": ""
     }
    ]
   },
@@ -1434,15 +1434,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/corsair-obsidian-series-750d-airflow-edition-full-tower-atx-case-black-cc-9011078-ww",
    "stock": "out of stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 13190,
    "highest_recorded_inr": 13190,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 13190,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://www.vedantcomputers.com/corsair-obsidian-series-750d-airflow-edition-full-tower-atx-case-black-cc-9011078-ww",
      "stock": "out of stock"
     }
@@ -1461,15 +1461,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/cougar-cfv235-mesh-vision-mid-tower-cabinet-cgr-2da4b-mv",
    "stock": "out of stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 17400,
    "highest_recorded_inr": 17400,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 17400,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/cougar-cfv235-mesh-vision-mid-tower-cabinet-cgr-2da4b-mv",
      "stock": "out of stock"
     }
@@ -1490,7 +1490,7 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/cougar-omnyx-mid-tower-cabinet-cgr-2wa3b-rgb",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 12880,
    "highest_recorded_inr": 13299,
    "records": 8,
@@ -1498,7 +1498,7 @@
     {
      "store": "MDComputers",
      "price_inr": 13299,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/cougar-omnyx-mid-tower-cabinet-cgr-2wa3b-rgb",
      "stock": "in stock"
     }
@@ -1519,7 +1519,7 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/cougar-omnyx-wh-mid-tower-cabinet-cgr-2wa3w-rgb",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 13150,
    "highest_recorded_inr": 13860,
    "records": 8,
@@ -1527,7 +1527,7 @@
     {
      "store": "MDComputers",
      "price_inr": 13860,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/cougar-omnyx-wh-mid-tower-cabinet-cgr-2wa3w-rgb",
      "stock": "in stock"
     }
@@ -1546,18 +1546,18 @@
    "cheapest_inr": 2790,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
-   "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "stock": "",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 2790,
    "highest_recorded_inr": 2790,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 2790,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
-     "stock": "in stock"
+     "stock": ""
     }
    ]
   },
@@ -1573,18 +1573,18 @@
    "image": "https://img.modxcomputers.com/modx-images/1795437753724-1.avif",
    "cheapest_inr": 3490,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=deepcool_cooler-master",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 3490,
    "highest_recorded_inr": 3490,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 3490,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+     "day": "2026-12-28",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=deepcool_cooler-master",
      "stock": "in stock"
     }
    ]
@@ -1601,18 +1601,18 @@
    "image": "https://img.modxcomputers.com/modx-images/1795438168566-1.avif",
    "cheapest_inr": 3790,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=deepcool_cooler-master",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 3790,
    "highest_recorded_inr": 3790,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 3790,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+     "day": "2026-12-28",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=deepcool_cooler-master",
      "stock": "in stock"
     }
    ]
@@ -1629,18 +1629,18 @@
    "image": "https://img.modxcomputers.com/modx-images/1795436346691-1.avif",
    "cheapest_inr": 3990,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=deepcool_cooler-master",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 3990,
    "highest_recorded_inr": 3990,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 3990,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+     "day": "2026-12-28",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=deepcool_cooler-master",
      "stock": "in stock"
     }
    ]
@@ -1654,19 +1654,19 @@
     "color": "Black"
    },
    "image": "https://img.modxcomputers.com/modx/1753702076129-DeepCool-CG530-4F-ARGB-Black.webp",
-   "cheapest_inr": 6490,
+   "cheapest_inr": 5490,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
-   "lowest_recorded_inr": 6490,
+   "last_checked": "2026-12-28",
+   "lowest_recorded_inr": 5490,
    "highest_recorded_inr": 6490,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 6490,
-     "day": "2026-12-24",
+     "price_inr": 5490,
+     "day": "2026-12-28",
      "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
      "stock": "in stock"
     }
@@ -1687,7 +1687,7 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/deepcool-cg-series-4f-mid-tower-cabinet-r-cg530-whada4-g-1",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 5950,
    "highest_recorded_inr": 6000,
    "records": 4,
@@ -1695,7 +1695,7 @@
     {
      "store": "MDComputers",
      "price_inr": 6000,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/deepcool-cg-series-4f-mid-tower-cabinet-r-cg530-whada4-g-1",
      "stock": "in stock"
     }
@@ -1740,19 +1740,19 @@
    "image": "https://img.modxcomputers.com/modx-images/1795438440444-1.avif",
    "cheapest_inr": 7690,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
-   "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=deepcool",
+   "stock": "",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 7690,
    "highest_recorded_inr": 7690,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 7690,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
-     "stock": "in stock"
+     "day": "2026-12-28",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=deepcool",
+     "stock": ""
     }
    ]
   },
@@ -1794,7 +1794,7 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/deepcool-ch160-plus-mini-tower-cabinet-r-ch160-bkngm0-g",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 5415,
    "highest_recorded_inr": 5415,
    "records": 4,
@@ -1802,7 +1802,7 @@
     {
      "store": "MDComputers",
      "price_inr": 5415,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/deepcool-ch160-plus-mini-tower-cabinet-r-ch160-bkngm0-g",
      "stock": "in stock"
     }
@@ -1818,7 +1818,7 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/deepcool-ch160-plus-white-mini-tower-cabinet-r-ch160-whngm0-g",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 5625,
    "highest_recorded_inr": 6999,
    "records": 5,
@@ -1826,7 +1826,7 @@
     {
      "store": "MDComputers",
      "price_inr": 5625,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/deepcool-ch160-plus-white-mini-tower-cabinet-r-ch160-whngm0-g",
      "stock": "in stock"
     }
@@ -1838,19 +1838,19 @@
    "brand": "DeepCool",
    "specs": "Micro-ATX/Mini-ITX mini tower, white, full steel mesh, tempered glass, 438x225x312.5mm, top 360mm radiator, USB-C Gen2, R-CH260-WHNGM0-G-1",
    "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cases/CH260_WH/Overview/01.png?fm=webp&q=60",
-   "cheapest_inr": 6500,
+   "cheapest_inr": 6600,
    "cheapest_store": "PCStudio",
    "cheapest_url": "https://www.pcstudio.in/product/deepcool-ch260-m-atx-mini-tower-cabinet-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 6500,
    "highest_recorded_inr": 6600,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "PCStudio",
-     "price_inr": 6500,
-     "day": "2026-12-25",
+     "price_inr": 6600,
+     "day": "2026-12-28",
      "url": "https://www.pcstudio.in/product/deepcool-ch260-m-atx-mini-tower-cabinet-white/",
      "stock": "in stock"
     }
@@ -1870,15 +1870,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/deepcool-ch-digital-mid-tower-cabinet-r-ch560-bkape4d-g-1",
    "stock": "out of stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 9160,
    "highest_recorded_inr": 9160,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 9160,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/deepcool-ch-digital-mid-tower-cabinet-r-ch560-bkape4d-g-1",
      "stock": "out of stock"
     }
@@ -1921,15 +1921,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/fractal-design-define-7-compact-white-mid-tower-cabinet-fd-c-def7c-05/",
    "stock": "out of stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 14490,
    "highest_recorded_inr": 14490,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 14490,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://www.primeabgb.com/online-price-reviews-india/fractal-design-define-7-compact-white-mid-tower-cabinet-fd-c-def7c-05/",
      "stock": "out of stock"
     }
@@ -2198,15 +2198,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/hyte-y70-e-atx-mid-tower-case-matcha-milk-cs-hyte-y70-mm/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 20949,
    "highest_recorded_inr": 20999,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 20949,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://sclgaming.in/product/hyte-y70-e-atx-mid-tower-case-matcha-milk-cs-hyte-y70-mm/",
      "stock": "in stock"
     }
@@ -2222,7 +2222,7 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/hyte-y70-touch-infinite-mid-tower-cabinet",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 38000,
    "highest_recorded_inr": 42699,
    "records": 8,
@@ -2230,7 +2230,7 @@
     {
      "store": "MDComputers",
      "price_inr": 42699,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/hyte-y70-touch-infinite-mid-tower-cabinet",
      "stock": "in stock"
     }
@@ -2294,7 +2294,7 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/lian-li-lancool-207-g99-lan207rw-in",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 8630,
    "highest_recorded_inr": 8630,
    "records": 5,
@@ -2302,7 +2302,7 @@
     {
      "store": "Vedant Computers",
      "price_inr": 8630,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://www.vedantcomputers.com/lian-li-lancool-207-g99-lan207rw-in",
      "stock": "in stock"
     }
@@ -2318,15 +2318,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/lian-li-lancool-216-rgb-e-atx-mid-tower-cabinet-with-tempered-glass-side-panel-black-g99-lan216rx-in/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 9700,
    "highest_recorded_inr": 9700,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 9700,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://sclgaming.in/product/lian-li-lancool-216-rgb-e-atx-mid-tower-cabinet-with-tempered-glass-side-panel-black-g99-lan216rx-in/",
      "stock": "in stock"
     }
@@ -2393,7 +2393,7 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-o11-dynamic-mini-v2-flow-mid-tower-cabinet",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 10100,
    "highest_recorded_inr": 10100,
    "records": 8,
@@ -2401,7 +2401,7 @@
     {
      "store": "MDComputers",
      "price_inr": 10100,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/lian-li-o11-dynamic-mini-v2-flow-mid-tower-cabinet",
      "stock": "in stock"
     }
@@ -2416,18 +2416,18 @@
    "cheapest_inr": 10200,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-o11-dynamic-mini-v2-flow-white-mid-tower-cabinet",
-   "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "stock": "out of stock",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 10200,
    "highest_recorded_inr": 10200,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 10200,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/lian-li-o11-dynamic-mini-v2-flow-white-mid-tower-cabinet",
-     "stock": "in stock"
+     "stock": "out of stock"
     }
    ]
   },
@@ -2446,7 +2446,7 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-o11-vision-m-mini-tower-cabinet-g99-o11vmx-in",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 7150,
    "highest_recorded_inr": 7500,
    "records": 8,
@@ -2454,7 +2454,7 @@
     {
      "store": "MDComputers",
      "price_inr": 7150,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/lian-li-o11-vision-m-mini-tower-cabinet-g99-o11vmx-in",
      "stock": "in stock"
     }
@@ -2473,7 +2473,7 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-vector-v150-inf-mini-tower-cabinet-g99-v150infx-in",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 7950,
    "highest_recorded_inr": 8300,
    "records": 8,
@@ -2481,7 +2481,7 @@
     {
      "store": "MDComputers",
      "price_inr": 7950,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/lian-li-vector-v150-inf-mini-tower-cabinet-g99-v150infx-in",
      "stock": "in stock"
     }
@@ -2500,18 +2500,18 @@
    "cheapest_inr": 5490,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
-   "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "stock": "",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 5490,
    "highest_recorded_inr": 5490,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 5490,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
-     "stock": "in stock"
+     "stock": ""
     }
    ]
   },
@@ -2527,15 +2527,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 4290,
    "highest_recorded_inr": 4290,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 4290,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
      "stock": "in stock"
     }
@@ -2553,15 +2553,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 3990,
    "highest_recorded_inr": 3990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 3990,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
      "stock": "in stock"
     }
@@ -2630,18 +2630,18 @@
    "cheapest_inr": 7490,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
-   "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "stock": "",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 7490,
    "highest_recorded_inr": 7490,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 7490,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
-     "stock": "in stock"
+     "stock": ""
     }
    ]
   },
@@ -2657,18 +2657,18 @@
    "cheapest_inr": 5990,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
-   "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "stock": "",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 5990,
    "highest_recorded_inr": 5990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 5990,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
-     "stock": "in stock"
+     "stock": ""
     }
    ]
   },
@@ -2683,18 +2683,18 @@
    "cheapest_inr": 3490,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
-   "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "stock": "",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 3490,
    "highest_recorded_inr": 3490,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 3490,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
-     "stock": "in stock"
+     "stock": ""
     }
    ]
   },
@@ -2711,18 +2711,18 @@
    "cheapest_inr": 3590,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
-   "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "stock": "",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 3590,
    "highest_recorded_inr": 3590,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 3590,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
-     "stock": "in stock"
+     "stock": ""
     }
    ]
   },
@@ -2740,15 +2740,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 3690,
    "highest_recorded_inr": 3690,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 3690,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
      "stock": "in stock"
     }
@@ -2768,15 +2768,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 3990,
    "highest_recorded_inr": 3990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 3990,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
      "stock": "in stock"
     }
@@ -2816,15 +2816,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/montech-king-95-pro-argb-white-mid-tower-cabinet",
    "stock": "out of stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 20200,
    "highest_recorded_inr": 20200,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 20200,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/montech-king-95-pro-argb-white-mid-tower-cabinet",
      "stock": "out of stock"
     }
@@ -2840,15 +2840,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/montech-sky-two-argb-white-mid-tower-cabinet",
    "stock": "out of stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 10000,
    "highest_recorded_inr": 10000,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 10000,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/montech-sky-two-argb-white-mid-tower-cabinet",
      "stock": "out of stock"
     }
@@ -2888,19 +2888,19 @@
    "image": "https://img.modxcomputers.com/modx/1753705230080-Etail_H3Flow_WH_Carousel_Hero_EN.png",
    "cheapest_inr": 5490,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
-   "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=nzxt",
+   "stock": "",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 5490,
    "highest_recorded_inr": 5490,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 5490,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
-     "stock": "in stock"
+     "day": "2026-12-28",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=nzxt",
+     "stock": ""
     }
    ]
   },
@@ -2917,15 +2917,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 7990,
    "highest_recorded_inr": 7990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 7990,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
      "stock": "in stock"
     }
@@ -2943,18 +2943,18 @@
    "cheapest_inr": 9490,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=hyte_nzxt",
-   "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "stock": "",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 9490,
    "highest_recorded_inr": 9490,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 9490,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=hyte_nzxt",
-     "stock": "in stock"
+     "stock": ""
     }
    ]
   },
@@ -2992,15 +2992,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/nzxt-h6-flow-compact-dual-chamber-mid-tower-airflow-case-white-cc-h61fw-01/",
    "stock": "out of stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 10540,
    "highest_recorded_inr": 10540,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 10540,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://www.primeabgb.com/online-price-reviews-india/nzxt-h6-flow-compact-dual-chamber-mid-tower-airflow-case-white-cc-h61fw-01/",
      "stock": "out of stock"
     }
@@ -3041,19 +3041,19 @@
    "image": "https://img.modxcomputers.com/modx/1758108320149-cm-h92fw-01-1-1100x1100.jpg",
    "cheapest_inr": 14790,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=hyte_nzxt",
-   "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=nzxt",
+   "stock": "",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 14790,
    "highest_recorded_inr": 14790,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 14790,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=hyte_nzxt",
-     "stock": "in stock"
+     "day": "2026-12-28",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=nzxt",
+     "stock": ""
     }
    ]
   },
@@ -3067,15 +3067,15 @@
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/products/phanteks-evolv-shift-xt-m-itx-cabinet-stain-black",
    "stock": "out of stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 16349,
    "highest_recorded_inr": 16349,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "EliteHubs",
      "price_inr": 16349,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://elitehubs.com/products/phanteks-evolv-shift-xt-m-itx-cabinet-stain-black",
      "stock": "out of stock"
     }
@@ -3091,15 +3091,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/phanteks-nv7-d-rgb-e-atx-matte-white/",
    "stock": "out of stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 14899,
    "highest_recorded_inr": 14899,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 14899,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://computechstore.in/product/phanteks-nv7-d-rgb-e-atx-matte-white/",
      "stock": "out of stock"
     }
@@ -3115,15 +3115,15 @@
    "cheapest_store": "PCStudio",
    "cheapest_url": "https://www.pcstudio.in/product/phanteks-xt-view-mid-tower-atx-cabinet-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 8900,
    "highest_recorded_inr": 8900,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "PCStudio",
      "price_inr": 8900,
-     "day": "2026-12-25",
+     "day": "2026-12-28",
      "url": "https://www.pcstudio.in/product/phanteks-xt-view-mid-tower-atx-cabinet-white/",
      "stock": "in stock"
     }
@@ -3165,19 +3165,19 @@
    "image": "https://img.modxcomputers.com/modx/1763716262333-81zmD9SBgYL._SX679_.jpg",
    "cheapest_inr": 5490,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=tag_antec",
-   "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?max_price&min_price=5000",
+   "stock": "",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 5490,
    "highest_recorded_inr": 5490,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 5490,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=tag_antec",
-     "stock": "in stock"
+     "day": "2026-12-28",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?max_price&min_price=5000",
+     "stock": ""
     }
    ]
   },
@@ -3221,19 +3221,19 @@
    "image": "https://img.modxcomputers.com/modx/1783329052871-Frame-110-(21).png",
    "cheapest_inr": 6990,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=tag_antec",
-   "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?max_price=45990&min_price=6000",
+   "stock": "",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 6990,
    "highest_recorded_inr": 6990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 6990,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=tag_antec",
-     "stock": "in stock"
+     "day": "2026-12-28",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?max_price=45990&min_price=6000",
+     "stock": ""
     }
    ]
   },
@@ -3303,15 +3303,15 @@
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/products/thermaltake-cte-e600-mx-snow-e-atx-mid-tower-cabinet-white",
    "stock": "out of stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 16195,
    "highest_recorded_inr": 16195,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "EliteHubs",
      "price_inr": 16195,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://elitehubs.com/products/thermaltake-cte-e600-mx-snow-e-atx-mid-tower-cabinet-white",
      "stock": "out of stock"
     }
@@ -3428,15 +3428,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/thermaltake-view-270-sp-edition-snow-argb-e-atx-mid-tower-cabinet-white-ca-1y7-00m6wn-02/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 7550,
    "highest_recorded_inr": 7550,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 7550,
-     "day": "2026-12-24",
+     "day": "2026-12-28",
      "url": "https://sclgaming.in/product/thermaltake-view-270-sp-edition-snow-argb-e-atx-mid-tower-cabinet-white-ca-1y7-00m6wn-02/",
      "stock": "in stock"
     }
@@ -3452,15 +3452,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/thermaltake-view-380-tg-argb-atx-mid-tower-cabinet-black-ca-1z2-00m1wn-00/",
    "stock": "in stock",
-   "last_checked": "2026-12-26",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 6850,
    "highest_recorded_inr": 6850,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 6850,
-     "day": "2026-12-26",
+     "day": "2026-12-28",
      "url": "https://sclgaming.in/product/thermaltake-view-380-tg-argb-atx-mid-tower-cabinet-black-ca-1z2-00m1wn-00/",
      "stock": "in stock"
     }
@@ -3563,10 +3563,10 @@
    ]
   }
  ],
- "records": 7500,
+ "records": 7926,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 795,
+  "checked_today": 553,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Cabinet"
