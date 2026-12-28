@@ -133,15 +133,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/nzxt-kraken-core-240-240mm-rgb-cpu-liquid-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 5499,
    "highest_recorded_inr": 7599,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 5499,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://computechstore.in/product/nzxt-kraken-core-240-240mm-rgb-cpu-liquid-cooler/",
      "stock": "in stock"
     }
@@ -163,15 +163,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/wd-green-500gb-sata-ssd/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 6850,
    "highest_recorded_inr": 8875,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 6850,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://comzone.in/product/wd-green-500gb-sata-ssd/",
      "stock": "in stock"
     }
@@ -187,15 +187,15 @@
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/collections/all/products/montech-metal-dt24-premium-120mm-argb-dual-tower-cpu-air-cooler-black",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 6000,
    "highest_recorded_inr": 7710,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "EliteHubs",
      "price_inr": 6000,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://elitehubs.com/collections/all/products/montech-metal-dt24-premium-120mm-argb-dual-tower-cpu-air-cooler-black",
      "stock": "in stock"
     }
@@ -287,15 +287,15 @@
    "cheapest_store": "The Value Store",
    "cheapest_url": "https://thevaluestore.in/products/asus-prime-h610m-cs",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 6325,
    "highest_recorded_inr": 7930,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "The Value Store",
      "price_inr": 6325,
-     "day": "2026-12-25",
+     "day": "2026-12-28",
      "url": "https://thevaluestore.in/products/asus-prime-h610m-cs",
      "stock": "in stock"
     }
@@ -350,6 +350,54 @@
    ]
   },
   {
+   "part": "AMD Ryzen 7 5800X Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "8 cores/16 threads, AM4, up to 4.7 GHz",
+   "image": "",
+   "cheapest_inr": 21499,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/amd-ryzen-7-5800x-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-28",
+   "lowest_recorded_inr": 21499,
+   "highest_recorded_inr": 26499,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 21499,
+     "day": "2026-12-28",
+     "url": "https://computechstore.in/product/amd-ryzen-7-5800x-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ViewSonic VA2432-H 24-inch Full-HD 100Hz IPS Panel Monitor",
+   "category": "Monitor",
+   "brand": "ViewSonic",
+   "specs": "24-inch FHD IPS, 100Hz",
+   "image": "https://computechstore.in/media/uploads/wp/2024/09/ViewSonic-VA2432-H-Monitor-1.jpg",
+   "cheapest_inr": 6850,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/viewsonic-va2432h-24-inch-1080p-fhd-100hz-ips-monitor-/",
+   "stock": "in stock",
+   "last_checked": "2026-12-28",
+   "lowest_recorded_inr": 6850,
+   "highest_recorded_inr": 8399,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 6850,
+     "day": "2026-12-28",
+     "url": "https://modxcomputers.com/product/viewsonic-va2432h-24-inch-1080p-fhd-100hz-ips-monitor-/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "ADATA Ultimate SU650 256GB SATA SSD",
    "category": "SSD",
    "brand": "ADATA",
@@ -365,15 +413,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/adata-ultimate-su650-256gb-25-sata-internal-ssd",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 3690,
    "highest_recorded_inr": 4490,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 3690,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://shop.clarioncomputers.in/product/adata-ultimate-su650-256gb-25-sata-internal-ssd",
      "stock": "in stock"
     }
@@ -392,15 +440,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/msi-rtx-5070-ventus-2x-oc-white-12gb-gddr7-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 102899,
    "highest_recorded_inr": 124999,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 102899,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://greenapplecompunet.com/product/msi-rtx-5070-ventus-2x-oc-white-12gb-gddr7-graphics-card/",
      "stock": "in stock"
     }
@@ -416,40 +464,16 @@
    "cheapest_store": "Mehta Brothers",
    "cheapest_url": "https://mehtabrothers.in/collections/ram-1/products/corsair-vengeance-16gb-ram-1x16gb-ddr5-dram-5200mhz-memory-kit-black-cmk16gx5m1b5200c40",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 22237,
    "highest_recorded_inr": 26990,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Mehta Brothers",
      "price_inr": 22237,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://mehtabrothers.in/collections/ram-1/products/corsair-vengeance-16gb-ram-1x16gb-ddr5-dram-5200mhz-memory-kit-black-cmk16gx5m1b5200c40",
-     "stock": "in stock"
-    }
-   ]
-  },
-  {
-   "part": "ViewSonic VA2432-H 24-inch Full-HD 100Hz IPS Panel Monitor",
-   "category": "Monitor",
-   "brand": "ViewSonic",
-   "specs": "24-inch FHD IPS, 100Hz",
-   "image": "https://computechstore.in/media/uploads/wp/2024/09/ViewSonic-VA2432-H-Monitor-1.jpg",
-   "cheapest_inr": 6920,
-   "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product/viewsonic-va2432h-24-inch-1080p-fhd-100hz-ips-monitor-/",
-   "stock": "in stock",
-   "last_checked": "2026-12-27",
-   "lowest_recorded_inr": 6920,
-   "highest_recorded_inr": 8399,
-   "records": 2,
-   "stores": [
-    {
-     "store": "ModxComputers",
-     "price_inr": 6920,
-     "day": "2026-12-27",
-     "url": "https://modxcomputers.com/product/viewsonic-va2432h-24-inch-1080p-fhd-100hz-ips-monitor-/",
      "stock": "in stock"
     }
    ]
@@ -496,15 +520,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/asus-prime-b760m-k-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 9819,
    "highest_recorded_inr": 11525,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 9819,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://www.ezpzsolutions.in/asus-prime-b760m-k-motherboard/",
      "stock": "in stock"
     }
@@ -548,15 +572,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/crucial-p310-1tb-pcie-gen4-nvme-m-2-2280-ssd-with-heatsink/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 15900,
    "highest_recorded_inr": 18600,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 15900,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://greenapplecompunet.com/product/crucial-p310-1tb-pcie-gen4-nvme-m-2-2280-ssd-with-heatsink/",
      "stock": "in stock"
     }
@@ -575,16 +599,40 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/corsair-frame-4000d-rs-argb-modular-mid-tower-atx-cabinet-with-3x-rs120-argb-fans-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 7699,
    "highest_recorded_inr": 8990,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 7699,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://greenapplecompunet.com/product/corsair-frame-4000d-rs-argb-modular-mid-tower-atx-cabinet-with-3x-rs120-argb-fans-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports ICE-C612 Digital CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Ant Esports",
+   "specs": "Single tower, 6x6mm heat pipes, 120mm PWM ARGB fan 800-1800RPM, digital temperature display, up to 150W TDP, 157mm tall, Intel LGA1851/1700/1200/115X, AMD AM5/AM4",
+   "image": "https://rukminim2.flixcart.com/image/xif0q/cooler/c/e/j/ice-c612-digital-display-argb-ant-esports-original-imahpnvv8azg8q4r.jpeg",
+   "cheapest_inr": 2146,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/ant-esports-ice-c612-digital-argb-cpu-air-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-28",
+   "lowest_recorded_inr": 2146,
+   "highest_recorded_inr": 2499,
+   "records": 6,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 2146,
+     "day": "2026-12-28",
+     "url": "https://modxcomputers.com/product/ant-esports-ice-c612-digital-argb-cpu-air-cooler/",
      "stock": "in stock"
     }
    ]
@@ -614,30 +662,6 @@
    ]
   },
   {
-   "part": "Ant Esports ICE-C612 Digital CPU Air Cooler",
-   "category": "Cooler",
-   "brand": "Ant Esports",
-   "specs": "Single tower, 6x6mm heat pipes, 120mm PWM ARGB fan 800-1800RPM, digital temperature display, up to 150W TDP, 157mm tall, Intel LGA1851/1700/1200/115X, AMD AM5/AM4",
-   "image": "https://rukminim2.flixcart.com/image/xif0q/cooler/c/e/j/ice-c612-digital-display-argb-ant-esports-original-imahpnvv8azg8q4r.jpeg",
-   "cheapest_inr": 2168,
-   "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product/ant-esports-ice-c612-digital-argb-cpu-air-cooler/",
-   "stock": "in stock",
-   "last_checked": "2026-12-27",
-   "lowest_recorded_inr": 2168,
-   "highest_recorded_inr": 2499,
-   "records": 5,
-   "stores": [
-    {
-     "store": "ModxComputers",
-     "price_inr": 2168,
-     "day": "2026-12-27",
-     "url": "https://modxcomputers.com/product/ant-esports-ice-c612-digital-argb-cpu-air-cooler/",
-     "stock": "in stock"
-    }
-   ]
-  },
-  {
    "part": "Acer Predator Vesta II RGB Silver 32GB (2x16GB) DDR5-6000 CL30",
    "category": "RAM",
    "brand": "Acer",
@@ -647,15 +671,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/acer-predator-vesta-ii-rgb-32g-16x2-60-s/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 58599,
    "highest_recorded_inr": 67499,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 58599,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://computechstore.in/product/acer-predator-vesta-ii-rgb-32g-16x2-60-s/",
      "stock": "in stock"
     }
@@ -671,15 +695,15 @@
    "cheapest_store": "TLG Gaming",
    "cheapest_url": "https://tlggaming.com/gskill-trident-z5-rgb-32gb-f5-6000j3636f16gx2-tz5rk",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 55999,
    "highest_recorded_inr": 63999,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "TLG Gaming",
      "price_inr": 55999,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://tlggaming.com/gskill-trident-z5-rgb-32gb-f5-6000j3636f16gx2-tz5rk",
      "stock": "in stock"
     }
@@ -722,47 +746,40 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-16gb-16gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk16gx4m1e3200c16",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 10850,
    "highest_recorded_inr": 12517,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 11100,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-16gb-16gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk16gx4m1e3200c16",
      "stock": "in stock"
     }
    ]
   },
   {
-   "part": "Nextron Radeon RX 580 8GB GDDR5",
-   "category": "GPU",
-   "brand": "Nextron",
-   "specs": "RX 580, 8GB GDDR5, 256-bit, dual fan, PCIe x16, HDMI/DisplayPort/DVI, 500W PSU",
-   "image": "https://img.modxcomputers.com/modx-images/1795500001893-1.webp",
-   "cheapest_inr": 13349,
-   "cheapest_store": "Clarion Computers",
-   "cheapest_url": "https://shop.clarioncomputers.in/product/nextron-amd-radeon-rx580-8gb-ddr5-graphics-card",
+   "part": "Corsair Vengeance 48GB (2x24GB) DDR5-5200 CL38 Black",
+   "category": "RAM",
+   "brand": "Corsair",
+   "specs": "48GB (2x24GB) DDR5, 5200MHz, CL38, non-RGB, black, SKU CMK48GX5M2B5200C38",
+   "image": "https://img.modxcomputers.com/modx/1784208212610-VENGEANCE_DDR5_BLK_01_2up-Photoroom.png",
+   "cheapest_inr": 54870,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/corsair-vengeance-48gb-2x24gb-ddr5-dram-4800mhz-cl38-memory-kit-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
-   "lowest_recorded_inr": 13349,
-   "highest_recorded_inr": 14999,
-   "records": 10,
+   "last_checked": "2026-12-28",
+   "lowest_recorded_inr": 54870,
+   "highest_recorded_inr": 61370,
+   "records": 8,
    "stores": [
     {
-     "store": "Clarion Computers",
-     "price_inr": 13349,
-     "day": "2026-12-27",
-     "url": "https://shop.clarioncomputers.in/product/nextron-amd-radeon-rx580-8gb-ddr5-graphics-card",
-     "stock": "in stock"
-    },
-    {
-     "store": "NCL Computer",
-     "price_inr": 14799,
-     "day": "2026-12-27",
-     "url": "https://nclcomputer.com/product/nextron-rx580-gddr5-8gb-graphic-card/",
+     "store": "ModxComputers",
+     "price_inr": 54870,
+     "day": "2026-12-28",
+     "url": "https://modxcomputers.com/product/corsair-vengeance-48gb-2x24gb-ddr5-dram-4800mhz-cl38-memory-kit-black/",
      "stock": "in stock"
     }
    ]
@@ -777,15 +794,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-16gb-nvidia-graphic-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 161960,
    "highest_recorded_inr": 180949,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 161960,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://greenapplecompunet.com/product/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-16gb-nvidia-graphic-card/",
      "stock": "in stock"
     }
@@ -807,15 +824,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/asus-prime-rtx-5070-ti-oc/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 168949,
    "highest_recorded_inr": 188350,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 168949,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://computechstore.in/product/asus-prime-rtx-5070-ti-oc/",
      "stock": "in stock"
     }
@@ -855,15 +872,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/g-skill-ripjaws-s5-16gb-5200mhz-cl40-ddr5-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 24300,
    "highest_recorded_inr": 26990,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 24300,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://comzone.in/product/g-skill-ripjaws-s5-16gb-5200mhz-cl40-ddr5-ram/",
      "stock": "in stock"
     }
@@ -883,15 +900,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/thermaltake-toughpower-gf-a3-1050-white-1050-watt-80-plus-gold-atx-31-power-supply",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 14290,
    "highest_recorded_inr": 15850,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 14290,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://shop.clarioncomputers.in/product/thermaltake-toughpower-gf-a3-1050-white-1050-watt-80-plus-gold-atx-31-power-supply",
      "stock": "in stock"
     }
@@ -907,40 +924,16 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i5-14600k-3-5-ghz-14-core-lga-1700-processor-bx8071514600k/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 30380,
    "highest_recorded_inr": 33660,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 30380,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i5-14600k-3-5-ghz-14-core-lga-1700-processor-bx8071514600k/",
-     "stock": "in stock"
-    }
-   ]
-  },
-  {
-   "part": "Corsair Vengeance 48GB (2x24GB) DDR5-5200 CL38 Black",
-   "category": "RAM",
-   "brand": "Corsair",
-   "specs": "48GB (2x24GB) DDR5, 5200MHz, CL38, non-RGB, black, SKU CMK48GX5M2B5200C38",
-   "image": "https://img.modxcomputers.com/modx/1784208212610-VENGEANCE_DDR5_BLK_01_2up-Photoroom.png",
-   "cheapest_inr": 55430,
-   "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product/corsair-vengeance-48gb-2x24gb-ddr5-dram-4800mhz-cl38-memory-kit-black/",
-   "stock": "in stock",
-   "last_checked": "2026-12-27",
-   "lowest_recorded_inr": 55430,
-   "highest_recorded_inr": 61370,
-   "records": 7,
-   "stores": [
-    {
-     "store": "ModxComputers",
-     "price_inr": 55430,
-     "day": "2026-12-27",
-     "url": "https://modxcomputers.com/product/corsair-vengeance-48gb-2x24gb-ddr5-dram-4800mhz-cl38-memory-kit-black/",
      "stock": "in stock"
     }
    ]
@@ -1003,15 +996,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i3-12100_3.3_ghz_processor?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 13399,
    "highest_recorded_inr": 14750,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 13399,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i3-12100_3.3_ghz_processor?limit=75",
      "stock": "in stock"
     }
@@ -1102,16 +1095,45 @@
    "cheapest_store": "Aadinath Peripherals",
    "cheapest_url": "https://aadinathperipheral.com/product/antec-g650-650w-gold-semi-modular/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 5292,
    "highest_recorded_inr": 5799,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Aadinath Peripherals",
      "price_inr": 5292,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://aadinathperipheral.com/product/antec-g650-650w-gold-semi-modular/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "EVM 128GB NVMe SSD",
+   "category": "SSD",
+   "brand": "EVM",
+   "specs": {
+    "capacity": "128GB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen3 x4 NVMe",
+    "model": "EVMNV/128GB"
+   },
+   "image": "https://vishalperipherals.com/cdn/shop/files/71HlcauVTgL._SX679.jpg?v=1766140937&width=533",
+   "cheapest_inr": 2636,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/evm-128gb-m2-nvme/",
+   "stock": "in stock",
+   "last_checked": "2026-12-28",
+   "lowest_recorded_inr": 2607,
+   "highest_recorded_inr": 2885,
+   "records": 9,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 2636,
+     "day": "2026-12-28",
+     "url": "https://modxcomputers.com/product/evm-128gb-m2-nvme/",
      "stock": "in stock"
     }
    ]
@@ -1126,16 +1148,45 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/msi-geforce-rtx-5060-ti-16g-ventus-2x-oc-plus-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 98900,
    "highest_recorded_inr": 107899,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 98900,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://greenapplecompunet.com/product/msi-geforce-rtx-5060-ti-16g-ventus-2x-oc-plus-graphics-card/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "G.Skill Flare X5 16GB DDR5-6000 CL36",
+   "category": "RAM",
+   "brand": "G.Skill",
+   "specs": {
+    "Capacity": "16GB (16GBx1)",
+    "Latency": "CL36",
+    "Memory type": "DDR5",
+    "Speed": "6000MHz"
+   },
+   "image": "https://www.gskill.com/img/pr/2022.08.30-gskill-announces-trident-z5-neo-flare-x5-series/06-flare-x5-2.jpg",
+   "cheapest_inr": 26450,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/gskill-flare-x5-16gb-16gbx1-ddr5-6000mhz-ram/",
+   "stock": "in stock",
+   "last_checked": "2026-12-28",
+   "lowest_recorded_inr": 26450,
+   "highest_recorded_inr": 28851,
+   "records": 7,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 26450,
+     "day": "2026-12-28",
+     "url": "https://modxcomputers.com/product/gskill-flare-x5-16gb-16gbx1-ddr5-6000mhz-ram/",
      "stock": "in stock"
     }
    ]
@@ -1150,15 +1201,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-5500-desktop-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 10540,
    "highest_recorded_inr": 11490,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 10540,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-5500-desktop-processor/",
      "stock": "in stock"
     }
@@ -1203,74 +1254,16 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/evm-512gb-m-2-sata-ssd-evmm2-512gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 5522,
    "highest_recorded_inr": 6012,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 5522,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://www.primeabgb.com/online-price-reviews-india/evm-512gb-m-2-sata-ssd-evmm2-512gb/",
-     "stock": "in stock"
-    }
-   ]
-  },
-  {
-   "part": "EVM 128GB NVMe SSD",
-   "category": "SSD",
-   "brand": "EVM",
-   "specs": {
-    "capacity": "128GB",
-    "form_factor": "M.2 2280",
-    "interface": "PCIe Gen3 x4 NVMe",
-    "model": "EVMNV/128GB"
-   },
-   "image": "https://vishalperipherals.com/cdn/shop/files/71HlcauVTgL._SX679.jpg?v=1766140937&width=533",
-   "cheapest_inr": 2663,
-   "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product/evm-128gb-m2-nvme/",
-   "stock": "in stock",
-   "last_checked": "2026-12-27",
-   "lowest_recorded_inr": 2607,
-   "highest_recorded_inr": 2885,
-   "records": 8,
-   "stores": [
-    {
-     "store": "ModxComputers",
-     "price_inr": 2663,
-     "day": "2026-12-27",
-     "url": "https://modxcomputers.com/product/evm-128gb-m2-nvme/",
-     "stock": "in stock"
-    }
-   ]
-  },
-  {
-   "part": "G.Skill Flare X5 16GB DDR5-6000 CL36",
-   "category": "RAM",
-   "brand": "G.Skill",
-   "specs": {
-    "Capacity": "16GB (16GBx1)",
-    "Latency": "CL36",
-    "Memory type": "DDR5",
-    "Speed": "6000MHz"
-   },
-   "image": "https://www.gskill.com/img/pr/2022.08.30-gskill-announces-trident-z5-neo-flare-x5-series/06-flare-x5-2.jpg",
-   "cheapest_inr": 26720,
-   "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product/gskill-flare-x5-16gb-16gbx1-ddr5-6000mhz-ram/",
-   "stock": "in stock",
-   "last_checked": "2026-12-27",
-   "lowest_recorded_inr": 26720,
-   "highest_recorded_inr": 28851,
-   "records": 6,
-   "stores": [
-    {
-     "store": "ModxComputers",
-     "price_inr": 26720,
-     "day": "2026-12-27",
-     "url": "https://modxcomputers.com/product/gskill-flare-x5-16gb-16gbx1-ddr5-6000mhz-ram/",
      "stock": "in stock"
     }
    ]
@@ -1285,15 +1278,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/asus-prime-amd-radeon-rx-9070-xt-oc-edition-16gb-gddr6-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 106500,
    "highest_recorded_inr": 114990,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 106500,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://greenapplecompunet.com/product/asus-prime-amd-radeon-rx-9070-xt-oc-edition-16gb-gddr6-graphics-card/",
      "stock": "in stock"
     }
@@ -1312,15 +1305,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/hyte-y50-argb-mid-tower-gaming-cabinet-pitch-black",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 13499,
    "highest_recorded_inr": 14490,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 13499,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://shop.clarioncomputers.in/product/hyte-y50-argb-mid-tower-gaming-cabinet-pitch-black",
      "stock": "in stock"
     }
@@ -1336,15 +1329,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/kingston-nv3-2tb-gen40-nvme-m2-internal-ssd",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 28990,
    "highest_recorded_inr": 30990,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 28990,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://shop.clarioncomputers.in/product/kingston-nv3-2tb-gen40-nvme-m2-internal-ssd",
      "stock": "in stock"
     }
@@ -1360,15 +1353,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/teamgroup-t-force-delta-rgb-16gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 13099,
    "highest_recorded_inr": 13999,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 13099,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://computechstore.in/product/teamgroup-t-force-delta-rgb-16gb/",
      "stock": "in stock"
     }
@@ -1384,15 +1377,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/gigabyte-geforce-rtx-5060-eagle-oc/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 54598,
    "highest_recorded_inr": 58343,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 54598,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://computechstore.in/product/gigabyte-geforce-rtx-5060-eagle-oc/",
      "stock": "in stock"
     }
@@ -1432,16 +1425,43 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/thermaltake-toughpower-gf-a3-750-watt-80-plus-gold-certified-full-modular-power-supply",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 7990,
    "highest_recorded_inr": 8490,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 7990,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://shop.clarioncomputers.in/product/thermaltake-toughpower-gf-a3-750-watt-80-plus-gold-certified-full-modular-power-supply",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Inno3D RTX 5070 Twin X2 12GB GDDR7",
+   "category": "GPU",
+   "brand": "Inno3D",
+   "specs": {
+    "Memory": "12GB GDDR7",
+    "Memory Interface": "192-bit"
+   },
+   "image": "https://www.inno3d.com/sites/default/files/2025-01/LP_5070_TX2OC_card01.png",
+   "cheapest_inr": 106980,
+   "cheapest_store": "ITGadgetsOnline",
+   "cheapest_url": "https://itgadgetsonline.com/product/inno3d-geforce-rtx-5070-twin-x2-12gb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-28",
+   "lowest_recorded_inr": 106370,
+   "highest_recorded_inr": 113530,
+   "records": 10,
+   "stores": [
+    {
+     "store": "ITGadgetsOnline",
+     "price_inr": 106980,
+     "day": "2026-12-28",
+     "url": "https://itgadgetsonline.com/product/inno3d-geforce-rtx-5070-twin-x2-12gb/",
      "stock": "in stock"
     }
    ]
@@ -1458,15 +1478,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/kingston-nv3-1tb-gen4x4-m-2-internal-ssd-snv3s-1000g/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 13999,
    "highest_recorded_inr": 16120,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 15190,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://www.primeabgb.com/online-price-reviews-india/kingston-nv3-1tb-gen4x4-m-2-internal-ssd-snv3s-1000g/",
      "stock": "in stock"
     }
@@ -1486,15 +1506,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/antec-st5m-argb-micro-atx-mini-tower-gaming-cabinet-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 2819,
    "highest_recorded_inr": 2990,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 2819,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://greenapplecompunet.com/product/antec-st5m-argb-micro-atx-mini-tower-gaming-cabinet-black/",
      "stock": "in stock"
     }
@@ -1510,15 +1530,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/teamgroup-t-force-vulcan-32gb-32gbx1-ddr5-5200mhz-desktop-ram-black-flbd532g5200hc40c01/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 48616,
    "highest_recorded_inr": 51542,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 48616,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://www.primeabgb.com/online-price-reviews-india/teamgroup-t-force-vulcan-32gb-32gbx1-ddr5-5200mhz-desktop-ram-black-flbd532g5200hc40c01/",
      "stock": "in stock"
     }
@@ -1534,51 +1554,16 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/msi-pro-b860m-e-ddr5-micro-atx-intel-motherboard-for-core-ultra-processors/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 9150,
    "highest_recorded_inr": 9700,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 9150,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://greenapplecompunet.com/product/msi-pro-b860m-e-ddr5-micro-atx-intel-motherboard-for-core-ultra-processors/",
-     "stock": "in stock"
-    }
-   ]
-  },
-  {
-   "part": "SanDisk Optimus 5100 500GB NVMe Gen4 SSD",
-   "category": "SSD",
-   "brand": "SanDisk",
-   "specs": {
-    "capacity": "500GB",
-    "form_factor": "M.2 2280",
-    "interface": "PCIe Gen4 NVMe"
-   },
-   "image": "https://cdn.hstatic.net/products/200000420363/ss.500.sd.51001_cf5caf1311ba4682a7d204939fe18d7b_grande.png",
-   "cheapest_inr": 10190,
-   "cheapest_store": "Clarion Computers",
-   "cheapest_url": "https://shop.clarioncomputers.in/product/sandisk-optimus-5100-nvme-500gb-gen4-ssd-drive",
-   "stock": "in stock",
-   "last_checked": "2026-12-27",
-   "lowest_recorded_inr": 10190,
-   "highest_recorded_inr": 10799,
-   "records": 9,
-   "stores": [
-    {
-     "store": "Clarion Computers",
-     "price_inr": 10190,
-     "day": "2026-12-27",
-     "url": "https://shop.clarioncomputers.in/product/sandisk-optimus-5100-nvme-500gb-gen4-ssd-drive",
-     "stock": "in stock"
-    },
-    {
-     "store": "Gamesncomps",
-     "price_inr": 10799,
-     "day": "2026-12-27",
-     "url": "https://gamesncomps.com/product/sandisk-optimus-5100-nvme-500gb-gen4-ssd-storage/",
      "stock": "in stock"
     }
    ]
@@ -1648,15 +1633,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/intel-core-ultra-7-265k-20-core-20-threads-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 28890,
    "highest_recorded_inr": 30499,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 28890,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://shop.clarioncomputers.in/product/intel-core-ultra-7-265k-20-core-20-threads-desktop-processor",
      "stock": "in stock"
     }
@@ -1672,15 +1657,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/gigabyte-rtx-5070ti-windforce-oc-sff-16gb-gddr7-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 161990,
    "highest_recorded_inr": 170990,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 161990,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://shop.clarioncomputers.in/product/gigabyte-rtx-5070ti-windforce-oc-sff-16gb-gddr7-graphics-card",
      "stock": "in stock"
     }
@@ -1722,15 +1707,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/asus-dual-rtx-5060-ti-8gb-oc/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 60499,
    "highest_recorded_inr": 63799,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 60499,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://computechstore.in/product/asus-dual-rtx-5060-ti-8gb-oc/",
      "stock": "in stock"
     }
@@ -1746,15 +1731,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/gigabyte-rtx-5070ti-gaming-oc-16gb-gddr7-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 165990,
    "highest_recorded_inr": 174990,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 165990,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://shop.clarioncomputers.in/product/gigabyte-rtx-5070ti-gaming-oc-16gb-gddr7-graphics-card",
      "stock": "in stock"
     }
@@ -1800,15 +1785,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/msi-rtx-5060-gaming-oc-8gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 56949,
    "highest_recorded_inr": 59999,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 56949,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://computechstore.in/product/msi-rtx-5060-gaming-oc-8gb/",
      "stock": "in stock"
     }
@@ -1868,32 +1853,25 @@
    ]
   },
   {
-   "part": "Arctic Freezer 36 CO Black",
-   "category": "Cooler",
-   "brand": "Arctic",
-   "specs": "Intel LGA1851/LGA1700, AMD AM5/AM4, 104x126x159mm, 890g, 4x 6mm copper heatpipes, 2x P12 PWM PST CO fans 200-1800 rpm dual ball bearing, MX-6 paste, 6-year warranty",
-   "image": "https://lanbox.com.ua/image/cache/webp/catalog/cpu_cooling/0/com-ua-images-ACFRE00122A-508918-2178852-1000x1000.webp",
-   "cheapest_inr": 3499,
-   "cheapest_store": "Clarion Computers",
-   "cheapest_url": "https://shop.clarioncomputers.in/product/arctic-freezer-36-co-120mm-multi-compatible-cpu-air-cooler-black",
+   "part": "G.Skill Ripjaws S5 16GB DDR5-6000 CL36",
+   "category": "RAM",
+   "brand": "G.Skill",
+   "specs": "16GB (1x16GB), DDR5-6000, CL36, low-profile UDIMM",
+   "image": "https://www.ezpzsolutions.in/wp-content/uploads/2026/10/f5-6000j3636f16gx1-rs5k-main.jpg",
+   "cheapest_inr": 26450,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/g-skill-ripjaws-s5-16gb-16gbx1-ddr5-6000mhz-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
-   "lowest_recorded_inr": 3499,
-   "highest_recorded_inr": 3674,
-   "records": 10,
+   "last_checked": "2026-12-28",
+   "lowest_recorded_inr": 26450,
+   "highest_recorded_inr": 27790,
+   "records": 6,
    "stores": [
     {
-     "store": "Clarion Computers",
-     "price_inr": 3499,
-     "day": "2026-12-27",
-     "url": "https://shop.clarioncomputers.in/product/arctic-freezer-36-co-120mm-multi-compatible-cpu-air-cooler-black",
-     "stock": "in stock"
-    },
-    {
-     "store": "The IT Gear",
-     "price_inr": 3674,
-     "day": "2026-12-27",
-     "url": "https://theitgear.com/cooling-system/arctic-freezer-36-co-black",
+     "store": "ModxComputers",
+     "price_inr": 26450,
+     "day": "2026-12-28",
+     "url": "https://modxcomputers.com/product/g-skill-ripjaws-s5-16gb-16gbx1-ddr5-6000mhz-black/",
      "stock": "in stock"
     }
    ]
@@ -1939,15 +1917,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/corsair-rm850e-cybenetics-gold-modular-850w-power-supply-cp-9020296-in/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 10640,
    "highest_recorded_inr": 11160,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 10640,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://www.primeabgb.com/online-price-reviews-india/corsair-rm850e-cybenetics-gold-modular-850w-power-supply-cp-9020296-in/",
      "stock": "in stock"
     }
@@ -1963,43 +1941,16 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/gigabyte-geforce-rtx-5070-gaming-oc-12g/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 114499,
    "highest_recorded_inr": 119990,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 114499,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://computechstore.in/product/gigabyte-geforce-rtx-5070-gaming-oc-12g/",
-     "stock": "in stock"
-    }
-   ]
-  },
-  {
-   "part": "Inno3D RTX 5070 Twin X2 12GB GDDR7",
-   "category": "GPU",
-   "brand": "Inno3D",
-   "specs": {
-    "Memory": "12GB GDDR7",
-    "Memory Interface": "192-bit"
-   },
-   "image": "https://www.inno3d.com/sites/default/files/2025-01/LP_5070_TX2OC_card01.png",
-   "cheapest_inr": 108360,
-   "cheapest_store": "ITGadgetsOnline",
-   "cheapest_url": "https://itgadgetsonline.com/product/inno3d-geforce-rtx-5070-twin-x2-12gb/",
-   "stock": "in stock",
-   "last_checked": "2026-12-27",
-   "lowest_recorded_inr": 106370,
-   "highest_recorded_inr": 113530,
-   "records": 9,
-   "stores": [
-    {
-     "store": "ITGadgetsOnline",
-     "price_inr": 108360,
-     "day": "2026-12-27",
-     "url": "https://itgadgetsonline.com/product/inno3d-geforce-rtx-5070-twin-x2-12gb/",
      "stock": "in stock"
     }
    ]
@@ -2038,15 +1989,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/gigabyte-geforce-rtx-5070-eagle-oc-sff-12g-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 113639,
    "highest_recorded_inr": 118990,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 113639,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://greenapplecompunet.com/product/gigabyte-geforce-rtx-5070-eagle-oc-sff-12g-graphics-card/",
      "stock": "in stock"
     }
@@ -2110,15 +2061,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/intel-core-ultra-5-225f/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 12959,
    "highest_recorded_inr": 13549,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 12959,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://www.ezpzsolutions.in/intel-core-ultra-5-225f/",
      "stock": "in stock"
     }
@@ -2134,15 +2085,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/gigabyte-ud750gm-750w-power-supply/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 7849,
    "highest_recorded_inr": 8200,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 7849,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://www.ezpzsolutions.in/gigabyte-ud750gm-750w-power-supply/",
      "stock": "in stock"
     }
@@ -2257,40 +2208,40 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/msi-pro-a520m-s-m-atx-ddr4-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 4900,
    "highest_recorded_inr": 5100,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 4900,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://comzone.in/product/msi-pro-a520m-s-m-atx-ddr4-motherboard/",
      "stock": "in stock"
     }
    ]
   },
   {
-   "part": "G.Skill Ripjaws S5 16GB DDR5-6000 CL36",
+   "part": "Kingston Fury Beast 16GB DDR5-5200",
    "category": "RAM",
-   "brand": "G.Skill",
-   "specs": "16GB (1x16GB), DDR5-6000, CL36, low-profile UDIMM",
-   "image": "https://www.ezpzsolutions.in/wp-content/uploads/2026/10/f5-6000j3636f16gx1-rs5k-main.jpg",
-   "cheapest_inr": 26720,
+   "brand": "Kingston",
+   "specs": "16GB (1x16GB), DDR5-5200, CL40, UDIMM",
+   "image": "https://media.kingston.com/kingston/key-features/ktc-keyfeatures-memory-beast-ddr5-7-lg.jpg",
+   "cheapest_inr": 24980,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product/g-skill-ripjaws-s5-16gb-16gbx1-ddr5-6000mhz-black/",
+   "cheapest_url": "https://modxcomputers.com/product/kingston-fury-beast-16gb-16gbx1-ddr5-5200mhz-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
-   "lowest_recorded_inr": 26720,
-   "highest_recorded_inr": 27790,
-   "records": 5,
+   "last_checked": "2026-12-28",
+   "lowest_recorded_inr": 24980,
+   "highest_recorded_inr": 25990,
+   "records": 7,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 26720,
-     "day": "2026-12-27",
-     "url": "https://modxcomputers.com/product/g-skill-ripjaws-s5-16gb-16gbx1-ddr5-6000mhz-black/",
+     "price_inr": 24980,
+     "day": "2026-12-28",
+     "url": "https://modxcomputers.com/product/kingston-fury-beast-16gb-16gbx1-ddr5-5200mhz-black/",
      "stock": "in stock"
     }
    ]
@@ -2309,15 +2260,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/asus-prime-z790-p-csm-intel-z790-lga-1700-atx-motherboard-with-ddr5-pcie-5-0/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 22290,
    "highest_recorded_inr": 23170,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 22290,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://greenapplecompunet.com/product/asus-prime-z790-p-csm-intel-z790-lga-1700-atx-motherboard-with-ddr5-pcie-5-0/",
      "stock": "in stock"
     }
@@ -2360,15 +2311,15 @@
    "cheapest_store": "Gamesncomps",
    "cheapest_url": "https://gamesncomps.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8gb-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 55999,
    "highest_recorded_inr": 58599,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Gamesncomps",
      "price_inr": 56499,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://gamesncomps.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8gb-graphics-card/",
      "stock": "in stock"
     }
@@ -2384,15 +2335,15 @@
    "cheapest_store": "Gamesncomps",
    "cheapest_url": "https://gamesncomps.com/product/gigabyte-rx9060-xt-gaming-oc-ice-16gd-ddr6-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 78990,
    "highest_recorded_inr": 84999,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Gamesncomps",
      "price_inr": 81999,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://gamesncomps.com/product/gigabyte-rx9060-xt-gaming-oc-ice-16gd-ddr6-graphics-card/",
      "stock": "in stock"
     }
@@ -2408,15 +2359,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/zotac-rtx-5060-amp-8gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 54998,
    "highest_recorded_inr": 56999,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 54998,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://computechstore.in/product/zotac-rtx-5060-amp-8gb/",
      "stock": "in stock"
     }
@@ -2432,15 +2383,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/klevv-cras-v-rgb-64gb-2x32gb-ddr5-6000mhz-cl30-memory-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 114170,
    "highest_recorded_inr": 118320,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 114170,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://greenapplecompunet.com/product/klevv-cras-v-rgb-64gb-2x32gb-ddr5-6000mhz-cl30-memory-ram/",
      "stock": "in stock"
     }
@@ -2456,15 +2407,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/32-gb16x2-vengeance-6000-mhz-ddr5",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 54990,
    "highest_recorded_inr": 56981,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 54990,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://bitkart.com/products/32-gb16x2-vengeance-6000-mhz-ddr5",
      "stock": "in stock"
     }
@@ -2508,15 +2459,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/asus-tuf-gaming-1200g-1200-watt-80-plus-gold-smps/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 19890,
    "highest_recorded_inr": 20600,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 19890,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://greenapplecompunet.com/product/asus-tuf-gaming-1200g-1200-watt-80-plus-gold-smps/",
      "stock": "in stock"
     }
@@ -2532,25 +2483,49 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/asus-dual-rtx-5060-8gb-oc/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 56999,
    "highest_recorded_inr": 58999,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 56999,
-     "day": "2026-12-27",
+     "day": "2026-12-28",
      "url": "https://computechstore.in/product/asus-dual-rtx-5060-8gb-oc/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Colorful Battle AX 16GB DDR5-6000",
+   "category": "RAM",
+   "brand": "Colorful",
+   "specs": "16GB (1x16GB), DDR5-6000, CL40, UDIMM",
+   "image": "https://img.modxcomputers.com/modx-images/1790863536984-BA16G6000D5ZP38B-01-500x500.webp",
+   "cheapest_inr": 25990,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://www.modxcomputers.com/product-category/pc-components/ram/ddr5-memory/",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
+   "lowest_recorded_inr": 25990,
+   "highest_recorded_inr": 26890,
+   "records": 4,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 25990,
+     "day": "2026-12-24",
+     "url": "https://www.modxcomputers.com/product-category/pc-components/ram/ddr5-memory/",
      "stock": "in stock"
     }
    ]
   }
  ],
- "records": 7926,
+ "records": 8595,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 553,
+  "checked_today": 1222,
   "oldest_last_checked": "2026-12-19"
  }
 }
