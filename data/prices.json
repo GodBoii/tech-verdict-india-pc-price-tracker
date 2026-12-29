@@ -127614,5 +127614,1376 @@
   "stock": "out of stock",
   "specs": "360mm AIO, ARGB fans, LGA1700/1200/1151/1150/1155, AM5/AM4, 402x120x27mm radiator, model R-LE720-BKAMMN-G-1",
   "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/deepcool/cpu-cooler/r-le720-bkammn-g-1/r-le720-bkammn-g-1-1-800x800.JPG"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Lian Li",
+  "part": "Lian Li Galahad II Trinity Performance 360mm CPU Liquid Cooler White",
+  "price_inr": 12638,
+  "source": "EliteHubs",
+  "day": "2026-12-29",
+  "url": "https://elitehubs.com/products/lian-li-galahad-ii-trinity-performance-360mm-cpu-liquid-cooler-white",
+  "stock": "out of stock",
+  "specs": "AIO liquid, 360mm radiator, white",
+  "image": "https://www.eplus.kiev.ua/image/cache/data/product/Kuler/Lian-Li-Galahad-II-Trinity-Performance-360-White-500x500.png"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Noctua",
+  "part": "Noctua NH-U9DX-i4 92mm CPU Air Cooler",
+  "price_inr": 5400,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/noctua-nh-u9dx-i4-cpu-air-cooler",
+  "stock": "out of stock",
+  "specs": "Air, 92mm, Intel LGA2011/2066",
+  "image": "https://static.proline.pl/i/p/927948/noc-nh-u9dxi4_2.jpg"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Corsair",
+  "part": "Corsair iCUE H150i Elite Capellix XT 360mm RGB CPU Liquid Cooler White",
+  "price_inr": 17499,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/corsair-icue-h150i-elite-360mm-liquid-cooler-cw-9060073-ww/",
+  "stock": "out of stock",
+  "specs": "AIO liquid, 360mm radiator, RGB, white",
+  "image": "https://c1.neweggimages.com/productimage/nb1280/35-181-335-01.png"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ MOBIUZ EX271UZ 27-inch 4K 240Hz QD-OLED Gaming Monitor",
+  "price_inr": 87000,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/benq-mobiuz-27-inch-gaming-monitor-ex271uz",
+  "stock": "in stock",
+  "specs": {
+   "size": "27 inch",
+   "resolution": "3840x2160",
+   "refresh_rate": "240Hz",
+   "panel": "QD-OLED"
+  },
+  "image": "https://storage.googleapis.com/stateless-gstylemag-com/2025/09/f0703ba1-ex271uz-left45.jpg"
+ },
+ {
+  "category": "PSU",
+  "brand": "ProLab Design",
+  "part": "XPower XP-850",
+  "price_inr": 8200,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/prolab-xpower-modular-smps-xp-850-gold",
+  "stock": "in stock",
+  "specs": {
+   "wattage": 850,
+   "rating": "80 Plus Gold",
+   "modular": "Fully Modular"
+  },
+  "image": "https://rukminim2.flixcart.com/image/520/690/xif0q/psu/y/x/8/xp-850-80-gold-fully-modular-prolab-design-original-imahkeyzeynstktx.jpeg?q=80"
+ },
+ {
+  "category": "PSU",
+  "brand": "Cooler Master",
+  "part": "Elite Gold 850W",
+  "price_inr": 9100,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/cooler-master-elite-gold-850-modular-smps-mpx-8505-afag",
+  "stock": "in stock",
+  "specs": {
+   "wattage": 850,
+   "rating": "80 Plus Gold",
+   "modular": "Fully Modular"
+  },
+  "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dw18da739f/Assets/elite-gold-850/large/01-gallary-01.png"
+ },
+ {
+  "category": "PSU",
+  "brand": "ASUS",
+  "part": "TUF Gaming 750B Bronze",
+  "price_inr": 10450,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/asus-tuf-gaming-750b-bronze-smps",
+  "stock": "in stock",
+  "specs": {
+   "wattage": 750,
+   "rating": "80 Plus Bronze",
+   "modular": "Non-Modular"
+  },
+  "image": "https://ctmehr.com//Content/Files/ProductImages/mobile_969523_img_1.jpg"
+ },
+ {
+  "category": "PSU",
+  "brand": "ASUS",
+  "part": "ROG Strix 650G Gold",
+  "price_inr": 10030,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/asus-rog-strix-650g-gold-modular-smps",
+  "stock": "out of stock",
+  "specs": {
+   "wattage": 650,
+   "rating": "80 Plus Gold",
+   "modular": "Fully Modular"
+  },
+  "image": "https://product.hstatic.net/1000333506/product/30048_rog_strix_650g_09_69ff3ec885c941958f1932533070016c_1024x1024.png"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Montech",
+  "part": "Montech Sky Two ARGB White ATX Mid Tower Case",
+  "price_inr": 10000,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/montech-sky-two-argb-white-mid-tower-cabinet",
+  "stock": "out of stock",
+  "specs": "ATX/Micro-ATX/Mini-ITX mid-tower, white, 4x ARGB PWM fans pre-installed, GPU up to 400mm, CPU cooler up to 168mm, top 360mm radiator support",
+  "image": "https://img.terabyteshop.com.br/produto/g/gabinete-gamer-montech-sky-two-argb-mid-tower-vidro-temperado-atx-white-sem-fonte-com-4-fans_156826.jpg"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "TAG",
+  "part": "TAG Gamerz Orion, 7 ARGB Fans, ATX Mid-Tower Cabinet (Black)",
+  "price_inr": 6990,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?max_price=45990&min_price=6000",
+  "specs": {
+   "form_factor": "ATX Mid-Tower",
+   "fans": "7 ARGB",
+   "color": "Black"
+  },
+  "image": "https://img.modxcomputers.com/modx/1783329052871-Frame-110-(21).png"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "DeepCool",
+  "part": "DeepCool CG580 MESH 2F, 2 ARGB Fans, ATX Mid-Tower Cabinet (Black)",
+  "price_inr": 7690,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=deepcool",
+  "specs": {
+   "form_factor": "ATX Mid-Tower",
+   "fans": "2 ARGB",
+   "color": "Black"
+  },
+  "image": "https://img.modxcomputers.com/modx-images/1795438440444-1.avif"
+ },
+ {
+  "category": "GPU",
+  "brand": "ASRock",
+  "part": "ASRock Intel Arc A380 Challenger ITX OC 6GB Graphics Card",
+  "price_inr": 21990,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr6",
+  "stock": "in stock",
+  "specs": "Intel Arc A380, 6GB GDDR6",
+  "image": "https://img.modxcomputers.com/modx-images/1791351868424-Intel-Arc-A380-Challenger-ITX-6GB-OC(L1).png"
+ },
+ {
+  "category": "GPU",
+  "brand": "ASRock",
+  "part": "ASRock RX 9060 XT Challenger OC 16GB GDDR6 Graphics Card",
+  "price_inr": 69990,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_gpu=rx-9060-xt&srsltid=AfmBOormjfoYrGLeOoZ6jSxD5nDeSgqCpRYnD61PfuM7hDxFwK9uf3a8",
+  "specs": "RX 9060 XT, 16GB GDDR6",
+  "image": "https://img.modxcomputers.com/modx/1753701549775-rx9060xt-cl-16go-image-main0.jpg"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI B860M Gaming WiFi",
+  "price_inr": 14990,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_chipset=b860",
+  "specs": "LGA1851 / B860 / DDR5 / Micro-ATX",
+  "image": "https://img.modxcomputers.com/modx/1763979550364-b860m-gaming-wifi-image.jpg"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Cooler Master",
+  "part": "Cooler Master MasterLiquid 240 Core II ARGB Liquid Cooler (White)",
+  "price_inr": 6690,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://www.modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+  "stock": "in stock",
+  "specs": "240mm AIO liquid cooler, white, ARGB",
+  "image": "https://img.modxcomputers.com/modx/1756200813629-mlw-d24m-a18pa-rw-image.jpg"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Gigabyte",
+  "part": "Gigabyte Gaming 360 ARGB Liquid Cooler (Black)",
+  "price_inr": 7090,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://www.modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+  "stock": "in stock",
+  "specs": "360mm AIO liquid cooler, black, ARGB",
+  "image": "https://img.modxcomputers.com/modx/1753701869666-GIGABYTE-GAMING-360-05.png"
+ },
+ {
+  "category": "GPU",
+  "brand": "GALAX",
+  "part": "GALAX GeForce RTX 4070 EX Gamer 12GB GDDR6X",
+  "price_inr": 55900,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-29",
+  "url": "https://greenapplecompunet.com/product/galax-rtx-4070-ex-gamer-12gb-graphics-card/",
+  "stock": "out of stock",
+  "specs": "RTX 4070, 5888 CUDA cores, 2535 MHz boost (2550 MHz 1-Click OC), 12GB GDDR6X 192-bit 21 Gbps 504 GB/s, PCIe 4.0, triple fan, 1x 8-pin",
+  "image": "https://m.media-amazon.com/images/I/71FUK-YDNCL._SL1500_.jpg"
+ },
+ {
+  "category": "Cooler",
+  "brand": "DeepCool",
+  "part": "DeepCool Assassin IV WH Dual Tower CPU Air Cooler",
+  "price_inr": 9520,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/deepcool-assassin-iv-series-white-cpu-air-cooler-r-asn4-whnnmt-g",
+  "stock": "out of stock",
+  "specs": "Air, dual tower, 140mm+120mm fans, white",
+  "image": "https://image.citycenter.jo/cache/catalog/002025/22025/ASS332025-1200x1200.jpg"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Thermaltake",
+  "part": "Thermaltake TH360 V2 Ultra EX ARGB Sync Snow White CPU Liquid Cooler",
+  "price_inr": 16148,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/cpu-cooler/thermaltake-th360-v2-ultra-ex-liquid-cooler-cl-w426-pl12sw-a",
+  "stock": "out of stock",
+  "specs": "AIO liquid, 360mm radiator, ARGB, LCD, snow white",
+  "image": "https://thermaltake.azureedge.net/pub/media/wysiwyg/key3/img/THV2UltraEXARGBSync_W/pic12ma_360.png"
+ },
+ {
+  "category": "Monitor",
+  "brand": "LG",
+  "part": "LG UltraGear 39GX900A-B 39-inch WQHD 240Hz OLED Curved Gaming Monitor",
+  "price_inr": 99990,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/lg-ultragear-39-inch-curved-gaming-monitor-39gx900a-b",
+  "stock": "in stock",
+  "specs": {
+   "size": "39 inch",
+   "resolution": "3440x1440",
+   "refresh_rate": "240Hz",
+   "panel": "OLED"
+  }
+ },
+ {
+  "category": "PSU",
+  "brand": "ASUS",
+  "part": "TUF Gaming EVO Gold 750W",
+  "price_inr": 13210,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/asus-tuf-gaming-750g-evo-gold-modular-smps",
+  "stock": "in stock",
+  "specs": {
+   "wattage": 750,
+   "rating": "80 Plus Gold",
+   "modular": "Fully Modular"
+  },
+  "image": "https://click.ua/content/shop/products/342094/photos/blok-pitaniya-asus-tuf-gaming-750w-gold-evo-90ye00sb-b0na00-800x800-7680.jpg"
+ },
+ {
+  "category": "PSU",
+  "brand": "Thermaltake",
+  "part": "Toughpower GF3 1650W TT Premium Edition",
+  "price_inr": 29900,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/thermaltake-toughpower-gold-modular-smps-ps-tpd1650fnfagd-4",
+  "stock": "in stock",
+  "specs": {
+   "wattage": 1650,
+   "rating": "80 Plus Gold",
+   "modular": "Fully Modular"
+  },
+  "image": "https://thermaltakeusa.com/cdn/shop/files/ps-tpd-1650fnfagx-4_01.jpg?v=1691178010"
+ },
+ {
+  "category": "PSU",
+  "brand": "ASUS",
+  "part": "TUF Gaming EVO Bronze 750W ATX 3.1",
+  "price_inr": 9399,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/asus-tuf-gaming-evo-750w-bronze-modular-smps",
+  "stock": "in stock",
+  "specs": {
+   "wattage": 750,
+   "rating": "80 Plus Bronze",
+   "modular": "Fully Modular"
+  },
+  "image": "https://media.s-bol.com/x3PkP03QMRnq/6RXNXJQ/550x631.jpg"
+ },
+ {
+  "category": "PSU",
+  "brand": "Antec",
+  "part": "NeoECO NE1300G M Gold",
+  "price_inr": 17990,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/antec-ne1300g-m-gold-modular-smps",
+  "stock": "out of stock",
+  "specs": {
+   "wattage": 1300,
+   "rating": "80 Plus Gold",
+   "modular": "Fully Modular"
+  },
+  "image": "https://cdn.thefpsreview.com/wp-content/uploads/2023/08/antec-1300w-neoeco-gold-m-atx-3-0-pcie5-0-angled-feature-image-1024x576.jpg.webp"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Ant Esports",
+  "part": "Ant Esports ICEStorm-240 ARGB CPU Liquid Cooler with Temperature Display",
+  "price_inr": 4400,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/ant-esports-icestorm-240mm-argb-liquid-cooler",
+  "stock": "in stock",
+  "specs": "240mm radiator, 120mm ARGB fans, temperature display, LGA1851/1700/115X, AM5/AM4, 3-year warranty"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "DeepCool",
+  "part": "DeepCool CC310, 1 Fan, M-ATX Cabinet (Black)",
+  "price_inr": 2790,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+  "specs": {
+   "form_factor": "M-ATX",
+   "fans": "1",
+   "color": "Black"
+  },
+  "image": "https://img.modxcomputers.com/modx-images/1790663627679-01.avif"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Corsair",
+  "part": "Corsair Frame 4000D RS ARGB (White) Cabinet",
+  "price_inr": 8990,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+  "specs": {
+   "fans": "ARGB",
+   "color": "White"
+  },
+  "image": "https://img.modxcomputers.com/modx/1753701532970-cc-9011297-ww-image-main0.jpg"
+ },
+ {
+  "category": "GPU",
+  "brand": "Gigabyte",
+  "part": "Gigabyte RTX 3050 Windforce OC V2 6GB Graphics Card",
+  "price_inr": 29490,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr6",
+  "stock": "in stock",
+  "specs": "RTX 3050, 6GB GDDR6",
+  "image": "https://img.terabyteshop.com.br/produto/g/placa-de-video-gigabyte-nvidia-geforce-rtx-3050-windforce-oc-v2-6gb-gddr6-dlss-ray-tracing-gv-n3050wf2ocv2-6gd_222170.jpg"
+ },
+ {
+  "category": "GPU",
+  "brand": "Colorful",
+  "part": "Colorful iGame RTX 5060 Ti Ultra W DUO OC 16GB GDDR7 Graphics Card (White)",
+  "source": "ModxComputers",
+  "url": "https://modxcomputers.com/product/igame-rtx-5060-ti-ultra-w-duo-oc-16gb-v-gddr7/",
+  "specs": "RTX 5060 Ti, 16GB GDDR7, white",
+  "image": "https://hanoicomputercdn.com/media/product/90477_card_man_hinh_colorful_igame_rtx_5060_ti_ultra_w_duo_oc_16gb_v__1_.jpg",
+  "price_inr": 93090,
+  "day": "2026-12-29",
+  "stock": "out of stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte B860M Gaming WiFi6",
+  "price_inr": 16990,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_chipset=b860",
+  "stock": "in stock",
+  "specs": "LGA1851 / B860 / DDR5 / Micro-ATX",
+  "image": "https://img.modxcomputers.com/modx/1758004596713-b860m-gaming-wifi6-image.jpg"
+ },
+ {
+  "category": "Cooler",
+  "brand": "DeepCool",
+  "part": "DeepCool LE240 WH V2 ARGB Liquid Cooler (White)",
+  "price_inr": 5790,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://www.modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+  "stock": "in stock",
+  "specs": "240mm AIO liquid cooler, white, ARGB",
+  "image": "https://img.modxcomputers.com/modx/1753705216358-Frame-9-7.png"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Noctua",
+  "part": "Noctua NH-L9i-17xx 92mm CPU Air Cooler",
+  "price_inr": 5050,
+  "source": "SCL Gaming",
+  "day": "2026-12-29",
+  "url": "https://sclgaming.in/product/noctua-nh-l9i-17xx-92mm-cpu-air-cooler-for-intel-lga1700-brown-nh-l9i-17xx/",
+  "stock": "in stock",
+  "specs": "Air, 92mm low-profile, Intel LGA1700",
+  "image": "https://cdn.noctua.at/media/nh_l9i_17xx_1.jpg"
+ },
+ {
+  "category": "PSU",
+  "brand": "Corsair",
+  "part": "Corsair HX750 750W Platinum",
+  "price_inr": 9630,
+  "source": "TheITDepot",
+  "day": "2026-12-29",
+  "url": "https://www.theitdepot.com/corsair_hx750_750_watt_platinum_fully_modular_psu_cp-9020212-uk",
+  "stock": "out of stock",
+  "specs": "750W, 80 Plus Platinum, fully modular",
+  "image": "https://files.pccasegear.com/UserFiles/CP-9020137-AU-l.jpg"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Cooler Master",
+  "part": "Cooler Master Hyper 212 Halo ARGB CPU Air Cooler White",
+  "price_inr": 3398,
+  "source": "EliteHubs",
+  "day": "2026-12-29",
+  "url": "https://elitehubs.com/products/cooler-master-hyper-212-halo-argb-air-cooler-white",
+  "stock": "out of stock",
+  "specs": "Air, 120mm single tower, ARGB, white",
+  "image": "https://media.zid.store/thumbs/7cb4b85d-13ec-4065-8df1-57e490d1d071/cdb6988d-957d-4732-ba23-752735e2d6db-thumbnail-770x770.png"
+ },
+ {
+  "category": "RAM",
+  "brand": "TeamGroup",
+  "part": "TeamGroup T-Create Expert White 32GB DDR5-6000 CL30 Kit",
+  "price_inr": 60799,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-white-ctcwd532g6000hc30dc01?page=500",
+  "stock": "in stock",
+  "specs": {
+   "Capacity": "32GB (16GBx2)",
+   "Latency": "CL30",
+   "Memory type": "DDR5",
+   "Speed": "6000MHz"
+  },
+  "image": "https://computechstore.in/media/uploads/wp/2024/12/71-wl-8-h-wb-oj-l-1-Custom.jpeg"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Noctua",
+  "part": "Noctua NH-U9 TR4-SP3 92mm CPU Air Cooler",
+  "price_inr": 8100,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/noctua-nh-u9-tr4-sp3-cpu-air-cooler?sort=p.sort_order&order=ASC&page=426",
+  "stock": "out of stock",
+  "specs": "Air, 92mm dual fan, AMD TR4/SP3",
+  "image": "https://m.media-amazon.com/images/I/81rj8Pbkn4L.SS700.jpg"
+ },
+ {
+  "category": "GPU",
+  "brand": "Inno3D",
+  "part": "Inno3D RTX 5060 Twin X2 OC V2 8GB GDDR7 SFF Graphics Card",
+  "price_inr": 57069,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/inno3d-rtx5060-twin-x2-oc-v2-graphics-card-n50602-08d7x-195071n",
+  "stock": "out of stock",
+  "specs": "RTX 5060, 8GB GDDR7, 3840 CUDA cores, SFF",
+  "image": "https://cdn.inet.se/product/688x386/5415931_psl4ki.png"
+ },
+ {
+  "category": "Monitor",
+  "brand": "AOC",
+  "part": "AOC Agon AG493UCX2 49-inch DQHD 165Hz VA Curved Gaming Monitor",
+  "price_inr": 72300,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/aoc-49-inch-curved-gaming-monitor-ag493ucx2",
+  "stock": "in stock",
+  "specs": {
+   "size": "49 inch",
+   "resolution": "5120x1440",
+   "refresh_rate": "165Hz",
+   "panel": "VA"
+  },
+  "image": "https://s1.cel.ro/images/mari/2023/10/19/Monitor-LED-AOC-Gaming-AGON-AG493UCX2-Curbat-49-inch-DQHD-VA-1-ms-165-Hz-USB-C-HDR-FreeSync-Premium-Pro-G-Sync-Compatible.jpg"
+ },
+ {
+  "category": "PSU",
+  "brand": "DeepCool",
+  "part": "Gamer Storm PN1200M White",
+  "price_inr": 16000,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/deepcool-gamer-storm-pn1200m-modular-smps-r-pnc00m-fc0w-jgin",
+  "stock": "in stock",
+  "specs": {
+   "wattage": 1200,
+   "rating": "80 Plus Gold",
+   "modular": "Fully Modular"
+  },
+  "image": "https://www.regard.ru/api/site/cacheimg/goods/6296537/358"
+ },
+ {
+  "category": "PSU",
+  "brand": "Thermaltake",
+  "part": "Toughpower GF3 1350W TT Premium Edition",
+  "price_inr": 20150,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/thermaltake-toughpower-gold-modular-smps-ps-tpd-1350fnfagd-4",
+  "stock": "in stock",
+  "specs": {
+   "wattage": 1350,
+   "rating": "80 Plus Gold",
+   "modular": "Fully Modular"
+  },
+  "image": "https://thermaltake.azureedge.net/pub/media/wysiwyg/key3/img/ToughpowerGF3/bg_7_1350.png"
+ },
+ {
+  "category": "PSU",
+  "brand": "Thermaltake",
+  "part": "Toughpower i2000W Platinum ATX 3.1",
+  "price_inr": 45400,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/thermaltake-toughpower-i2000w-platinum-smps",
+  "stock": "in stock",
+  "specs": {
+   "wattage": 2000,
+   "rating": "80 Plus Platinum",
+   "modular": "Fully Modular"
+  },
+  "image": "https://static.proline.pl/i/p_desc/8396149/0000013881_2.webp"
+ },
+ {
+  "category": "RAM",
+  "brand": "TeamGroup",
+  "part": "TeamGroup T-Create Expert 96GB (2x48GB) DDR5-6400 CL32",
+  "price_inr": 173499,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/teamgroup-t-create-expert-ram-96gb-ctced596g6400hc32adc01",
+  "stock": "in stock",
+  "specs": "96GB (2x48GB) DDR5 6400MHz CL32",
+  "image": "https://files.pccasegear.com/images/CTCED596G6400HC32ADC01-thumb.jpg"
+ },
+ {
+  "category": "Cooler",
+  "brand": "DeepCool",
+  "part": "DeepCool AK620 CPU Air Cooler",
+  "price_inr": 5300,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/deepcool-ak-series-cpu-air-cooler-r-ak620-bknnmt-g",
+  "stock": "in stock",
+  "specs": "Dual tower, 6x6mm heat pipes, 2x120mm FDB PWM fans, 260W, 160mm height, model R-AK620-BKNNMT-G",
+  "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPUAirCoolers/AK620/Gallery/800X800/01.jpg?auto=format,compress&q=90"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "DeepCool",
+  "part": "DeepCool CC350 4F, 4 ARGB Fans, M-ATX Mid-Tower Cabinet (Black)",
+  "price_inr": 3490,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=deepcool_cooler-master",
+  "stock": "in stock",
+  "specs": {
+   "form_factor": "M-ATX Mid-Tower",
+   "fans": "4 ARGB",
+   "color": "Black"
+  },
+  "image": "https://img.modxcomputers.com/modx-images/1795437753724-1.avif"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Ant Esports",
+  "part": "Ant Esports 205 Mini 6F ARGB (Black)",
+  "price_inr": 3390,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://www.modxcomputers.com/product-category/pc-components/cabinets/",
+  "stock": "in stock",
+  "specs": {
+   "fans": "6 ARGB",
+   "color": "Black"
+  },
+  "image": "https://img.modxcomputers.com/modx/1753705187055-205-Mini-6F-Black.png"
+ },
+ {
+  "category": "GPU",
+  "brand": "Colorful",
+  "part": "Colorful RTX 3050 6GB V4-V Graphics Card",
+  "price_inr": 28990,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr6",
+  "stock": "in stock",
+  "specs": "RTX 3050, 6GB GDDR6",
+  "image": "https://els.id/wp-content/uploads/2026/06/RTX-3050-6GB-DDR6-Colorful-V4-V-7.png"
+ },
+ {
+  "category": "GPU",
+  "brand": "Zotac",
+  "part": "Zotac RTX 5060 Ti Twin Edge 16GB GDDR7 Graphics Card",
+  "price_inr": 103990,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_brand=zotac&filter_memory-type=gddr7&shop_view=grid&per_row=3",
+  "specs": "RTX 5060 Ti, 16GB GDDR7",
+  "image": "https://blossomzones.com/wp-content/uploads/2025/09/RTX5060TI-16GB.jpg"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte B860M DS3H WiFi6E",
+  "price_inr": 17990,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_chipset=b860",
+  "stock": "in stock",
+  "specs": "LGA1851 / B860 / DDR5 / Micro-ATX",
+  "image": "https://img.modxcomputers.com/modx/1757586577361-b860m-ds3h-wifi6e-image-main0.jpg"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Cooler Master",
+  "part": "Cooler Master MasterLiquid Core Nex 240 ARGB Liquid CPU Cooler (Black)",
+  "price_inr": 6190,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://www.modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+  "stock": "in stock",
+  "specs": "240mm AIO liquid cooler, black, ARGB",
+  "image": "https://img.modxcomputers.com/modx-images/1793612229621-1.jpg"
+ },
+ {
+  "category": "CPU",
+  "brand": "AMD",
+  "part": "AMD A8-9600",
+  "price_inr": 5599,
+  "source": "PrimeABGB",
+  "day": "2026-12-29",
+  "url": "https://www.primeabgb.com/online-price-reviews-india/amd-a8-9600-bristol-ridge-quad-core-3-1-ghz-socket-am4-65w-amd-radeon-r7-graphics-desktop-processor-ad9600agabbox/",
+  "stock": "out of stock",
+  "specs": "4 cores/4 threads, AM4, 3.1/3.4 GHz, Bristol Ridge, Radeon R7, 65W",
+  "image": "https://www.tpstech.in/cdn/shop/products/AMD_A8-9600_Quad_Core_APU_AD9600AGABBOX_From_TPSTech_02.jpg?v=1639998511&width=1100"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Thermaltake",
+  "part": "Thermaltake LB360-S ARGB 360mm White CPU Liquid Cooler with LCD Display",
+  "price_inr": 8450,
+  "source": "SCL Gaming",
+  "day": "2026-12-29",
+  "url": "https://sclgaming.in/product/thermaltake-lb360-s-argb-360mm-white-cpu-liquid-cooler-with-lcd-display/",
+  "stock": "in stock",
+  "specs": "AIO liquid, 360mm radiator, ARGB, LCD, white",
+  "image": "https://cdn.mwave.com.au/images/400/thermaltake_lb360s_360mm_argb_sync_aio_liquid_cpu_cooler_snow_ac96272_43909.jpg"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI B550 Gaming WiFi6E",
+  "price_inr": 15640,
+  "source": "Vedant Computers",
+  "day": "2026-12-29",
+  "url": "https://www.vedantcomputers.com/msi-b550-gaming-wifi6e?search=MSI%20B550%20Gaming%20WiFi6E",
+  "stock": "in stock",
+  "specs": "AM4, AMD B550, DDR4, ATX, Wi-Fi 6E, 1GbE LAN, 4x DDR4 DIMM",
+  "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/B550/b550-gaming-wifi6e/hero-exclusive.png"
+ },
+ {
+  "category": "SSD",
+  "brand": "ADATA",
+  "part": "ADATA Legend 960 2TB NVMe Gen4",
+  "price_inr": 36140,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/adata-legend-960-2tb-nvme-ssd-aleg-960-2tcs",
+  "stock": "in stock",
+  "specs": {
+   "Capacity": "2TB",
+   "Form factor": "M.2 2280",
+   "Interface": "PCIe Gen4 x4 NVMe",
+   "Read speed": "Up to 7,400MB/s",
+   "TBW": "1,560TB",
+   "Warranty": "5 years",
+   "Write speed": "Up to 6,800MB/s"
+  },
+  "image": "https://gamesncomps.com/wp-content/uploads/2025/01/A4-1-21.jpg"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Lian Li",
+  "part": "Lian Li Hydroshift II LCD-C 360TL Flex CPU Liquid Cooler",
+  "price_inr": 19910,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-c-360tl-flex-cpu-cooler-ghs2lcd36tfb",
+  "stock": "in stock",
+  "specs": "AIO liquid, 360mm radiator, 2.1-inch IPS LCD"
+ },
+ {
+  "category": "GPU",
+  "brand": "ASUS",
+  "part": "ASUS Prime RTX 5060 Ti OC 8GB GDDR7 Graphics Card",
+  "price_inr": 58080,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5060ti-o8g",
+  "stock": "out of stock",
+  "specs": "RTX 5060 Ti, 8GB GDDR7, triple fan",
+  "image": "https://www.prevo.lt/images/uploader/as/428x571.g/asus-prime-geforce-rtx-5060-ti-8gb-gddr7-oc-edition-nvidia-8-gb-geforce-rtx-5060-ti-gddr7-hdmi-ports-quantity-1-pci-express-50-2.png?v=1777354298"
+ },
+ {
+  "category": "Monitor",
+  "brand": "ASUS",
+  "part": "ASUS ROG Strix XG27ACMES 27-inch QHD 255Hz Fast IPS Gaming Monitor",
+  "price_inr": 24499,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/asus-rog-strix-27-inch-gaming-monitor-xg27acmes",
+  "stock": "in stock",
+  "specs": {
+   "size": "27 inch",
+   "resolution": "2560x1440",
+   "refresh_rate": "255Hz",
+   "panel": "Fast IPS"
+  },
+  "image": "https://shop.clarioncomputers.in/storage/media/FYfWeeOWq09yXt1Mb9jZiO8VZ9SEba6oHU8RWEwe.jpg"
+ },
+ {
+  "category": "PSU",
+  "brand": "DeepCool",
+  "part": "Gamer Storm PN1200M",
+  "price_inr": 15500,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/deepcool-pn1200m-gold-modular-smps-r-pnc00m-fc0b-jgin",
+  "stock": "in stock",
+  "specs": {
+   "wattage": 1200,
+   "rating": "80 Plus Gold",
+   "modular": "Fully Modular"
+  },
+  "image": "https://game-shop.com.ua/prodimages/41310/thumbs/155990_600_600.jpg"
+ },
+ {
+  "category": "PSU",
+  "brand": "NZXT",
+  "part": "C1200 Gold ATX 3.1",
+  "price_inr": 19700,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/nzxt-c1200-gold-modular-smps-pa-2g2bb-uk",
+  "stock": "in stock",
+  "specs": {
+   "wattage": 1200,
+   "rating": "80 Plus Gold",
+   "modular": "Fully Modular"
+  },
+  "image": "https://m.media-amazon.com/images/I/511OnPdHliL.jpg"
+ },
+ {
+  "category": "PSU",
+  "brand": "ASUS",
+  "part": "ROG Thor 1000W Platinum III",
+  "price_inr": 35549,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/asus-rog-thor-1000p3-gaming-platinum-modular-smps",
+  "stock": "in stock",
+  "specs": {
+   "wattage": 1000,
+   "rating": "80 Plus Platinum",
+   "modular": "Fully Modular"
+  },
+  "image": "https://media.ldlc.com/r705/ld/products/00/06/35/41/LD0006354198.jpg"
+ },
+ {
+  "category": "RAM",
+  "brand": "TeamGroup",
+  "part": "TeamGroup T-Create Expert Black 32GB (2x16GB) DDR5-6000 CL38",
+  "price_inr": 53260,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-ctced532g6000hc38gdc01?page=490",
+  "stock": "out of stock",
+  "specs": "32GB (2x16GB) DDR5 6000MHz CL38",
+  "image": "https://files.pccasegear.com/images/CTCED532G6000HC38GDC01-thumb.jpg"
+ },
+ {
+  "category": "PSU",
+  "brand": "Dawg",
+  "part": "Dawg P1000G Gold ATX 3.1 Fully Modular",
+  "price_inr": 11999,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/dawg-p1000g-gold-modular-smps",
+  "specs": "1000W, 80 Plus Gold, ATX 3.1, PCIe Gen 5 12V-2x6, 140mm hydraulic fan, 5-year warranty",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "DeepCool",
+  "part": "DeepCool CC360 ARGB, 3 ARGB Fans, M-ATX Mid-Tower Cabinet (Black)",
+  "price_inr": 3790,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=deepcool_cooler-master",
+  "stock": "in stock",
+  "specs": {
+   "form_factor": "M-ATX Mid-Tower",
+   "fans": "3 ARGB",
+   "color": "Black"
+  },
+  "image": "https://img.modxcomputers.com/modx-images/1795438168566-1.avif"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Ant Esports",
+  "part": "Ant Esports 400 Air Mini ARGB, 3 ARGB Fans, M-ATX Mini Tower Cabinet (Black)",
+  "price_inr": 2490,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://www.modxcomputers.com/product-category/pc-components/cabinets/",
+  "stock": "in stock",
+  "specs": {
+   "form_factor": "M-ATX Mini Tower",
+   "fans": "3 ARGB",
+   "color": "Black"
+  },
+  "image": "https://img.modxcomputers.com/modx-images/1795614110096-01_5fa2f85a-5f22-48dd-8bb5-5ef2eff9c604_1200x.webp"
+ },
+ {
+  "category": "GPU",
+  "brand": "ASRock",
+  "part": "ASRock RX 7600 Challenger 8GB OC GDDR6 Graphics Card",
+  "price_inr": 41990,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr6",
+  "specs": "RX 7600, 8GB GDDR6",
+  "image": "https://img.modxcomputers.com/modx/1788436614830-rx7600-cl-8go-image-main.jpg"
+ },
+ {
+  "category": "GPU",
+  "brand": "Zotac",
+  "part": "Zotac RTX 5080 Solid Core OC 16GB GDDR7 Graphics Card",
+  "price_inr": 246990,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_brand=zotac&filter_memory-type=gddr7&shop_view=grid&per_row=3",
+  "specs": "RTX 5080, 16GB GDDR7",
+  "image": "https://img.terabyteshop.com.br/produto/g/placa-de-video-zotac-gaming-nvidia-geforce-rtx-5080-solid-core-oc-16gb-gddr7-dlss-ray-tracing-zt-b50800j2-10a_277929.jpg"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI PRO B860M-P WiFi6E",
+  "price_inr": 18490,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_chipset=b860",
+  "stock": "in stock",
+  "specs": "LGA1851 / B860 / DDR5 / Micro-ATX",
+  "image": "https://img.modxcomputers.com/modx/1781952050363-pro-b860m-p-wifi6e-image-01.webp"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Gigabyte",
+  "part": "Gigabyte Eagle 360 Liquid Cooler (Black)",
+  "price_inr": 6490,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://www.modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+  "stock": "in stock",
+  "specs": "360mm AIO liquid cooler, black",
+  "image": "https://img.modxcomputers.com/modx-images/1794042396831-1.webp"
+ },
+ {
+  "category": "SSD",
+  "brand": "Samsung",
+  "part": "Samsung 990 EVO 2TB NVMe SSD",
+  "price_inr": 37950,
+  "source": "SCL Gaming",
+  "day": "2026-12-29",
+  "url": "https://sclgaming.in/product/samsung-990-evo-2tb-m-2-nvme-gen4-internal-ssd-mz-v9e2t0bw/",
+  "stock": "in stock",
+  "specs": {
+   "capacity": "2TB",
+   "form_factor": "M.2 2280",
+   "interface": "PCIe 4.0 x4 / 5.0 x2 NVMe 2.0",
+   "read_write": "5000/4200 MB/s",
+   "model": "MZ-V9E2T0BW"
+  },
+  "image": "https://cdn.multitronic.fi/images/prod/A/7/MZ-V9E2T0BW-3.webp"
+ },
+ {
+  "category": "GPU",
+  "brand": "Intel",
+  "part": "Intel Arc A770 16GB GDDR6 Graphics Card",
+  "price_inr": 30890,
+  "source": "Vedant Computers",
+  "day": "2026-12-29",
+  "url": "https://www.vedantcomputers.com/intel-arc-a770-16gb-gddr6-graphics-card",
+  "stock": "out of stock",
+  "specs": "Arc A770, 16GB GDDR6 256-bit, 32 Xe-cores, 2100 MHz, 225W, PCIe 4.0 x16",
+  "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/intel/graphics-card/arc-a770-16gb/arc-770-16gb-2-350x350.jpg"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Samsung",
+  "part": "Samsung G3 G31H LS24HG310EWXXL 24in FHD 144Hz",
+  "price_inr": 8000,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/samsung-g3-g31h-24-inch-essential-monitor-ls24hg310ewxxl",
+  "stock": "in stock",
+  "specs": {
+   "Panel": "IPS",
+   "Refresh rate": "144Hz",
+   "Resolution": "FHD",
+   "Response time": "1ms MPRT",
+   "Size": "24in"
+  },
+  "image": "https://images.samsung.com/is/image/samsung/p6pim/in/ls24hg310ewxxl/gallery/in-essential-g3-g31h-ls24hg310ewxxl-553660771?$Q90_2052_1641_JPG$"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Lian Li",
+  "part": "Lian Li Hydroshift II LCD-S 360 TL Flex CPU Liquid Cooler",
+  "price_inr": 20330,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-s-360-tl-flex-cpu-cooler-ghs2lcds36tfb",
+  "stock": "in stock",
+  "specs": "AIO liquid, 360mm radiator, 3.4-inch IPS LCD"
+ },
+ {
+  "category": "GPU",
+  "brand": "ASUS",
+  "part": "ASUS Prime RTX 5080 EVO OC 16GB GDDR7 Graphics Card",
+  "price_inr": 249999,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5080-o16g-evo",
+  "stock": "in stock",
+  "specs": "RTX 5080, 16GB GDDR7, 10752 CUDA cores, triple fan",
+  "image": "https://p.jarcomputers.com/1000x1000/65/asus-gf-rtx-5080-prime-vcrasus90yv0lx4m0na00_1000x1000.webp"
+ },
+ {
+  "category": "Monitor",
+  "brand": "AOC",
+  "part": "AOC 25G42E 24.5-inch FHD 200Hz IPS Gaming Monitor",
+  "price_inr": 10249,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/aoc-25-inch-gaming-monitor-25g42e",
+  "stock": "in stock",
+  "specs": {
+   "size": "24.5 inch",
+   "resolution": "1920x1080",
+   "refresh_rate": "200Hz",
+   "panel": "IPS"
+  },
+  "image": "https://mygear.io.vn/media/lib/20-03-2025/mnhnhgamingaoc25g42e1.jpg"
+ },
+ {
+  "category": "PSU",
+  "brand": "DeepCool",
+  "part": "Gamer Storm PN850M White",
+  "price_inr": 10910,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/deepcool-gamer-storm-850w-modular-smps-r-pn850m-fc0w-jgin",
+  "stock": "in stock",
+  "specs": {
+   "wattage": 850,
+   "rating": "80 Plus Gold",
+   "modular": "Fully Modular"
+  },
+  "image": "https://cherit.ru/upload/iblock/f47/cbfr3dd26izh3ggpkvn7g36d4sklzs72.webp"
+ },
+ {
+  "category": "PSU",
+  "brand": "Seasonic",
+  "part": "Prime Gold 850W",
+  "price_inr": 13151,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/seasonic-prime-gold-modular-smps-ssr-850gd",
+  "stock": "out of stock",
+  "specs": {
+   "wattage": 850,
+   "rating": "80 Plus Gold",
+   "modular": "Fully Modular"
+  },
+  "image": "https://static.proline.pl/i/p/949858/seasonic-prime-g-850w_0.jpg"
+ },
+ {
+  "category": "RAM",
+  "brand": "ADATA",
+  "part": "ADATA XPG Lancer RGB ROG Certified 48GB (2x24GB) DDR5-7200 CL34",
+  "price_inr": 73280,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/adata-ram-xpg-lancer-48gb-ddr5-ax5u7200c3424g-dclarrog/ram/desktop-ram",
+  "stock": "out of stock",
+  "specs": "48GB (2x24GB) DDR5 7200MHz CL34",
+  "image": "https://gamesncomps.com/wp-content/uploads/2024/09/7.jpg"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Antec",
+  "part": "Antec CX800 ARGB with 3 Fans ATX Cabinet (Black)",
+  "price_inr": 5490,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=antec",
+  "specs": {
+   "form_factor": "ATX",
+   "fans": "3 ARGB",
+   "color": "Black"
+  },
+  "image": "https://img.modxcomputers.com/modx/1753705231377-cx800-argb-bk-image-main0.jpg"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "DeepCool",
+  "part": "DeepCool CC550 4F, 4 ARGB Fans, ATX Mid-Tower Cabinet (Black)",
+  "price_inr": 3990,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=deepcool_cooler-master",
+  "stock": "in stock",
+  "specs": {
+   "form_factor": "ATX Mid-Tower",
+   "fans": "4 ARGB",
+   "color": "Black"
+  },
+  "image": "https://img.modxcomputers.com/modx-images/1795436346691-1.avif"
+ },
+ {
+  "category": "GPU",
+  "brand": "Colorful",
+  "part": "Colorful RTX 3050 Battle AX NB DUO V2-V 8GB GDDR6 Graphics Card",
+  "price_inr": 42990,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr6",
+  "specs": "RTX 3050, 8GB GDDR6",
+  "image": "https://netcodex.ph/wp-content/uploads/2025/01/Colorful-GeForce-RTX-3050-NB-DUO-V2-V-2-600x600.webp"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI PRO B860M-B WiFi",
+  "price_inr": 13990,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_brand=msi",
+  "specs": "LGA1851 / B860 / DDR5 / Micro-ATX",
+  "image": "https://img.modxcomputers.com/modx/1772708965120-pro-b860m-b-wifi-image-01.webp"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI PRO B860-P WiFi",
+  "price_inr": 19490,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_chipset=b860",
+  "stock": "in stock",
+  "specs": "LGA1851 / B860 / DDR5 / ATX",
+  "image": "https://img.modxcomputers.com/modx/1767444830722-pro-b860-p-wifi-image.jpg"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Cooler Master",
+  "part": "Cooler Master MasterLiquid 240 Core II ARGB Liquid Cooler (Black)",
+  "price_inr": 6590,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://www.modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+  "specs": "240mm AIO liquid cooler, black, ARGB",
+  "image": "https://img.modxcomputers.com/modx/1756200813853-mlw-d24m-a18pa-r1-image-1.jpg"
+ },
+ {
+  "category": "Cooler",
+  "brand": "NZXT",
+  "part": "NZXT Kraken 240mm AIO Liquid Cooler With LCD Display RL-KN240-B1",
+  "price_inr": 12299,
+  "source": "PrimeABGB",
+  "day": "2026-12-29",
+  "url": "https://www.primeabgb.com/online-price-reviews-india/nzxt-kraken-240mm-aio-liquid-cooler-with-lcd-display-rl-kn240-b1",
+  "stock": "out of stock",
+  "specs": "240mm, 1.54 inch LCD 240x240, 2xF120P fans, LGA1700/1200/115X, AM5/AM4, 6-year warranty"
+ },
+ {
+  "category": "SSD",
+  "brand": "Samsung",
+  "part": "Samsung 9100 PRO 2TB NVMe Gen5 SSD",
+  "price_inr": 51900,
+  "source": "SCL Gaming",
+  "day": "2026-12-29",
+  "url": "https://sclgaming.in/product/samsung-9100-pro-2tb-pcie-gen-5-0-nvme-m-2-internal-ssd-mz-vap2t0bw/",
+  "stock": "in stock",
+  "specs": {
+   "capacity": "2TB",
+   "form_factor": "M.2 2280",
+   "interface": "PCIe Gen5 NVMe",
+   "model": "MZ-VAP2T0BW"
+  },
+  "image": "https://www.caseking.de/on/demandware.static/-/Sites-master-catalog-caseking/default/dwdcd78e0d/images/data/product/SSSS/SSSS-208/SSSS-208_b7d28a0a622a20bd7eee4c53f540eaa4840f36f1.jpg"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Noctua",
+  "part": "Noctua NH-L9a-AM5 92mm CPU Air Cooler",
+  "price_inr": 5100,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/noctua-nh-l9a-am5-cpu-air-cooler",
+  "stock": "in stock",
+  "specs": "Air, 92mm low-profile, AMD AM5",
+  "image": "https://www.alternate.de/p/1200x630/6/8/Noctua_NH_L9a_AM5__CPU_K_hler@@1896386_30.jpg"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Lian Li",
+  "part": "Lian Li Hydroshift II LCD-C 360TL White CPU Liquid Cooler",
+  "price_inr": 19200,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-c-360tl-liquid-cooler-ghs2lcd36tw",
+  "stock": "out of stock",
+  "specs": "AIO liquid, 360mm radiator, 2.1-inch IPS LCD, white",
+  "image": "https://www.ultrapc.ma/63203-large_default/lian-li-hydroshift-ii-lcd-c-360tl-white.jpg"
+ },
+ {
+  "category": "Monitor",
+  "brand": "LG",
+  "part": "LG UltraGear 27GX790A-B 27-inch QHD 480Hz OLED Gaming Monitor",
+  "price_inr": 79500,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/lg-ultragear-27-inch-gaming-monitor-27gx790a-b",
+  "stock": "in stock",
+  "specs": {
+   "size": "27 inch",
+   "resolution": "2560x1440",
+   "refresh_rate": "480Hz",
+   "panel": "OLED"
+  },
+  "image": "https://img.pccomponentes.com/articles/1087/10874472/1884-monitor-oled-lg-ultragear-27gx790a-b-27-oled-qhd-2560x1440-480hz-003-ms-dp-21-hdr-400-review.jpg"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS Prime H610M-CS-D4",
+  "price_inr": 6400,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/asus-prime-h610m-cs-d4-motherboard",
+  "stock": "in stock",
+  "specs": "LGA1700 / H610 / DDR4 / Micro-ATX",
+  "image": "https://dlcdnwebimgs.asus.com/gain/032a3146-4cc5-46bd-8518-596c290ce697/w800/fwebp"
+ },
+ {
+  "category": "PSU",
+  "brand": "Thermaltake",
+  "part": "Toughpower GT 750W",
+  "price_inr": 7850,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/thermaltake-toughpower-gt-750w-gold-atx-3-1-smps",
+  "stock": "in stock",
+  "specs": {
+   "wattage": 750,
+   "rating": "80 Plus Gold",
+   "modular": "Fully Modular"
+  },
+  "image": "https://thermaltake.azureedge.net/pub/media/wysiwyg/key3/img/ToughpowerGT850WATX31/pic11m_750_B.png"
+ },
+ {
+  "category": "PSU",
+  "brand": "Cooler Master",
+  "part": "V750 SFX Gold ATX 3.1",
+  "price_inr": 13750,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/cooler-master-v-750-sfx-gold-moular-smps",
+  "stock": "in stock",
+  "specs": {
+   "wattage": 750,
+   "rating": "80 Plus Gold",
+   "modular": "Fully Modular"
+  },
+  "image": "https://cdn.idealo.com/folder/Product/208346/6/208346608/s1_produktbild_max_1/cooler-master-v750-sfx-atx-3-1-gold-750w.jpg"
+ },
+ {
+  "category": "PSU",
+  "brand": "ASUS",
+  "part": "ROG Strix 550G Gold",
+  "price_inr": 7800,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/asus-rog-strix-550g-gold-modular-smps?sort=p.sort_order&order=ASC&page=117",
+  "stock": "out of stock",
+  "specs": {
+   "wattage": 550,
+   "rating": "80 Plus Gold",
+   "modular": "Fully Modular"
+  },
+  "image": "https://meee.com.tw/5QuIxho.jpg"
+ },
+ {
+  "category": "RAM",
+  "brand": "Acer",
+  "part": "Acer Predator Pallas II 64GB (2x32GB) DDR5-6000 CL30",
+  "price_inr": 80720,
+  "source": "MDComputers",
+  "day": "2026-12-29",
+  "url": "https://mdcomputers.in/product/acer-predator-ram-pallas-ii-64gb-bl-9bwwr-437/ram/desktop-ram",
+  "stock": "out of stock",
+  "specs": "64GB (2x32GB) DDR5 6000MHz CL30",
+  "image": "https://images.pcel.com/600/Hardware-Memorias-DDR-Acer-BL-9BWWR-374-488914-EMxQm2wy0AZ4oJh7.jpg"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "TAG",
+  "part": "TAG Gamerz Aurora-Mesh, 6 ARGB Fans, ATX Mid-Tower Cabinet (White)",
+  "price_inr": 5490,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?max_price&min_price=5000",
+  "specs": {
+   "form_factor": "ATX Mid-Tower",
+   "fans": "6 ARGB",
+   "color": "White"
+  },
+  "image": "https://img.modxcomputers.com/modx/1763716262333-81zmD9SBgYL._SX679_.jpg"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "DeepCool",
+  "part": "DeepCool CG530 4F ARGB (Black) Cabinet",
+  "price_inr": 5490,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+  "stock": "in stock",
+  "specs": {
+   "fans": "4 ARGB",
+   "color": "Black"
+  },
+  "image": "https://img.modxcomputers.com/modx/1753702076129-DeepCool-CG530-4F-ARGB-Black.webp"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Ant Esports",
+  "part": "Ant Esports Crystal ARC ARGB (Black) Cabinet",
+  "price_inr": 7490,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?max_price=45990&min_price=6000",
+  "specs": {
+   "fans": "ARGB",
+   "color": "Black"
+  },
+  "image": "https://img.modxcomputers.com/modx/1753701968022-Crystal-ARC-01.jpg"
+ },
+ {
+  "category": "GPU",
+  "brand": "Colorful",
+  "part": "Colorful RTX 5060 Battle AX DUO 8GB V3-V GDDR7 Graphics Card",
+  "price_inr": 56490,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr7&filter_gpu=rtx-5060&per_page=18",
+  "specs": "RTX 5060, 8GB GDDR7",
+  "image": "https://npcshop.vn/media/product/250-10720-vga-colorful-geforce-rtx-5060-battle-ax-duo-8gb-v3.png"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte B860M Eagle WiFi6",
+  "price_inr": 14990,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_chipset=b860",
+  "specs": "LGA1851 / B860 / DDR5 / Micro-ATX",
+  "image": "https://img.modxcomputers.com/modx/1765973754736-B860M-EAGLE-WIFI6_01.jpg"
+ },
+ {
+  "category": "Cooler",
+  "brand": "DeepCool",
+  "part": "DeepCool LE360 WH V2 ARGB Liquid Cooler (White)",
+  "price_inr": 7090,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://modxcomputers.com/product-category/pc-components/cpu-cooler/?filter_brand=msi_deepcool",
+  "specs": "360mm AIO liquid cooler, white, ARGB",
+  "image": "https://img.modxcomputers.com/modx/1753701974889-01.png"
+ },
+ {
+  "category": "Cooler",
+  "brand": "MSI",
+  "part": "MSI MAG CoreLiquid E240 ARGB Liquid Cooler (White)",
+  "price_inr": 6990,
+  "source": "ModxComputers",
+  "day": "2026-12-29",
+  "url": "https://www.modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+  "specs": "240mm AIO liquid cooler, white, ARGB",
+  "image": "https://img.modxcomputers.com/modx/1753705128985-MSI-MAG-Coreliquid-E240-ARGB-White.webp"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI PRO B760M-P DDR5",
+  "price_inr": 11850,
+  "source": "SCL Gaming",
+  "day": "2026-12-29",
+  "url": "https://sclgaming.in/product/msi-pro-b760m-p-lga1700-micro-atx-motherboard-pro-b760m-p/",
+  "stock": "in stock",
+  "specs": "Intel B760, LGA1700, Micro-ATX, DDR5 6800+ MHz OC, PCIe 4.0 x16, 2x PCIe 4.0 M.2, Gigabit LAN, USB 10Gbps Type-C",
+  "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/Pro_B760M/PRO_B760M-P/story-model.png"
+ },
+ {
+  "category": "PSU",
+  "brand": "ADATA",
+  "part": "ADATA XPG Core Reactor 750W Gold",
+  "price_inr": 7440,
+  "source": "SCL Gaming",
+  "day": "2026-12-29",
+  "url": "https://sclgaming.in/product/adata-xpg-core-reactor-750-watt-80-plus-gold-power-supply-core-reactor-750/",
+  "stock": "out of stock",
+  "specs": "750W, 80 Plus Gold",
+  "image": "https://www.hwlegend.tech/wp-content/uploads/2023/03/035-adata-xpg-core-reactor-750-gold-foto-psu-dettaglio-parte-superiore-etichetta-1024x768.jpg"
  }
 ]
