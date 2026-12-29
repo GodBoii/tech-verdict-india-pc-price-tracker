@@ -881,6 +881,25 @@ button.wishthumb{font:inherit}
 .intltools select{width:auto;min-width:220px}
 @media(max-width:860px){.intlgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.intlrow{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:'cc pr' 'src src';gap:2px 10px}.intlrow .cc{grid-area:cc}.intlrow .src{grid-area:src}.intlrow .pr{grid-area:pr}.intlcard{padding:16px}.intltools select{min-width:0;width:100%}}
+
+/* Header overlap fix (2026-12-29): clear menu names are longer, so Game Builds +
+   Upgrade Cost live in More at desktop widths; brand/nav/tools get fixed
+   columns inside the 1240px content column and can never overlap. */
+@media(min-width:761px){
+ .topin{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px}
+ .logolink{justify-self:start;flex:none;min-width:max-content}
+ .top nav{justify-self:center;margin-left:0;gap:1px;min-width:0}
+ .top nav>a.navmid{display:none}
+ .top nav .moremenu a.midonly{display:inline-flex}
+ .top nav .moremenu a[href="#games-sec"]:not(.midonly),
+ .top nav .moremenu a[href="#upgrade-sec"]:not(.midonly){display:none}
+ .top nav>a,.morenavbtn{padding-left:8px;padding-right:8px;font-size:13px}
+ .hdrtools{justify-self:end;flex:none}
+}
+@media(min-width:1025px){.wordmark{display:flex;font-size:15px}}
+@media(max-width:1100px) and (min-width:761px){
+ .top nav>a,.morenavbtn{padding-left:6px;padding-right:6px;font-size:12.5px}
+}
 </style>
 </head>
 <body>
