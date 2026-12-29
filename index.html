@@ -1572,6 +1572,24 @@ footer.wrap .flinks a:focus-visible,footer.wrap .flinks a.socicon:focus-visible{
 body.dark .img,body.dark .dthumb,body.dark .sheetimgwrap,body.dark .cmpthumb,body.dark .wishthumb{background:radial-gradient(420px 240px at 50% 0%,#f8f1de 0%,#eee0bd 58%,#e2d0a4 100%)}
 .img img,.dthumb img,.sheetimgwrap img,.cmpthumb img,.wishthumb img{mix-blend-mode:multiply}
 </style>
+
+<style>
+/* Premium card declutter (2026-12-30): fewer lines, more breathing room.
+   Fixed-height name/meta/badge rows + bottom-pinned actions keep every
+   card in a row the same height with aligned price and buttons.
+   Identity, menubar, premium buttons and white-bg image well untouched. */
+.card .cbody{padding:22px 22px 24px}
+.card .part{margin-top:8px}
+.card .price{margin-top:14px;margin-bottom:6px}
+.card .meta.cardmeta{display:flex;flex-direction:column;gap:1px;min-height:42px;-webkit-line-clamp:unset;line-clamp:unset;overflow:visible}
+.cardstore{color:var(--ink);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .badges{margin-top:12px;min-height:26px;align-items:center;flex-wrap:nowrap}
+.card .badge{padding:4px 9px;font-size:11px;white-space:nowrap}
+.card .actions{padding-top:18px}
+.deal .dmeta{min-height:44px}
+@media(min-width:761px){.grid,.deals,.dropsgrid{gap:22px}}
+@media(max-width:760px){.card .cbody{padding:20px 20px 22px}}
+</style>
 </head>
 <body>
 <a class="skiplink" href="#prices">Skip to prices</a>
@@ -2070,11 +2088,17 @@ function activeFilterCount(){
   if(document.getElementById('q').value.trim())n++; if(compatFilter)n++;
   return n;
 }
+/* Premium declutter (2026-12-30): card keeps only image, brand/category,
+   name, price, verdict, store, checked date, stock (+ caution/cross-check
+   safety badges) and actions. Recorded low/usual, timing, lowest/drop,
+   DDR, value score, specs, store comparison (incl. single-store note)
+   and report-wrong-price all live in the detail sheet (openSheet). */
 function cardHTML(p){
   const [cls,label]=verdictOf(p);
-  const note=(!p.daily||p.daily.length===1)?'First recorded price — tracking daily.':'Recorded low '+fmt(p.low)+' · usual '+fmt(Math.round(p.med));
   const img=imgOf(p);
   const wished=inWish(p.part);
+  const a=ageDays(p.latest.day);
+  const fresh=a<0?t('datedAhead'):a===0?t('today'):a===1?t('yesterday'):a+' days old'+(a>3?' — confirm first':'');
   return '<article class="card" onclick="openSheet('+p.idx+')">'+
     '<div class="img" data-cat="'+esc(p.category)+'"><span class="verdict '+cls+'">'+label+'</span>'+
     (img?'<img src="'+esc(img)+'" alt="" loading="lazy" decoding="async" onerror="this.outerHTML=\'<span class=noimg>Tech Verdict India</span>\'">':'<span class="noimg">Tech Verdict India</span>')+
@@ -2082,12 +2106,12 @@ function cardHTML(p){
     '<div class="brandtag">'+esc(p.brand)+' · '+esc(p.category)+'</div>'+
     '<h3 class="part"><button class="cardopen" onclick="event.stopPropagation();openSheet('+p.idx+')">'+esc(p.part)+'</button></h3>'+
     '<div class="price">'+fmt(p.latest.price_inr)+'</div>'+
-    '<div class="meta">'+esc(p.latest.source)+' · '+esc(p.latest.day)+'<br>'+note+'</div>'+
-     '<div class="badges">'+trustBadge(p.latest.source)+timingBadge(p)+lowestBadge(p)+dropBadge(p)+stockBadge(p)+ddrBadge(p)+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+valueHTML(p)+
+    '<div class="meta cardmeta"><span class="cardstore">'+esc(p.latest.source)+'</span><span>'+checkedLabel(p.latest.day)+' · '+fresh+'</span></div>'+
+     '<div class="badges">'+stockBadge(p,true)+trustBadge(p.latest.source,false,true)+xcheckBadge(p.latest.source)+'</div>'+
     '<div class="actions">'+
       '<button class="btn'+(wished?' on':'')+'" data-wish="'+p.idx+'" onclick="event.stopPropagation();toggleWish('+p.idx+')">'+(wished?'♥ '+t('wishlisted'):'♡ '+t('wishlist'))+'</button>'+
       '<span style="flex:1;display:flex" onclick="event.stopPropagation()">'+storeLink(p,'btn primary')+'</span>'+
-    '</div><button class="cardreport" onclick="event.stopPropagation();openSheet('+p.idx+',true)">⚠ '+t('reportWrong')+'</button></div></article>';
+    '</div></div></article>';
 }
 function inPriceRange(p){
   if(activePrice==='all')return true;
@@ -2164,7 +2188,7 @@ function renderDeals(){
       '<span class="brandtag">'+esc(p.brand)+' · '+esc(p.category)+'</span>'+
       '<span class="dn">'+esc(p.part)+'</span>'+
       '<span class="dp">'+fmt(p.latest.price_inr)+'</span>'+
-      '<span class="dmeta"><span>Usual '+fmt(Math.round(p.med))+' · low '+fmt(p.low)+'</span><span>'+(drop?'Dropped from '+fmt(prev):'At recorded low')+'</span><span>'+esc(p.latest.source)+' · '+checkedLabel(p.latest.day)+'</span></span></span></button>';
+      '<span class="dmeta"><span>Usual '+fmt(Math.round(p.med))+' · low '+fmt(p.low)+'</span><span>'+esc(p.latest.source)+' · '+checkedLabel(p.latest.day)+'</span></span></span></button>';
   }).join('')+(allBuys.length>8?'<div class="morewrap" style="grid-column:1/-1"><p class="showing">'+t('showingOf').replace('{a}',_dealsShown).replace('{b}',allBuys.length)+'</p>'+(_dealsShown<allBuys.length?'<button class="morebtn" onclick="window._dealsShown=(window._dealsShown||8)+24;renderDeals()">'+t('showMore')+' ('+Math.min(24,allBuys.length-_dealsShown)+' / '+(allBuys.length-_dealsShown)+')</button>':'<button class="morebtn" onclick="window._dealsShown=8;renderDeals()">'+t('showLess')+'</button>')+'</div>':'');
 }
 function renderTiles(){
@@ -3111,9 +3135,9 @@ function stockOf(p){
   if(/\bin stock\b/.test(text))return 'in';
   return null; // unknown: no badge, never invented
 }
-function stockBadge(p){const st=stockOf(p);
-  if(st==='out')return '<span class="badge stock">'+t('outStock')+'</span>';
-  if(st==='in')return '<span class="badge instock">'+t('inStock')+'</span>';
+function stockBadge(p,short){const st=stockOf(p);
+  if(st==='out')return '<span class="badge stock" title="'+esc(t('outStock'))+'">'+(short?'Out of stock':t('outStock'))+'</span>';
+  if(st==='in')return '<span class="badge instock" title="'+esc(t('inStock'))+'">'+(short?'In stock':t('inStock'))+'</span>';
   return '';}
 
 /* --- FPS estimate --- */
@@ -3498,9 +3522,10 @@ function trustOf(source){
   const clean=String(source||'').replace(/\s*\([^)]*\)\s*$/,'').trim();
   return STORE_TRUST[clean]||null;
 }
-function trustBadge(source,full){
+function trustBadge(source,full,cautionOnly){
   if(isCrossCheck(source))return '';
   const tr=trustOf(source); if(!tr)return '';
+  if(cautionOnly&&tr[0]==='ok')return '';
   return tr[0]==='ok'
     ? '<span class="badge trustok" title="'+esc(tr[1])+'">✓ '+t('trustedStore')+'</span>'
     : '<span class="badge trustwarn" title="'+esc(tr[1])+'">⚠ '+(full?t('cautionFull'):t('cautionStore'))+'</span>';
