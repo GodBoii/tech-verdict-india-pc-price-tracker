@@ -13,15 +13,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/amd-a8-9600-bristol-ridge-quad-core-3-1-ghz-socket-am4-65w-amd-radeon-r7-graphics-desktop-processor-ad9600agabbox/",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 5599,
    "highest_recorded_inr": 5599,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 5599,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/amd-a8-9600-bristol-ridge-quad-core-3-1-ghz-socket-am4-65w-amd-radeon-r7-graphics-desktop-processor-ad9600agabbox/",
      "stock": "out of stock"
     }
@@ -3322,10 +3322,10 @@
    ]
   }
  ],
- "records": 9745,
+ "records": 9846,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1138,
+  "checked_today": 1239,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "CPU"

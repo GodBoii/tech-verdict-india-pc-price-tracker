@@ -313,15 +313,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/adata-ram-xpg-lancer-48gb-ddr5-ax5u7200c3424g-dclarrog/ram/desktop-ram",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 73280,
    "highest_recorded_inr": 73280,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 73280,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/adata-ram-xpg-lancer-48gb-ddr5-ax5u7200c3424g-dclarrog/ram/desktop-ram",
      "stock": "out of stock"
     }
@@ -505,15 +505,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/acer-predator-ram-pallas-ii-64gb-bl-9bwwr-437/ram/desktop-ram",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 80720,
    "highest_recorded_inr": 80720,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 80720,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/acer-predator-ram-pallas-ii-64gb-bl-9bwwr-437/ram/desktop-ram",
      "stock": "out of stock"
     }
@@ -2839,19 +2839,19 @@
    "brand": "TeamGroup",
    "specs": "96GB (2x48GB) DDR5 6400MHz CL32",
    "image": "https://files.pccasegear.com/images/CTCED596G6400HC32ADC01-thumb.jpg",
-   "cheapest_inr": 176499,
+   "cheapest_inr": 173499,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-t-create-expert-ram-96gb-ctced596g6400hc32adc01",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 176499,
+   "last_checked": "2026-12-29",
+   "lowest_recorded_inr": 173499,
    "highest_recorded_inr": 176499,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 176499,
-     "day": "2026-12-28",
+     "price_inr": 173499,
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/teamgroup-t-create-expert-ram-96gb-ctced596g6400hc32adc01",
      "stock": "in stock"
     }
@@ -2891,15 +2891,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-ctced532g6000hc38gdc01?page=490",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 53260,
    "highest_recorded_inr": 53260,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 53260,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-ctced532g6000hc38gdc01?page=490",
      "stock": "out of stock"
     }
@@ -2944,15 +2944,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-white-ctcwd532g6000hc30dc01?page=500",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 60799,
    "highest_recorded_inr": 61299,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 60799,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-white-ctcwd532g6000hc30dc01?page=500",
      "stock": "in stock"
     }
@@ -3521,10 +3521,10 @@
    ]
   }
  ],
- "records": 9745,
+ "records": 9846,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1138,
+  "checked_today": 1239,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "RAM"

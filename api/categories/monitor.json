@@ -95,15 +95,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/aoc-25-inch-gaming-monitor-25g42e",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 9499,
    "highest_recorded_inr": 10249,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 10249,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/aoc-25-inch-gaming-monitor-25g42e",
      "stock": "in stock"
     }
@@ -254,15 +254,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/aoc-49-inch-curved-gaming-monitor-ag493ucx2",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 72300,
    "highest_recorded_inr": 72300,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 72300,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/aoc-49-inch-curved-gaming-monitor-ag493ucx2",
      "stock": "in stock"
     }
@@ -389,15 +389,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-rog-strix-27-inch-gaming-monitor-xg27acmes",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 24499,
    "highest_recorded_inr": 24499,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 24499,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/asus-rog-strix-27-inch-gaming-monitor-xg27acmes",
      "stock": "in stock"
     }
@@ -1477,15 +1477,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/benq-mobiuz-27-inch-gaming-monitor-ex271uz",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 87000,
    "highest_recorded_inr": 87000,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 87000,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/benq-mobiuz-27-inch-gaming-monitor-ex271uz",
      "stock": "in stock"
     }
@@ -2665,15 +2665,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lg-ultragear-27-inch-gaming-monitor-27gx790a-b",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 79500,
    "highest_recorded_inr": 79500,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 79500,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/lg-ultragear-27-inch-gaming-monitor-27gx790a-b",
      "stock": "in stock"
     }
@@ -2749,15 +2749,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lg-ultragear-39-inch-curved-gaming-monitor-39gx900a-b",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 99990,
    "highest_recorded_inr": 99990,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 99990,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/lg-ultragear-39-inch-curved-gaming-monitor-39gx900a-b",
      "stock": "in stock"
     }
@@ -3386,15 +3386,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/samsung-g3-g31h-24-inch-essential-monitor-ls24hg310ewxxl",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 8000,
    "highest_recorded_inr": 8000,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 8000,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/samsung-g3-g31h-24-inch-essential-monitor-ls24hg310ewxxl",
      "stock": "in stock"
     }
@@ -3753,10 +3753,10 @@
    ]
   }
  ],
- "records": 9745,
+ "records": 9846,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1138,
+  "checked_today": 1239,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Monitor"

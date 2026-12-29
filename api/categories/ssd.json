@@ -423,15 +423,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/adata-legend-960-2tb-nvme-ssd-aleg-960-2tcs",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 35999,
    "highest_recorded_inr": 36140,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 36140,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/adata-legend-960-2tb-nvme-ssd-aleg-960-2tcs",
      "stock": "in stock"
     }
@@ -2779,15 +2779,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/samsung-9100-pro-2tb-pcie-gen-5-0-nvme-m-2-internal-ssd-mz-vap2t0bw/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 51900,
    "highest_recorded_inr": 51900,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 51900,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/samsung-9100-pro-2tb-pcie-gen-5-0-nvme-m-2-internal-ssd-mz-vap2t0bw/",
      "stock": "in stock"
     }
@@ -2888,15 +2888,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/samsung-990-evo-2tb-m-2-nvme-gen4-internal-ssd-mz-v9e2t0bw/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 37950,
    "highest_recorded_inr": 37950,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 37950,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/samsung-990-evo-2tb-m-2-nvme-gen4-internal-ssd-mz-v9e2t0bw/",
      "stock": "in stock"
     }
@@ -3855,10 +3855,10 @@
    ]
   }
  ],
- "records": 9745,
+ "records": 9846,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1138,
+  "checked_today": 1239,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "SSD"
