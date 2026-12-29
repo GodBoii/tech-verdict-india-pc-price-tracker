@@ -10677,10 +10677,10 @@
    "part": "P1000G Gold ATX 3.1",
    "category": "PSU",
    "brand": "Dawg",
-   "cheapest_inr": 10699,
+   "cheapest_inr": 11999,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/dawg-p1000g-gold-modular-smps",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "stock": "in stock"
   },
   {
@@ -12874,10 +12874,10 @@
    "stock": "out of stock"
   }
  ],
- "records": 9877,
+ "records": 9878,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1240,
+  "checked_today": 1241,
   "oldest_last_checked": "2026-12-19"
  }
 }

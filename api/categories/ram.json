@@ -3535,10 +3535,10 @@
    ]
   }
  ],
- "records": 9877,
+ "records": 9878,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1240,
+  "checked_today": 1241,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "RAM"

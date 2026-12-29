@@ -2530,19 +2530,19 @@
     "modular": "Fully Modular"
    },
    "image": "https://dawgflex.com/cdn/shop/files/daWg-P1000G-Pic-1_d16f308c-34aa-4cdf-903b-73e55f99aa52.png?v=1783666493&width=400",
-   "cheapest_inr": 10699,
+   "cheapest_inr": 11999,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/dawg-p1000g-gold-modular-smps",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 10680,
-   "highest_recorded_inr": 10699,
-   "records": 8,
+   "highest_recorded_inr": 11999,
+   "records": 9,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 10699,
-     "day": "2026-12-28",
+     "price_inr": 11999,
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/dawg-p1000g-gold-modular-smps",
      "stock": "in stock"
     }
@@ -3786,10 +3786,10 @@
    ]
   }
  ],
- "records": 9877,
+ "records": 9878,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1240,
+  "checked_today": 1241,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "PSU"
