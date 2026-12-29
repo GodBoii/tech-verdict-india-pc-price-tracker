@@ -27,10 +27,10 @@ for name, rows in sorted(by_part.items()):
                     'url': r.get('url',''), 'stock': r.get('stock','')} for r in sorted(latest, key=lambda r: r['price_inr'])],
     })
 meta = {'name': 'Tech Verdict India Open PC Price API', 'license': 'MIT',
-        'generated': datetime.date.today().isoformat(),
+        'generated': datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5,minutes=30))).date().isoformat(),
         'parts': len(parts), 'records': len(records),
         'note': 'Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.',
-        'freshness': {'checked_today': sum(1 for p in parts if p['last_checked']==datetime.date.today().isoformat()), 'oldest_last_checked': min(p['last_checked'] for p in parts)}}
+        'freshness': {'checked_today': sum(1 for p in parts if p['last_checked']==datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5,minutes=30))).date().isoformat()), 'oldest_last_checked': min(p['last_checked'] for p in parts)}}
 api = ROOT/'api'; api.mkdir(exist_ok=True)
 (api/'index.json').write_text(json.dumps({**meta, 'endpoints': ['parts.json','cheapest.json','categories/{category}.json','drops.json']}, indent=1))
 (api/'parts.json').write_text(json.dumps({**meta, 'parts': parts}, indent=1))
