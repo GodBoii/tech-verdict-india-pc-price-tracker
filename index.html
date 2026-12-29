@@ -1590,6 +1590,201 @@ body.dark .img,body.dark .dthumb,body.dark .sheetimgwrap,body.dark .cmpthumb,bod
 @media(min-width:761px){.grid,.deals,.dropsgrid{gap:22px}}
 @media(max-width:760px){.card .cbody{padding:20px 20px 22px}}
 </style>
+<style>
+/* Premium typography rhythm (2026-12-30): one type scale + 4/8 spacing
+   rhythm over the Price Lab identity. Tokens only here; data, logic,
+   verdicts, views and i18n content untouched. Scale (size/line-height):
+   display clamp(52,6.2vw,88)/.98 · h2 clamp(30,3.6vw,42)/1.08 ·
+   h3/title 20/1.3 · title-sm 17/1.35 · price 30/1.05 · price-sm 24/1.1 ·
+   lead clamp(17,1.6vw,19)/1.6 · body 16/1.6 · body-sm 14/1.6 ·
+   small 13/1.55 · ui 14/1.25 · ui-sm 13.5/1.25 · label 11/1.4 +.16em ·
+   micro 10.5/1.4 +.1em. Spacing steps: 4 8 12 16 24 32 48 64 72. */
+:root{
+ --t-display:clamp(52px,6.2vw,88px);--t-h2:clamp(30px,3.6vw,42px);
+ --t-title:20px;--t-title-sm:17px;--t-price:30px;--t-price-sm:24px;
+ --t-lead:clamp(17px,1.6vw,19px);--t-body:16px;--t-body-sm:14px;
+ --t-small:13px;--t-ui:14px;--t-ui-sm:13.5px;--t-label:11px;--t-micro:10.5px;
+}
+/* ---- Column: one 1240px measure everywhere ---- */
+.wrap,.topin,.hero,footer.wrap{max-width:1240px;margin-left:auto;margin-right:auto}
+body{font-size:var(--t-body);line-height:1.6}
+h2,h3,.part,.dn{text-wrap:balance}
+
+/* ---- Header: no squeeze, no overlap ---- */
+.topin{gap:12px}
+.logolink,.hdrtools{flex:none}
+.top nav.pillbar{flex:0 1 auto;min-width:0}
+.wordmark{font-size:15px;line-height:1.15;letter-spacing:-.01em}
+.top nav.pillbar a.navtop,.top nav .submenu a{font-size:var(--t-ui-sm);line-height:1.25;letter-spacing:.01em;white-space:nowrap}
+.langsel{font-size:var(--t-ui-sm);line-height:1.25}
+
+/* ---- Hero ---- */
+.hero{padding:72px 64px 48px}
+.herogrid{gap:64px}
+.hero .eyebrow{font-size:var(--t-label);line-height:1.4;letter-spacing:.24em}
+.hero h1{font-size:var(--t-display);line-height:.98;letter-spacing:-.02em;margin:24px 0}
+.hero .sub{font-size:var(--t-lead);line-height:1.6;letter-spacing:-.005em;max-width:34em}
+.herosearch{margin-top:32px}
+.herosearch input{font-size:var(--t-body);line-height:1.4}
+.herotrust{display:grid;grid-template-columns:repeat(2,auto);justify-content:start;
+ column-gap:28px;row-gap:10px;margin-top:24px;
+ font-size:var(--t-label);line-height:1.45;letter-spacing:.04em}
+.board{padding:24px}
+.boardhead,.boardfoot{font-size:var(--t-micro);line-height:1.45;letter-spacing:.2em}
+.boardhead{margin-bottom:16px}.boardfoot{margin-top:16px;gap:16px}
+.ticker{margin-top:40px}
+.tickitem{font-size:var(--t-small);line-height:1.45}
+.tickitem .verdict{font-size:var(--t-micro);letter-spacing:.06em}
+.stats{margin-top:36px}
+.hero .stat{padding:24px;gap:16px}
+.hero .stat b{font-size:clamp(26px,3vw,34px);line-height:1.05;letter-spacing:-.02em}
+.hero .stat .stxt>span{font-size:var(--t-micro);line-height:1.45;letter-spacing:.1em;margin-top:6px}
+.hero .updated{font-size:var(--t-label);line-height:1.5;letter-spacing:.12em;margin-top:18px}
+
+/* ---- Sections ---- */
+.sec{margin:72px 0 24px;padding-top:32px;gap:24px;align-items:baseline}
+.sec h2{font-size:var(--t-h2);line-height:1.08;letter-spacing:-.015em}
+.sec p{font-size:var(--t-label);line-height:1.5;letter-spacing:.16em;
+ max-width:56ch;padding-bottom:6px}
+@media(min-width:761px){.grid,.deals,.dropsgrid{gap:24px}}
+
+/* ---- Cards (price / deal / drop) ---- */
+.card .cbody{padding:24px}
+.card .cat,.brandtag{font-size:var(--t-label);line-height:1.4;letter-spacing:.16em}
+.part{font-size:var(--t-title);line-height:1.3;letter-spacing:-.01em}
+.card .part{margin-top:10px;min-height:52px}
+.price{font-size:var(--t-price);line-height:1.05;letter-spacing:-.02em}
+.card .price{margin:16px 0 8px}
+.meta,.note,.showing,.dmeta,.updnote,.intlprem{font-size:var(--t-body-sm);line-height:1.6}
+.card .meta.cardmeta{gap:4px;min-height:45px}
+.card .badges{margin-top:14px;min-height:28px;gap:8px}
+.badge,.dropbadge,.trustpill,.vrampill,.intlverdict{font-size:var(--t-label);line-height:1.35;letter-spacing:.04em}
+.card .badge{padding:5px 10px}
+.verdict{font-size:var(--t-label);line-height:1.35;letter-spacing:.08em}
+.card .actions{padding-top:20px;gap:10px}
+.actions .btn{font-size:var(--t-ui);line-height:1.25}
+.cardreport{font-size:var(--t-small);line-height:1.5}
+.dealbody{padding:20px;gap:8px}
+.deal .dn,.dropcard .dn{font-size:var(--t-title-sm);line-height:1.35;letter-spacing:-.01em;min-height:2.7em}
+.deal .dp,.dropcard .dp{font-size:var(--t-price-sm);line-height:1.1;letter-spacing:-.02em}
+.deal .dmeta,.dropcard .dmeta{gap:4px;min-height:45px}
+.dropbadge{padding:5px 10px}
+
+/* ---- Tiles / toolbar / controls ---- */
+.tiles{gap:12px}
+.tile{padding:20px 8px;gap:6px}
+.tile b{font-size:15px;line-height:1.3;letter-spacing:-.005em}
+.tile span{font-size:var(--t-small);line-height:1.4}
+.searchrow{gap:12px}
+.filterbar{margin-top:12px;gap:12px}
+.search,.sortsel,.filterrow select,.filterbar2 select,.stocktoggle,.clearfilters{
+ font-size:var(--t-ui);line-height:1.4}
+.search{font-size:var(--t-body)}
+.ddrlabel{font-size:var(--t-label);line-height:1.4;letter-spacing:.16em}
+.ddrbtn,.chip{font-size:var(--t-ui);line-height:1.25;letter-spacing:.005em}
+.ddrnote{font-size:var(--t-small);line-height:1.5}
+.stocktoggle{text-align:left;padding-left:20px}
+.btn,.gamebtn,.seg button,.usebtn{font-size:var(--t-ui);line-height:1.3}
+.btn{letter-spacing:.01em}
+.morebtn{font-size:15px;line-height:1.25;letter-spacing:.01em}
+.acrow,.acitem{font-size:var(--t-body-sm);line-height:1.45}
+.acrow .accat{font-size:var(--t-label);letter-spacing:.12em}
+.empty{font-size:var(--t-title-sm);line-height:1.45}
+
+/* ---- Panels / tools ---- */
+.panel{padding:32px}
+.panel label,.reportform label{font-size:var(--t-label);line-height:1.45;letter-spacing:.14em;margin-bottom:10px}
+.panel select{font-size:15px;line-height:1.4}
+.panel .meta,.about p{max-width:70ch}
+.bgrid{gap:16px 24px}
+.bline{font-size:15px;line-height:1.5;gap:16px;min-height:52px;padding:12px 0}
+.bline .cat{font-size:var(--t-micro);line-height:1.45;letter-spacing:.12em}
+.bline .nm{font-size:var(--t-body-sm);line-height:1.5}
+.bline .bp{font-size:15px;line-height:1.4}
+.total{font-size:clamp(26px,5vw,32px);line-height:1.1;letter-spacing:-.02em;margin:28px 0 8px}
+.bigresult .brk{font-size:var(--t-label);letter-spacing:.14em;line-height:1.45}
+.bigresult .brv{font-size:clamp(26px,4vw,32px);line-height:1.1;letter-spacing:-.02em}
+.sharerow{gap:12px;margin-top:20px}
+.fpsbox .fpstitle{font-size:var(--t-label);letter-spacing:.12em;line-height:1.45}
+.fpscell span{font-size:var(--t-micro);line-height:1.4;letter-spacing:.08em}
+.fpscell b{font-size:var(--t-title);line-height:1.2}
+.fpscell b.tier,.fpsbox .meta{font-size:var(--t-body-sm);line-height:1.5}
+.fitrow .fn,.trustrow .tn{font-size:15px;line-height:1.45}
+.fitrow .fm,.trustrow .tr{font-size:var(--t-small);line-height:1.55}
+.fitrow .fp,.timingbox .tv,.wishrow .wprice{font-size:var(--t-title-sm);line-height:1.3}
+.timingbox .tk{font-size:var(--t-label);letter-spacing:.12em;line-height:1.45}
+.upggroup{font-size:var(--t-small);line-height:1.5;letter-spacing:.06em}
+.valuepick,.winbadge,.cheapbadge,.aboutnum span{font-size:var(--t-label);line-height:1.4;letter-spacing:.08em}
+.gamebtn small{font-size:var(--t-micro);line-height:1.4}
+.gamecheck,.upscheck{font-size:var(--t-body-sm);line-height:1.55}
+table{font-size:var(--t-body-sm);line-height:1.5}
+#cmpOut::before{font-size:var(--t-small);letter-spacing:.06em}
+.wishrow .wm{font-size:var(--t-body-sm);line-height:1.55}
+.alertcentre b{font-size:15px;line-height:1.4}
+.intlcard h3{font-size:var(--t-title);line-height:1.3;letter-spacing:-.01em}
+.intlcat{font-size:var(--t-label);letter-spacing:.16em;line-height:1.4}
+.intlrow{font-size:var(--t-body-sm);line-height:1.5}
+.intlrow .src,.intlrow .pr small{font-size:var(--t-small);line-height:1.5}
+.intlrow.india .pr{font-size:var(--t-title-sm);line-height:1.3}
+
+/* ---- Sheet / about / updates / trust / faq / footer ---- */
+.sheet h3{font-size:26px;line-height:1.2;letter-spacing:-.015em}
+.sheet .price{font-size:36px;line-height:1.05}
+.sheet h4,.trustcol h3{font-size:var(--t-title);line-height:1.3;letter-spacing:-.01em}
+.about h3{font-size:clamp(26px,3.4vw,34px);line-height:1.15;letter-spacing:-.015em}
+.about-side h3{font-size:clamp(30px,3.4vw,40px);line-height:1.1;letter-spacing:-.015em}
+.about p{font-size:var(--t-body);line-height:1.75;margin-bottom:16px}
+.about .byline{font-size:var(--t-title-sm);line-height:1.5}
+.about .signname{font-size:22px;line-height:1.25}
+.about .signrole{font-size:var(--t-body-sm);line-height:1.55}
+.aboutnum b{font-size:var(--t-title);line-height:1.2}
+.aboutrules h4{font-size:var(--t-label);letter-spacing:.16em;line-height:1.45}
+.aboutrules li{font-size:15px;line-height:1.6}
+.updcol h3{font-size:var(--t-title);line-height:1.3}
+.updlist li{font-size:15px;line-height:1.65}
+.updlist time{font-size:var(--t-small);line-height:1.5}
+.trustrow .tc{font-size:var(--t-small);line-height:1.5}
+.logstat b{font-size:clamp(20px,4vw,28px);line-height:1.15}
+.logstat span{font-size:var(--t-small);line-height:1.5}
+summary{font-size:var(--t-body);line-height:1.5;letter-spacing:-.005em}
+.disclosure{font-size:var(--t-small);line-height:1.6}
+.installtxt b{font-size:15px;line-height:1.4}
+.installtxt small{font-size:var(--t-label);line-height:1.45}
+footer.wrap{margin-top:88px;padding:56px var(--edge) 72px;
+ font-size:var(--t-body-sm);line-height:1.7}
+footer .flinks{gap:10px;margin:20px 0 8px}
+.socials a{font-size:var(--t-body-sm);line-height:1.4}
+.bottomnav a{font-size:var(--t-label);line-height:1.35;letter-spacing:.02em}
+
+/* ---- Mobile rhythm ---- */
+@media(max-width:900px){
+ .hero{padding:48px 40px 40px}
+ .herogrid{gap:40px}
+}
+@media(max-width:760px){
+ .hero{padding:36px 22px 30px;margin-top:14px}
+ .herogrid{gap:28px}
+ .hero .eyebrow{font-size:var(--t-micro);letter-spacing:.2em}
+ .hero h1{font-size:clamp(46px,13vw,56px);margin:18px 0 16px}
+ .hero .sub{font-size:var(--t-title-sm);line-height:1.6}
+ .herosearch{margin-top:24px}
+ .herotrust{grid-template-columns:1fr;row-gap:8px;margin-top:20px}
+ .board{padding:18px}
+ .ticker{margin-top:28px}
+ .stats{margin-top:28px}
+ .hero .stat{padding:18px;gap:12px}
+ .hero .updated{letter-spacing:.08em;margin-top:14px}
+ .sec{margin:52px 0 18px;padding-top:24px;gap:16px}
+ .card .cbody{padding:20px}
+ .card .part{min-height:52px}
+ .dealbody{padding:18px}
+ .panel{padding:24px 20px}
+ .bgrid{gap:12px 16px}
+ .bline{gap:12px;padding:12px 0}
+ .sheet h3{font-size:22px}
+ footer.wrap{margin-top:64px;padding:44px var(--edge) 56px}
+}
+</style>
 </head>
 <body>
 <a class="skiplink" href="#prices">Skip to prices</a>
