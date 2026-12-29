@@ -85,15 +85,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/samsung-980-1tb-nvme-ssd-mz-v8v1t0bw",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 18550,
    "highest_recorded_inr": 18550,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 18550,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/samsung-980-1tb-nvme-ssd-mz-v8v1t0bw",
      "stock": "out of stock"
     }
@@ -1338,15 +1338,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/adata-xpg-pylon-550w-bronze-smps-xpg-pylon-550w/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 4030,
    "highest_recorded_inr": 4030,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 4030,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/adata-xpg-pylon-550w-bronze-smps-xpg-pylon-550w/",
      "stock": "in stock"
     }
@@ -1362,15 +1362,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/adata-xpg-pylon-750w-80-plus-bronze-smps-xpg-pylon-750w/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 5518,
    "highest_recorded_inr": 5518,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 5518,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/adata-xpg-pylon-750w-80-plus-bronze-smps-xpg-pylon-750w/",
      "stock": "in stock"
     }
@@ -1734,15 +1734,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-5-5600-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 12772,
    "highest_recorded_inr": 13690,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 13079,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/amd-ryzen-5-5600-desktop-processor",
      "stock": "in stock"
     }
@@ -1841,15 +1841,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-5-5600gt-100-100001488box-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 20800,
    "highest_recorded_inr": 20800,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 20800,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/amd-ryzen-5-5600gt-100-100001488box-desktop-processor",
      "stock": "in stock"
     }
@@ -2299,15 +2299,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/amd-ryzen-7-7700x-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 25089,
    "highest_recorded_inr": 25089,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 25089,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.vedantcomputers.com/amd-ryzen-7-7700x-processor",
      "stock": "in stock"
     }
@@ -2349,15 +2349,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-7-7800x3d-100-100000910wof-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 38600,
    "highest_recorded_inr": 39680,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 38600,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/amd-ryzen-7-7800x3d-100-100000910wof-desktop-processor",
      "stock": "in stock"
     }
@@ -2452,15 +2452,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-7-9800x3d-100-1000001084wof-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 45600,
    "highest_recorded_inr": 48295,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 45600,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/amd-ryzen-7-9800x3d-100-1000001084wof-desktop-processor",
      "stock": "in stock"
     }
@@ -3258,15 +3258,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/aoc-27g4-27-inch-ips-fhd-hdr-180-hz-gaming-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 12272,
    "highest_recorded_inr": 12272,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 12272,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/aoc-27g4-27-inch-ips-fhd-hdr-180-hz-gaming-monitor/",
      "stock": "in stock"
     }
@@ -3282,15 +3282,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/aoc-27g4e-27-inch-ips-fhd-180hz-gaming-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 11336,
    "highest_recorded_inr": 11336,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 11336,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/aoc-27g4e-27-inch-ips-fhd-180hz-gaming-monitor/",
      "stock": "in stock"
     }
@@ -3492,15 +3492,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard?product_id=7849&limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 13400,
    "highest_recorded_inr": 13400,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 13400,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard?product_id=7849&limit=50",
      "stock": "in stock"
     }
@@ -3564,15 +3564,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard?product_id=8813&limit=100",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 12025,
    "highest_recorded_inr": 12025,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 12025,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard?product_id=8813&limit=100",
      "stock": "in stock"
     }
@@ -3964,15 +3964,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Motherboard/asrock_z790m-itx_wifi_ddr5_intel_motherboard?limit=25",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 21065,
    "highest_recorded_inr": 21065,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 21065,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Motherboard/asrock_z790m-itx_wifi_ddr5_intel_motherboard?limit=25",
      "stock": "in stock"
     }
@@ -3988,15 +3988,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/asrock-z890-pro-rs-wifi-ddr5-intel-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 26262,
    "highest_recorded_inr": 26262,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 26262,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/asrock-z890-pro-rs-wifi-ddr5-intel-motherboard/",
      "stock": "in stock"
     }
@@ -4233,15 +4233,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/asus_ex-b760m-v5_ddr5_intel_motherboard?sort=p.model",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 11770,
    "highest_recorded_inr": 11770,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 11770,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/asus_ex-b760m-v5_ddr5_intel_motherboard?sort=p.model",
      "stock": "in stock"
     }
@@ -4311,15 +4311,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/asus-prime-ap201-microatx-black-cabinet/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 6076,
    "highest_recorded_inr": 6076,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 6076,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/asus-prime-ap201-microatx-black-cabinet/",
      "stock": "in stock"
     }
@@ -4361,15 +4361,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Motherboard/asus_prime_b550m-a_wifi-ii_ddr4_amd_motherboard?limit=25",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 13320,
    "highest_recorded_inr": 13320,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 13320,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Motherboard/asus_prime_b550m-a_wifi-ii_ddr4_amd_motherboard?limit=25",
      "stock": "in stock"
     }
@@ -4461,15 +4461,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/asus_prime-b650m-r_ddr5_amd_motherboard?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 9950,
    "highest_recorded_inr": 9950,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 9950,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/asus_prime-b650m-r_ddr5_amd_motherboard?limit=75",
      "stock": "in stock"
     }
@@ -4586,15 +4586,15 @@
    "cheapest_store": "ITGadgetsOnline",
    "cheapest_url": "https://itgadgetsonline.com/product/asus-prime-b860m-a-wifi-csm-ddr5-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 17608,
    "highest_recorded_inr": 19000,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "ITGadgetsOnline",
      "price_inr": 19000,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://itgadgetsonline.com/product/asus-prime-b860m-a-wifi-csm-ddr5-motherboard/",
      "stock": "in stock"
     }
@@ -4767,15 +4767,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/asus_prime_h610m-e_ddr5_intel_motherboard?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 8815,
    "highest_recorded_inr": 8815,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 8815,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/asus_prime_h610m-e_ddr5_intel_motherboard?limit=75",
      "stock": "in stock"
     }
@@ -4839,15 +4839,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5060ti-o16g?tracking=c3f87542b8",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 113638,
    "highest_recorded_inr": 113638,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 113638,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5060ti-o16g?tracking=c3f87542b8",
      "stock": "in stock"
     }
@@ -4941,15 +4941,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-prime-graphics-card-rx9060xt-o16g",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 76327,
    "highest_recorded_inr": 76327,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 76327,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rx9060xt-o16g",
      "stock": "in stock"
     }
@@ -5013,15 +5013,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Asus/asus_prime_x670_p_csm_ddr5_amd_motherboard",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 29120,
    "highest_recorded_inr": 29120,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 29120,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Asus/asus_prime_x670_p_csm_ddr5_amd_motherboard",
      "stock": "in stock"
     }
@@ -5125,15 +5125,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/asus-proart-display-pa32qcv-31-5-6k-hdr-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 137692,
    "highest_recorded_inr": 137692,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 137692,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/asus-proart-display-pa32qcv-31-5-6k-hdr-monitor/",
      "stock": "in stock"
     }
@@ -5245,15 +5245,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/asus-rog-ryujin-iii-360-argb-extreme-white-360mm-cpu-liquid-cooler-rog-ryujin-iii-360-argb-extreme-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 34390,
    "highest_recorded_inr": 34390,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 34390,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/asus-rog-ryujin-iii-360-argb-extreme-white-360mm-cpu-liquid-cooler-rog-ryujin-iii-360-argb-extreme-white/",
      "stock": "in stock"
     }
@@ -5365,15 +5365,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Motherboard/Asus/asus_strix_x005F_x670e_a_gaming_wifi_ddr5_amd_motherboard",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 40765,
    "highest_recorded_inr": 40765,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 40765,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Motherboard/Asus/asus_strix_x005F_x670e_a_gaming_wifi_ddr5_amd_motherboard",
      "stock": "in stock"
     }
@@ -5389,15 +5389,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/asus-rog-strix-x870-i-gaming-wifi-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 55180,
    "highest_recorded_inr": 55180,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 55180,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/asus-rog-strix-x870-i-gaming-wifi-motherboard/",
      "stock": "in stock"
     }
@@ -5466,15 +5466,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/asus-pg27aqdm-26-5-inch-240hz-rog-swift-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 71349,
    "highest_recorded_inr": 71349,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 71349,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/asus-pg27aqdm-26-5-inch-240hz-rog-swift-monitor/",
      "stock": "in stock"
     }
@@ -5519,15 +5519,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/asus-pg27aqwp-w-oled-26-5-inch-540hz-rog-swift-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 123923,
    "highest_recorded_inr": 123923,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 123923,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/asus-pg27aqwp-w-oled-26-5-inch-540hz-rog-swift-monitor/",
      "stock": "in stock"
     }
@@ -5591,15 +5591,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/asus-rog-thor-850p-smps-850-watt-80-plus-platinum-certification-fully-modular-psu/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 16740,
    "highest_recorded_inr": 16740,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 16740,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/asus-rog-thor-850p-smps-850-watt-80-plus-platinum-certification-fully-modular-psu/",
      "stock": "in stock"
     }
@@ -5615,15 +5615,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/asus-tuf-gaming-b760m-plus-wifi-ii-micro-atx-motherboard-lga1700-ddr5-wi-fi-6e/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 16249,
    "highest_recorded_inr": 16249,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 16249,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://uniqinfotech.in/asus-tuf-gaming-b760m-plus-wifi-ii-micro-atx-motherboard-lga1700-ddr5-wi-fi-6e/",
      "stock": "in stock"
     }
@@ -5715,15 +5715,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/asus-tuf-gaming-750w-80-gold-fully-modular-power-supply-tuf-gaming-750g/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 11499,
    "highest_recorded_inr": 11499,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 11499,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/asus-tuf-gaming-750w-80-gold-fully-modular-power-supply-tuf-gaming-750g/",
      "stock": "in stock"
     }
@@ -5763,15 +5763,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/asus_tuf_gaming_a620m-plus_wifi_ddr5_amd_motherboard?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 15560,
    "highest_recorded_inr": 15560,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 15560,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/asus_tuf_gaming_a620m-plus_wifi_ddr5_amd_motherboard?limit=75",
      "stock": "in stock"
     }
@@ -5787,15 +5787,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/asus_tuf_gaming_b650-plus_ddr5_amd_motherboard?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 24130,
    "highest_recorded_inr": 24130,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 24130,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/asus_tuf_gaming_b650-plus_ddr5_amd_motherboard?limit=75",
      "stock": "in stock"
     }
@@ -5811,15 +5811,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/asus_tuf_gaming_b650-plus_wifi_ddr5_amd_motherboard?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 25099,
    "highest_recorded_inr": 25099,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 25099,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/asus_tuf_gaming_b650-plus_wifi_ddr5_amd_motherboard?limit=75",
      "stock": "in stock"
     }
@@ -5835,15 +5835,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/asus_tuf_gaming_b650m-plus_ddr5_amd_motherboard?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 23195,
    "highest_recorded_inr": 23195,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 23195,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/asus_tuf_gaming_b650m-plus_ddr5_amd_motherboard?limit=75",
      "stock": "in stock"
     }
@@ -5859,15 +5859,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/asus_tuf_gaming_b650m-plus_wifi_ddr5_amd_motherboard?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 23775,
    "highest_recorded_inr": 23775,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 23775,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/asus_tuf_gaming_b650m-plus_wifi_ddr5_amd_motherboard?limit=75",
      "stock": "in stock"
     }
@@ -6057,15 +6057,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/asus_tuf_gaming_x670e-plus_ddr5_amd_motherboard?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 31585,
    "highest_recorded_inr": 31585,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 31585,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/asus_tuf_gaming_x670e-plus_ddr5_amd_motherboard?limit=75",
      "stock": "in stock"
     }
@@ -6134,15 +6134,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/asus-16-inch-zenscreen-portable-monitor-mb16fc/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 15021,
    "highest_recorded_inr": 15021,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 15021,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/asus-16-inch-zenscreen-portable-monitor-mb16fc/",
      "stock": "in stock"
     }
@@ -6435,15 +6435,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/acer-nitro-xv272k-v5-27-inch-4k-uhd-ips-160hz-gaming-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 29949,
    "highest_recorded_inr": 29949,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 29949,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://uniqinfotech.in/acer-nitro-xv272k-v5-27-inch-4k-uhd-ips-160hz-gaming-monitor/",
      "stock": "in stock"
     }
@@ -6507,15 +6507,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/acer-xz306cx-29-5-inch-uw-fhd-va-200hz-curved-gaming-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 16949,
    "highest_recorded_inr": 16949,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 16949,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://uniqinfotech.in/acer-xz306cx-29-5-inch-uw-fhd-va-200hz-curved-gaming-monitor/",
      "stock": "in stock"
     }
@@ -6915,15 +6915,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/ant-esports-200-air-mini-mesh-white-m-atx-cabinet/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 3172,
    "highest_recorded_inr": 3172,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 3172,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/ant-esports-200-air-mini-mesh-white-m-atx-cabinet/",
      "stock": "in stock"
     }
@@ -7050,15 +7050,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/ant-esports-411-air-argb-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 4694,
    "highest_recorded_inr": 4742,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 4694,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/ant-esports-411-air-argb-black/",
      "stock": "in stock"
     }
@@ -7337,15 +7337,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/ant-esports-dynamic-gt-argb-e-atx-mid-tower-cabinet-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 5380,
    "highest_recorded_inr": 5435,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 5380,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/ant-esports-dynamic-gt-argb-e-atx-mid-tower-cabinet-black/",
      "stock": "in stock"
     }
@@ -7413,15 +7413,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/ant-esports-fg550-v2-550w-80gold-full-modular-black-power-supply/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 4400,
    "highest_recorded_inr": 4445,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 4400,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/ant-esports-fg550-v2-550w-80gold-full-modular-black-power-supply/",
      "stock": "in stock"
     }
@@ -7461,15 +7461,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/ant_esports_fg_750_80_plus_750w_gold_psu",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 5525,
    "highest_recorded_inr": 5525,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 5525,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/ant_esports_fg_750_80_plus_750w_gold_psu",
      "stock": "in stock"
     }
@@ -7533,15 +7533,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/ant-esports-ice-100-air-mini-mesh-m-atx-mini-tower-cabinet-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 2590,
    "highest_recorded_inr": 2590,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 2590,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/ant-esports-ice-100-air-mini-mesh-m-atx-mini-tower-cabinet-white/",
      "stock": "in stock"
     }
@@ -7583,15 +7583,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/ant-esports-ice-170tg-atx-mid-tower-cabinet-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 3900,
    "highest_recorded_inr": 3900,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 3900,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/ant-esports-ice-170tg-atx-mid-tower-cabinet-black/",
      "stock": "in stock"
     }
@@ -7607,15 +7607,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/ant-esports-ice-200tg-mid-tower-gaming-cabinet/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 3019,
    "highest_recorded_inr": 3019,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 3019,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/ant-esports-ice-200tg-mid-tower-gaming-cabinet/",
      "stock": "in stock"
     }
@@ -7658,15 +7658,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/ant-esports-ice-311gt-rgb-atx-mid-tower-cabinet-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 3950,
    "highest_recorded_inr": 4050,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 4050,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/ant-esports-ice-311gt-rgb-atx-mid-tower-cabinet-black/",
      "stock": "in stock"
     }
@@ -7714,15 +7714,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/ant-esports-ice-c400-auto-rgb-cpu-air-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 1199,
    "highest_recorded_inr": 1277,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 1264,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/ant-esports-ice-c400-auto-rgb-cpu-air-cooler/",
      "stock": "in stock"
     }
@@ -7738,15 +7738,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/ant-esports-ice-c612-digital-argb-cpu-air-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 2146,
    "highest_recorded_inr": 2499,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 2146,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/ant-esports-ice-c612-digital-argb-cpu-air-cooler/",
      "stock": "in stock"
     }
@@ -7762,15 +7762,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/ant-esports-ice-c612-v2-argb-120mm-cpu-air-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 1699,
    "highest_recorded_inr": 1699,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 1699,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/ant-esports-ice-c612-v2-argb-120mm-cpu-air-cooler/",
      "stock": "in stock"
     }
@@ -7933,15 +7933,15 @@
    "cheapest_store": "Rehan Computers",
    "cheapest_url": "https://rehancomputers.in/product/ant-esports-titan-core-360-cabinet/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 5025,
    "highest_recorded_inr": 5025,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "Rehan Computers",
      "price_inr": 5025,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://rehancomputers.in/product/ant-esports-titan-core-360-cabinet/",
      "stock": "in stock"
     }
@@ -8029,15 +8029,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/ant-value-cv100-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 2636,
    "highest_recorded_inr": 2663,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 2636,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/ant-value-cv100-black/",
      "stock": "in stock"
     }
@@ -8184,15 +8184,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/antec-g850-850-watt-80-plus-gold-smps-power-supply-g850-gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 7161,
    "highest_recorded_inr": 7161,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 7161,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/antec-g850-850-watt-80-plus-gold-smps-power-supply-g850-gb/",
      "stock": "in stock"
     }
@@ -8289,15 +8289,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/antec-st5m-argb-micro-atx-mini-tower-gaming-cabinet-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 2819,
    "highest_recorded_inr": 2990,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 2819,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/antec-st5m-argb-micro-atx-mini-tower-gaming-cabinet-black/",
      "stock": "in stock"
     }
@@ -8582,15 +8582,15 @@
    "cheapest_store": "The IT Gear",
    "cheapest_url": "https://theitgear.com/cooling-system/arctic-freezer-36-argb-120-mm-cpu-air-cooler-black",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 4309,
    "highest_recorded_inr": 4309,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "The IT Gear",
      "price_inr": 4309,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://theitgear.com/cooling-system/arctic-freezer-36-argb-120-mm-cpu-air-cooler-black",
      "stock": "in stock"
     }
@@ -8606,15 +8606,15 @@
    "cheapest_store": "The IT Gear",
    "cheapest_url": "https://theitgear.com/cooling-system/arctic-freezer-36-co-black",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 3499,
    "highest_recorded_inr": 3674,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "The IT Gear",
      "price_inr": 3674,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://theitgear.com/cooling-system/arctic-freezer-36-co-black",
      "stock": "in stock"
     }
@@ -8635,15 +8635,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/arctic-liquid-freezer-iii-240-argb-cpu-liquid-cooler-black-acfre00142a/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 8723,
    "highest_recorded_inr": 8723,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 8723,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/arctic-liquid-freezer-iii-240-argb-cpu-liquid-cooler-black-acfre00142a/",
      "stock": "in stock"
     }
@@ -8851,15 +8851,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/asus-prime-750-watt-80-plus-bronze-smps-power-supply-prime-750b-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 6138,
    "highest_recorded_inr": 6138,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 6138,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/asus-prime-750-watt-80-plus-bronze-smps-power-supply-prime-750b-black/",
      "stock": "in stock"
     }
@@ -9213,15 +9213,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/benq-gw2790t-27-inch-99-srgb-fhd-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 13356,
    "highest_recorded_inr": 13356,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 13356,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/benq-gw2790t-27-inch-99-srgb-fhd-monitor/",
      "stock": "in stock"
     }
@@ -9459,15 +9459,15 @@
    "cheapest_store": "Vishal Peripherals",
    "cheapest_url": "https://vishalperipherals.com/products/benq-mobiuz-ex321uz-32-inch-4k-uhd-4th-gen-qd-oled-240hz-gaming-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 112800,
    "highest_recorded_inr": 114800,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Vishal Peripherals",
      "price_inr": 114800,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://vishalperipherals.com/products/benq-mobiuz-ex321uz-32-inch-4k-uhd-4th-gen-qd-oled-240hz-gaming-monitor",
      "stock": "in stock"
     }
@@ -9969,15 +9969,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/battleax-b450mt-m2-v14/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 5086,
    "highest_recorded_inr": 5190,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 5086,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/battleax-b450mt-m2-v14/",
      "stock": "in stock"
     }
@@ -10238,15 +10238,15 @@
    "cheapest_store": "ITGadgetsOnline",
    "cheapest_url": "https://itgadgetsonline.com/product/cooler-master-elite-350-black-argb/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 4680,
    "highest_recorded_inr": 4680,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "ITGadgetsOnline",
      "price_inr": 4680,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://itgadgetsonline.com/product/cooler-master-elite-350-black-argb/",
      "stock": "in stock"
     }
@@ -10367,15 +10367,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/cooler-master-hyper-212-black-120mm-cpu-air-cooler-with-4-direct-contact-heat-pipes/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 3500,
    "highest_recorded_inr": 3500,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 3500,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/cooler-master-hyper-212-black-120mm-cpu-air-cooler-with-4-direct-contact-heat-pipes/",
      "stock": "in stock"
     }
@@ -10467,15 +10467,15 @@
    "cheapest_store": "The IT Gear",
    "cheapest_url": "https://theitgear.com/cooling-system/cooler-master-hyper-212-spectrum-v3",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 1899,
    "highest_recorded_inr": 1899,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "The IT Gear",
      "price_inr": 1899,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://theitgear.com/cooling-system/cooler-master-hyper-212-spectrum-v3",
      "stock": "in stock"
     }
@@ -10491,15 +10491,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/cooler-master-mwe-450-v2-80-plus-bronze/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 3910,
    "highest_recorded_inr": 3950,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 3910,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/cooler-master-mwe-450-v2-80-plus-bronze/",
      "stock": "in stock"
     }
@@ -10519,15 +10519,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/cooler-master-mwe-550-v3-atx-3-1-80-plus-bronze/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 4498,
    "highest_recorded_inr": 4544,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 4498,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/cooler-master-mwe-550-v3-atx-3-1-80-plus-bronze/",
      "stock": "in stock"
     }
@@ -10543,15 +10543,15 @@
    "cheapest_store": "The IT Gear",
    "cheapest_url": "https://theitgear.com/power-supply/cooler-master-mwe-650-80-plus-bronze-v3-power-supply",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 5211,
    "highest_recorded_inr": 5499,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "The IT Gear",
      "price_inr": 5499,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://theitgear.com/power-supply/cooler-master-mwe-650-80-plus-bronze-v3-power-supply",
      "stock": "in stock"
     }
@@ -10567,15 +10567,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/cooler-master-mwe-750-v2-750-watt-80-plus-gold-smps/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 8999,
    "highest_recorded_inr": 8999,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 8999,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/cooler-master-mwe-750-v2-750-watt-80-plus-gold-smps/",
      "stock": "in stock"
     }
@@ -10595,15 +10595,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/cooler-master-masterbox-520-mesh-argb-white-mid-tower-cabinet-with-tempered-glass-side-panel-mb520-wgnn-s00/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 7400,
    "highest_recorded_inr": 7400,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 7400,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/cooler-master-masterbox-520-mesh-argb-white-mid-tower-cabinet-with-tempered-glass-side-panel-mb520-wgnn-s00/",
      "stock": "in stock"
     }
@@ -10619,15 +10619,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/cooler-master-masterbox-600-argb-e-atx-mid-tower-cabinet-white-mb600-wgnn-s00/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 8200,
    "highest_recorded_inr": 8200,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 8200,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/cooler-master-masterbox-600-argb-e-atx-mid-tower-cabinet-white-mb600-wgnn-s00/",
      "stock": "in stock"
     }
@@ -10835,15 +10835,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/corsair-3000d-airflow-si-edition-atx-mid-tower-cabinet-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 4999,
    "highest_recorded_inr": 4999,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 4999,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/corsair-3000d-airflow-si-edition-atx-mid-tower-cabinet-white/",
      "stock": "in stock"
     }
@@ -11053,15 +11053,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/corsair-cx650-650-watt-80-plus-bronze/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 5282,
    "highest_recorded_inr": 5456,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 5282,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/corsair-cx650-650-watt-80-plus-bronze/",
      "stock": "in stock"
     }
@@ -11152,15 +11152,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/corsair-frame-4000d-rs-argb-modular-mid-tower-atx-cabinet-with-3x-rs120-argb-fans-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 7699,
    "highest_recorded_inr": 8990,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 7699,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/corsair-frame-4000d-rs-argb-modular-mid-tower-atx-cabinet-with-3x-rs120-argb-fans-black/",
      "stock": "in stock"
     }
@@ -11445,15 +11445,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/corsair-rm850e-cybenetics-gold-modular-850w-power-supply-cp-9020296-in/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 10640,
    "highest_recorded_inr": 11160,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 10640,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/corsair-rm850e-cybenetics-gold-modular-850w-power-supply-cp-9020296-in/",
      "stock": "in stock"
     }
@@ -11474,15 +11474,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/corsair-rm850x-850w-atx-3-1-compliant-pcie-5-1-fully-modular-power-supply-cp-9020270-in/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 11160,
    "highest_recorded_inr": 11160,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 11160,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/corsair-rm850x-850w-atx-3-1-compliant-pcie-5-1-fully-modular-power-supply-cp-9020270-in/",
      "stock": "in stock"
     }
@@ -11498,15 +11498,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/corsair-sf1000l-sfx-1000-watt-atx-3-0-80-plus-gold-smps-cp-9020246-in/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 16850,
    "highest_recorded_inr": 19499,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 19499,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/corsair-sf1000l-sfx-1000-watt-atx-3-0-80-plus-gold-smps-cp-9020246-in/",
      "stock": "in stock"
     }
@@ -11597,15 +11597,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/corsair-ram-vengeance-16gb-cmk16gx5m1e6000z36",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 25498,
    "highest_recorded_inr": 27999,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 27999,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/corsair-ram-vengeance-16gb-cmk16gx5m1e6000z36",
      "stock": "in stock"
     }
@@ -11741,15 +11741,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-16gb-16gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk16gx4m1e3200c16",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 10850,
    "highest_recorded_inr": 12517,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 11100,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-16gb-16gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk16gx4m1e3200c16",
      "stock": "in stock"
     }
@@ -11795,15 +11795,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-8gb-8gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk8gx4m1e3200c16",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 6930,
    "highest_recorded_inr": 6930,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 6930,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-8gb-8gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk8gx4m1e3200c16",
      "stock": "in stock"
     }
@@ -11904,15 +11904,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/corsair-vengeance-rgb-grey-16gb-6000mhz-cl38-ddr5-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 28750,
    "highest_recorded_inr": 28750,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 28750,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/corsair-vengeance-rgb-grey-16gb-6000mhz-cl38-ddr5-ram/",
      "stock": "in stock"
     }
@@ -12753,15 +12753,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/crucial-t710-1tb-pcie-gen5-nvme-2280-m-2-ssd-with-heatsink-ct1000t710ssd5/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 47860,
    "highest_recorded_inr": 47860,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 47860,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/crucial-t710-1tb-pcie-gen5-nvme-2280-m-2-ssd-with-heatsink-ct1000t710ssd5/",
      "stock": "in stock"
     }
@@ -12879,15 +12879,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/deepcool-ag400-g2-wh-argb-120mm-single-tower-cpu-air-cooler-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 1999,
    "highest_recorded_inr": 1999,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 1999,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/deepcool-ag400-g2-wh-argb-120mm-single-tower-cpu-air-cooler-white/",
      "stock": "in stock"
     }
@@ -12927,15 +12927,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/deepcool_ag400_wh_argb_single_tower_120mm_cpu_cooler_r-ag400-whanmc-g-2",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 2000,
    "highest_recorded_inr": 2000,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 2000,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/deepcool_ag400_wh_argb_single_tower_120mm_cpu_cooler_r-ag400-whanmc-g-2",
      "stock": "in stock"
     }
@@ -12951,15 +12951,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/deepcool-ag620-g2-argb-dual-tower-cpu-air-cooler-with-dual-120mm-fans-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 2890,
    "highest_recorded_inr": 2896,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 2896,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/deepcool-ag620-g2-argb-dual-tower-cpu-air-cooler-with-dual-120mm-fans-black/",
      "stock": "in stock"
     }
@@ -13146,15 +13146,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/deepcool-ak400-zero-dark-plus-120mm-cpu-air-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 4049,
    "highest_recorded_inr": 4049,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 4049,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/deepcool-ak400-zero-dark-plus-120mm-cpu-air-cooler/",
      "stock": "in stock"
     }
@@ -13290,15 +13290,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/deepcool-ak620-zero-dark-120mm-cpu-air-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 6549,
    "highest_recorded_inr": 6549,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 6549,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/deepcool-ak620-zero-dark-120mm-cpu-air-cooler/",
      "stock": "in stock"
     }
@@ -13761,15 +13761,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/deepcool-ch560-mesh-argb-e-atx-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 8225,
    "highest_recorded_inr": 8225,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 8225,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/deepcool-ch560-mesh-argb-e-atx-black/",
      "stock": "in stock"
     }
@@ -13838,15 +13838,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/deepcool-gamer-storm-pn850m-850w-gold-atx-3-1-fully-modular-smps-r-pn850m-fc0b-jgin/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 9176,
    "highest_recorded_inr": 9176,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 9176,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/deepcool-gamer-storm-pn850m-850w-gold-atx-3-1-fully-modular-smps-r-pn850m-fc0b-jgin/",
      "stock": "in stock"
     }
@@ -13913,15 +13913,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/deepcool-ld360-argb-cpu-liquid-cooler-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 7990,
    "highest_recorded_inr": 7990,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 7990,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/deepcool-ld360-argb-cpu-liquid-cooler-black/",
      "stock": "in stock"
     }
@@ -13937,15 +13937,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/deepcool-ld360-wh-cpu-liquid-cooler-white-r-ld360-whdmmn-g-1/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 8209,
    "highest_recorded_inr": 8209,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 8209,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/deepcool-ld360-wh-cpu-liquid-cooler-white-r-ld360-whdmmn-g-1/",
      "stock": "in stock"
     }
@@ -14087,15 +14087,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/deepcool-pl550d-atx-3-0-550-watt-80-plus-bronze/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 4106,
    "highest_recorded_inr": 4148,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 4106,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/deepcool-pl550d-atx-3-0-550-watt-80-plus-bronze/",
      "stock": "in stock"
     }
@@ -14139,15 +14139,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/deepcool-pl650d-atx-3-0-650-watt-80-plus-bronze/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 4650,
    "highest_recorded_inr": 4940,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 4890,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/deepcool-pl650d-atx-3-0-650-watt-80-plus-bronze/",
      "stock": "in stock"
     }
@@ -14240,15 +14240,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/dell-alienware-27-inch-360hz-qd-oled-gaming-monitor-aw2725df/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 72912,
    "highest_recorded_inr": 72912,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 72912,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/dell-alienware-27-inch-360hz-qd-oled-gaming-monitor-aw2725df/",
      "stock": "in stock"
     }
@@ -14269,15 +14269,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/alienware-aw2725q-27-inch-4k-qd-oled-gaming-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 87131,
    "highest_recorded_inr": 87131,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 87131,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/alienware-aw2725q-27-inch-4k-qd-oled-gaming-monitor/",
      "stock": "in stock"
     }
@@ -14327,15 +14327,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/dell-alienware-34-inch-240hz-qd-oled-gaming-monitor-aw3425dw/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 78541,
    "highest_recorded_inr": 78541,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 78541,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/dell-alienware-34-inch-240hz-qd-oled-gaming-monitor-aw3425dw/",
      "stock": "in stock"
     }
@@ -14433,15 +14433,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/dell-s2722dc-27%e2%80%b3-169-freesync-usb-type-c-ips-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 23399,
    "highest_recorded_inr": 23399,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 23399,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/dell-s2722dc-27%e2%80%b3-169-freesync-usb-type-c-ips-monitor/",
      "stock": "in stock"
     }
@@ -14742,15 +14742,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/evm-512gb-m-2-sata-ssd-evmm2-512gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 5522,
    "highest_recorded_inr": 6012,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 5522,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/evm-512gb-m-2-sata-ssd-evmm2-512gb/",
      "stock": "in stock"
     }
@@ -14923,15 +14923,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/fractal-design-north-charcoal-black-tg-dark-case-cabinet-fd-c-nor1c-02/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 20190,
    "highest_recorded_inr": 20190,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 20190,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/fractal-design-north-charcoal-black-tg-dark-case-cabinet-fd-c-nor1c-02/",
      "stock": "in stock"
     }
@@ -15692,15 +15692,15 @@
    "cheapest_store": "The IT Gear",
    "cheapest_url": "https://theitgear.com/cooling-system/gamdias-boreas-m2-51d-argb-black-cpu-air-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 3699,
    "highest_recorded_inr": 3699,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "The IT Gear",
      "price_inr": 3699,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://theitgear.com/cooling-system/gamdias-boreas-m2-51d-argb-black-cpu-air-cooler",
      "stock": "in stock"
     }
@@ -15877,15 +15877,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/deepcool-gamer-storm-pn750d-80-plus-gold-750-watt-atx-3-1-non-modular/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 6850,
    "highest_recorded_inr": 6920,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 6850,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/deepcool-gamer-storm-pn750d-80-plus-gold-750-watt-atx-3-1-non-modular/",
      "stock": "in stock"
     }
@@ -16077,15 +16077,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-aorus-elite-p1000w-80-plus-platinum-fully-modular-pcie-5-0-power-supply-gp-ae1000pm-pg5/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 18312,
    "highest_recorded_inr": 18312,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 18312,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-aorus-elite-p1000w-80-plus-platinum-fully-modular-pcie-5-0-power-supply-gp-ae1000pm-pg5/",
      "stock": "in stock"
     }
@@ -16101,15 +16101,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-aorus-elite-p850w-80-plus-platinum-fully-modular-pcie-5-0-power-supply-gp-ae850pm-pg5/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 13312,
    "highest_recorded_inr": 13312,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 13312,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-aorus-elite-p850w-80-plus-platinum-fully-modular-pcie-5-0-power-supply-gp-ae850pm-pg5/",
      "stock": "in stock"
     }
@@ -16197,15 +16197,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/gigabyte_b550m_aorus_elite_ax_amd_motherboard?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 12299,
    "highest_recorded_inr": 12299,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 12299,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/gigabyte_b550m_aorus_elite_ax_amd_motherboard?limit=75",
      "stock": "in stock"
     }
@@ -16347,15 +16347,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/gigabyte-b650-ud-ac-atx-motherboard-am5-ddr5-wi-fi-5/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 12900,
    "highest_recorded_inr": 13000,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 12900,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://uniqinfotech.in/gigabyte-b650-ud-ac-atx-motherboard-am5-ddr5-wi-fi-5/",
      "stock": "in stock"
     }
@@ -16443,15 +16443,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Gigabyte/gigabyte_b760m_aorus_pro_ax_ddr5_intel_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 19600,
    "highest_recorded_inr": 19600,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 19600,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Gigabyte/gigabyte_b760m_aorus_pro_ax_ddr5_intel_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -16491,15 +16491,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-b850-ai-top-am5-atx-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 48360,
    "highest_recorded_inr": 48360,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 48360,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-b850-ai-top-am5-atx-motherboard/",
      "stock": "in stock"
     }
@@ -16563,15 +16563,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard?product_id=8310&limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 12699,
    "highest_recorded_inr": 12699,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 12699,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard?product_id=8310&limit=50",
      "stock": "in stock"
     }
@@ -16912,15 +16912,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-h610m-k-ddr4-intel-h610-chipset-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 6133,
    "highest_recorded_inr": 6133,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 6133,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-h610m-k-ddr4-intel-h610-chipset-motherboard/",
      "stock": "in stock"
     }
@@ -16936,15 +16936,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/gigabyte-p550ss-ice-atx-3-0-550-watt-80-plus-silver/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 3910,
    "highest_recorded_inr": 3950,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 3910,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/gigabyte-p550ss-ice-atx-3-0-550-watt-80-plus-silver/",
      "stock": "in stock"
     }
@@ -16960,15 +16960,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-p650ss-silver-atx-3-0-650-watt-power-supply-gp-p650ss-ice-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 4750,
    "highest_recorded_inr": 4750,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 4750,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-p650ss-silver-atx-3-0-650-watt-power-supply-gp-p650ss-ice-white/",
      "stock": "in stock"
     }
@@ -16988,15 +16988,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-p750gm-750w-80-plus-gold-modular-smps-gp-p750gm/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 7316,
    "highest_recorded_inr": 7316,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 7316,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-p750gm-750w-80-plus-gold-modular-smps-gp-p750gm/",
      "stock": "in stock"
     }
@@ -17238,15 +17238,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/gigabyte-rtx-5060-windforce-max-oc-8gb-gddr7-graphics-card-gv-n5060wf2max-oc-8gd/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 56990,
    "highest_recorded_inr": 61450,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 61450,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/gigabyte-rtx-5060-windforce-max-oc-8gb-gddr7-graphics-card-gv-n5060wf2max-oc-8gd/",
      "stock": "in stock"
     }
@@ -17743,15 +17743,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-x870-aorus-tachyon-ice-e-atx-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 47496,
    "highest_recorded_inr": 47496,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 47496,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-x870-aorus-tachyon-ice-e-atx-motherboard/",
      "stock": "in stock"
     }
@@ -17863,15 +17863,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-z890-aorus-elite-wifi7-ice-lga1851-ddr5-atx-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 33709,
    "highest_recorded_inr": 33709,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 33709,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-z890-aorus-elite-wifi7-ice-lga1851-ddr5-atx-motherboard/",
      "stock": "in stock"
     }
@@ -17983,15 +17983,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/hp-series-5-527sf-27-inch-full-hd-ips-monitor-100hz-99-srgb-hp-eye-ease/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 13500,
    "highest_recorded_inr": 13500,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 13500,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/hp-series-5-527sf-27-inch-full-hd-ips-monitor-100hz-99-srgb-hp-eye-ease/",
      "stock": "in stock"
     }
@@ -18059,15 +18059,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/corsair-hx1200i-atx-3-1-platinum-1200-watt-fully-modular-smps-cp-9020307-in/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 25420,
    "highest_recorded_inr": 25420,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 25420,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/corsair-hx1200i-atx-3-1-platinum-1200-watt-fully-modular-smps-cp-9020307-in/",
      "stock": "in stock"
     }
@@ -18083,15 +18083,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/hyte-y40-atx-mid-tower-cabinet-white-cs-hyte-y40-ww/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 12999,
    "highest_recorded_inr": 12999,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 12999,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/hyte-y40-atx-mid-tower-cabinet-white-cs-hyte-y40-ww/",
      "stock": "in stock"
     }
@@ -18285,15 +18285,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/inno3d-rtx5060-twin-x2-oc-graphics-card-n50602-08d7x-195070w",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 55866,
    "highest_recorded_inr": 55866,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 55866,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/inno3d-rtx5060-twin-x2-oc-graphics-card-n50602-08d7x-195070w",
      "stock": "in stock"
     }
@@ -19067,15 +19067,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-i5-12400f-bx8071512400f-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 13700,
    "highest_recorded_inr": 14490,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 13700,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/intel-i5-12400f-bx8071512400f-desktop-processor",
      "stock": "in stock"
     }
@@ -19115,15 +19115,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-i5-13400-bx8071513400-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 19700,
    "highest_recorded_inr": 19700,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 19700,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/intel-i5-13400-bx8071513400-desktop-processor",
      "stock": "in stock"
     }
@@ -20229,15 +20229,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/kingston-a400-2-5-480gb-sata-iii-tlc-ssd-sa400s37480g/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 8713,
    "highest_recorded_inr": 8713,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 8713,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/kingston-a400-2-5-480gb-sata-iii-tlc-ssd-sa400s37480g/",
      "stock": "in stock"
     }
@@ -20261,15 +20261,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/kingston-a400-2-5%e2%80%b3-960gb-sata-iii-tlc-ssd-sa400s37960g/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 14632,
    "highest_recorded_inr": 14632,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 14632,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/kingston-a400-2-5%e2%80%b3-960gb-sata-iii-tlc-ssd-sa400s37960g/",
      "stock": "in stock"
     }
@@ -20811,15 +20811,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/lg-27qn880-b-27-inch-qhd-ergo-ips-75hz-5ms-anti-glare-monitor-with-usb-type-c-speaker/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 23560,
    "highest_recorded_inr": 23560,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 23560,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/lg-27qn880-b-27-inch-qhd-ergo-ips-75hz-5ms-anti-glare-monitor-with-usb-type-c-speaker/",
      "stock": "in stock"
     }
@@ -21049,15 +21049,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/lg-ultragear-g5-25g523b-b-25-inch-ips-200hz-gaming-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 9672,
    "highest_recorded_inr": 9672,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 9672,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/lg-ultragear-g5-25g523b-b-25-inch-ips-200hz-gaming-monitor/",
      "stock": "in stock"
     }
@@ -21299,15 +21299,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/lg-ultrawide-29u511a-b-29-inch-wfhd-ips-100hz-monitor-with-hdr10/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 14990,
    "highest_recorded_inr": 14990,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 14990,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/lg-ultrawide-29u511a-b-29-inch-wfhd-ips-100hz-monitor-with-hdr10/",
      "stock": "in stock"
     }
@@ -21427,15 +21427,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/adata-legend-960-1tb-m-2-nvme-gen4-ssd-aleg-960-1tcs/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 21999,
    "highest_recorded_inr": 21999,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 21999,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/adata-legend-960-1tb-m-2-nvme-gen4-ssd-aleg-960-1tcs/",
      "stock": "in stock"
     }
@@ -21475,15 +21475,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/lenovo-d32-40-31-5-inch-full-hd-va-monitor-75hz-4ms-99-srgb-near-edgeless-design-raven-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 12299,
    "highest_recorded_inr": 12299,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 12299,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/lenovo-d32-40-31-5-inch-full-hd-va-monitor-75hz-4ms-99-srgb-near-edgeless-design-raven-black/",
      "stock": "in stock"
     }
@@ -21552,15 +21552,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/lenovo-legion-r27fc-30-27-inch-fhd-va-240hz-curved-gaming-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 17050,
    "highest_recorded_inr": 17050,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 17050,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://uniqinfotech.in/lenovo-legion-r27fc-30-27-inch-fhd-va-240hz-curved-gaming-monitor/",
      "stock": "in stock"
     }
@@ -21971,15 +21971,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/lexar-nq100-256gb-2-5-inch-sata-iii-ssd-lnq100x256g-rnnng/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 4750,
    "highest_recorded_inr": 4750,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 4750,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/lexar-nq100-256gb-2-5-inch-sata-iii-ssd-lnq100x256g-rnnng/",
      "stock": "in stock"
     }
@@ -22234,15 +22234,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/lian-li-ga-ii-lite-rgb-240mm-cpu-liquid-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 7089,
    "highest_recorded_inr": 7089,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 7089,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/lian-li-ga-ii-lite-rgb-240mm-cpu-liquid-cooler/",
      "stock": "in stock"
     }
@@ -22282,15 +22282,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/lian-li-galahad-ii-trinity-argb-all-in-one-360mm-cpu-liquid-cooler-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 14799,
    "highest_recorded_inr": 14799,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 14799,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/lian-li-galahad-ii-trinity-argb-all-in-one-360mm-cpu-liquid-cooler-white/",
      "stock": "in stock"
     }
@@ -22454,15 +22454,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/lian-li-lancool-207-g99-lan207rw-in",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 8630,
    "highest_recorded_inr": 8630,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 8630,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.vedantcomputers.com/lian-li-lancool-207-g99-lan207rw-in",
      "stock": "in stock"
     }
@@ -22505,15 +22505,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/lian-li-lancool-217-inf-argb-e-atx-mid-tower-cabinet-g99-lan217infx-in/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 13020,
    "highest_recorded_inr": 13020,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 13020,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/lian-li-lancool-217-inf-argb-e-atx-mid-tower-cabinet-g99-lan217infx-in/",
      "stock": "in stock"
     }
@@ -22529,15 +22529,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/lian-li-o11-dynamic-evo-rgb-e-atx-mid-tower-cabinet-black-g99-o11dergbx-in/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 18600,
    "highest_recorded_inr": 18600,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 18600,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/lian-li-o11-dynamic-evo-rgb-e-atx-mid-tower-cabinet-black-g99-o11dergbx-in/",
      "stock": "in stock"
     }
@@ -22709,15 +22709,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/msi-mag-a1000gls-pcie5-80-plus-gold-full-modular-/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 14690,
    "highest_recorded_inr": 14840,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 14690,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/msi-mag-a1000gls-pcie5-80-plus-gold-full-modular-/",
      "stock": "in stock"
     }
@@ -22862,15 +22862,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/msi-b450m-a-pro-max-ii-micro-atx-motherboard-am4-ddr4/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 6143,
    "highest_recorded_inr": 6143,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 6143,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://uniqinfotech.in/msi-b450m-a-pro-max-ii-micro-atx-motherboard-am4-ddr4/",
      "stock": "in stock"
     }
@@ -22910,15 +22910,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/msi-b550m-pro-vdh-wifi-micro-atx-motherboard-am4-ddr4-wi-fi-5/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 10056,
    "highest_recorded_inr": 10056,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 10056,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://uniqinfotech.in/msi-b550m-pro-vdh-wifi-micro-atx-motherboard-am4-ddr4-wi-fi-5/",
      "stock": "in stock"
     }
@@ -22934,15 +22934,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/msi_b650_gaming_plus_wifi_ddr5_amd_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 16130,
    "highest_recorded_inr": 16130,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 16130,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/msi_b650_gaming_plus_wifi_ddr5_amd_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -23030,15 +23030,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/msi_b650m_project_zero_ddr5_amd_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 24804,
    "highest_recorded_inr": 24804,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 24804,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/msi_b650m_project_zero_ddr5_amd_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -23150,15 +23150,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/msi_b760m_project_zero_ddr5_intel_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 22270,
    "highest_recorded_inr": 22270,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 22270,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/msi_b760m_project_zero_ddr5_intel_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -23177,15 +23177,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/msi-b850-gaming-plus-wifi6e-atx-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 17980,
    "highest_recorded_inr": 17980,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 17980,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/msi-b850-gaming-plus-wifi6e-atx-motherboard/",
      "stock": "in stock"
     }
@@ -23201,15 +23201,15 @@
    "cheapest_store": "ITGadgetsOnline",
    "cheapest_url": "https://itgadgetsonline.com/product/msi-b850m-gaming-wifi-ddr5-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 13690,
    "highest_recorded_inr": 15535,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "ITGadgetsOnline",
      "price_inr": 15535,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://itgadgetsonline.com/product/msi-b850m-gaming-wifi-ddr5-motherboard/",
      "stock": "in stock"
     }
@@ -23639,15 +23639,15 @@
    "cheapest_store": "ITGadgetsOnline",
    "cheapest_url": "https://itgadgetsonline.com/product/msi-mag-a520m-vector-wifi-motherboard-2/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 8305,
    "highest_recorded_inr": 8305,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "ITGadgetsOnline",
      "price_inr": 8305,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://itgadgetsonline.com/product/msi-mag-a520m-vector-wifi-motherboard-2/",
      "stock": "in stock"
     }
@@ -23740,15 +23740,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/msi-mag-a750gl-pcie-5-1-atx-3-1-750-watt-80-plus-gold-fully-modular/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 8810,
    "highest_recorded_inr": 8900,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 8810,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/msi-mag-a750gl-pcie-5-1-atx-3-1-750-watt-80-plus-gold-fully-modular/",
      "stock": "in stock"
     }
@@ -23836,15 +23836,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mag_b650m_mortar_wifi_amd_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 20500,
    "highest_recorded_inr": 20500,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 20500,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mag_b650m_mortar_wifi_amd_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -23884,15 +23884,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mag_b760m_mortar_ddr5_intel_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 18054,
    "highest_recorded_inr": 18054,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 18054,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mag_b760m_mortar_ddr5_intel_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -23932,15 +23932,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mag_b760m_mortar_wifi_ii_ddr5_intel_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 18390,
    "highest_recorded_inr": 18390,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 18390,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mag_b760m_mortar_wifi_ii_ddr5_intel_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -24215,15 +24215,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/msi-mag-forge-320r-airflow-atx-mid-tower-cabinet-mag-forge-320r-airflow/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 5456,
    "highest_recorded_inr": 5456,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 5456,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/msi-mag-forge-320r-airflow-atx-mid-tower-cabinet-mag-forge-320r-airflow/",
      "stock": "in stock"
     }
@@ -24241,15 +24241,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/msi-mag-pano-100r-pz-argb-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 12338,
    "highest_recorded_inr": 12464,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 12338,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/msi-mag-pano-100r-pz-argb-black/",
      "stock": "in stock"
     }
@@ -24320,15 +24320,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mag_x005F_x670e_tomahawk_wifi_ddr5_amd_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 31910,
    "highest_recorded_inr": 31910,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 31910,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mag_x005F_x670e_tomahawk_wifi_ddr5_amd_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -24368,15 +24368,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/msi-mag-z790-tomahawk-wifi-ddr5-atx-motherboard-for-intel-12th-13th-14th-gen-processors/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 31098,
    "highest_recorded_inr": 31359,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 31098,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/msi-mag-z790-tomahawk-wifi-ddr5-atx-motherboard-for-intel-12th-13th-14th-gen-processors/",
      "stock": "in stock"
     }
@@ -24392,15 +24392,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mag_z790_tomahawk_wifi_ddr4_intel_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 31500,
    "highest_recorded_inr": 31500,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 31500,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mag_z790_tomahawk_wifi_ddr4_intel_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -24488,15 +24488,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mpg_b650_carbon_wifi_ddr5_amd_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 34300,
    "highest_recorded_inr": 34300,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 34300,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mpg_b650_carbon_wifi_ddr5_amd_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -24512,15 +24512,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mpg_b650_edge_wifi_ddr5_amd_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 24915,
    "highest_recorded_inr": 24915,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 24915,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mpg_b650_edge_wifi_ddr5_amd_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -24536,15 +24536,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mpg_b650i_edge_wifi_ddr5_amd_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 25167,
    "highest_recorded_inr": 25167,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 25167,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mpg_b650i_edge_wifi_ddr5_amd_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -24738,15 +24738,15 @@
    "cheapest_store": "ITGadgetsOnline",
    "cheapest_url": "https://itgadgetsonline.com/product/msi-pro-b550m-p-wifi6e-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 9699,
    "highest_recorded_inr": 10390,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "ITGadgetsOnline",
      "price_inr": 10094,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://itgadgetsonline.com/product/msi-pro-b550m-p-wifi6e-motherboard/",
      "stock": "in stock"
     }
@@ -24762,15 +24762,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/msi_pro_b650-p_wifi_ddr5_amd_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 16250,
    "highest_recorded_inr": 16250,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 16250,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/msi_pro_b650-p_wifi_ddr5_amd_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -24786,15 +24786,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/msi_pro_b650-s_wifi_ddr5_amd_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 14565,
    "highest_recorded_inr": 14565,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 14565,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/msi_pro_b650-s_wifi_ddr5_amd_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -24810,15 +24810,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/msi_pro_b650m-b_ddr5_amd_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 8425,
    "highest_recorded_inr": 8425,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 8425,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/msi_pro_b650m-b_ddr5_amd_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -25130,15 +25130,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/msi-pro-h610m-e-ddr4-micro-atx-motherboard-lga1700-ddr4/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 6060,
    "highest_recorded_inr": 6060,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 6060,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://uniqinfotech.in/msi-pro-h610m-e-ddr4-micro-atx-motherboard-lga1700-ddr4/",
      "stock": "in stock"
     }
@@ -25178,15 +25178,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/msi-pro-h610m-s-ddr4-micro-atx-motherboard-lga1700-ddr4/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 6100,
    "highest_recorded_inr": 6100,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 6100,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://uniqinfotech.in/msi-pro-h610m-s-ddr4-micro-atx-motherboard-lga1700-ddr4/",
      "stock": "in stock"
     }
@@ -25443,15 +25443,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/msi-pro-b860m-e-ddr5-micro-atx-intel-motherboard-for-core-ultra-processors/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 9150,
    "highest_recorded_inr": 9700,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 9150,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/msi-pro-b860m-e-ddr5-micro-atx-intel-motherboard-for-core-ultra-processors/",
      "stock": "in stock"
     }
@@ -25563,15 +25563,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/msi-rtx-5060-ventus-2x-oc-8gb-gddr7-graphics-card-g5060-8v2c/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 57950,
    "highest_recorded_inr": 57950,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 57950,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/msi-rtx-5060-ventus-2x-oc-8gb-gddr7-graphics-card-g5060-8v2c/",
      "stock": "in stock"
     }
@@ -25714,15 +25714,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/msi-x870-gaming-plus-wi-fi-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 23449,
    "highest_recorded_inr": 23449,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 23449,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/msi-x870-gaming-plus-wi-fi-motherboard/",
      "stock": "in stock"
     }
@@ -25790,15 +25790,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/cooler_master_mwe_gold_850_-_v2_850w_full_modular_power_supply_mpe-8501-afaag-in",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 10445,
    "highest_recorded_inr": 10445,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 10445,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/cooler_master_mwe_gold_850_-_v2_850w_full_modular_power_supply_mpe-8501-afaag-in",
      "stock": "in stock"
     }
@@ -26085,15 +26085,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/nzxt-c850-850w-gold-fully-modular-atx-3-1-smps-pa-8g2bb-uk/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 16099,
    "highest_recorded_inr": 16099,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 16099,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/nzxt-c850-850w-gold-fully-modular-atx-3-1-smps-pa-8g2bb-uk/",
      "stock": "in stock"
     }
@@ -26189,15 +26189,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/nzxt-h5-flow-rgb-atx-mid-tower-cabinet-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 10200,
    "highest_recorded_inr": 10200,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 10200,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/nzxt-h5-flow-rgb-atx-mid-tower-cabinet-white/",
      "stock": "in stock"
     }
@@ -26388,15 +26388,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/nzxt-kraken-elite-420-rgb-cpu-liquid-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 29390,
    "highest_recorded_inr": 29690,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 29390,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/nzxt-kraken-elite-420-rgb-cpu-liquid-cooler/",
      "stock": "in stock"
     }
@@ -27350,15 +27350,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/powercolor-rx7600-8g-f-v2",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 44950,
    "highest_recorded_inr": 44950,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 44950,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.vedantcomputers.com/powercolor-rx7600-8g-f-v2",
      "stock": "in stock"
     }
@@ -27502,15 +27502,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/powercolor-reaper-rx-9070-xt-16gb-gddr6-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 112000,
    "highest_recorded_inr": 112000,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 112000,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/powercolor-reaper-rx-9070-xt-16gb-gddr6-graphics-card/",
      "stock": "in stock"
     }
@@ -27526,15 +27526,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/powercolor-red-devil-rx-9070-xt-16gb-oc-gddr6-graphics-card-rx9070xt-16g-e-oc/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 117499,
    "highest_recorded_inr": 123850,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 123850,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/powercolor-red-devil-rx-9070-xt-16gb-oc-gddr6-graphics-card-rx9070xt-16g-e-oc/",
      "stock": "in stock"
     }
@@ -27630,15 +27630,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/corsair-rm750e-atx-31-gold-fully-modular-smps/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 9790,
    "highest_recorded_inr": 9890,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 9790,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/corsair-rm750e-atx-31-gold-fully-modular-smps/",
      "stock": "in stock"
     }
@@ -28115,15 +28115,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/samsung-8tb-9100-pro-pcie-5-0-m-2-internal-ssd-mz-vap8t0bw/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 241800,
    "highest_recorded_inr": 241800,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 241800,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/samsung-8tb-9100-pro-pcie-5-0-m-2-internal-ssd-mz-vap8t0bw/",
      "stock": "in stock"
     }
@@ -28267,15 +28267,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/samsung-990-pro-1tb-nvme-ssd-mz-v9p1t0bw",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 24499,
    "highest_recorded_inr": 25100,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 24980,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/samsung-990-pro-1tb-nvme-ssd-mz-v9p1t0bw",
      "stock": "in stock"
     }
@@ -28343,15 +28343,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/samsung-24-inch-essential-monitor-g3-g32h-fhd-ips-144hz-with-height-adjustable-stand-and-usb-hub-ls24hg320ewxxl/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 12250,
    "highest_recorded_inr": 12250,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 12250,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/samsung-24-inch-essential-monitor-g3-g32h-fhd-ips-144hz-with-height-adjustable-stand-and-usb-hub-ls24hg320ewxxl/",
      "stock": "in stock"
     }
@@ -28367,15 +28367,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/samsung-32-inch-essential-monitor-g3-g35h-fhd-1800r-curved-gaming-monitor-144hz-ls32hg350ewxxl/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 15790,
    "highest_recorded_inr": 15790,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 15790,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/samsung-32-inch-essential-monitor-g3-g35h-fhd-1800r-curved-gaming-monitor-144hz-ls32hg350ewxxl/",
      "stock": "in stock"
     }
@@ -28594,15 +28594,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/samsung-odyssey-g6-27-inch-gaming-monitor-ls27bg650ewxxl/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 37365,
    "highest_recorded_inr": 37365,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 37365,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/samsung-odyssey-g6-27-inch-gaming-monitor-ls27bg650ewxxl/",
      "stock": "in stock"
     }
@@ -28618,15 +28618,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/samsung-27-inch-144hz-3840-x-2160-resolution-1ms-response-time-ips-panel-gaming-monitors-ls27dg700ewxxl/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 46110,
    "highest_recorded_inr": 46110,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 46110,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/samsung-27-inch-144hz-3840-x-2160-resolution-1ms-response-time-ips-panel-gaming-monitors-ls27dg700ewxxl/",
      "stock": "in stock"
     }
@@ -28642,15 +28642,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "http://greenapplecompunet.com/product/samsung-odyssey-oled-g8-g80sh-27-inch-4k-uhd-240hz-gaming-monitor-with-displayhdr-true-black-400-ls27hg800swxxl/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 79999,
    "highest_recorded_inr": 79999,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 79999,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "http://greenapplecompunet.com/product/samsung-odyssey-oled-g8-g80sh-27-inch-4k-uhd-240hz-gaming-monitor-with-displayhdr-true-black-400-ls27hg800swxxl/",
      "stock": "in stock"
     }
@@ -28695,15 +28695,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/samsung-t7-2tb-portable-ssd-blue/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 46529,
    "highest_recorded_inr": 46529,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 46529,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/samsung-t7-2tb-portable-ssd-blue/",
      "stock": "in stock"
     }
@@ -28719,15 +28719,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/samsung-t9-1tb-portable-ssd-usb-3-2-gen-2x2-external-solid-state-drive-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 25789,
    "highest_recorded_inr": 25789,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 25789,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/samsung-t9-1tb-portable-ssd-usb-3-2-gen-2x2-external-solid-state-drive-black/",
      "stock": "in stock"
     }
@@ -29254,15 +29254,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/stark-z3-panoramic-glass-infinity-argb-atx-mid-tower-gaming-cabinet/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 3420,
    "highest_recorded_inr": 3455,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 3420,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/stark-z3-panoramic-glass-infinity-argb-atx-mid-tower-gaming-cabinet/",
      "stock": "in stock"
     }
@@ -29326,15 +29326,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/super-flower-zillion-db-650w-bronze-smps-power-supply-sf-650z12db/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 4753,
    "highest_recorded_inr": 4753,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 4753,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/super-flower-zillion-db-650w-bronze-smps-power-supply-sf-650z12db/",
      "stock": "in stock"
     }
@@ -29542,15 +29542,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/asus-tuf-gaming-1200g-1200-watt-80-plus-gold-smps/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 19890,
    "highest_recorded_inr": 20600,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 19890,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/asus-tuf-gaming-1200g-1200-watt-80-plus-gold-smps/",
      "stock": "in stock"
     }
@@ -29679,15 +29679,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/team-group-mp33-pro-1-tb-nvme-pci-e-ssd-tm8fpd001t0c101/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 18231,
    "highest_recorded_inr": 18231,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 18231,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/team-group-mp33-pro-1-tb-nvme-pci-e-ssd-tm8fpd001t0c101/",
      "stock": "in stock"
     }
@@ -30964,15 +30964,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/thermaltake-toughpower-gf3-a3-1200-watt-80-plus-gold-atx-3-0-smps/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 13800,
    "highest_recorded_inr": 14659,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 14659,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/thermaltake-toughpower-gf3-a3-1200-watt-80-plus-gold-atx-3-0-smps/",
      "stock": "in stock"
     }
@@ -31152,15 +31152,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/index.php?route=product/product&manufacturer_id=163&product_id=8054&page=7",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 18465,
    "highest_recorded_inr": 18465,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 18465,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/index.php?route=product/product&manufacturer_id=163&product_id=8054&page=7",
      "stock": "in stock"
     }
@@ -31313,15 +31313,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/verbatim-1tb-vi550-s3-sata-ssd-49353/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 13500,
    "highest_recorded_inr": 13500,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 13500,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/verbatim-1tb-vi550-s3-sata-ssd-49353/",
      "stock": "in stock"
     }
@@ -31343,15 +31343,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/verbatim-256gb-vi550-s3-sata-ssd-49351/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 5800,
    "highest_recorded_inr": 5800,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 5800,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/verbatim-256gb-vi550-s3-sata-ssd-49351/",
      "stock": "in stock"
     }
@@ -31373,15 +31373,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/verbatim-1tb-vi7000-pcie-nvme-m-2-2280-gen4-internal-ssd-49367/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 18650,
    "highest_recorded_inr": 18650,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 18650,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/verbatim-1tb-vi7000-pcie-nvme-m-2-2280-gen4-internal-ssd-49367/",
      "stock": "in stock"
     }
@@ -31445,15 +31445,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/viewsonic-va2432h-24-inch-1080p-fhd-100hz-ips-monitor-/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 6850,
    "highest_recorded_inr": 8399,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 6850,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/viewsonic-va2432h-24-inch-1080p-fhd-100hz-ips-monitor-/",
      "stock": "in stock"
     }
@@ -31499,15 +31499,15 @@
    "cheapest_store": "Mehta Brothers",
    "cheapest_url": "https://mehtabrothers.in/products/viewsonic-xg2431-60-96-cm-24-fhd-fast-ips-240hz-0-5ms-premium-gaming-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 18820,
    "highest_recorded_inr": 18820,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Mehta Brothers",
      "price_inr": 18820,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mehtabrothers.in/products/viewsonic-xg2431-60-96-cm-24-fhd-fast-ips-240hz-0-5ms-premium-gaming-monitor",
      "stock": "in stock"
     }
@@ -31638,15 +31638,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/All_Storage/Solid_State_Drive_(SSD)/Internal_SSD?product_id=8734",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 27300,
    "highest_recorded_inr": 27300,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 27300,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/All_Storage/Solid_State_Drive_(SSD)/Internal_SSD?product_id=8734",
      "stock": "in stock"
     }
@@ -31667,15 +31667,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/wd-black-sn8100-2tb-gen5-pcie-nvme-m-2-internal-ssd-wds200t1x0m-00cmt0/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 51900,
    "highest_recorded_inr": 51900,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 51900,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/wd-black-sn8100-2tb-gen5-pcie-nvme-m-2-internal-ssd-wds200t1x0m-00cmt0/",
      "stock": "in stock"
     }
@@ -31691,15 +31691,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/western-digital-black-sn850x-1tb-m-2-nvme-gen4-internal-ssd/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 24990,
    "highest_recorded_inr": 24990,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 24990,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/western-digital-black-sn850x-1tb-m-2-nvme-gen4-internal-ssd/",
      "stock": "in stock"
     }
@@ -31975,15 +31975,15 @@
    "cheapest_store": "TLG Gaming",
    "cheapest_url": "https://tlggaming.com/xpg-s70-blade-1tb",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 20499,
    "highest_recorded_inr": 20499,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "TLG Gaming",
      "price_inr": 20499,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://tlggaming.com/xpg-s70-blade-1tb",
      "stock": "in stock"
     }
@@ -32157,15 +32157,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/zebronics-apex-pro-premium-gaming-cabinet-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 3489,
    "highest_recorded_inr": 3489,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 3489,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/zebronics-apex-pro-premium-gaming-cabinet-white/",
      "stock": "in stock"
     }
@@ -32205,15 +32205,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/zebronics-robust-white-gaming-cabinet-for-high-performance-builds/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 2939,
    "highest_recorded_inr": 2939,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 2939,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/zebronics-robust-white-gaming-cabinet-for-high-performance-builds/",
      "stock": "in stock"
     }
@@ -32277,15 +32277,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/zebronics-zeb-cronus-gaming-cabinet-premium-pc-case/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 3349,
    "highest_recorded_inr": 3349,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 3349,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/zebronics-zeb-cronus-gaming-cabinet-premium-pc-case/",
      "stock": "in stock"
     }
@@ -32580,10 +32580,10 @@
    ]
   }
  ],
- "records": 9180,
+ "records": 9382,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 573,
+  "checked_today": 775,
   "oldest_last_checked": "2026-12-19"
  }
 }
