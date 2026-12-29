@@ -1,7 +1,7 @@
 {
  "name": "Tech Verdict India Open PC Price API",
  "license": "MIT",
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "parts": [
   {
    "part": "205 Mini Air ARGB White",
@@ -234,6 +234,16 @@
    "stock": "in stock"
   },
   {
+   "part": "ADATA Legend 900 Pro 2TB M.2 NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "ADATA",
+   "cheapest_inr": 32521,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/adata-legend-900-pro-2tb-nvme-gen4-ssd-sleg-900p-2tcs/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "ADATA Legend 960 2TB NVMe Gen4",
    "category": "SSD",
    "brand": "ADATA",
@@ -284,6 +294,16 @@
    "stock": "in stock"
   },
   {
+   "part": "ADATA Ultimate SU650 1TB M.2 SATA SSD",
+   "category": "SSD",
+   "brand": "ADATA",
+   "cheapest_inr": 16260,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/adata-ultimate-su650-1tb-m-2-sata-internal-ssd-asu650ns38-1tt-c/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "ADATA Ultimate SU650 1TB SATA SSD",
    "category": "SSD",
    "brand": "ADATA",
@@ -324,6 +344,16 @@
    "stock": "in stock"
   },
   {
+   "part": "ADATA Ultimate SU800 1TB SATA III 2.5-inch SSD",
+   "category": "SSD",
+   "brand": "ADATA",
+   "cheapest_inr": 19763,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/adata-ultimate-su800-1tb-sata-iii-internal-solid-state-drive-asu800ss-1tt-c/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "ADATA Ultimate SU800 512GB SATA SSD",
    "category": "SSD",
    "brand": "ADATA",
@@ -331,6 +361,16 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product&product_id=10085",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "ADATA XPG Armax RGB 16GB DDR5-5600 CL46 Black",
+   "category": "RAM",
+   "brand": "ADATA",
+   "cheapest_inr": 24100,
+   "cheapest_store": "Comzone",
+   "cheapest_url": "https://comzone.in/product/adata-xpg-armax-rgb-16gb-5600mhz-cl46-ddr5-ram/",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -744,6 +784,16 @@
    "stock": "in stock"
   },
   {
+   "part": "AMD Ryzen 5 7500F Tray Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "cheapest_inr": 13870,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-5-7500f-tray-processor/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "AMD Ryzen 5 7500X3D Open Box OEM Processor",
    "category": "CPU",
    "brand": "AMD",
@@ -791,6 +841,16 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/pc-components/processor/amd-ryzen-5-8500g-processor-100-100000931box",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "AMD Ryzen 5 8500G Tray Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "cheapest_inr": 14460,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-5-8500g-tray-processor/",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -944,6 +1004,16 @@
    "stock": "in stock"
   },
   {
+   "part": "AMD Ryzen 7 8700G Tray Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "cheapest_inr": 25670,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-7-8700g-tray-processor/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "AMD Ryzen 7 9700X",
    "category": "CPU",
    "brand": "AMD",
@@ -982,6 +1052,16 @@
    "cheapest_url": "https://computechstore.in/product/amd-ryzen-9-5950x-processorc/",
    "last_checked": "2026-12-29",
    "stock": "in stock"
+  },
+  {
+   "part": "AMD Ryzen 9 7900 Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "cheapest_inr": 36385,
+   "cheapest_store": "ITGadgetsOnline",
+   "cheapest_url": "https://itgadgetsonline.com/product/amd-ryzen-9-7900-processor-12-cores-24-threads-3-7ghz-socket-am5-65w/",
+   "last_checked": "2026-12-30",
+   "stock": "out of stock"
   },
   {
    "part": "AMD Ryzen 9 7900X",
@@ -1052,6 +1132,16 @@
    "cheapest_url": "https://www.vedantcomputers.com/amd-ryzen-9-9950x-100-100001277wof",
    "last_checked": "2026-12-29",
    "stock": "out of stock"
+  },
+  {
+   "part": "AMD Ryzen 9 9950X Tray Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "cheapest_inr": 44432,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-9-9950x-tray-processor/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
   },
   {
    "part": "AMD Ryzen 9 9950X3D",
@@ -1334,6 +1424,16 @@
    "stock": "in stock"
   },
   {
+   "part": "AOC CQ27G4 27-inch QHD 180Hz Curved VA Gaming Monitor",
+   "category": "Monitor",
+   "brand": "AOC",
+   "cheapest_inr": 15872,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/aoc-cq27g4-27-inch-curved-gaming-monitor/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "AOC Q27G4F 27-inch QHD 180Hz",
    "category": "Monitor",
    "brand": "AOC",
@@ -1391,6 +1491,16 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/motherboard/products/b850m-pro-rs-wifi",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "ASRock B850M Pro-A WiFi Motherboard",
+   "category": "Motherboard",
+   "brand": "ASRock",
+   "cheapest_inr": 14990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/b850m-pro-a-wifi-6e-m-atx",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -1541,6 +1651,36 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/asrock-x870-pro-rs-wifi-amd-am5-atx-motherboard",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "ASRock X870 Pro-A WiFi Motherboard",
+   "category": "Motherboard",
+   "brand": "ASRock",
+   "cheapest_inr": 22990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/x870-pro-a-wifi",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
+   "part": "ASRock X870 Riptide WiFi Motherboard",
+   "category": "Motherboard",
+   "brand": "ASRock",
+   "cheapest_inr": 28990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/x870-riptide-wifi",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
+   "part": "ASRock X870 Taichi Creator WiFi7 Motherboard",
+   "category": "Motherboard",
+   "brand": "ASRock",
+   "cheapest_inr": 47990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/x870-taichi-creator-wifi-7",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -1984,6 +2124,16 @@
    "stock": "in stock"
   },
   {
+   "part": "ASUS Prime X870-P WiFi Motherboard",
+   "category": "Motherboard",
+   "brand": "ASUS",
+   "cheapest_inr": 27990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/prime-x870-p-wifi",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "ASUS Prime Z790-P CSM DDR5",
    "category": "Motherboard",
    "brand": "ASUS",
@@ -2144,6 +2294,16 @@
    "stock": "in stock"
   },
   {
+   "part": "ASUS ROG Strix XG259QNSR Ace 24.5-inch FHD 420Hz Fast IPS Esports Gaming Monitor",
+   "category": "Monitor",
+   "brand": "ASUS",
+   "cheapest_inr": 29910,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/asus-rog-strix-xg259qnsr-ace-24-5-inch-full-hd-420hz-fast-ips-esports-gaming-monitor/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "ASUS ROG Strix XG27ACMES 27-inch QHD 255Hz Fast IPS Gaming Monitor",
    "category": "Monitor",
    "brand": "ASUS",
@@ -2151,6 +2311,16 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-rog-strix-27-inch-gaming-monitor-xg27acmes",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "ASUS ROG Strix XG27UCS Gen2 (XG27UCSR) 27-inch 4K 160Hz Dual Mode Fast IPS Gaming Monitor",
+   "category": "Monitor",
+   "brand": "ASUS",
+   "cheapest_inr": 41120,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/asus-rog-strix-xg27ucs-gen2-xg27ucsr-27-inch-4k-160hz-dual-mode-fast-ips-gaming-monitor/",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -2324,6 +2494,16 @@
    "stock": "in stock"
   },
   {
+   "part": "ASUS TUF Gaming B850M-Plus WiFi Motherboard",
+   "category": "Motherboard",
+   "brand": "ASUS",
+   "cheapest_inr": 25999,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/asus-tuf-gaming-b850m-plus-wifi-amd-b850-ddr5-motherboard/",
+   "last_checked": "2026-12-30",
+   "stock": "out of stock"
+  },
+  {
    "part": "ASUS TUF Gaming GT502 Black Cabinet",
    "category": "Cabinet",
    "brand": "ASUS",
@@ -2362,6 +2542,16 @@
    "cheapest_url": "https://www.vedantcomputers.com/asus-tuf-gaming-vg249q3a",
    "last_checked": "2026-12-29",
    "stock": "out of stock"
+  },
+  {
+   "part": "ASUS TUF Gaming VG259Q3A 24.5-inch FHD 180Hz Fast IPS Gaming Monitor",
+   "category": "Monitor",
+   "brand": "ASUS",
+   "cheapest_inr": 15160,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/asus-tuf-gaming-vg259q3a-24-5-inch-full-hd-180hz-fast-ips-gaming-monitor/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
   },
   {
    "part": "ASUS TUF Gaming VG279QM 27-inch FHD 280Hz IPS Gaming Monitor",
@@ -2411,6 +2601,16 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "ASUS TUF Gaming X870-Plus WiFi Motherboard",
+   "category": "Motherboard",
+   "brand": "ASUS",
+   "cheapest_inr": 36990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/tuf-gaming-x870-plus-wifi",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -2944,6 +3144,16 @@
    "stock": "in stock"
   },
   {
+   "part": "Ant Esports FG650 V2 650W Gold Fully Modular",
+   "category": "PSU",
+   "brand": "Ant Esports",
+   "cheapest_inr": 4470,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/ant-esports-fg650-v2-gold-modular-smps",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "Ant Esports FG750",
    "category": "PSU",
    "brand": "Ant Esports",
@@ -2961,6 +3171,16 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/ant-esports-fg850-850-watt-80-plus-gold-power-supply-fg850/",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "Ant Esports FG850 V2 850W Gold ATX 3.1 Fully Modular",
+   "category": "PSU",
+   "brand": "Ant Esports",
+   "cheapest_inr": 6500,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/ant-esports-fg850-v2-gold-modular-smps",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3231,6 +3451,16 @@
    "cheapest_store": "Aadinath Peripherals",
    "cheapest_url": "https://aadinathperipheral.com/product/antec-g650-650w-gold-semi-modular/",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "Antec G750 750W Gold Semi-Modular",
+   "category": "PSU",
+   "brand": "Antec",
+   "cheapest_inr": 5749,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/antec-g750-gold-smps",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3944,6 +4174,16 @@
    "stock": "in stock"
   },
   {
+   "part": "Colorful GeForce RTX 5060 Ti Battle AX DUO 16GB-V GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "Colorful",
+   "cheapest_inr": 66882,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/colorful-geforce-rtx-5060-ti-battle-ax-duo-16gb-v-graphics-card/",
+   "last_checked": "2026-12-30",
+   "stock": "out of stock"
+  },
+  {
    "part": "Colorful RTX 3050 6GB V4-V Graphics Card",
    "category": "GPU",
    "brand": "Colorful",
@@ -4274,6 +4514,26 @@
    "stock": "in stock"
   },
   {
+   "part": "Cooler Master Q300L V3 M-ATX Mini Tower Cabinet (Black) Q300LV3-KGNN-S00",
+   "category": "Cabinet",
+   "brand": "Cooler Master",
+   "cheapest_inr": 3658,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/cooler-master-q300l-v3-m-atx-mini-tower-cabinet-q300lv3-kgnn-s00/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
+   "part": "Cooler Master QUBE 340 M-ATX Mini-Tower Cabinet (Black) Q340-KGNN-S00",
+   "category": "Cabinet",
+   "brand": "Cooler Master",
+   "cheapest_inr": 4690,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/cooler-master-qube-340-m-atx-mini-tower-cabinet",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "Cooler Master V Platinum 1300W V2 ATX 3.1 Fully Modular",
    "category": "PSU",
    "brand": "Cooler Master",
@@ -4414,6 +4674,26 @@
    "stock": "out of stock"
   },
   {
+   "part": "Corsair FRAME 4000D LCD RS ARGB Mid-Tower Cabinet with 14.5-inch Touchscreen (Black) CC-9011326-WW",
+   "category": "Cabinet",
+   "brand": "Corsair",
+   "cheapest_inr": 21540,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/corsair-frame-4000d-lcd-rs-argb-mid-tower-cabinet-with-14-5-touchscreen-black/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
+   "part": "Corsair FRAME 5000D RS ARGB E-ATX Mid Tower Case (White) CC-9011310-WW",
+   "category": "Cabinet",
+   "brand": "Corsair",
+   "cheapest_inr": 17399,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/corsair-frame-5000d-rs-white-argb-e-atx-mid-tower-case-cc-9011310-ww/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "Corsair Frame 4000D RS ARGB (Black) Cabinet",
    "category": "Cabinet",
    "brand": "Corsair",
@@ -4464,6 +4744,36 @@
    "stock": "out of stock"
   },
   {
+   "part": "Corsair MP600 Elite 1TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Corsair",
+   "cheapest_inr": 18960,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/corsair-1tb-mp600-elite-nvme-pcie-4-0-m-2-internal-ssd-cssd-f1000gbmp600enh/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
+   "part": "Corsair MP600 Elite 1TB NVMe Gen4 SSD with Heatsink",
+   "category": "SSD",
+   "brand": "Corsair",
+   "cheapest_inr": 19797,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/corsair-1tb-mp600-elite-nvme-pcie-4-0-m-2-internal-ssd-heatsink-cssd-f1000gbmp600ehs/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
+   "part": "Corsair MP600 Elite 2TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Corsair",
+   "cheapest_inr": 31907,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/corsair-2tb-mp600-elite-nvme-pcie-4-0-m-2-internal-ssd-cssd-f2000gbmp600enh/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "Corsair Nautilus 360 RS ARGB Black",
    "category": "Cooler",
    "brand": "Corsair",
@@ -4491,6 +4801,16 @@
    "cheapest_store": "Aadinath Peripherals",
    "cheapest_url": "https://aadinathperipheral.com/product/corsair-rm1000e-1000w-gold-fully/",
    "last_checked": "2026-12-28",
+   "stock": "in stock"
+  },
+  {
+   "part": "Corsair RM1000x Gold ATX 3.1 1000W Fully Modular",
+   "category": "PSU",
+   "brand": "Corsair",
+   "cheapest_inr": 15500,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/corsair-rm1000x-gold-atx-3-1-1000w-fully-modular-power-supply-cp-9020271-in/",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -4551,6 +4871,16 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/corsair-rm850x-850w-atx-3-1-compliant-pcie-5-1-fully-modular-power-supply-cp-9020270-in/",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "Corsair SF1000 Platinum ATX 3.1 SFX 1000W Fully Modular",
+   "category": "PSU",
+   "brand": "Corsair",
+   "cheapest_inr": 20799,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/corsair-sf-series-sf1000-fully-modular-80-plus-platinum-atx-3-1-sfx-power-supply-cp-9020257-in/",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -4744,6 +5074,16 @@
    "stock": "in stock"
   },
   {
+   "part": "Corsair iCUE H150i Elite Capellix CPU Liquid Cooler (White) - non-XT",
+   "category": "Cooler",
+   "brand": "Corsair",
+   "cheapest_inr": 15499,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/corsair-icue-h150i-elite-capellix-cpu-liquid-cooler-white/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "Corsair iCUE H150i Elite Capellix XT 360mm RGB CPU Liquid Cooler White",
    "category": "Cooler",
    "brand": "Corsair",
@@ -4764,6 +5104,16 @@
    "stock": "out of stock"
   },
   {
+   "part": "Corsair iCUE H170i Elite LCD XT 420mm CPU Liquid Cooler (Black) CW-9060076-WW",
+   "category": "Cooler",
+   "brand": "Corsair",
+   "cheapest_inr": 25499,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/corsair-icue-h170i-elite-lcd-xt-display-420mm-cpu-liquid-cooler-black/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "Corsair iCUE LINK Titan 360 RX LCD White AIO Cooler",
    "category": "Cooler",
    "brand": "Corsair",
@@ -4771,6 +5121,16 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/icue-link-titan-360-rx-lcd-aio-cpu-cooler-white",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "Corsair iCUE LINK Titan 420 RX RGB CPU Liquid Cooler (Black) CW-9061019-WW",
+   "category": "Cooler",
+   "brand": "Corsair",
+   "cheapest_inr": 19619,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/corsair-icue-link-titan-420-rx-rgb-cpu-liquid-cooler/",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -5181,6 +5541,16 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/deepcool-ak400-g2-wh-wood-grain-top-cover-120mm-cpu-air-cooler-white/",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "DeepCool AK400 G2 Wood Grain Top Cover 120mm CPU Air Cooler (Black) R-AK400G2-BKNNMN-GJD",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "cheapest_inr": 3149,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/deepcool-ak400-g2-wood-grain-top-cover-120mm-cpu-air-cooler-black/",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -5804,6 +6174,26 @@
    "stock": "in stock"
   },
   {
+   "part": "EVM 1TB 2.5-inch SATA SSD",
+   "category": "SSD",
+   "brand": "EVM",
+   "cheapest_inr": 9697,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/evm-1tb-2-5-sata-ssd-evm25-1tb/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
+   "part": "EVM 1TB M.2 SATA SSD",
+   "category": "SSD",
+   "brand": "EVM",
+   "cheapest_inr": 12713,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/evm-1tb-m-2-sata-ssd-evmm2-1tb/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "EVM 256GB M.2 NVMe SSD",
    "category": "SSD",
    "brand": "EVM",
@@ -6174,6 +6564,26 @@
    "stock": "out of stock"
   },
   {
+   "part": "GALAX GeForce RTX 5070 EX Gamer 1-Click OC 12GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "GALAX",
+   "cheapest_inr": 114845,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/galax-rtx-5070-ex-gamer-1-click-oc-graphics-card-57non7mdbuex/graphics-card",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
+   "part": "GALAX GeForce RTX 5070 Ti EX Gamer 1-Click OC 16GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "GALAX",
+   "cheapest_inr": 159990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/rtx-5070-ti-ex-gamer-16gb-gddr7-triple-fan-argb-oc-graphics-card-bitkart",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "GALAX GeForce RTX 5080 HOF Gaming Black Edition 16GB GDDR7",
    "category": "GPU",
    "brand": "GALAX",
@@ -6234,6 +6644,16 @@
    "stock": "in stock"
   },
   {
+   "part": "Gamdias Helios P2-850G 850W Gold ATX 3.0 Non-Modular",
+   "category": "PSU",
+   "brand": "Gamdias",
+   "cheapest_inr": 8550,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/gamdias-helios-p2-850g-gold-modular-smps",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "Gamdias Talos E3 Mesh ARGB ATX Mid Tower Cabinet (White)",
    "category": "Cabinet",
    "brand": "Gamdias",
@@ -6241,6 +6661,16 @@
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/products/gamdias-talos-e3-mesh-argb-atx-tg-mid-tower-cabinet-white",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "Gamdias Talos E3 Mesh Elite ARGB E-ATX Mid Tower Cabinet (White)",
+   "category": "Cabinet",
+   "brand": "Gamdias",
+   "cheapest_inr": 5399,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/gamdias-talos-e3-mesh-elite-argb-e-atx-mid-tower-cabinet-white/",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -6524,6 +6954,16 @@
    "stock": "in stock"
   },
   {
+   "part": "Gigabyte B850 Aorus Stealth ICE WiFi7 Motherboard",
+   "category": "Motherboard",
+   "brand": "Gigabyte",
+   "cheapest_inr": 31990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/gigabyte-b850-aorus-stealth-ice-am5-motherboard-bitkart",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "Gigabyte B850 EAGLE WIFI6E Motherboard",
    "category": "Motherboard",
    "brand": "Gigabyte",
@@ -6534,6 +6974,16 @@
    "stock": "out of stock"
   },
   {
+   "part": "Gigabyte B850I Aorus Pro WiFi7 Mini-ITX Motherboard",
+   "category": "Motherboard",
+   "brand": "Gigabyte",
+   "cheapest_inr": 26990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/gigabyte-b850-aorus-pro-am5-motherboard-bitkart",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "Gigabyte B850M AORUS ELITE WIFI7 ICE-P",
    "category": "Motherboard",
    "brand": "Gigabyte",
@@ -6542,6 +6992,16 @@
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/motherboard/?max_price=53990&min_price=20000",
    "last_checked": "2026-12-29",
    "stock": "out of stock"
+  },
+  {
+   "part": "Gigabyte B850M Eagle WiFi6E ICE Motherboard",
+   "category": "Motherboard",
+   "brand": "Gigabyte",
+   "cheapest_inr": 18990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/b850m-eagle-wifi6e-ice-white",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
   },
   {
    "part": "Gigabyte B850M FORCE WIFI6E DDR5",
@@ -6682,6 +7142,16 @@
    "cheapest_url": "https://www.theitdepot.com/Graphic_Card/Nvidia?product_id=7607",
    "last_checked": "2026-12-29",
    "stock": "out of stock"
+  },
+  {
+   "part": "Gigabyte GeForce RTX 5070 Windforce SFF 12GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "cheapest_inr": 111111,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/gigabyte-rtx-5070-windforce-sff-12gb-gddr7-graphics-card/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
   },
   {
    "part": "Gigabyte H610M K DDR4",
@@ -6964,6 +7434,16 @@
    "stock": "in stock"
   },
   {
+   "part": "Gigabyte Radeon RX 9070 XT Gaming OC 16GB GDDR6 Graphics Card",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "cheapest_inr": 114840,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/gigabyte-radeon-rx-9070-xt-gaming-oc-16gb-amd-graphic-card",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "Gigabyte UD1000GM PG5",
    "category": "PSU",
    "brand": "Gigabyte",
@@ -6971,6 +7451,16 @@
    "cheapest_store": "Gamesncomps",
    "cheapest_url": "https://gamesncomps.com/product/gigabyte-1000-watts-ud1000gm-pg5-80-plus-gold-power-supply/",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "Gigabyte UD1000GM PG5 V2 1000W Gold ATX 3.1 Fully Modular",
+   "category": "PSU",
+   "brand": "Gigabyte",
+   "cheapest_inr": 12950,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/gigabyte-gp-ud1000gm-pg5-v2-gold-modular-smps",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -6994,6 +7484,16 @@
    "stock": "in stock"
   },
   {
+   "part": "Gigabyte UD750GM PG5 V2 750W Gold ATX 3.1 Fully Modular",
+   "category": "PSU",
+   "brand": "Gigabyte",
+   "cheapest_inr": 7900,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/gigabyte-gp-ud750gm-pg5-v2-gold-modular-smps",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "Gigabyte UD850GM",
    "category": "PSU",
    "brand": "Gigabyte",
@@ -7011,6 +7511,16 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/gigabyte-ud850gm-pg5-gold-atx-3-0-black-fully-modular-smps/",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "Gigabyte X870 Aorus Stealth ICE WiFi7 Motherboard",
+   "category": "Motherboard",
+   "brand": "Gigabyte",
+   "cheapest_inr": 38990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/x870-aorus-stealth-ice-wifi7",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7234,6 +7744,16 @@
    "stock": "in stock"
   },
   {
+   "part": "INNO3D GeForce RTX 5060 Ti Twin X2 OC 16GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "Inno3D",
+   "cheapest_inr": 67496,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/inno3d-rtx-5060-ti-twin-x2-oc-16gb-gddr7-graphics-card-n506t2-16d7x-191073n/",
+   "last_checked": "2026-12-30",
+   "stock": "out of stock"
+  },
+  {
    "part": "INNO3D RTX 5060 Twin X2 OC White SFF 8GB GDDR7",
    "category": "GPU",
    "brand": "INNO3D",
@@ -7252,6 +7772,16 @@
    "cheapest_url": "https://elitehubs.com/collections/all/products/inno3d-ge-force-rtx-4060-ti-twin-x2-16gb-nvidia-graphic-card",
    "last_checked": "2026-12-29",
    "stock": "out of stock"
+  },
+  {
+   "part": "Inno3D GeForce RTX 5060 Twin X2 V2 8GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "Inno3D",
+   "cheapest_inr": 55850,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/inno3d-rtx-5060-twin-x2-v2-8gb-gddr7-graphics-card/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
   },
   {
    "part": "Inno3D GeForce RTX 5080 X3 16GB GDDR7",
@@ -7284,6 +7814,56 @@
    "stock": "in stock"
   },
   {
+   "part": "Intel 10th Gen Comet Lake Core i5-10500 Processor 12M Cache, up to 4.50 GHz",
+   "category": "CPU",
+   "brand": "Intel",
+   "cheapest_inr": 14649,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-10th-gen-comet-lake-core-i5-10500-processor-12m-cache-up-to-4-50-ghz/",
+   "last_checked": "2026-12-30",
+   "stock": "out of stock"
+  },
+  {
+   "part": "Intel 10th Gen Comet Lake Core i5-10600 Processor 12M Cache, up to 4.80 GHz",
+   "category": "CPU",
+   "brand": "Intel",
+   "cheapest_inr": 19300,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-10th-gen-comet-lake-core-i5-10600-processor-12m-cache-up-to-4-80-ghz/",
+   "last_checked": "2026-12-30",
+   "stock": "out of stock"
+  },
+  {
+   "part": "Intel 10th Gen Comet Lake Core i5-10600K Processor 12M Cache, up to 4.80 GHz",
+   "category": "CPU",
+   "brand": "Intel",
+   "cheapest_inr": 18975,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-10th-gen-comet-lake-core-i5-10600k-processor-12m-cache-up-to-4-80-ghz/",
+   "last_checked": "2026-12-30",
+   "stock": "out of stock"
+  },
+  {
+   "part": "Intel 10th Gen Comet Lake Core i7-10700 Processor 16M Cache, up to 4.80 GHz",
+   "category": "CPU",
+   "brand": "Intel",
+   "cheapest_inr": 20799,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-10th-gen-comet-lake-core-i7-10700-processor-16m-cache-up-to-4-80-ghz/",
+   "last_checked": "2026-12-30",
+   "stock": "out of stock"
+  },
+  {
+   "part": "Intel 10th Gen Comet Lake Core i7-10700F Processor 16M Cache, up to 4.80 GHz",
+   "category": "CPU",
+   "brand": "Intel",
+   "cheapest_inr": 18049,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-10th-gen-comet-lake-core-i7-10700f-processor-16m-cache-up-to-4-80-ghz/",
+   "last_checked": "2026-12-30",
+   "stock": "out of stock"
+  },
+  {
    "part": "Intel Arc A770 16GB GDDR6 Graphics Card",
    "category": "GPU",
    "brand": "Intel",
@@ -7302,6 +7882,26 @@
    "cheapest_url": "https://shop.clarioncomputers.in/product/asrock-challenger-arc-b580-oc-12gb-gddr6-graphics-card",
    "last_checked": "2026-12-29",
    "stock": "out of stock"
+  },
+  {
+   "part": "Intel Celeron G6900 12th Generation Processor - LGA1700 Socket (Dual Core/ 3.40 GHz/ 4MB Cache/ Intel UHD Graphics 710)",
+   "category": "CPU",
+   "brand": "Intel",
+   "cheapest_inr": 4900,
+   "cheapest_store": "The Value Store",
+   "cheapest_url": "https://thevaluestore.in/products/intel-celeron-g6900",
+   "last_checked": "2026-12-30",
+   "stock": "out of stock"
+  },
+  {
+   "part": "Intel Core I5-11400 6 Cores Desktop Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "cheapest_inr": 16990,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/intel-core-i5-11400-6-cores-desktop-processor/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
   },
   {
    "part": "Intel Core Ultra 5 225 Processor",
@@ -7371,6 +7971,16 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/intel-core-ultra-7-265k-20-core-20-threads-desktop-processor",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "Intel Core Ultra 7 265K LGA1851 Desktop OEM Processor (Tray)",
+   "category": "CPU",
+   "brand": "Intel",
+   "cheapest_inr": 26850,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/intel-core-ultra-7-265k-lga1851-desktop-oem-processor-tray/",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7464,6 +8074,16 @@
    "stock": "in stock"
   },
   {
+   "part": "Intel Core i3-13100 3.4 GHz Quad-Core LGA 1700 Processor BX8071513100",
+   "category": "CPU",
+   "brand": "Intel",
+   "cheapest_inr": 12550,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i3-13100-3-4-ghz-quad-core-lga-1700-processor-bx8071513100/",
+   "last_checked": "2026-12-30",
+   "stock": "out of stock"
+  },
+  {
    "part": "Intel Core i3-13100F Processor",
    "category": "CPU",
    "brand": "Intel",
@@ -7534,6 +8154,16 @@
    "stock": "in stock"
   },
   {
+   "part": "Intel Core i5-11500 11th Generation Rocket Lake Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "cheapest_inr": 16580,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i5-11500-11th-generation-rocket-lake-processor/",
+   "last_checked": "2026-12-30",
+   "stock": "out of stock"
+  },
+  {
    "part": "Intel Core i5-12400",
    "category": "CPU",
    "brand": "Intel",
@@ -7552,6 +8182,16 @@
    "cheapest_url": "https://mdcomputers.in/product/intel-i5-12400f-bx8071512400f-desktop-processor",
    "last_checked": "2026-12-29",
    "stock": "in stock"
+  },
+  {
+   "part": "Intel Core i5-12600 Desktop Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "cheapest_inr": 21849,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-i5-12600-bx8071512600-desktop-processor",
+   "last_checked": "2026-12-30",
+   "stock": "out of stock"
   },
   {
    "part": "Intel Core i5-12600K",
@@ -7604,6 +8244,16 @@
    "stock": "out of stock"
   },
   {
+   "part": "Intel Core i5-13600K 3.5 GHz 14-Core LGA 1700 Processor OEM Pack",
+   "category": "CPU",
+   "brand": "Intel",
+   "cheapest_inr": 23650,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i5-13600k-3-5-ghz-14-core-lga-1700-processor-oem-pack/",
+   "last_checked": "2026-12-30",
+   "stock": "out of stock"
+  },
+  {
    "part": "Intel Core i5-13600KF",
    "category": "CPU",
    "brand": "Intel",
@@ -7634,6 +8284,16 @@
    "stock": "in stock"
   },
   {
+   "part": "Intel Core i5-14400F LGA1700 Desktop OEM Processor (Tray)",
+   "category": "CPU",
+   "brand": "Intel",
+   "cheapest_inr": 12277,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/intel-core-i5-14400f-lga1700-desktop-oem-processor-tray/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "Intel Core i5-14500 Processor",
    "category": "CPU",
    "brand": "Intel",
@@ -7652,6 +8312,36 @@
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i5-14600k-3-5-ghz-14-core-lga-1700-processor-bx8071514600k/",
    "last_checked": "2026-12-29",
    "stock": "in stock"
+  },
+  {
+   "part": "Intel Core i5-14600K LGA1700 Desktop OEM Processor (Tray)",
+   "category": "CPU",
+   "brand": "Intel",
+   "cheapest_inr": 24313,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/intel-core-i5-14600k-lga1700-desktop-oem-processor-tray/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
+   "part": "Intel Core i5-14600KF 3.5 GHz 14-Core LGA 1700 Processor BX8071514600KF",
+   "category": "CPU",
+   "brand": "Intel",
+   "cheapest_inr": 21179,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i5-14600kf-3-5-ghz-14-core-lga-1700-processor-bx8071514600kf/",
+   "last_checked": "2026-12-30",
+   "stock": "out of stock"
+  },
+  {
+   "part": "Intel Core i7-11700F 11th Generation Rocket Lake Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "cheapest_inr": 20089,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i7-11700f-11th-generation-rocket-lake-processor/",
+   "last_checked": "2026-12-30",
+   "stock": "out of stock"
   },
   {
    "part": "Intel Core i7-12700",
@@ -7792,6 +8482,16 @@
    "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i9-10980xe_extreme_edition_3.00_ghz_processor?limit=75",
    "last_checked": "2026-12-29",
    "stock": "in stock"
+  },
+  {
+   "part": "Intel Core i9-11900F 11th Generation Rocket Lake Processor OEM Pack no Stock Cooler",
+   "category": "CPU",
+   "brand": "Intel",
+   "cheapest_inr": 19249,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i9-11900f-11th-generation-rocket-lake-processor-oem-pack-no-stock-cooler/",
+   "last_checked": "2026-12-30",
+   "stock": "out of stock"
   },
   {
    "part": "Intel Core i9-12900 LGA1700 Desktop Processor (5.10 GHz / 16 Cores / 24 Threads)",
@@ -8001,6 +8701,36 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/klevv-cras-v-rgb-64gb-2x32gb-ddr5-6000mhz-cl30-memory-ram/",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "KLEVV FIT V 16GB DDR5-5600 CL30 Black",
+   "category": "RAM",
+   "brand": "KLEVV",
+   "cheapest_inr": 24825,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/klevv-fit-v-16gb-ddr5-kd5agu880-56k300k/ram/desktop-ram",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
+   "part": "KLEVV FIT V 32GB (2x16GB) DDR5-6000 CL28 Black",
+   "category": "RAM",
+   "brand": "KLEVV",
+   "cheapest_inr": 57320,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/klevv-fit-v-32gb-ddr5-kd5agu880-60b280l/ram/desktop-ram",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
+   "part": "KLEVV Urbane V RGB 32GB (2x16GB) DDR5-6000 CL30 Black",
+   "category": "RAM",
+   "brand": "KLEVV",
+   "cheapest_inr": 56120,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/klevv-urbane-v-rgb-32gb-ddr5-kd5agua80-60a300v/ram/desktop-ram",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -8734,6 +9464,16 @@
    "stock": "in stock"
   },
   {
+   "part": "Lexar THOR 2nd Gen 32GB (2x16GB) DDR5-6000 CL38 Black",
+   "category": "RAM",
+   "brand": "Lexar",
+   "cheapest_inr": 52060,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/lexar-ram-thor-2nd-gen-32gb-ddr5-ld5u16g60c380v-rgd/ram/desktop-ram",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "Lexar THOR 2nd Gen DDR5-6000 CL38 16GB (2x8GB) Black",
    "category": "RAM",
    "brand": "Lexar",
@@ -8741,6 +9481,16 @@
    "cheapest_store": "Easyshoppi",
    "cheapest_url": "https://www.easyshoppi.com/product/lexar-thor-gen2-oc-ddr5-6000-cl38-16gb-2x8gb-desktop-ram-black",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "Lexar THOR RGB 2nd Gen 32GB (2x16GB) DDR5-6000 CL38 Black",
+   "category": "RAM",
+   "brand": "Lexar",
+   "cheapest_inr": 54340,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/lexar-ram-thor-2nd-gen-32gb-ddr5-ld5u16g60c38bv-rgd/ram/desktop-ram",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -8781,6 +9531,16 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/lian-li-ga-ii-lite-rgb-240mm-cpu-liquid-cooler/",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "Lian Li Galahad 240 ARGB CPU Liquid Cooler UNI FAN SL Edition (Black) G89-GA240SLB-IN",
+   "category": "Cooler",
+   "brand": "Lian Li",
+   "cheapest_inr": 10800,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/lian-li-galahad-240-argb-cpu-liquid-cooler-with-uni-fan-sl-edition-black/",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -9164,6 +9924,16 @@
    "stock": "in stock"
   },
   {
+   "part": "MSI B850 Gaming Plus WiFi7 Motherboard",
+   "category": "Motherboard",
+   "brand": "MSI",
+   "cheapest_inr": 20990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/b850-gaming-plus-wifi7",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "MSI B850M Gaming WiFi",
    "category": "Motherboard",
    "brand": "MSI",
@@ -9244,6 +10014,16 @@
    "stock": "in stock"
   },
   {
+   "part": "MSI GeForce RTX 5070 Ventus 2X OC 12GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "MSI",
+   "cheapest_inr": 110026,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/msi-geforce-rtx-5070-ventus-2x-oc-12gb-nvidia-graphic-card",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "MSI GeForce RTX 5070 Ventus 2X OC White 12GB",
    "category": "GPU",
    "brand": "MSI",
@@ -9251,6 +10031,26 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/msi-rtx-5070-ventus-2x-oc-white-12gb-gddr7-graphics-card/",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "MSI GeForce RTX 5080 Inspire 3X OC 16GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "MSI",
+   "cheapest_inr": 251998,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/msi-geforce-rtx-5080-inspire-3x-oc-16gb-nvidia-graphic-card",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
+   "part": "MSI GeForce RTX 5080 Ventus 3X OC 16GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "MSI",
+   "cheapest_inr": 277325,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/msi-geforce-rtx-5080-ventus-3x-oc-16gb-nvidia-graphic-card",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10444,6 +11244,16 @@
    "stock": "in stock"
   },
   {
+   "part": "NZXT S5 RGB Deluxe Mid-Tower ATX Cabinet (Black) CC-S51FB-D1",
+   "category": "Cabinet",
+   "brand": "NZXT",
+   "cheapest_inr": 6599,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/nzxt-s5-rgb-deluxe-mid-tower-atx-cabinet-with-5-pre-installed-rgb-fans-dual-tempered-glass-and-415-mm-gpu-clearance-black/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "NeoECO NE1000G M Gold",
    "category": "PSU",
    "brand": "Antec",
@@ -10674,6 +11484,16 @@
    "stock": "in stock"
   },
   {
+   "part": "Noctua NL-LC1-36 360mm AIO CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "cheapest_inr": 27950,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/noctua-nl-lc1-36-360mm-cpu-liquid-cooler",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "P1000G Gold ATX 3.1",
    "category": "PSU",
    "brand": "Dawg",
@@ -10761,6 +11581,26 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/patriot-1tb-p400-lite-nvme-pcie-40-m2-2280-internal-ssd/",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "Patriot Viper Elite 5 Ultra 16GB DDR5-6000 CL36 Black",
+   "category": "RAM",
+   "brand": "Patriot",
+   "cheapest_inr": 24999,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/patriot-ram-viper-elite-5-ultra-16gb-ddr5-veu516g6036/ram/desktop-ram",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
+   "part": "Patriot Viper Elite 5 Ultra 32GB (2x16GB) DDR5-6000 CL36 Black",
+   "category": "RAM",
+   "brand": "Patriot",
+   "cheapest_inr": 49780,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/patriot-ram-viper-elite-5-ultra-32gb-ddr5-veu532g6036k/ram/desktop-ram",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -11224,6 +12064,16 @@
    "stock": "in stock"
   },
   {
+   "part": "Samsung Essential Monitor G3 G35H 27-inch FHD 1800R Curved 144Hz Gaming Monitor LS27HG350EWXXL",
+   "category": "Monitor",
+   "brand": "Samsung",
+   "cheapest_inr": 11300,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/samsung-27-inch-essential-monitor-g3-g35h-fhd-1800r-curved-gaming-monitor-144hz-ls27hg350ewxxl/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "Samsung Essential S3 LS24D300GAWXXL",
    "category": "Monitor",
    "brand": "Samsung",
@@ -11321,6 +12171,36 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/samsung-27-inch-144hz-3840-x-2160-resolution-1ms-response-time-ips-panel-gaming-monitors-ls27dg700ewxxl/",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "Samsung Odyssey OLED G5 27-inch QHD 180Hz Gaming Monitor LS27FG502SWXXL",
+   "category": "Monitor",
+   "brand": "Samsung",
+   "cheapest_inr": 37199,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/samsung-odyssey-oled-g5-27-inch-qhd-180hz-003ms-gaming-monitor",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
+   "part": "Samsung Odyssey OLED G7 G73SH 32-inch 4K 165Hz / FHD 330Hz Dual Mode Gaming Monitor LS32HG730SWXXL",
+   "category": "Monitor",
+   "brand": "Samsung",
+   "cheapest_inr": 72590,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/samsung-odyssey-oled-g7-g73sh-32-inch-4k-165hz-fhd-330hz-dual-mode-gaming-monitor-with-displayhdr-true-black-400-ls32hg730swxxl/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
+   "part": "Samsung Odyssey OLED G8 G80SH 32-inch 4K UHD 240Hz Gaming Monitor LS32HG800SWXXL",
+   "category": "Monitor",
+   "brand": "Samsung",
+   "cheapest_inr": 86500,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/samsung-odyssey-oled-g8-g80sh-32-inch-4k-uhd-240hz-gaming-monitor-with-displayhdr-true-black-500-ls32hg800swxxl/",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -12064,6 +12944,16 @@
    "stock": "in stock"
   },
   {
+   "part": "Thermaltake MAGFloe 360 Ultra ARGB Sync Snow Edition CPU Liquid Cooler CL-W433-PL12SW-A",
+   "category": "Cooler",
+   "brand": "Thermaltake",
+   "cheapest_inr": 17589,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/thermaltake-magfloe-360-ultra-argb-sync-snow-edition-cpu-liquid-cooler/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
+  },
+  {
    "part": "Thermaltake ST360 Ultra ARGB 7-inch LCD 360mm CPU Liquid Cooler Black",
    "category": "Cooler",
    "brand": "Thermaltake",
@@ -12122,6 +13012,16 @@
    "cheapest_url": "https://mdcomputers.in/product/cpu-cooler/thermaltake-th360-v2-ultra-ex-liquid-cooler-cl-w426-pl12sw-a",
    "last_checked": "2026-12-29",
    "stock": "out of stock"
+  },
+  {
+   "part": "Thermaltake TH360 V3 ARGB Sync 360mm AIO Liquid CPU Cooler (Black)",
+   "category": "Cooler",
+   "brand": "Thermaltake",
+   "cheapest_inr": 7919,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/thermaltake-th360-v3-argb-sync-360mm-argb-aio-liquid-cpu-cooler/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
   },
   {
    "part": "Thermaltake TOUGHRAM RGB White 16GB (2x8GB) DDR4-3600 CL18",
@@ -12211,6 +13111,16 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/thermaltake-view-270-sp-edition-snow-argb-e-atx-mid-tower-cabinet-white-ca-1y7-00m6wn-02/",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "Thermaltake View 330 CR ARGB Mid Tower ATX Gaming Case (Black)",
+   "category": "Cabinet",
+   "brand": "Thermaltake",
+   "cheapest_inr": 8090,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/thermaltake-view-330-cr-argb-mid-tower-atx-gaming-case/",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -12674,6 +13584,16 @@
    "stock": "in stock"
   },
   {
+   "part": "ZOTAC Gaming GeForce RTX 5050 Twin Edge OC 8GB GDDR6 Graphics Card",
+   "category": "GPU",
+   "brand": "ZOTAC",
+   "cheapest_inr": 43997,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/zotac-gaming-geforce-rtx-5050-twin-edge-oc-8gb-nvidia-graphic-card",
+   "last_checked": "2026-12-30",
+   "stock": "out of stock"
+  },
+  {
    "part": "ZOTAC Gaming GeForce RTX 5060 AMP 8GB GDDR7",
    "category": "GPU",
    "brand": "Zotac",
@@ -12681,6 +13601,16 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/zotac-rtx-5060-amp-8gb/",
    "last_checked": "2026-12-29",
+   "stock": "in stock"
+  },
+  {
+   "part": "ZOTAC Gaming GeForce RTX 5080 AMP Extreme Infinity 16GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "ZOTAC",
+   "cheapest_inr": 252199,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/zotac-rtx-5080-amp-extreme-infinity-16gb/",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -12712,6 +13642,16 @@
    "cheapest_url": "",
    "last_checked": "2026-12-19",
    "stock": ""
+  },
+  {
+   "part": "Zebronics Mercury Premium Gaming Cabinet (White)",
+   "category": "Cabinet",
+   "brand": "Zebronics",
+   "cheapest_inr": 3469,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/zebronics-mercury-premium-gaming-cabinet-white/",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
   },
   {
    "part": "Zebronics Robust (White)",
@@ -12874,10 +13814,10 @@
    "stock": "out of stock"
   }
  ],
- "records": 9877,
+ "records": 9971,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1240,
+  "checked_today": 94,
   "oldest_last_checked": "2026-12-19"
  }
 }
