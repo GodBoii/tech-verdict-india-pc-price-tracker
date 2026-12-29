@@ -6,7 +6,7 @@
 
 ### PC prices, decoded for India.
 
-Real prices for **1,230 PC parts** from **40 direct Indian stores** —
+Real prices for **1,287 PC parts** from **40 direct Indian stores** —
 every price with its **source and date**, and one clear
 **BUY / WAIT / SKIP** verdict before you spend.
 
@@ -105,7 +105,7 @@ anyone can audit.
 
 | | |
 |---|---|
-| 📦 **1,230 parts tracked** | CPU, GPU, motherboard, RAM, SSD, PSU, cabinet, cooler, monitor — updated daily, new parts added every day |
+| 📦 **1,287 parts tracked** | CPU, GPU, motherboard, RAM, SSD, PSU, cabinet, cooler, monitor — updated daily, new parts added every day |
 | 🏪 **40 direct Indian stores** | Prices from the store selling the part, with a direct product link. Every store is audited for genuineness — see [Store trust](#store-trust) |
 | ✅ **BUY / WAIT / SKIP verdict** | On every part, from its own recorded price history — not from the store's "MRP" |
 | 🎮 **PC for your game** | Pick a game (Valorant, CS2, GTA V, Cyberpunk 2077, BGMI + 16 more), resolution and FPS target → cheapest compatible build at today's prices. FPS is always a labelled estimate |
@@ -152,12 +152,6 @@ before you pay. No store pays for its label.
   and an old price is never presented as today's
 - New genuine parts are added every day — the catalogue is growing toward
   1,500+ parts, brand by brand, category by category
-
-To audit the price history locally, run `python3 validate_data.py` (or pass
-a JSON file path). It only reports findings: duplicate part/store/day rows,
-missing URLs, invalid prices or categories, and invalid or future dates
-(India time). It never edits the records or checks live store pages.
-Exit codes: 0 = no findings, 1 = findings, 2 = unreadable or invalid input file.
 
 ## Free Open Price API
 
