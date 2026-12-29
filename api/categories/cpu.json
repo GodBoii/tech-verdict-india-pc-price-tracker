@@ -1,7 +1,7 @@
 {
  "name": "Tech Verdict India Open PC Price API",
  "license": "MIT",
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "parts": [
   {
    "part": "AMD A8-9600",
@@ -464,6 +464,30 @@
    ]
   },
   {
+   "part": "AMD Ryzen 5 7500F Tray Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores/12 threads Zen 4, 3.7GHz base/5.0GHz boost, AM5, 32MB L3, 65W, DDR5, no iGPU, tray OPN 100-000000597, no cooler",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-5-7500f-tray-1.jpg",
+   "cheapest_inr": 13870,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-5-7500f-tray-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 13870,
+   "highest_recorded_inr": 13870,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 13870,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/amd-ryzen-5-7500f-tray-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "AMD Ryzen 5 7500X3D Open Box OEM Processor",
    "category": "CPU",
    "brand": "AMD",
@@ -593,6 +617,30 @@
      "price_inr": 14600,
      "day": "2026-12-29",
      "url": "https://www.vedantcomputers.com/pc-components/processor/amd-ryzen-5-8500g-processor-100-100000931box",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 8500G Tray Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores/12 threads Zen 4/4c Phoenix, 3.5GHz base/5.0GHz boost, AM5, 16MB L3, 65W, DDR5, Radeon 740M, tray OPN 100-000000931, no cooler",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-5-8500g-tray-1.jpg",
+   "cheapest_inr": 14460,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-5-8500g-tray-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 14460,
+   "highest_recorded_inr": 14460,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 14460,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/amd-ryzen-5-8500g-tray-processor/",
      "stock": "in stock"
     }
    ]
@@ -997,6 +1045,30 @@
    ]
   },
   {
+   "part": "AMD Ryzen 7 8700G Tray Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "8 cores/16 threads Zen 4 Phoenix, 4.2GHz base/5.1GHz boost, AM5, 16MB L3, 65W, DDR5, Radeon 780M, tray OPN 100-000001236, no cooler",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-7-8700g-tray-1.jpg",
+   "cheapest_inr": 25670,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-7-8700g-tray-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 25670,
+   "highest_recorded_inr": 25670,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 25670,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/amd-ryzen-7-8700g-tray-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "AMD Ryzen 7 9700X",
    "category": "CPU",
    "brand": "AMD",
@@ -1101,6 +1173,30 @@
      "day": "2026-12-29",
      "url": "https://computechstore.in/product/amd-ryzen-9-5950x-processorc/",
      "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 9 7900 Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "12 cores/24 threads Zen 4, 3.7GHz base/5.4GHz max, AM5, 64MB L3, 65W, DDR5, Radeon Graphics (store spec table; store prose erroneously says 16 cores/AM4 - ignored)",
+   "image": "https://m.media-amazon.com/images/I/51pVndhjsYL._AC_SL1004_.jpg",
+   "cheapest_inr": 36385,
+   "cheapest_store": "ITGadgetsOnline",
+   "cheapest_url": "https://itgadgetsonline.com/product/amd-ryzen-9-7900-processor-12-cores-24-threads-3-7ghz-socket-am5-65w/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 36385,
+   "highest_recorded_inr": 36385,
+   "records": 1,
+   "stores": [
+    {
+     "store": "ITGadgetsOnline",
+     "price_inr": 36385,
+     "day": "2026-12-30",
+     "url": "https://itgadgetsonline.com/product/amd-ryzen-9-7900-processor-12-cores-24-threads-3-7ghz-socket-am5-65w/",
+     "stock": "out of stock"
     }
    ]
   },
@@ -1286,6 +1382,30 @@
      "price_inr": 59990,
      "day": "2026-12-29",
      "url": "https://bitkart.com/products/amd-ryzen-9-9950x-16core-57ghz-processor-bitkart",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 9 9950X Tray Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "16 cores/32 threads Zen 5, 4.3GHz base/5.7GHz boost, AM5, 64MB L3+16MB L2, 170W, DDR5, Radeon Graphics, tray OPN 100-000001277, no cooler",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-9-9950x-tray-1.jpg",
+   "cheapest_inr": 44432,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-9-9950x-tray-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 44432,
+   "highest_recorded_inr": 44432,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 44432,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/amd-ryzen-9-9950x-tray-processor/",
      "stock": "in stock"
     }
    ]
@@ -1713,6 +1833,174 @@
    ]
   },
   {
+   "part": "Intel 10th Gen Comet Lake Core i5-10500 Processor 12M Cache, up to 4.50 GHz",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "6 cores/12 threads, 3.10GHz base/up to 4.50GHz, LGA1200, 12MB cache, 65W",
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Intel-10th-Gen-Comet-Lake-Core-i5-10500-Processor-12M-Cache-up-to-4.50-GHz-2.jpg",
+   "cheapest_inr": 14649,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-10th-gen-comet-lake-core-i5-10500-processor-12m-cache-up-to-4-50-ghz/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 14649,
+   "highest_recorded_inr": 14649,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 14649,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/intel-10th-gen-comet-lake-core-i5-10500-processor-12m-cache-up-to-4-50-ghz/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel 10th Gen Comet Lake Core i5-10600 Processor 12M Cache, up to 4.80 GHz",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "6 cores/12 threads, 3.30GHz base/up to 4.80GHz, LGA1200, 12MB cache, 65W",
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Intel-10th-Gen-Comet-Lake-Core-i5-10600-Processor.jpg",
+   "cheapest_inr": 19300,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-10th-gen-comet-lake-core-i5-10600-processor-12m-cache-up-to-4-80-ghz/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 19300,
+   "highest_recorded_inr": 19300,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 19300,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/intel-10th-gen-comet-lake-core-i5-10600-processor-12m-cache-up-to-4-80-ghz/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel 10th Gen Comet Lake Core i5-10600K Processor 12M Cache, up to 4.80 GHz",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "6 cores/12 threads unlocked, 4.10GHz base/up to 4.80GHz, LGA1200, 12MB cache, 125W",
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Intel-10th-Gen-Comet-Lake-Core-i5-10600K-Processor.jpg",
+   "cheapest_inr": 18975,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-10th-gen-comet-lake-core-i5-10600k-processor-12m-cache-up-to-4-80-ghz/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 18975,
+   "highest_recorded_inr": 18975,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 18975,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/intel-10th-gen-comet-lake-core-i5-10600k-processor-12m-cache-up-to-4-80-ghz/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel 10th Gen Comet Lake Core i7-10700 Processor 16M Cache, up to 4.80 GHz",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "8 cores/16 threads, 2.90GHz base/up to 4.80GHz, LGA1200, 16MB cache, 65W",
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Intel-10th-Gen-Comet-Lake-Core-i7-10700-Processor-16M-Cache-up-to-4.80-GHz-1.jpg",
+   "cheapest_inr": 20799,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-10th-gen-comet-lake-core-i7-10700-processor-16m-cache-up-to-4-80-ghz/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 20799,
+   "highest_recorded_inr": 20799,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 20799,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/intel-10th-gen-comet-lake-core-i7-10700-processor-16m-cache-up-to-4-80-ghz/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel 10th Gen Comet Lake Core i7-10700F Processor 16M Cache, up to 4.80 GHz",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "8 cores/16 threads, 2.90GHz base/up to 4.80GHz, LGA1200, 16MB cache, 65W, no iGPU",
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Intel-10th-Gen-Comet-Lake-Core-i7-10700F-Processor-16M-Cache-up-to-4.80-GHz-1.jpg",
+   "cheapest_inr": 18049,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-10th-gen-comet-lake-core-i7-10700f-processor-16m-cache-up-to-4-80-ghz/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 18049,
+   "highest_recorded_inr": 18049,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 18049,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/intel-10th-gen-comet-lake-core-i7-10700f-processor-16m-cache-up-to-4-80-ghz/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Celeron G6900 12th Generation Processor - LGA1700 Socket (Dual Core/ 3.40 GHz/ 4MB Cache/ Intel UHD Graphics 710)",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "2 cores/2 threads, 3.40GHz, LGA1700, 4MB cache, 46W TDP, UHD Graphics 710, cooler included",
+   "image": "https://spiderman.qosx3.space/i/1080/products/044882fe-8582a6d8-a885-45b3-ae67-7e10aed541e3.jpg",
+   "cheapest_inr": 4900,
+   "cheapest_store": "The Value Store",
+   "cheapest_url": "https://thevaluestore.in/products/intel-celeron-g6900",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 4900,
+   "highest_recorded_inr": 4900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "The Value Store",
+     "price_inr": 4900,
+     "day": "2026-12-30",
+     "url": "https://thevaluestore.in/products/intel-celeron-g6900",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core I5-11400 6 Cores Desktop Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "6 cores/12 threads Rocket Lake, 2.60GHz base/4.40GHz turbo, LGA1200, 12MB Smart Cache, 65W, DDR4-3200, UHD Graphics 730 (boxed; tracker has 11400 OEM + 11400F only)",
+   "image": "https://sclgaming.in/wp-content/uploads/2024/12/Intel-Core-i5-11400-Desktop-Processor-1-1.webp",
+   "cheapest_inr": 16990,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/intel-core-i5-11400-6-cores-desktop-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 16990,
+   "highest_recorded_inr": 16990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 16990,
+     "day": "2026-12-30",
+     "url": "https://sclgaming.in/product/intel-core-i5-11400-6-cores-desktop-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Intel Core Ultra 5 225 Processor",
    "category": "CPU",
    "brand": "Intel",
@@ -1883,6 +2171,30 @@
      "price_inr": 28890,
      "day": "2026-12-29",
      "url": "https://shop.clarioncomputers.in/product/intel-core-ultra-7-265k-20-core-20-threads-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core Ultra 7 265K LGA1851 Desktop OEM Processor (Tray)",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "20 cores (8P+12E)/20 threads Arrow Lake, up to 5.5GHz, LGA1851, 30MB Smart Cache+36MB L2, 125W base/250W max, DDR5-6400, Intel Graphics, OEM tray no box/cooler, AT8076806412",
+   "image": "https://tpucdn.com/cpu-specs/images/chips/3776-front.jpg",
+   "cheapest_inr": 26850,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/intel-core-ultra-7-265k-lga1851-desktop-oem-processor-tray/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 26850,
+   "highest_recorded_inr": 26850,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 26850,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/intel-core-ultra-7-265k-lga1851-desktop-oem-processor-tray/",
      "stock": "in stock"
     }
    ]
@@ -2112,6 +2424,30 @@
    ]
   },
   {
+   "part": "Intel Core i3-13100 3.4 GHz Quad-Core LGA 1700 Processor BX8071513100",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "4 cores/8 threads, 3.4GHz base/4.5GHz turbo, LGA1700, 12MB L3, 60W TDP, DDR4-3200/DDR5-4800, UHD Graphics 730",
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Intel-Core-i3-13100-3.4-GHz-Quad-Core-LGA-1700-Processor-BX8071513100.jpg",
+   "cheapest_inr": 12550,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i3-13100-3-4-ghz-quad-core-lga-1700-processor-bx8071513100/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 12550,
+   "highest_recorded_inr": 12550,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 12550,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i3-13100-3-4-ghz-quad-core-lga-1700-processor-bx8071513100/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
    "part": "Intel Core i3-13100F Processor",
    "category": "CPU",
    "brand": "Intel",
@@ -2295,6 +2631,30 @@
    ]
   },
   {
+   "part": "Intel Core i5-11500 11th Generation Rocket Lake Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "6 cores/12 threads, 2.70GHz base/4.60GHz turbo, LGA1200, 12MB Smart Cache, 65W, DDR4-3200, UHD Graphics 750",
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Intel-Core-i5-11500-11th-Generation-Rocket-Lake-Processor.jpg",
+   "cheapest_inr": 16580,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i5-11500-11th-generation-rocket-lake-processor/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 16580,
+   "highest_recorded_inr": 16580,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 16580,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i5-11500-11th-generation-rocket-lake-processor/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
    "part": "Intel Core i5-12400",
    "category": "CPU",
    "brand": "Intel",
@@ -2351,6 +2711,30 @@
      "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/intel-i5-12400f-bx8071512400f-desktop-processor",
      "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i5-12600 Desktop Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "6 cores/12 threads, 3.3GHz base/4.8GHz boost, LGA1700, 18MB Smart Cache, 65W, DDR4/DDR5, UHD Graphics 770, BX8071512600",
+   "image": "https://mdcomputers.in/image/catalog/processor/intel/bx8071512600/bx8071512600-image-main.png",
+   "cheapest_inr": 21849,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-i5-12600-bx8071512600-desktop-processor",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 21849,
+   "highest_recorded_inr": 21849,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 21849,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/intel-i5-12600-bx8071512600-desktop-processor",
+     "stock": "out of stock"
     }
    ]
   },
@@ -2489,6 +2873,30 @@
    ]
   },
   {
+   "part": "Intel Core i5-13600K 3.5 GHz 14-Core LGA 1700 Processor OEM Pack",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "14 cores (6P+8E)/20 threads, 3.5GHz P-core base/5.1GHz turbo, LGA1700, 24MB L3, 125W, DDR4-3200/DDR5-5600, UHD Graphics 770, OEM pack no cooler",
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Intel-Core-i5-13600K-3.5-GHz-14-Core-LGA-1700-Processor-OEM-Pack.jpg",
+   "cheapest_inr": 23650,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i5-13600k-3-5-ghz-14-core-lga-1700-processor-oem-pack/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 23650,
+   "highest_recorded_inr": 23650,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 23650,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i5-13600k-3-5-ghz-14-core-lga-1700-processor-oem-pack/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
    "part": "Intel Core i5-13600KF",
    "category": "CPU",
    "brand": "Intel",
@@ -2568,6 +2976,30 @@
    ]
   },
   {
+   "part": "Intel Core i5-14400F LGA1700 Desktop OEM Processor (Tray)",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "10 cores (6P+4E)/16 threads, up to 4.70GHz, LGA1700, 20MB Smart Cache, 65W base/148W max, DDR4/DDR5, no iGPU, OEM tray, CM8071504821113",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/intel-core-i5-14400f-oem-tray-1.jpg",
+   "cheapest_inr": 12277,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/intel-core-i5-14400f-lga1700-desktop-oem-processor-tray/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 12277,
+   "highest_recorded_inr": 12277,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 12277,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/intel-core-i5-14400f-lga1700-desktop-oem-processor-tray/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Intel Core i5-14500 Processor",
    "category": "CPU",
    "brand": "Intel",
@@ -2612,6 +3044,78 @@
      "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i5-14600k-3-5-ghz-14-core-lga-1700-processor-bx8071514600k/",
      "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i5-14600K LGA1700 Desktop OEM Processor (Tray)",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "14 cores (6P+8E)/20 threads, up to 5.30GHz, LGA1700, 24MB Smart Cache, 125W base/181W max, DDR4/DDR5, UHD Graphics 770, OEM tray no box/cooler, CM8071504821015",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/intel-core-i5-14600k-oem-tray-1.jpg",
+   "cheapest_inr": 24313,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/intel-core-i5-14600k-lga1700-desktop-oem-processor-tray/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 24313,
+   "highest_recorded_inr": 24313,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 24313,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/intel-core-i5-14600k-lga1700-desktop-oem-processor-tray/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i5-14600KF 3.5 GHz 14-Core LGA 1700 Processor BX8071514600KF",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "14 cores (6P+8E)/20 threads, 3.5GHz P-core base/5.3GHz turbo, LGA1700, 24MB L3, 125W base/181W max, DDR4-3200/DDR5-5600, no iGPU, no cooler",
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Intel-Core-i5-14600KF-3.5-GHz-14-Core-LGA-1700-Processor-BX8071514600KF-20231025-070658.jpg",
+   "cheapest_inr": 21179,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i5-14600kf-3-5-ghz-14-core-lga-1700-processor-bx8071514600kf/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 21179,
+   "highest_recorded_inr": 21179,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 21179,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i5-14600kf-3-5-ghz-14-core-lga-1700-processor-bx8071514600kf/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i7-11700F 11th Generation Rocket Lake Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "8 cores/16 threads, 2.5GHz base/4.9GHz turbo, LGA1200, 16MB cache, 65W, no iGPU, BX8070811700F (page main image is 11700 non-F; exact 11700F gallery image used)",
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Inteli7-11700F11thGenDesktopProcessor-02_500x.webp",
+   "cheapest_inr": 20089,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i7-11700f-11th-generation-rocket-lake-processor/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 20089,
+   "highest_recorded_inr": 20089,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 20089,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i7-11700f-11th-generation-rocket-lake-processor/",
+     "stock": "out of stock"
     }
    ]
   },
@@ -2955,6 +3459,30 @@
      "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i9-10980xe_extreme_edition_3.00_ghz_processor?limit=75",
      "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i9-11900F 11th Generation Rocket Lake Processor OEM Pack no Stock Cooler",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "8 cores/16 threads, 2.50GHz base/5.20GHz max turbo, LGA1200, 16MB Smart Cache, 65W, DDR4-3200, no iGPU, OEM pack no cooler",
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Intel-Core-i9-11900F-11th-Generation-Rocket-Lake-Processor-OEM-Pack-no-Stock-Cooler-300x300.jpg",
+   "cheapest_inr": 19249,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i9-11900f-11th-generation-rocket-lake-processor-oem-pack-no-stock-cooler/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 19249,
+   "highest_recorded_inr": 19249,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 19249,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i9-11900f-11th-generation-rocket-lake-processor-oem-pack-no-stock-cooler/",
+     "stock": "out of stock"
     }
    ]
   },
@@ -3406,10 +3934,10 @@
    ]
   }
  ],
- "records": 9877,
+ "records": 9971,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1240,
+  "checked_today": 94,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "CPU"

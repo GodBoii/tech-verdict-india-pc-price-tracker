@@ -1,7 +1,7 @@
 {
  "name": "Tech Verdict India Open PC Price API",
  "license": "MIT",
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "parts": [
   {
    "part": "AOC 22P2T 22-inch FHD Touchscreen Monitor",
@@ -293,6 +293,30 @@
    ]
   },
   {
+   "part": "AOC CQ27G4 27-inch QHD 180Hz Curved VA Gaming Monitor",
+   "category": "Monitor",
+   "brand": "AOC",
+   "specs": "27in curved VA 2560x1440, 180Hz DP / 144Hz HDMI, HDMI 2.0 + DP 1.2 (store spec), VESA 100x100",
+   "image": "https://gameplus.ma/wp-content/uploads/2025/02/CQ27G4_FTL.png.webp",
+   "cheapest_inr": 15872,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/aoc-cq27g4-27-inch-curved-gaming-monitor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 15872,
+   "highest_recorded_inr": 15872,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 15872,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/aoc-cq27g4-27-inch-curved-gaming-monitor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "AOC Q27G4F 27-inch QHD 180Hz",
    "category": "Monitor",
    "brand": "AOC",
@@ -375,6 +399,30 @@
    ]
   },
   {
+   "part": "ASUS ROG Strix XG259QNSR Ace 24.5-inch FHD 420Hz Fast IPS Esports Gaming Monitor",
+   "category": "Monitor",
+   "brand": "ASUS",
+   "specs": "24.5in Fast IPS 1920x1080, 420Hz OC, 1ms GTG (0.3ms min), 115% sRGB / 90% DCI-P3, DisplayHDR 400, DP 1.4 + 2x HDMI 2.1 + USB hub, height 160mm stand",
+   "image": "https://dlcdnwebimgs.asus.com/files/media/202607/ea798edb-b16b-4792-a7e3-71ec041b86e1/v2/images/kv-monitor-p-2000.png",
+   "cheapest_inr": 29910,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/asus-rog-strix-xg259qnsr-ace-24-5-inch-full-hd-420hz-fast-ips-esports-gaming-monitor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 29910,
+   "highest_recorded_inr": 29910,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 29910,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/asus-rog-strix-xg259qnsr-ace-24-5-inch-full-hd-420hz-fast-ips-esports-gaming-monitor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "ASUS ROG Strix XG27ACMES 27-inch QHD 255Hz Fast IPS Gaming Monitor",
    "category": "Monitor",
    "brand": "ASUS",
@@ -399,6 +447,30 @@
      "price_inr": 24499,
      "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/asus-rog-strix-27-inch-gaming-monitor-xg27acmes",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASUS ROG Strix XG27UCS Gen2 (XG27UCSR) 27-inch 4K 160Hz Dual Mode Fast IPS Gaming Monitor",
+   "category": "Monitor",
+   "brand": "ASUS",
+   "specs": "27in Fast IPS 3840x2160, 160Hz at 4K / 324Hz FHD dual mode, 1ms GTG (0.3ms min), 95% DCI-P3, DisplayHDR 400, DP 1.4 + HDMI 2.1 + USB-C 15W, height/pivot stand",
+   "image": "https://dlcdnwebimgs.asus.com/files/media/202601/c5b3527d-9801-4644-b2ec-4e506da4ef13/v2/images/kv-p-3840.jpg",
+   "cheapest_inr": 41120,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/asus-rog-strix-xg27ucs-gen2-xg27ucsr-27-inch-4k-160hz-dual-mode-fast-ips-gaming-monitor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 41120,
+   "highest_recorded_inr": 41120,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 41120,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/asus-rog-strix-xg27ucs-gen2-xg27ucsr-27-inch-4k-160hz-dual-mode-fast-ips-gaming-monitor/",
      "stock": "in stock"
     }
    ]
@@ -507,6 +579,30 @@
      "price_inr": 11850,
      "day": "2026-12-29",
      "url": "https://sclgaming.in/product/asus-tuf-gaming-vg249q3a-24-inch-gaming-monitor-tuf-gaming-vg249q3a/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASUS TUF Gaming VG259Q3A 24.5-inch FHD 180Hz Fast IPS Gaming Monitor",
+   "category": "Monitor",
+   "brand": "ASUS",
+   "specs": "24.5in Fast IPS 1920x1080, 180Hz, 1ms GTG, 99% sRGB, ELMB + FreeSync, DP 1.2 + 2x HDMI 2.0, built-in speakers, VESA 100x100",
+   "image": "https://www.idcmayoristas.com/wp-content/uploads/2025/01/asus-tuf-gaming-vg259q3a-led-monitor-vg259q3a-lal-1.png",
+   "cheapest_inr": 15160,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/asus-tuf-gaming-vg259q3a-24-5-inch-full-hd-180hz-fast-ips-gaming-monitor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 15160,
+   "highest_recorded_inr": 15160,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 15160,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/asus-tuf-gaming-vg259q3a-24-5-inch-full-hd-180hz-fast-ips-gaming-monitor/",
      "stock": "in stock"
     }
    ]
@@ -3368,6 +3464,30 @@
    ]
   },
   {
+   "part": "Samsung Essential Monitor G3 G35H 27-inch FHD 1800R Curved 144Hz Gaming Monitor LS27HG350EWXXL",
+   "category": "Monitor",
+   "brand": "Samsung",
+   "specs": "27in curved VA 1800R 1920x1080, 144Hz, 1ms MPRT, AMD FreeSync, DP 1.2 + HDMI 1.4, tilt stand, VESA 75x75. Distinct from tracked 32in G35H LS32HG350EWXXL",
+   "image": "https://images.samsung.com/is/image/samsung/p6pim/mx/ls27hg350elxzx/gallery/mx-essential-g3-g35h-ls27hg350elxzx-554106453?$Q90_2052_1641_JPG$",
+   "cheapest_inr": 11300,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/samsung-27-inch-essential-monitor-g3-g35h-fhd-1800r-curved-gaming-monitor-144hz-ls27hg350ewxxl/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 11300,
+   "highest_recorded_inr": 11300,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 11300,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/samsung-27-inch-essential-monitor-g3-g35h-fhd-1800r-curved-gaming-monitor-144hz-ls27hg350ewxxl/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Samsung Essential S3 LS24D300GAWXXL",
    "category": "Monitor",
    "brand": "Samsung",
@@ -3626,6 +3746,78 @@
    ]
   },
   {
+   "part": "Samsung Odyssey OLED G5 27-inch QHD 180Hz Gaming Monitor LS27FG502SWXXL",
+   "category": "Monitor",
+   "brand": "Samsung",
+   "specs": "27in flat QD-OLED 2560x1440, 180Hz DP / 144Hz HDMI, 0.03ms GTG, 99% DCI-P3, HDR10, DP 1.2 + HDMI 2.0, FreeSync + G-Sync Compatible, VESA 100x100",
+   "image": "https://images.samsung.com/is/image/samsung/p6pim/in/ls27fg502swxxl/gallery/in-odyssey-oled-g5-27g50sf-ls27fg502swxxl-550047408?$Q90_1368_1094_F_JPG$",
+   "cheapest_inr": 37199,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/samsung-odyssey-oled-g5-27-inch-qhd-180hz-003ms-gaming-monitor",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 37199,
+   "highest_recorded_inr": 37199,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 37199,
+     "day": "2026-12-30",
+     "url": "https://shop.clarioncomputers.in/product/samsung-odyssey-oled-g5-27-inch-qhd-180hz-003ms-gaming-monitor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung Odyssey OLED G7 G73SH 32-inch 4K 165Hz / FHD 330Hz Dual Mode Gaming Monitor LS32HG730SWXXL",
+   "category": "Monitor",
+   "brand": "Samsung",
+   "specs": "32in flat OLED 3840x2160, 165Hz 4K / 330Hz FHD dual mode, 0.03ms GTG, 98.5% DCI-P3, DisplayHDR True Black 400, DP 1.4 + HDMI 2.1, FreeSync Premium Pro + G-Sync Compatible",
+   "image": "https://images.samsung.com/is/image/samsung/p6pim/in/ls32hg730swxxl/gallery/in-odyssey-oled-g7-g73sh-ls32hg730swxxl-553187370?$Q90_2052_1641_JPG$",
+   "cheapest_inr": 72590,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/samsung-odyssey-oled-g7-g73sh-32-inch-4k-165hz-fhd-330hz-dual-mode-gaming-monitor-with-displayhdr-true-black-400-ls32hg730swxxl/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 72590,
+   "highest_recorded_inr": 72590,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 72590,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/samsung-odyssey-oled-g7-g73sh-32-inch-4k-165hz-fhd-330hz-dual-mode-gaming-monitor-with-displayhdr-true-black-400-ls32hg730swxxl/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung Odyssey OLED G8 G80SH 32-inch 4K UHD 240Hz Gaming Monitor LS32HG800SWXXL",
+   "category": "Monitor",
+   "brand": "Samsung",
+   "specs": "32in QD-OLED 3840x2160, 240Hz, 0.03ms GTG, DisplayHDR True Black 500, DP 2.1 UHBR20 + 2x HDMI 2.1 + USB-C 98W + 2x USB-A, height 120mm stand. Distinct from tracked 27in G80SH LS27HG800SWXXL",
+   "image": "https://images.samsung.com/is/image/samsung/p6pim/in/ls32hg800swxxl/gallery/in-odyssey-oled-g8-g80sh-ls32hg800swxxl-553187894?$Q90_2052_1641_JPG$",
+   "cheapest_inr": 86500,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/samsung-odyssey-oled-g8-g80sh-32-inch-4k-uhd-240hz-gaming-monitor-with-displayhdr-true-black-500-ls32hg800swxxl/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 86500,
+   "highest_recorded_inr": 86500,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 86500,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/samsung-odyssey-oled-g8-g80sh-32-inch-4k-uhd-240hz-gaming-monitor-with-displayhdr-true-black-500-ls32hg800swxxl/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Samsung Odyssey OLED G8 G80SH LS27HG800SWXXL 27-inch 4K UHD 240Hz OLED Gaming Monitor",
    "category": "Monitor",
    "brand": "Samsung",
@@ -3781,10 +3973,10 @@
    ]
   }
  ],
- "records": 9877,
+ "records": 9971,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1240,
+  "checked_today": 94,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Monitor"

@@ -1,7 +1,7 @@
 {
  "name": "Tech Verdict India Open PC Price API",
  "license": "MIT",
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "parts": [
   {
    "part": "AARVEX Radeon RX 550 4GB GDDR5",
@@ -1054,6 +1054,30 @@
    ]
   },
   {
+   "part": "Colorful GeForce RTX 5060 Ti Battle AX DUO 16GB-V GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "Colorful",
+   "specs": "RTX 5060 Ti, 16GB GDDR7, 128-bit, 4608 CUDA cores, boost 2572MHz, 180W, dual-fan",
+   "image": "https://cdn11.bigcommerce.com/s-ms4wz8cgi2/images/stencil/590x590/products/128564/38633/RTX_5060_Ti_Battle_AX_DUO_16GB-V__57016.1759202605.jpg?c=1",
+   "cheapest_inr": 66882,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/colorful-geforce-rtx-5060-ti-battle-ax-duo-16gb-v-graphics-card/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 66882,
+   "highest_recorded_inr": 66882,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 66882,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/colorful-geforce-rtx-5060-ti-battle-ax-duo-16gb-v-graphics-card/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
    "part": "Colorful RTX 3050 6GB V4-V Graphics Card",
    "category": "GPU",
    "brand": "Colorful",
@@ -1395,6 +1419,54 @@
    ]
   },
   {
+   "part": "GALAX GeForce RTX 5070 EX Gamer 1-Click OC 12GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "GALAX",
+   "specs": "RTX 5070, 12GB GDDR7, 192-bit, 6144 CUDA cores, boost 2557MHz / 1-Click OC 2572MHz, PCIe 5.0, model 57NON7MDBUEX",
+   "image": "https://netcodex.ph/wp-content/uploads/2025/05/57NON7MDBUEX.png.webp",
+   "cheapest_inr": 114845,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/galax-rtx-5070-ex-gamer-1-click-oc-graphics-card-57non7mdbuex/graphics-card",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 114845,
+   "highest_recorded_inr": 114845,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 114845,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/galax-rtx-5070-ex-gamer-1-click-oc-graphics-card-57non7mdbuex/graphics-card",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "GALAX GeForce RTX 5070 Ti EX Gamer 1-Click OC 16GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "GALAX",
+   "specs": "RTX 5070 Ti, 16GB GDDR7, 256-bit, 8960 CUDA cores, boost 2497MHz / 1-Click OC 2512MHz, triple-fan ARGB, model 57IZN6MDBUEX (Bitkart listing title omits brand; EX Gamer model/series corroborated as GALAX)",
+   "image": "https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/5/7/57izn6mdbuex4.jpg",
+   "cheapest_inr": 159990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/rtx-5070-ti-ex-gamer-16gb-gddr7-triple-fan-argb-oc-graphics-card-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 159990,
+   "highest_recorded_inr": 159990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 159990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/rtx-5070-ti-ex-gamer-16gb-gddr7-triple-fan-argb-oc-graphics-card-bitkart",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "GALAX GeForce RTX 5080 HOF Gaming Black Edition 16GB GDDR7",
    "category": "GPU",
    "brand": "GALAX",
@@ -1515,6 +1587,30 @@
      "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Graphic_Card/Nvidia?product_id=7607",
      "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte GeForce RTX 5070 Windforce SFF 12GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "specs": "RTX 5070, 12GB GDDR7, 192-bit, 6144 CUDA cores, core 2512MHz, PCIe 5.0, triple-fan SFF-ready, model GV-N5070WF3-12GD (non-OC, tracked Windforce OC SFF is different)",
+   "image": "https://img.terabyteshop.com.br/produto/g/placa-de-video-gigabyte-nvidia-geforce-rtx-5070-windforce-sff-12gb-gddr7-dlss-ray-tracing-gv-n5070wf3-12gd_233978.jpg",
+   "cheapest_inr": 111111,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/gigabyte-rtx-5070-windforce-sff-12gb-gddr7-graphics-card/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 111111,
+   "highest_recorded_inr": 111111,
+   "records": 1,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 111111,
+     "day": "2026-12-30",
+     "url": "https://sclgaming.in/product/gigabyte-rtx-5070-windforce-sff-12gb-gddr7-graphics-card/",
+     "stock": "in stock"
     }
    ]
   },
@@ -2131,6 +2227,54 @@
    ]
   },
   {
+   "part": "Gigabyte Radeon RX 9070 XT Gaming OC 16GB GDDR6 Graphics Card",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "specs": "RX 9070 XT, 16GB GDDR6, 256-bit, 4096 stream processors, boost up to 3060MHz, PCIe 5.0, 3x 8-pin, model GV-R9070XTGAMING-OC-16GD",
+   "image": "https://img.terabyteshop.com.br/produto/g/placa-de-video-gigabyte-amd-radeon-rx-9070-xt-gaming-oc-16gb-gddr6-fsr-ray-tracing-gv-r9070xtgaming-oc-16gd_231068.jpg",
+   "cheapest_inr": 114840,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/gigabyte-radeon-rx-9070-xt-gaming-oc-16gb-amd-graphic-card",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 114840,
+   "highest_recorded_inr": 114840,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 114840,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/gigabyte-radeon-rx-9070-xt-gaming-oc-16gb-amd-graphic-card",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "INNO3D GeForce RTX 5060 Ti Twin X2 OC 16GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "Inno3D",
+   "specs": "RTX 5060 Ti, 16GB GDDR7, 128-bit, 4608 CUDA cores, boost 2602MHz, PCIe 5.0, dual-fan 2-slot, model N506T2-16D7X-191073N",
+   "image": "https://microless.com/cdn/products/df6039e5afe60b7d928ff96d9c8c51f0-hi.jpg",
+   "cheapest_inr": 67496,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/inno3d-rtx-5060-ti-twin-x2-oc-16gb-gddr7-graphics-card-n506t2-16d7x-191073n/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 67496,
+   "highest_recorded_inr": 67496,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 67496,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/inno3d-rtx-5060-ti-twin-x2-oc-16gb-gddr7-graphics-card-n506t2-16d7x-191073n/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
    "part": "INNO3D RTX 5060 Twin X2 OC White SFF 8GB GDDR7",
    "category": "GPU",
    "brand": "INNO3D",
@@ -2175,6 +2319,30 @@
      "day": "2026-12-29",
      "url": "https://elitehubs.com/collections/all/products/inno3d-ge-force-rtx-4060-ti-twin-x2-16gb-nvidia-graphic-card",
      "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Inno3D GeForce RTX 5060 Twin X2 V2 8GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "Inno3D",
+   "specs": "RTX 5060, 8GB GDDR7, 128-bit, 3840 CUDA cores, boost 2497MHz, PCIe 5.0, dual-fan 2-slot, model N50602-08D7-198072N (non-OC, tracked OC V2 is different)",
+   "image": "https://img.yenieera22.com/cdn/1000/n50602-08d7-198072n-1-b968f2.png",
+   "cheapest_inr": 55850,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/inno3d-rtx-5060-twin-x2-v2-8gb-gddr7-graphics-card/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 55850,
+   "highest_recorded_inr": 55850,
+   "records": 1,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 55850,
+     "day": "2026-12-30",
+     "url": "https://sclgaming.in/product/inno3d-rtx-5060-twin-x2-v2-8gb-gddr7-graphics-card/",
+     "stock": "in stock"
     }
    ]
   },
@@ -2414,6 +2582,30 @@
    ]
   },
   {
+   "part": "MSI GeForce RTX 5070 Ventus 2X OC 12GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "MSI",
+   "specs": "RTX 5070, 12GB GDDR7, 192-bit, 6144 CUDA cores, PCIe 5.0, 250W, dual-fan, model G5070-12V2C (black, not tracked White version)",
+   "image": "https://pcc.tech-america.com/dd2/img/item/A-1500x1500/8749490-3.jpg",
+   "cheapest_inr": 110026,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/msi-geforce-rtx-5070-ventus-2x-oc-12gb-nvidia-graphic-card",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 110026,
+   "highest_recorded_inr": 110026,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 110026,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/msi-geforce-rtx-5070-ventus-2x-oc-12gb-nvidia-graphic-card",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "MSI GeForce RTX 5070 Ventus 2X OC White 12GB",
    "category": "GPU",
    "brand": "MSI",
@@ -2436,6 +2628,54 @@
      "price_inr": 102899,
      "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/msi-rtx-5070-ventus-2x-oc-white-12gb-gddr7-graphics-card/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI GeForce RTX 5080 Inspire 3X OC 16GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "MSI",
+   "specs": "RTX 5080, 16GB GDDR7, 256-bit, 10752 CUDA cores, boost 2640MHz, PCIe 5.0, 360W, model G5080-16I3C",
+   "image": "https://www.bhphotovideo.com/images/fb/msi_g5080_16i3c_geforce_rtx_5080_inspire_1875459.jpg",
+   "cheapest_inr": 251998,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/msi-geforce-rtx-5080-inspire-3x-oc-16gb-nvidia-graphic-card",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 251998,
+   "highest_recorded_inr": 251998,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 251998,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/msi-geforce-rtx-5080-inspire-3x-oc-16gb-nvidia-graphic-card",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI GeForce RTX 5080 Ventus 3X OC 16GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "MSI",
+   "specs": "RTX 5080, 16GB GDDR7, 256-bit, 10752 CUDA cores, boost 2640MHz, PCIe 5.0, 360W, model G5080-16V3C",
+   "image": "https://cdn.akakce.com/z/msi/msi-rtx-5080-16g-ventus-3x-oc-g5080-16v3c-256-bit-gddr7-16-gb.jpg",
+   "cheapest_inr": 277325,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/msi-geforce-rtx-5080-ventus-3x-oc-16gb-nvidia-graphic-card",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 277325,
+   "highest_recorded_inr": 277325,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 277325,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/msi-geforce-rtx-5080-ventus-3x-oc-16gb-nvidia-graphic-card",
      "stock": "in stock"
     }
    ]
@@ -3459,6 +3699,30 @@
    ]
   },
   {
+   "part": "ZOTAC Gaming GeForce RTX 5050 Twin Edge OC 8GB GDDR6 Graphics Card",
+   "category": "GPU",
+   "brand": "ZOTAC",
+   "specs": "RTX 5050, 8GB GDDR6, 128-bit, 2560 CUDA cores, engine 2602MHz, PCIe 5.0 x8, 130W, model ZT-B50500H-10M",
+   "image": "https://img.terabyteshop.com.br/produto/g/placa-de-video-zotac-gaming-nvidia-geforce-rtx-5050-twin-edge-oc-8gb-gddr6-dlss-ray-tracing-zt-b50500h-10m_263429.jpg",
+   "cheapest_inr": 43997,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/zotac-gaming-geforce-rtx-5050-twin-edge-oc-8gb-nvidia-graphic-card",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 43997,
+   "highest_recorded_inr": 43997,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 43997,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/zotac-gaming-geforce-rtx-5050-twin-edge-oc-8gb-nvidia-graphic-card",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
    "part": "ZOTAC Gaming GeForce RTX 5060 AMP 8GB GDDR7",
    "category": "GPU",
    "brand": "Zotac",
@@ -3485,6 +3749,30 @@
      "price_inr": 58273,
      "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/zotac-rtx-5060-amp-graphics-card-zt-b50600f-10m",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ZOTAC Gaming GeForce RTX 5080 AMP Extreme Infinity 16GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "ZOTAC",
+   "specs": "RTX 5080, 16GB GDDR7, 256-bit, 10752 CUDA cores, boost 2670MHz, PCIe 5.0 x16, IceStorm 3.0 triple-fan",
+   "image": "https://www.zotac.com/download/files/page/asdjaksdja/GEFORCE%20RTX5080AMP%20EXTREME%20INFINITY.png",
+   "cheapest_inr": 252199,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/zotac-rtx-5080-amp-extreme-infinity-16gb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 252199,
+   "highest_recorded_inr": 252199,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 252199,
+     "day": "2026-12-30",
+     "url": "https://computechstore.in/product/zotac-rtx-5080-amp-extreme-infinity-16gb/",
      "stock": "in stock"
     }
    ]
@@ -3730,10 +4018,10 @@
    ]
   }
  ],
- "records": 9877,
+ "records": 9971,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1240,
+  "checked_today": 94,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "GPU"

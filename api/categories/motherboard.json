@@ -1,7 +1,7 @@
 {
  "name": "Tech Verdict India Open PC Price API",
  "license": "MIT",
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "parts": [
   {
    "part": "ASRock B650M Pro RS WiFi Motherboard",
@@ -105,6 +105,30 @@
    ]
   },
   {
+   "part": "ASRock B850M Pro-A WiFi Motherboard",
+   "category": "Motherboard",
+   "brand": "ASRock",
+   "specs": "AM5, AMD B850, Micro-ATX, 8+2+1 phase, 4x DDR5 up to 8000+ MT/s OC, 3x M.2 incl PCIe Gen5, PCIe 5.0 x16, 2.5G LAN, Wi-Fi 6E",
+   "image": "https://mdcomputers.in/image/catalog/motherboard/asrock/b850m-pro-a-wifi/b850m-pro-a-wifi-image-2.webp",
+   "cheapest_inr": 14990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/b850m-pro-a-wifi-6e-m-atx",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 14990,
+   "highest_recorded_inr": 14990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 14990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/b850m-pro-a-wifi-6e-m-atx",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "ASRock B850M-X WiFi R2.0",
    "category": "Motherboard",
    "brand": "ASRock",
@@ -148,6 +172,78 @@
      "price_inr": 22990,
      "day": "2026-12-29",
      "url": "https://shop.clarioncomputers.in/product/asrock-x870-pro-rs-wifi-amd-am5-atx-motherboard",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASRock X870 Pro-A WiFi Motherboard",
+   "category": "Motherboard",
+   "brand": "ASRock",
+   "specs": "AM5, AMD X870, ATX, 16+2+1 phase, DDR5 up to 8000+ MT/s OC, PCIe Gen5 graphics/M.2, 2x USB4 Type-C, 2.5G LAN, Wi-Fi 7",
+   "image": "https://www.alternate.de/p/1200x630/5/6/ASRock_X870_PRO_A_WiFi__Mainboard@@100166865_3.jpg",
+   "cheapest_inr": 22990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/x870-pro-a-wifi",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 22990,
+   "highest_recorded_inr": 22990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 22990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/x870-pro-a-wifi",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASRock X870 Riptide WiFi Motherboard",
+   "category": "Motherboard",
+   "brand": "ASRock",
+   "specs": "AM5, AMD X870, ATX, 14+2+1 phase, DDR5 up to 8000+ MT/s OC, 3x M.2 incl PCIe 5.0, PCIe 5.0 x16, Killer 2.5G LAN, Wi-Fi 7, 2x USB4",
+   "image": "https://thepcshop.co.za/wp-content/uploads/2025/07/X870-RIPTIDEWIFI_ASROCK-X870-RIPTIDE-WIFI-AM5-ATX-4X-DDR5_wr_03.jpg",
+   "cheapest_inr": 28990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/x870-riptide-wifi",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 28990,
+   "highest_recorded_inr": 28990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 28990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/x870-riptide-wifi",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASRock X870 Taichi Creator WiFi7 Motherboard",
+   "category": "Motherboard",
+   "brand": "ASRock",
+   "specs": "AM5, AMD X870, ATX, 18+2+1 phase, DDR5 up to 8000+ MT/s OC, 4x M.2 incl 2x PCIe 5.0, dual PCIe 5.0 x16, 10GbE+5GbE LAN, Wi-Fi 7, 2x USB4",
+   "image": "https://www.cfd.co.jp/webpim/product/image/x/x870-taichi-creator/x870-taichi-creator/x870-taichi-creator__0102.png",
+   "cheapest_inr": 47990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/x870-taichi-creator-wifi-7",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 47990,
+   "highest_recorded_inr": 47990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 47990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/x870-taichi-creator-wifi-7",
      "stock": "in stock"
     }
    ]
@@ -743,6 +839,30 @@
    ]
   },
   {
+   "part": "ASUS Prime X870-P WiFi Motherboard",
+   "category": "Motherboard",
+   "brand": "ASUS",
+   "specs": "AM5, AMD X870, ATX, DDR5, Wi-Fi (non-CSM version; tracked list has no Prime X870-P WiFi)",
+   "image": "https://admin.dreamwaretech.co.za/files/06ED8539-97B9-8956-3348-AE3F2C0C278B.jpg",
+   "cheapest_inr": 27990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/prime-x870-p-wifi",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 27990,
+   "highest_recorded_inr": 27990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 27990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/prime-x870-p-wifi",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "ASUS Prime Z790-P CSM DDR5",
    "category": "Motherboard",
    "brand": "ASUS",
@@ -1035,6 +1155,30 @@
    ]
   },
   {
+   "part": "ASUS TUF Gaming B850M-Plus WiFi Motherboard",
+   "category": "Motherboard",
+   "brand": "ASUS",
+   "specs": "AM5, AMD B850, Micro-ATX, 4x DDR5 up to 8000 MT/s OC / 192GB, PCIe 5.0 x16, 3x M.2, 2.5GbE LAN, Wi-Fi 6E",
+   "image": "https://netcodex.ph/wp-content/uploads/2025/01/TUF-GAMING-B850M-PLUS-WIFI-5-1536x1536.png.webp",
+   "cheapest_inr": 25999,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/asus-tuf-gaming-b850m-plus-wifi-amd-b850-ddr5-motherboard/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 25999,
+   "highest_recorded_inr": 25999,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 25999,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/asus-tuf-gaming-b850m-plus-wifi-amd-b850-ddr5-motherboard/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
    "part": "ASUS TUF Gaming X670E-Plus",
    "category": "Motherboard",
    "brand": "ASUS",
@@ -1078,6 +1222,30 @@
      "price_inr": 32950,
      "day": "2026-12-29",
      "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASUS TUF Gaming X870-Plus WiFi Motherboard",
+   "category": "Motherboard",
+   "brand": "ASUS",
+   "specs": "AM5, AMD X870, ATX, 16+2+1 power stages, DDR5 up to 8000+ MT/s OC, 4x M.2 incl 2x PCIe 5.0, PCIe 5.0 x16, 2.5G LAN, Wi-Fi 7, 2x USB4",
+   "image": "https://img.terabyteshop.com.br/produto/g/placa-mae-asus-tuf-gaming-x870-plus-wifi-chipset-x870-amd-am5-wifi-7-atx-ddr5_210632.jpg",
+   "cheapest_inr": 36990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/tuf-gaming-x870-plus-wifi",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 36990,
+   "highest_recorded_inr": 36990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 36990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/tuf-gaming-x870-plus-wifi",
      "stock": "in stock"
     }
    ]
@@ -1545,6 +1713,30 @@
    ]
   },
   {
+   "part": "Gigabyte B850 Aorus Stealth ICE WiFi7 Motherboard",
+   "category": "Motherboard",
+   "brand": "Gigabyte",
+   "specs": "AM5, AMD B850, ATX, 4x DDR5 up to 8200 MT/s OC / 256GB, PCIe 5.0 x16, 4x M.2, 5GbE LAN, Wi-Fi 7, back-connector white",
+   "image": "https://www.bhphotovideo.com/images/fb/gigabyte_b850_aorus_stealth_ice_1904824.jpg",
+   "cheapest_inr": 31990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/gigabyte-b850-aorus-stealth-ice-am5-motherboard-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 31990,
+   "highest_recorded_inr": 31990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 31990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/gigabyte-b850-aorus-stealth-ice-am5-motherboard-bitkart",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Gigabyte B850 EAGLE WIFI6E Motherboard",
    "category": "Motherboard",
    "brand": "Gigabyte",
@@ -1569,6 +1761,30 @@
    ]
   },
   {
+   "part": "Gigabyte B850I Aorus Pro WiFi7 Mini-ITX Motherboard",
+   "category": "Motherboard",
+   "brand": "Gigabyte",
+   "specs": "AM5, AMD B850, Mini-ITX, DDR5, 2x M.2, Wi-Fi 7 (Bitkart product name B850I AORUS PRO WiFi7 Mini-ITX; page title shortens to B850 Aorus Pro)",
+   "image": "https://c1.neweggimages.com/ProductImage/13-145-552-05.jpg",
+   "cheapest_inr": 26990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/gigabyte-b850-aorus-pro-am5-motherboard-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 26990,
+   "highest_recorded_inr": 26990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 26990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/gigabyte-b850-aorus-pro-am5-motherboard-bitkart",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Gigabyte B850M AORUS ELITE WIFI7 ICE-P",
    "category": "Motherboard",
    "brand": "Gigabyte",
@@ -1589,6 +1805,30 @@
      "day": "2026-12-29",
      "url": "https://modxcomputers.com/product-category/pc-components/motherboard/?max_price=53990&min_price=20000",
      "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte B850M Eagle WiFi6E ICE Motherboard",
+   "category": "Motherboard",
+   "brand": "Gigabyte",
+   "specs": "AM5, AMD B850, Micro-ATX, DDR5 up to 8200 MT/s OC, PCIe 5.0 x16, M.2 PCIe 5.0, 2.5G LAN, Wi-Fi 6E, white",
+   "image": "https://www.gigabyte.com/FileUpload/Global/KeyFeature/4226/innergigabyte/images/product/hero.png",
+   "cheapest_inr": 18990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/b850m-eagle-wifi6e-ice-white",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 18990,
+   "highest_recorded_inr": 18990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 18990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/b850m-eagle-wifi6e-ice-white",
+     "stock": "in stock"
     }
    ]
   },
@@ -1759,6 +1999,30 @@
      "price_inr": 6133,
      "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-h610m-k-ddr4-intel-h610-chipset-motherboard/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte X870 Aorus Stealth ICE WiFi7 Motherboard",
+   "category": "Motherboard",
+   "brand": "Gigabyte",
+   "specs": "AM5, AMD X870, ATX, DDR5 up to 8200 MT/s OC, M.2 PCIe 5.0, PCIe 5.0 x16, 5G LAN, Wi-Fi 7, 2x USB4, back-connector white (needs compatible case)",
+   "image": "https://media.ldlc.com/r705/ld/products/00/06/25/63/LD0006256376.jpg",
+   "cheapest_inr": 38990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/x870-aorus-stealth-ice-wifi7",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 38990,
+   "highest_recorded_inr": 38990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 38990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/x870-aorus-stealth-ice-wifi7",
      "stock": "in stock"
     }
    ]
@@ -2325,6 +2589,30 @@
      "price_inr": 17980,
      "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/msi-b850-gaming-plus-wifi6e-atx-motherboard/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI B850 Gaming Plus WiFi7 Motherboard",
+   "category": "Motherboard",
+   "brand": "MSI",
+   "specs": "AM5, AMD B850, ATX, DDR5 up to 8200+ MT/s OC / 256GB, 3x M.2 incl PCIe 5.0, PCIe 5.0 x16, 5G LAN, Wi-Fi 7 (distinct from tracked WiFi6E and MAG Max WiFi7 versions)",
+   "image": "https://img.modxcomputers.com/modx/1753702056286-MSI-B850-Gaming-Plus-WIFI-3.png",
+   "cheapest_inr": 20990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/b850-gaming-plus-wifi7",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 20990,
+   "highest_recorded_inr": 20990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 20990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/b850-gaming-plus-wifi7",
      "stock": "in stock"
     }
    ]
@@ -3560,10 +3848,10 @@
    ]
   }
  ],
- "records": 9877,
+ "records": 9971,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1240,
+  "checked_today": 94,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Motherboard"

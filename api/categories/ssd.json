@@ -1,7 +1,7 @@
 {
  "name": "Tech Verdict India Open PC Price API",
  "license": "MIT",
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "parts": [
   {
    "part": "980 1TB",
@@ -406,6 +406,39 @@
    ]
   },
   {
+   "part": "ADATA Legend 900 Pro 2TB M.2 NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": {
+    "capacity": "2TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen4 x4 NVMe 1.4",
+    "read": "7400 MB/s",
+    "write": "6500 MB/s",
+    "tbw": "1200 TBW",
+    "features": "SLC cache, HMB",
+    "warranty": "5 years"
+   },
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Adata-Legend-900-Pro-2TB-NVMe-Gen4-SSD-SLEG-900P-2TCS-300x300.png",
+   "cheapest_inr": 32521,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/adata-legend-900-pro-2tb-nvme-gen4-ssd-sleg-900p-2tcs/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 32521,
+   "highest_recorded_inr": 32521,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 32521,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/adata-legend-900-pro-2tb-nvme-gen4-ssd-sleg-900p-2tcs/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "ADATA Legend 960 2TB NVMe Gen4",
    "category": "SSD",
    "brand": "ADATA",
@@ -520,6 +553,39 @@
    ]
   },
   {
+   "part": "ADATA Ultimate SU650 1TB M.2 SATA SSD",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": {
+    "capacity": "1TB",
+    "form_factor": "M.2 2280",
+    "interface": "SATA 6Gb/s",
+    "nand": "3D NAND",
+    "read": "550 MB/s",
+    "write": "510 MB/s",
+    "mtbf": "2M hours",
+    "warranty": "3 years limited"
+   },
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/ADATA-Ultimate-SU650-1TB-M.2-SATA-Internal-SSD-ASU650NS38-1TT-C-300x300.jpg",
+   "cheapest_inr": 16260,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/adata-ultimate-su650-1tb-m-2-sata-internal-ssd-asu650ns38-1tt-c/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 16260,
+   "highest_recorded_inr": 16260,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 16260,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/adata-ultimate-su650-1tb-m-2-sata-internal-ssd-asu650ns38-1tt-c/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "ADATA Ultimate SU650 1TB SATA SSD",
    "category": "SSD",
    "brand": "ADATA",
@@ -629,6 +695,39 @@
      "price_inr": 7505,
      "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/adata-ultimate-su660-512gb-m-2-sata-internal-ssd-asu660ns38-512gt-c/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA Ultimate SU800 1TB SATA III 2.5-inch SSD",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": {
+    "capacity": "1TB",
+    "form_factor": "2.5-inch",
+    "interface": "SATA 6Gb/s",
+    "nand": "3D NAND with DRAM cache",
+    "read": "560 MB/s",
+    "write": "520 MB/s",
+    "tbw": "800 TBW",
+    "warranty": "3 years"
+   },
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Adata-Ultimate-SU800-1TB-SATA-III-Internal-Solid-State-Drive-ASU800SS-1TT-C-300x300.jpg",
+   "cheapest_inr": 19763,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/adata-ultimate-su800-1tb-sata-iii-internal-solid-state-drive-asu800ss-1tt-c/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 19763,
+   "highest_recorded_inr": 19763,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 19763,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/adata-ultimate-su800-1tb-sata-iii-internal-solid-state-drive-asu800ss-1tt-c/",
      "stock": "in stock"
     }
    ]
@@ -940,6 +1039,105 @@
      "price_inr": 25379,
      "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/biwin-m350-2tb-pcie-4-0-gen4x4-nvme-m-2-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair MP600 Elite 1TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Corsair",
+   "specs": {
+    "capacity": "1TB",
+    "form_factor": "M.2 2280, no heatsink",
+    "interface": "PCIe 4.0 x4 NVMe",
+    "nand": "3D TLC",
+    "read": "7000 MB/s",
+    "write": "6200 MB/s",
+    "tbw": "600 TBW",
+    "mtbf": "1.5M hours"
+   },
+   "image": "https://c1.neweggimages.com/productimage/nb640/20-982-136-02.png",
+   "cheapest_inr": 18960,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/corsair-1tb-mp600-elite-nvme-pcie-4-0-m-2-internal-ssd-cssd-f1000gbmp600enh/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 18960,
+   "highest_recorded_inr": 18960,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 18960,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/corsair-1tb-mp600-elite-nvme-pcie-4-0-m-2-internal-ssd-cssd-f1000gbmp600enh/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair MP600 Elite 1TB NVMe Gen4 SSD with Heatsink",
+   "category": "SSD",
+   "brand": "Corsair",
+   "specs": {
+    "capacity": "1TB",
+    "form_factor": "M.2 2280 with heatsink",
+    "interface": "PCIe 4.0 x4 NVMe",
+    "nand": "3D TLC",
+    "read": "7000 MB/s",
+    "write": "6200 MB/s",
+    "tbw": "600 TBW",
+    "mtbf": "1.5M hours"
+   },
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Corsair-1TB-MP600-ELITE-NVMe-PCIe-4.0-M.2-Internal-SSD-Heatsink-CSSD-F1000GBMP600EHS-300x300.jpg",
+   "cheapest_inr": 19797,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/corsair-1tb-mp600-elite-nvme-pcie-4-0-m-2-internal-ssd-heatsink-cssd-f1000gbmp600ehs/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 19797,
+   "highest_recorded_inr": 19797,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 19797,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/corsair-1tb-mp600-elite-nvme-pcie-4-0-m-2-internal-ssd-heatsink-cssd-f1000gbmp600ehs/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair MP600 Elite 2TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Corsair",
+   "specs": {
+    "capacity": "2TB",
+    "form_factor": "M.2 2280, no heatsink",
+    "interface": "PCIe 4.0 x4 NVMe",
+    "nand": "3D TLC",
+    "read": "7000 MB/s",
+    "write": "6500 MB/s",
+    "tbw": "1200 TBW",
+    "mtbf": "1.5M hours"
+   },
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Corsair-2TB-MP600-ELITE-NVMe-PCIe-4.0-M.2-Internal-SSD-CSSD-F2000GBMP600ENH-300x300.jpg",
+   "cheapest_inr": 31907,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/corsair-2tb-mp600-elite-nvme-pcie-4-0-m-2-internal-ssd-cssd-f2000gbmp600enh/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 31907,
+   "highest_recorded_inr": 31907,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 31907,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/corsair-2tb-mp600-elite-nvme-pcie-4-0-m-2-internal-ssd-cssd-f2000gbmp600enh/",
      "stock": "in stock"
     }
    ]
@@ -1466,6 +1664,71 @@
      "price_inr": 2636,
      "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/evm-128gb-m2-nvme/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "EVM 1TB 2.5-inch SATA SSD",
+   "category": "SSD",
+   "brand": "EVM",
+   "specs": {
+    "capacity": "1TB",
+    "form_factor": "2.5-inch 7mm",
+    "interface": "SATA 6Gb/s",
+    "nand": "3D NAND, SLC cache",
+    "read": "550 MB/s",
+    "write": "520 MB/s",
+    "mtbf": "1M hours",
+    "warranty": "5 years"
+   },
+   "image": "https://vishalperipherals.com/cdn/shop/files/5126broDCAL._SL1000.jpg?v=1762172940",
+   "cheapest_inr": 9697,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/evm-1tb-2-5-sata-ssd-evm25-1tb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 9697,
+   "highest_recorded_inr": 9697,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 9697,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/evm-1tb-2-5-sata-ssd-evm25-1tb/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "EVM 1TB M.2 SATA SSD",
+   "category": "SSD",
+   "brand": "EVM",
+   "specs": {
+    "capacity": "1TB",
+    "form_factor": "M.2 2280",
+    "interface": "SATA III 6Gb/s",
+    "nand": "3D TLC",
+    "read": "550 MB/s",
+    "write": "520 MB/s",
+    "warranty": "5 years"
+   },
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/EVM-1TB-M.2-SATA-SSD-EVMM2-1TB.jpg",
+   "cheapest_inr": 12713,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/evm-1tb-m-2-sata-ssd-evmm2-1tb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 12713,
+   "highest_recorded_inr": 12713,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 12713,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/evm-1tb-m-2-sata-ssd-evmm2-1tb/",
      "stock": "in stock"
     }
    ]
@@ -3897,10 +4160,10 @@
    ]
   }
  ],
- "records": 9877,
+ "records": 9971,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1240,
+  "checked_today": 94,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "SSD"

@@ -1,7 +1,7 @@
 {
  "name": "Tech Verdict India Open PC Price API",
  "license": "MIT",
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "parts": [
   {
    "part": "AARVEX Standard 16GB (1x16GB) DDR4-2666 Desktop RAM",
@@ -102,6 +102,39 @@
      "price_inr": 13499,
      "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/adata-premier-16gb-16gbx1-ddr4-3200mhz-desktop-memory-ad4u320016g22-sgn/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA XPG Armax RGB 16GB DDR5-5600 CL46 Black",
+   "category": "RAM",
+   "brand": "ADATA",
+   "specs": {
+    "capacity": "16GB (1x16GB)",
+    "type": "DDR5",
+    "speed": "5600 MT/s",
+    "latency": "CL46",
+    "voltage": "1.1V",
+    "form_factor": "UDIMM",
+    "features": "RGB, XMP / EXPO, PMIC, on-die ECC",
+    "warranty": "Limited lifetime"
+   },
+   "image": "https://comzone.in/wp-content/uploads/2026/12/ax5u5600c4616g-samrbk-image-main.webp",
+   "cheapest_inr": 24100,
+   "cheapest_store": "Comzone",
+   "cheapest_url": "https://comzone.in/product/adata-xpg-armax-rgb-16gb-5600mhz-cl46-ddr5-ram/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 24100,
+   "highest_recorded_inr": 24100,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Comzone",
+     "price_inr": 24100,
+     "day": "2026-12-30",
+     "url": "https://comzone.in/product/adata-xpg-armax-rgb-16gb-5600mhz-cl46-ddr5-ram/",
      "stock": "in stock"
     }
    ]
@@ -2282,6 +2315,105 @@
    ]
   },
   {
+   "part": "KLEVV FIT V 16GB DDR5-5600 CL30 Black",
+   "category": "RAM",
+   "brand": "KLEVV",
+   "specs": {
+    "capacity": "16GB (1x16GB)",
+    "type": "DDR5",
+    "speed": "5600 MT/s",
+    "latency": "CL30-36-36-88",
+    "voltage": "1.25V",
+    "form_factor": "288-pin UDIMM",
+    "features": "Intel XMP / AMD EXPO, on-die ECC, PMIC",
+    "warranty": "Limited lifetime"
+   },
+   "image": "https://techcureindia.com/cdn/shop/files/klevv-fit-v-16gb-5600mhz-cl30-ddr5-ram-model-kd5agu880-56k300k-techcure-india.webp?v=1791174093&width=3840",
+   "cheapest_inr": 24825,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/klevv-fit-v-16gb-ddr5-kd5agu880-56k300k/ram/desktop-ram",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 24825,
+   "highest_recorded_inr": 24825,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 24825,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/klevv-fit-v-16gb-ddr5-kd5agu880-56k300k/ram/desktop-ram",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "KLEVV FIT V 32GB (2x16GB) DDR5-6000 CL28 Black",
+   "category": "RAM",
+   "brand": "KLEVV",
+   "specs": {
+    "capacity": "32GB (2x16GB)",
+    "type": "DDR5",
+    "speed": "6000 MT/s",
+    "latency": "CL28-36-36-76",
+    "voltage": "1.4V",
+    "form_factor": "UDIMM, 33.2mm low-profile",
+    "features": "Intel XMP / AMD EXPO",
+    "warranty": "Limited lifetime"
+   },
+   "image": "https://files.pccasegear.com/images/KD5AGU880-60B280L-add1.jpg",
+   "cheapest_inr": 57320,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/klevv-fit-v-32gb-ddr5-kd5agu880-60b280l/ram/desktop-ram",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 57320,
+   "highest_recorded_inr": 57320,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 57320,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/klevv-fit-v-32gb-ddr5-kd5agu880-60b280l/ram/desktop-ram",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "KLEVV Urbane V RGB 32GB (2x16GB) DDR5-6000 CL30 Black",
+   "category": "RAM",
+   "brand": "KLEVV",
+   "specs": {
+    "capacity": "32GB (2x16GB)",
+    "type": "DDR5",
+    "speed": "6000 MT/s",
+    "latency": "CL30-36-36-76",
+    "voltage": "1.35V",
+    "form_factor": "UDIMM, 42.5mm",
+    "features": "RGB, XMP 3.0 / EXPO",
+    "warranty": "Limited lifetime"
+   },
+   "image": "https://p1.akcdn.net/full/1633183414.essencore-klevv-urbane-v-rgb-32gb-2x16gb-ddr5-6000mhz-kd5agua80-60a300v.jpg",
+   "cheapest_inr": 56120,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/klevv-urbane-v-rgb-32gb-ddr5-kd5agua80-60a300v/ram/desktop-ram",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 56120,
+   "highest_recorded_inr": 56120,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 56120,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/klevv-urbane-v-rgb-32gb-ddr5-kd5agua80-60a300v/ram/desktop-ram",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Kingston FURY Beast 16GB 3200MHz DDR4 Black Desktop Memory",
    "category": "RAM",
    "brand": "Kingston",
@@ -2536,6 +2668,39 @@
    ]
   },
   {
+   "part": "Lexar THOR 2nd Gen 32GB (2x16GB) DDR5-6000 CL38 Black",
+   "category": "RAM",
+   "brand": "Lexar",
+   "specs": {
+    "capacity": "32GB (2x16GB)",
+    "type": "DDR5",
+    "speed": "6000 MT/s",
+    "latency": "CL38-48-48-96",
+    "voltage": "1.35V",
+    "form_factor": "UDIMM, aluminium heatsink, non-RGB",
+    "features": "XMP 3.0 / EXPO",
+    "warranty": "Limited lifetime"
+   },
+   "image": "https://microless.com/cdn/products/2c8494196a1884e8b205a0c1f1d62264-md.jpg",
+   "cheapest_inr": 52060,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/lexar-ram-thor-2nd-gen-32gb-ddr5-ld5u16g60c380v-rgd/ram/desktop-ram",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 52060,
+   "highest_recorded_inr": 52060,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 52060,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/lexar-ram-thor-2nd-gen-32gb-ddr5-ld5u16g60c380v-rgd/ram/desktop-ram",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Lexar THOR 2nd Gen DDR5-6000 CL38 16GB (2x8GB) Black",
    "category": "RAM",
    "brand": "Lexar",
@@ -2555,6 +2720,39 @@
      "price_inr": 29199,
      "day": "2026-12-29",
      "url": "https://www.easyshoppi.com/product/lexar-thor-gen2-oc-ddr5-6000-cl38-16gb-2x8gb-desktop-ram-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lexar THOR RGB 2nd Gen 32GB (2x16GB) DDR5-6000 CL38 Black",
+   "category": "RAM",
+   "brand": "Lexar",
+   "specs": {
+    "capacity": "32GB (2x16GB)",
+    "type": "DDR5",
+    "speed": "6000 MT/s",
+    "latency": "CL38-48-48-96",
+    "voltage": "1.35V",
+    "form_factor": "UDIMM, aluminium heatsink",
+    "features": "RGB, XMP 3.0 / EXPO",
+    "warranty": "Limited lifetime"
+   },
+   "image": "https://media.icdn.hu/product/2026-08/858090/2472139_1_4.webp",
+   "cheapest_inr": 54340,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/lexar-ram-thor-2nd-gen-32gb-ddr5-ld5u16g60c38bv-rgd/ram/desktop-ram",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 54340,
+   "highest_recorded_inr": 54340,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 54340,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/lexar-ram-thor-2nd-gen-32gb-ddr5-ld5u16g60c38bv-rgd/ram/desktop-ram",
      "stock": "in stock"
     }
    ]
@@ -2627,6 +2825,72 @@
      "price_inr": 64990,
      "day": "2026-12-29",
      "url": "https://bitkart.com/products/32gb-16x2-ddr5-vesta-ii-rgb-7200-cl34-silver",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Patriot Viper Elite 5 Ultra 16GB DDR5-6000 CL36 Black",
+   "category": "RAM",
+   "brand": "Patriot",
+   "specs": {
+    "capacity": "16GB (1x16GB)",
+    "type": "DDR5",
+    "speed": "6000 MT/s",
+    "latency": "CL36",
+    "voltage": "1.35V",
+    "form_factor": "UDIMM, black aluminium heat spreader",
+    "features": "XMP 3.0 / EXPO; store notes NOT compatible with Intel Core Ultra Series",
+    "warranty": "Limited lifetime"
+   },
+   "image": "https://www.elektrotic.com/2176533-product_main/patriot-pomnilniski-modul-ram-dimm-viper-elite-5-ultra-ddr5-6000mhz-16gb-cl36-veu516g6036-viper-elite-5-ultra-ddr5-6000mhz-16gb-.jpg",
+   "cheapest_inr": 24999,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/patriot-ram-viper-elite-5-ultra-16gb-ddr5-veu516g6036/ram/desktop-ram",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 24999,
+   "highest_recorded_inr": 24999,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 24999,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/patriot-ram-viper-elite-5-ultra-16gb-ddr5-veu516g6036/ram/desktop-ram",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Patriot Viper Elite 5 Ultra 32GB (2x16GB) DDR5-6000 CL36 Black",
+   "category": "RAM",
+   "brand": "Patriot",
+   "specs": {
+    "capacity": "32GB (2x16GB)",
+    "type": "DDR5",
+    "speed": "6000 MT/s",
+    "latency": "CL36",
+    "voltage": "1.35V",
+    "form_factor": "UDIMM, non-RGB black aluminium heat spreader",
+    "features": "XMP 3.0 / EXPO; store notes NOT compatible with Intel Core Ultra Series",
+    "warranty": "Limited lifetime"
+   },
+   "image": "https://www.alternate-b2b.ch/p/600x600/1/8/Patriot_DIMM_32_GB_DDR5_6000__2x_16_GB__Dual_Kit__Arbeitsspeicher@@100192781_1.jpg",
+   "cheapest_inr": 49780,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/patriot-ram-viper-elite-5-ultra-32gb-ddr5-veu532g6036k/ram/desktop-ram",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 49780,
+   "highest_recorded_inr": 49780,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 49780,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/patriot-ram-viper-elite-5-ultra-32gb-ddr5-veu532g6036k/ram/desktop-ram",
      "stock": "in stock"
     }
    ]
@@ -3535,10 +3799,10 @@
    ]
   }
  ],
- "records": 9877,
+ "records": 9971,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1240,
+  "checked_today": 94,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "RAM"

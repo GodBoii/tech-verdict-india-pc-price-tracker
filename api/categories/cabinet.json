@@ -1,7 +1,7 @@
 {
  "name": "Tech Verdict India Open PC Price API",
  "license": "MIT",
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "parts": [
   {
    "part": "205 Mini Air ARGB White",
@@ -1305,6 +1305,54 @@
    ]
   },
   {
+   "part": "Cooler Master Q300L V3 M-ATX Mini Tower Cabinet (Black) Q300LV3-KGNN-S00",
+   "category": "Cabinet",
+   "brand": "Cooler Master",
+   "specs": "Mini-tower M-ATX/M-ITX, SGCC+TG+mesh, 1 pre-installed fan (max 6), 240mm front/top radiator, GPU 366mm, CPU cooler 178mm, USB-C 20Gbps, vertical/horizontal orientation",
+   "image": "https://www.flax.ro/static/imagini-produse/q300lv3-kgnn-s00-1.jpg",
+   "cheapest_inr": 3658,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/cooler-master-q300l-v3-m-atx-mini-tower-cabinet-q300lv3-kgnn-s00/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 3658,
+   "highest_recorded_inr": 3658,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 3658,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/cooler-master-q300l-v3-m-atx-mini-tower-cabinet-q300lv3-kgnn-s00/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master QUBE 340 M-ATX Mini-Tower Cabinet (Black) Q340-KGNN-S00",
+   "category": "Cabinet",
+   "brand": "Cooler Master",
+   "specs": "Mini-tower M-ATX/Mini-ITX, SGCC+TG/mesh, 1x 140mm rear fan (max 6), 240mm front/top radiator, GPU 366mm, CPU cooler 178mm, USB-C 20Gbps, vertical/horizontal, 38.13L",
+   "image": "https://slgstore.it/media/catalog/product/cache/a95cd6208f6f304d3ecd6458151997d3/5/u/5u9rq340-kgnn-s00.jpg",
+   "cheapest_inr": 4690,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/cooler-master-qube-340-m-atx-mini-tower-cabinet",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 4690,
+   "highest_recorded_inr": 4690,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 4690,
+     "day": "2026-12-30",
+     "url": "https://shop.clarioncomputers.in/product/cooler-master-qube-340-m-atx-mini-tower-cabinet",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Corsair 3000D Airflow SI Edition White Cabinet",
    "category": "Cabinet",
    "brand": "Corsair",
@@ -1471,6 +1519,54 @@
      "day": "2026-12-29",
      "url": "https://www.vedantcomputers.com/corsair-carbide-series-spec-01-led-mid-tower-gaming-case-red-cc-9011050-ww",
      "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair FRAME 4000D LCD RS ARGB Mid-Tower Cabinet with 14.5-inch Touchscreen (Black) CC-9011326-WW",
+   "category": "Cabinet",
+   "brand": "Corsair",
+   "specs": "Mid-tower E-ATX/ATX/M-ATX/M-ITX, XENEON EDGE 14.5in LCD touchscreen 2560x720, 4x RS120 ARGB fans, 360mm front/top/side radiator, GPU 430mm, CPU cooler 170mm, 3x USB-C front I/O",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/corsair-frame-4000d-lcd-rs-argb-black-1.jpg",
+   "cheapest_inr": 21540,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/corsair-frame-4000d-lcd-rs-argb-mid-tower-cabinet-with-14-5-touchscreen-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 21540,
+   "highest_recorded_inr": 21540,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 21540,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/corsair-frame-4000d-lcd-rs-argb-mid-tower-cabinet-with-14-5-touchscreen-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair FRAME 5000D RS ARGB E-ATX Mid Tower Case (White) CC-9011310-WW",
+   "category": "Cabinet",
+   "brand": "Corsair",
+   "specs": "Mid-tower, E-ATX/ATX/M-ATX/M-ITX, steel+tempered glass, 4x RS140 ARGB fans, top 420mm/front-side 360mm radiator, GPU 450mm, CPU cooler 175mm, reverse-connector MB support, 4x USB-A + USB-C",
+   "image": "https://www.iris.ma/211152-large_default/boitier-pc-gaming-corsair-frame-5000d-rs-argb-mid-tower-blanc-cc-9011310-ww.jpg",
+   "cheapest_inr": 17399,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/corsair-frame-5000d-rs-white-argb-e-atx-mid-tower-case-cc-9011310-ww/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 17399,
+   "highest_recorded_inr": 17399,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 17399,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/corsair-frame-5000d-rs-white-argb-e-atx-mid-tower-case-cc-9011310-ww/",
+     "stock": "in stock"
     }
    ]
   },
@@ -2186,6 +2282,30 @@
      "price_inr": 3300,
      "day": "2026-12-29",
      "url": "https://elitehubs.com/products/gamdias-talos-e3-mesh-argb-atx-tg-mid-tower-cabinet-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gamdias Talos E3 Mesh Elite ARGB E-ATX Mid Tower Cabinet (White)",
+   "category": "Cabinet",
+   "brand": "Gamdias",
+   "specs": "Mid-tower up to E-ATX, mesh front + tempered glass, 2x 140mm PWM ARGB front + 1x 120mm rear, dual 360mm radiator (front+top), GPU 390mm, CPU cooler 180mm, PSU 200mm, USB 3.2 Gen2 Type-C",
+   "image": "https://www.gamdias.com/img/case/TALOS_E3_MESH_ELITE_WH/TALOS_E3_MESH_ELITE_WH_IMG_KeyFeature6.png",
+   "cheapest_inr": 5399,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/gamdias-talos-e3-mesh-elite-argb-e-atx-mid-tower-cabinet-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 5399,
+   "highest_recorded_inr": 5399,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 5399,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/gamdias-talos-e3-mesh-elite-argb-e-atx-mid-tower-cabinet-white/",
      "stock": "in stock"
     }
    ]
@@ -3162,6 +3282,30 @@
    ]
   },
   {
+   "part": "NZXT S5 RGB Deluxe Mid-Tower ATX Cabinet (Black) CC-S51FB-D1",
+   "category": "Cabinet",
+   "brand": "NZXT",
+   "specs": "Mid-tower ATX/M-ATX/M-ITX, dual tempered glass, 5 RGB fans (360mm reverse side + 120mm bottom + 120mm rear), max 10 fans, 360mm top radiator, GPU 415mm, CPU cooler 162mm, USB-C 20Gbps",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/nzxt-s5-rgb-deluxe-black-1.jpg",
+   "cheapest_inr": 6599,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/nzxt-s5-rgb-deluxe-mid-tower-atx-cabinet-with-5-pre-installed-rgb-fans-dual-tempered-glass-and-415-mm-gpu-clearance-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 6599,
+   "highest_recorded_inr": 6599,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 6599,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/nzxt-s5-rgb-deluxe-mid-tower-atx-cabinet-with-5-pre-installed-rgb-fans-dual-tempered-glass-and-415-mm-gpu-clearance-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Phanteks Evolv Shift XT ITX Mini Tower Cabinet (Satin Black)",
    "category": "Cabinet",
    "brand": "Phanteks",
@@ -3547,6 +3691,30 @@
    ]
   },
   {
+   "part": "Thermaltake View 330 CR ARGB Mid Tower ATX Gaming Case (Black)",
+   "category": "Cabinet",
+   "brand": "Thermaltake",
+   "specs": "Mid-tower ATX/M-ATX/M-ITX, steel+tempered glass panoramic, integrated ARGB with MB sync, front/top/rear radiator support, 2x 3.5in + 2x 2.5in bays, 7 expansion slots (store spec table is generic on clearances - verify before adding clearances)",
+   "image": "https://mdcomputers.in/image/catalog/cabinet/thermaltake/ca-11v-00m1wn-00/ca-11v-00m1wn-00-image-04.webp",
+   "cheapest_inr": 8090,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/thermaltake-view-330-cr-argb-mid-tower-atx-gaming-case/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 8090,
+   "highest_recorded_inr": 8090,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 8090,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/thermaltake-view-330-cr-argb-mid-tower-atx-gaming-case/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Thermaltake View 380 TG ARGB ATX Mid Tower Cabinet (Black)",
    "category": "Cabinet",
    "brand": "Thermaltake",
@@ -3645,6 +3813,30 @@
    ]
   },
   {
+   "part": "Zebronics Mercury Premium Gaming Cabinet (White)",
+   "category": "Cabinet",
+   "brand": "Zebronics",
+   "specs": "mATX/Mini-ITX dual-chamber cube, wraparound tempered glass, 3x 120mm ARGB infinity-ring fans, 240mm AIO support, GPU 330mm, CPU cooler 160mm, USB 3.0 + 2x USB + audio",
+   "image": "https://m.media-amazon.com/images/I/81-Wdg2U1tL._SL1500_.jpg",
+   "cheapest_inr": 3469,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/zebronics-mercury-premium-gaming-cabinet-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 3469,
+   "highest_recorded_inr": 3469,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 3469,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/zebronics-mercury-premium-gaming-cabinet-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Zebronics Robust (White)",
    "category": "Cabinet",
    "brand": "Zebronics",
@@ -3693,10 +3885,10 @@
    ]
   }
  ],
- "records": 9877,
+ "records": 9971,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1240,
+  "checked_today": 94,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Cabinet"

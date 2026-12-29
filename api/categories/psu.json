@@ -1,7 +1,7 @@
 {
  "name": "Tech Verdict India Open PC Price API",
  "license": "MIT",
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "parts": [
   {
    "part": "ADATA XPG Core Reactor 750W Gold",
@@ -372,6 +372,37 @@
    ]
   },
   {
+   "part": "Ant Esports FG650 V2 650W Gold Fully Modular",
+   "category": "PSU",
+   "brand": "Ant Esports",
+   "specs": {
+    "wattage": "650W",
+    "efficiency": "80 PLUS Gold",
+    "modular": "Fully modular, flat cables",
+    "fan": "120mm silent sleeve bearing",
+    "connectors": "5x SATA, 3x peripheral (MD PCIe count looks erroneous, omitted)",
+    "warranty": "3 years"
+   },
+   "image": "https://antesports.com/wp-content/uploads/2025/04/FG650-Listing-1.jpg",
+   "cheapest_inr": 4470,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/ant-esports-fg650-v2-gold-modular-smps",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 4470,
+   "highest_recorded_inr": 4470,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 4470,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/ant-esports-fg650-v2-gold-modular-smps",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Ant Esports FG750",
    "category": "PSU",
    "brand": "Ant Esports",
@@ -415,6 +446,38 @@
      "price_inr": 6300,
      "day": "2026-12-29",
      "url": "https://sclgaming.in/product/ant-esports-fg850-850-watt-80-plus-gold-power-supply-fg850/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports FG850 V2 850W Gold ATX 3.1 Fully Modular",
+   "category": "PSU",
+   "brand": "Ant Esports",
+   "specs": {
+    "wattage": "850W",
+    "efficiency": "80 PLUS Gold",
+    "standard": "ATX 3.1",
+    "modular": "Fully modular, flat cables",
+    "fan": "120mm silent sleeve bearing",
+    "connectors": "4x PCIe 6+2, 5x SATA, 3x peripheral",
+    "warranty": "3 years"
+   },
+   "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/ant-esports/power-supply/fg850-v2/fg850-v2-1-350x350.jpg",
+   "cheapest_inr": 6500,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/ant-esports-fg850-v2-gold-modular-smps",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 6500,
+   "highest_recorded_inr": 6500,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 6500,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/ant-esports-fg850-v2-gold-modular-smps",
      "stock": "in stock"
     }
    ]
@@ -562,6 +625,38 @@
      "price_inr": 5292,
      "day": "2026-12-29",
      "url": "https://aadinathperipheral.com/product/antec-g650-650w-gold-semi-modular/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Antec G750 750W Gold Semi-Modular",
+   "category": "PSU",
+   "brand": "Antec",
+   "specs": {
+    "wattage": "750W",
+    "efficiency": "80 PLUS Gold",
+    "modular": "Semi-modular, flat cables",
+    "fan": "120mm silent, Thermal Manager",
+    "features": "DC-to-DC, Active PFC, CircuitShield protections",
+    "connectors": "4x PCIe 6+2, 2x EPS 4+4, 6x SATA, 3x Molex",
+    "warranty": "5 years"
+   },
+   "image": "https://mdcomputers.in/image/catalog/smps/antec/g750-gb/g750-gb-image-11.jpg",
+   "cheapest_inr": 5749,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/antec-g750-gold-smps",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 5749,
+   "highest_recorded_inr": 5749,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 5749,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/antec-g750-gold-smps",
      "stock": "in stock"
     }
    ]
@@ -1011,6 +1106,39 @@
    ]
   },
   {
+   "part": "Corsair RM1000x Gold ATX 3.1 1000W Fully Modular",
+   "category": "PSU",
+   "brand": "Corsair",
+   "specs": {
+    "wattage": "1000W",
+    "efficiency": "Cybenetics Gold",
+    "standard": "ATX 3.1 / PCIe 5.1, native 12V-2x6",
+    "modular": "Fully modular Type-4",
+    "fan": "140mm, Zero RPM mode",
+    "capacitors": "105C Japanese",
+    "dimensions": "160x150x86mm",
+    "warranty": "10 years"
+   },
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Corsair-RM1000x-Gold-ATX-3.1-1000W-Fully-Modular-Power-Supply-CP-9020271-IN-300x300.jpg",
+   "cheapest_inr": 15500,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/corsair-rm1000x-gold-atx-3-1-1000w-fully-modular-power-supply-cp-9020271-in/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 15500,
+   "highest_recorded_inr": 15500,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 15500,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/corsair-rm1000x-gold-atx-3-1-1000w-fully-modular-power-supply-cp-9020271-in/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Corsair RM650e 650W Gold",
    "category": "PSU",
    "brand": "Corsair",
@@ -1157,6 +1285,38 @@
      "price_inr": 11160,
      "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/corsair-rm850x-850w-atx-3-1-compliant-pcie-5-1-fully-modular-power-supply-cp-9020270-in/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair SF1000 Platinum ATX 3.1 SFX 1000W Fully Modular",
+   "category": "PSU",
+   "brand": "Corsair",
+   "specs": {
+    "wattage": "1000W",
+    "efficiency": "80 PLUS / Cybenetics Platinum",
+    "standard": "ATX 3.1 / PCIe 5.1, 12V-2x6 cable",
+    "modular": "Fully modular Type-5",
+    "form_factor": "SFX",
+    "fan": "92mm PWM, Zero RPM mode",
+    "warranty": "7 years"
+   },
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Corsair-SF-Series-SF1000-Fully-Modular-80-Plus-Platinum-ATX-3.1-SFX-Power-Supply-CP-9020257-IN-300x300.jpg",
+   "cheapest_inr": 20799,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/corsair-sf-series-sf1000-fully-modular-80-plus-platinum-atx-3-1-sfx-power-supply-cp-9020257-in/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 20799,
+   "highest_recorded_inr": 20799,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 20799,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/corsair-sf-series-sf1000-fully-modular-80-plus-platinum-atx-3-1-sfx-power-supply-cp-9020257-in/",
      "stock": "in stock"
     }
    ]
@@ -1491,6 +1651,39 @@
    ]
   },
   {
+   "part": "Gamdias Helios P2-850G 850W Gold ATX 3.0 Non-Modular",
+   "category": "PSU",
+   "brand": "Gamdias",
+   "specs": {
+    "wattage": "850W (1105W peak)",
+    "efficiency": "80 PLUS Gold, up to 92% at 50% load",
+    "standard": "ATX 3.0 / PCIe Gen 5.0, native 12VHPWR 450W",
+    "modular": "Non-modular, flat cables",
+    "fan": "120mm hydraulic bearing",
+    "connectors": "4x PCIe 6+2, 2x EPS 4+4, 6x SATA, 3x Molex",
+    "dimensions": "140x150x86mm",
+    "warranty": "3 years"
+   },
+   "image": "https://static.cazasouq.com/image/cache/catalog/4711514502732-02-550x550.png",
+   "cheapest_inr": 8550,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/gamdias-helios-p2-850g-gold-modular-smps",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 8550,
+   "highest_recorded_inr": 8550,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 8550,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/gamdias-helios-p2-850g-gold-modular-smps",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Gamer Storm PN1200M",
    "category": "PSU",
    "brand": "DeepCool",
@@ -1779,6 +1972,39 @@
    ]
   },
   {
+   "part": "Gigabyte UD1000GM PG5 V2 1000W Gold ATX 3.1 Fully Modular",
+   "category": "PSU",
+   "brand": "Gigabyte",
+   "specs": {
+    "wattage": "1000W",
+    "efficiency": "80 PLUS Gold, Cybenetics Platinum",
+    "standard": "ATX 3.1 / PCIe Gen 5.1, native 16-pin 600W",
+    "modular": "Fully modular",
+    "fan": "120mm hydraulic bearing",
+    "capacitors": "100% Japanese",
+    "connectors": "4x PCIe 6+2, 8x SATA, 3x peripheral",
+    "warranty": "10 years"
+   },
+   "image": "https://startech24.com/_next/image?url=https%3A%2F%2Fmedia.startech24.com%2Fstartech-media%2Fproducts%2Fa491357b-4949-45ae-969b-a761d1dd9ff2.jpg&w=1440&q=75",
+   "cheapest_inr": 12950,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/gigabyte-gp-ud1000gm-pg5-v2-gold-modular-smps",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 12950,
+   "highest_recorded_inr": 12950,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 12950,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/gigabyte-gp-ud1000gm-pg5-v2-gold-modular-smps",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Gigabyte UD750GM 750W Gold",
    "category": "PSU",
    "brand": "Gigabyte",
@@ -1822,6 +2048,39 @@
      "price_inr": 8630,
      "day": "2026-12-29",
      "url": "https://sclgaming.in/product/gigabyte-ud750gm-pg5-gold-atx-3-0-fully-modular-smps/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte UD750GM PG5 V2 750W Gold ATX 3.1 Fully Modular",
+   "category": "PSU",
+   "brand": "Gigabyte",
+   "specs": {
+    "wattage": "750W",
+    "efficiency": "80 PLUS Gold, Cybenetics Platinum",
+    "standard": "ATX 3.1 / PCIe Gen 5.1, native 16-pin 600W",
+    "modular": "Fully modular",
+    "fan": "120mm hydraulic bearing",
+    "capacitors": "100% Japanese",
+    "connectors": "4x PCIe 6+2, 8x SATA, 3x peripheral",
+    "warranty": "10 years"
+   },
+   "image": "https://cdn.mwave.com.au/images/400/gigabyte_ud750gm_pg5_v2_750w_80_gold_fully_modular_power_supply_ac92472_62484.jpg",
+   "cheapest_inr": 7900,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/gigabyte-gp-ud750gm-pg5-v2-gold-modular-smps",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 7900,
+   "highest_recorded_inr": 7900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 7900,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/gigabyte-gp-ud750gm-pg5-v2-gold-modular-smps",
      "stock": "in stock"
     }
    ]
@@ -3786,10 +4045,10 @@
    ]
   }
  ],
- "records": 9877,
+ "records": 9971,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1240,
+  "checked_today": 94,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "PSU"

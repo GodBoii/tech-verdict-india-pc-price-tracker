@@ -1,7 +1,7 @@
 {
  "name": "Tech Verdict India Open PC Price API",
  "license": "MIT",
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "parts": [
   {
    "part": "ADATA XPG Levante II 240 ARGB AIO Liquid CPU Cooler (Black)",
@@ -1033,6 +1033,30 @@
    ]
   },
   {
+   "part": "Corsair iCUE H150i Elite Capellix CPU Liquid Cooler (White) - non-XT",
+   "category": "Cooler",
+   "brand": "Corsair",
+   "specs": "360mm AIO (H150i), CAPELLIX RGB pump head 33 LEDs, ML RGB PWM fans, Commander CORE, Zero RPM mode, Intel/AMD mainstream sockets. Distinct from tracked H150i Elite Capellix XT White",
+   "image": "https://i0.wp.com/cwsmgmt.corsair.com/media/plk/H150iW/image_00.jpg?resize=800%2C800",
+   "cheapest_inr": 15499,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/corsair-icue-h150i-elite-capellix-cpu-liquid-cooler-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 15499,
+   "highest_recorded_inr": 15499,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 15499,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/corsair-icue-h150i-elite-capellix-cpu-liquid-cooler-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Corsair iCUE H150i Elite Capellix XT 360mm RGB CPU Liquid Cooler White",
    "category": "Cooler",
    "brand": "Corsair",
@@ -1081,6 +1105,30 @@
    ]
   },
   {
+   "part": "Corsair iCUE H170i Elite LCD XT 420mm CPU Liquid Cooler (Black) CW-9060076-WW",
+   "category": "Cooler",
+   "brand": "Corsair",
+   "specs": "420mm AIO, 2.1in IPS LCD 480x480, 3x AF RGB ELITE 140mm fans 500-1700 RPM, Commander CORE, 450mm tubing, Intel LGA1700/1200/115X/2066 + AMD AM5/AM4/sTRX4, 5-year warranty",
+   "image": "https://i0.wp.com/assets.corsair.com/image/upload/c_pad%2Cq_auto%2Ch_1024%2Cw_1024%2Cf_auto/products/Liquid-Cooling/base-elite-lcd-xt-cooler-config/Gallery/mandatory-configuration/Cooling_Radiator_Size_420mm/H170i_ELITE_LCD_XT_02.webp?w=1200&ssl=1",
+   "cheapest_inr": 25499,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/corsair-icue-h170i-elite-lcd-xt-display-420mm-cpu-liquid-cooler-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 25499,
+   "highest_recorded_inr": 25499,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 25499,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/corsair-icue-h170i-elite-lcd-xt-display-420mm-cpu-liquid-cooler-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Corsair iCUE LINK Titan 360 RX LCD White AIO Cooler",
    "category": "Cooler",
    "brand": "Corsair",
@@ -1100,6 +1148,30 @@
      "price_inr": 19990,
      "day": "2026-12-29",
      "url": "https://bitkart.com/products/icue-link-titan-360-rx-lcd-aio-cpu-cooler-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair iCUE LINK Titan 420 RX RGB CPU Liquid Cooler (Black) CW-9061019-WW",
+   "category": "Cooler",
+   "brand": "Corsair",
+   "specs": "420mm AIO, 3x RX140 RGB fans, FlowDrive three-phase pump, iCUE LINK, CapSwap, Intel LGA1851/1700 + AMD AM5/AM4, 6-year warranty",
+   "image": "https://i0.wp.com/assets.corsair.com/image/upload/c_pad%2Cq_85%2Ch_1100%2Cw_1100%2Cf_auto/products/Liquid-Cooling/titan-rx-rgb/Gallery/CW-9061019-WW/iCUE_LINK_TITAN_420_RX_RGB_BLK_02.webp?w=1200&ssl=1",
+   "cheapest_inr": 19619,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/corsair-icue-link-titan-420-rx-rgb-cpu-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 19619,
+   "highest_recorded_inr": 19619,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 19619,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/corsair-icue-link-titan-420-rx-rgb-cpu-liquid-cooler/",
      "stock": "in stock"
     }
    ]
@@ -1391,6 +1463,30 @@
      "price_inr": 3044,
      "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/deepcool-ak400-g2-wh-wood-grain-top-cover-120mm-cpu-air-cooler-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AK400 G2 Wood Grain Top Cover 120mm CPU Air Cooler (Black) R-AK400G2-BKNNMN-GJD",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Single-tower air, 4x 6mm direct-touch copper heat pipes, 120mm PWM fan 2200 RPM 63.4 CFM 3.33 mmAq <=31.45 dB(A), 132x92x156mm, Intel LGA1851/1700/1200/115X + AMD AM5/AM4. Distinct from tracked AK400 G2 WH Wood (white)",
+   "image": "https://cdn.comfy.ua//media/catalog/product/r/-/r-ak400g2-bknnmn-gjd-585395-2371823.jpg",
+   "cheapest_inr": 3149,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/deepcool-ak400-g2-wood-grain-top-cover-120mm-cpu-air-cooler-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 3149,
+   "highest_recorded_inr": 3149,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 3149,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/deepcool-ak400-g2-wood-grain-top-cover-120mm-cpu-air-cooler-black/",
      "stock": "in stock"
     }
    ]
@@ -2192,6 +2288,30 @@
      "price_inr": 7089,
      "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/lian-li-ga-ii-lite-rgb-240mm-cpu-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li Galahad 240 ARGB CPU Liquid Cooler UNI FAN SL Edition (Black) G89-GA240SLB-IN",
+   "category": "Cooler",
+   "brand": "Lian Li",
+   "specs": "240mm AIO, UNI FAN SL 120 ARGB fans 800-1900 RPM 58.54 CFM, triple-chamber pump, aluminium housing, 400mm braided tubes, Intel LGA115X/1366/775/1200/2011/2066 + AMD AM4, 5-year warranty",
+   "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/lian-li/cpu-coolers/g89-ga240slb-in/g89-ga240slb-in-2-800x800.jpg",
+   "cheapest_inr": 10800,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/lian-li-galahad-240-argb-cpu-liquid-cooler-with-uni-fan-sl-edition-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 10800,
+   "highest_recorded_inr": 10800,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 10800,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/lian-li-galahad-240-argb-cpu-liquid-cooler-with-uni-fan-sl-edition-black/",
      "stock": "in stock"
     }
    ]
@@ -3170,6 +3290,30 @@
    ]
   },
   {
+   "part": "Noctua NL-LC1-36 360mm AIO CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": "360mm AIO, Asetek Emma V2, 3x NF-A12x25 G2 120mm fans, NL-PNA1 pump noise absorber, 30mm slim radiator (59mm total), SecuFirm2+ AM5/AM4 + LGA1851/1700, NT-H2, 6-year warranty",
+   "image": "https://tms.co.il/image/cache/catalog/products/NL-LC1-36/bvT1RYoUEu-1000x1000.jpg",
+   "cheapest_inr": 27950,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/noctua-nl-lc1-36-360mm-cpu-liquid-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 27950,
+   "highest_recorded_inr": 27950,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 27950,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/noctua-nl-lc1-36-360mm-cpu-liquid-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Thermalright Peerless Assassin 120 SE White ARGB Air Cooler",
    "category": "Cooler",
    "brand": "Thermalright",
@@ -3261,6 +3405,30 @@
      "price_inr": 8450,
      "day": "2026-12-29",
      "url": "https://sclgaming.in/product/thermaltake-lb360-s-argb-360mm-white-cpu-liquid-cooler-with-lcd-display/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Thermaltake MAGFloe 360 Ultra ARGB Sync Snow Edition CPU Liquid Cooler CL-W433-PL12SW-A",
+   "category": "Cooler",
+   "brand": "Thermaltake",
+   "specs": "360mm AIO Snow/white, 3.95in square LCD 480x480, 3x SWAFAN EX 120mm 500-2000 RPM 57.11 CFM, MagForce 2.0 magnetic connect, 396x120x27mm radiator, Intel LGA2066/2011/1851/1700/1200/115X + AMD AM5/AM4, 355W TDP",
+   "image": "https://cdn1.centrecom.com.au/images/upload/0222933_0.jpeg",
+   "cheapest_inr": 17589,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/thermaltake-magfloe-360-ultra-argb-sync-snow-edition-cpu-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 17589,
+   "highest_recorded_inr": 17589,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 17589,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/thermaltake-magfloe-360-ultra-argb-sync-snow-edition-cpu-liquid-cooler/",
      "stock": "in stock"
     }
    ]
@@ -3362,6 +3530,30 @@
    ]
   },
   {
+   "part": "Thermaltake TH360 V3 ARGB Sync 360mm AIO Liquid CPU Cooler (Black)",
+   "category": "Cooler",
+   "brand": "Thermaltake",
+   "specs": "360mm AIO, single-frame 3x 120mm ARGB PWM fans 500-2500 RPM 85.29 CFM/fan 3.86 mm-H2O, 397x120x27mm aluminium radiator, infinity-mirror pump, 460mm tubes, Intel LGA1851/1700/1200/115X/2066/2011 + AMD AM5/AM4, 365W TDP",
+   "image": "https://shopvola.de/1293003-large_default/thermaltake-th360-v3-argb-sync-black-aio-wasserkuhlung.jpg",
+   "cheapest_inr": 7919,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/thermaltake-th360-v3-argb-sync-360mm-argb-aio-liquid-cpu-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 7919,
+   "highest_recorded_inr": 7919,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 7919,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/thermaltake-th360-v3-argb-sync-360mm-argb-aio-liquid-cpu-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Zebronics ZEB-AIO360VW ARGB Liquid CPU Cooler - White",
    "category": "Cooler",
    "brand": "Zebronics",
@@ -3434,10 +3626,10 @@
    ]
   }
  ],
- "records": 9877,
+ "records": 9971,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1240,
+  "checked_today": 94,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Cooler"
