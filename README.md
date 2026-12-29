@@ -6,7 +6,7 @@
 
 ### PC prices, decoded for India.
 
-Real prices for **1,286 PC parts** from **40 direct Indian stores** —
+Real prices for **1,381 PC parts** (9,971 dated price records) from **40 direct Indian stores** —
 every price with its **source and date**, and one clear
 **BUY / WAIT / SKIP** verdict before you spend.
 
@@ -105,18 +105,18 @@ anyone can audit.
 
 | | |
 |---|---|
-| 📦 **1,286 parts tracked** | CPU, GPU, motherboard, RAM, SSD, PSU, cabinet, cooler, monitor — updated daily, new parts added every day |
+| 📦 **1,381 parts tracked** | CPU, GPU, motherboard, RAM, SSD, PSU, cabinet, cooler, monitor — updated daily, new parts added every day |
 | 🏪 **40 direct Indian stores** | Prices from the store selling the part, with a direct product link. Every store is audited for genuineness — see [Store trust](#store-trust) |
 | ✅ **BUY / WAIT / SKIP verdict** | On every part, from its own recorded price history — not from the store's "MRP" |
 | 🎮 **PC for your game** | Pick a game (Valorant, CS2, GTA V, Cyberpunk 2077, BGMI + 16 more), resolution and FPS target → cheapest compatible build at today's prices. FPS is always a labelled estimate |
 | 🔥 **Today's best deals & drops** | Real recorded falls, with a shareable deals poster (WhatsApp-ready image) |
 | 🛠️ **PC Builder** | Socket/DDR compatibility checks, live total, EMI + PSU wattage calculators, build share image |
 | 💰 **Budget builds** | Cheapest compatible build for your budget, plus Build of the Week |
-| ⚖️ **Compare up to 4** | Side-by-side specs and prices, BEST marked only where numbers are truly comparable |
+| ⚖️ **Compare up to 4** | Side-by-side specs and prices with at-a-glance score bars (price, value, capacity, timing percentile), BEST marked only where numbers are truly comparable |
 | ⬆️ **Upgrade + net cost** | Is the upgrade worth it? New price minus your old part's resale, honestly shown |
 | 🧰 **Tools** | AI VRAM checker (which GPU runs which LLM), UPS/inverter backup calculator, bijli (electricity) cost by state |
 | 🛡️ **Store trust** | 13 Trusted / 27 Caution stores with a one-line reason each, from a documented audit |
-| 🔔 **Wishlist + price alerts** | Save parts, set a target price, get told when it's hit |
+| 🔔 **Wishlist + price alerts** | Save parts, set a target price (also from the part detail view), get told on visit/app-open when it's hit — banner, alert centre, browser notification if enabled, WhatsApp handoff; no background push claimed |
 | 📄 **100 part price pages** | e.g. [RTX 5060 price in India](https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/parts/rtx-5060-price-in-india.html), generated from the same data |
 | 📱 **PWA + 3 languages** | Installable app, dark mode, English / हिन्दी / मराठी |
 
