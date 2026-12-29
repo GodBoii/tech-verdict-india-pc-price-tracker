@@ -598,7 +598,7 @@
   "price_inr": 12517,
   "source": "PrimeABGB",
   "day": "2026-12-19",
-  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M1E3200C16/Gallery/VENG_LPX_BLK_02.webp",
   "specs": "16GB (1x16GB), DDR4-3200, CL16, low-profile UDIMM"
  },
  {
@@ -4287,7 +4287,7 @@
   "day": "2026-12-19",
   "url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
   "specs": "CMK32GX4M2E3200C16, 2x16GB DDR4-3200 CL16 1.35V UDIMM, Intel XMP 2.0, aluminium heatspreader, limited lifetime warranty",
-  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp"
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK32GX4M2E3200C16/Gallery/VENG_LPX_BLK_02.webp"
  },
  {
   "category": "RAM",
@@ -4551,7 +4551,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/ant_esports_fg_750_80_plus_750w_gold_psu",
   "specs": "750W, 80 Plus Gold",
-  "image": "https://vishalperipherals.com/cdn/shop/files/71V_rWRlU-L._SL1500_1631a3ec-a788-4462-81d8-3d8dcd5ac539.jpg?v=1763635640&width=533"
+  "image": "https://vishalperipherals.com/cdn/shop/files/71V_rWRlU-L._SL1500_1631a3ec-a788-4462-81d8-3d8dcd5ac539.jpg?v=1763635640"
  },
  {
   "category": "PSU",
@@ -5223,7 +5223,7 @@
   "day": "2026-12-19",
   "url": "https://shop.clarioncomputers.in/product/xpg-novakey-64gb-32gb-x-2-6400mhz-ddr4-dual-chanel-desktop-memory",
   "specs": "64GB (2x32GB) DDR5-6400 CL32 32-39-39, Intel XMP 3.0 + AMD EXPO, Infinity Mirror RGB, AX5U6400C3232G-DCNKRBK",
-  "image": "https://cloudflare.shopincdn.ovh/tecnowow/cache/images/_product_catalogue_/4/3/0/4/6/480x480_q92_png9_cr0_fix1/xpg_novakey_rgb_ddr5_p_2000x2000_03-1-(1).png"
+  "image": "https://cloudflare.shopincdn.ovh/tecnowow/cache/images/_product_catalogue_/4/3/0/4/6/1200x1200_q92_png9_cr0_fix1/xpg_novakey_rgb_ddr5_p_2000x2000_03-1-(1).png"
  },
  {
   "category": "SSD",
@@ -6226,7 +6226,7 @@
   "url": "https://mdcomputers.in/product/intel-i5-13500-bx8071513500-desktop-processor",
   "specs": "14 cores (6P+8E)/20 threads, LGA1700, up to 4.8 GHz, UHD Graphics 770, 65W",
   "stock": "out of stock",
-  "image": "https://defis.ua/image/cache/webp/catalog/2/23/23564-500x500.webp"
+  "image": "https://defis.ua/image/cache/webp/catalog/2/23/23564.webp"
  },
  {
   "category": "CPU",
@@ -7540,7 +7540,7 @@
   "url": "https://elitehubs.com/products/msi-mag-coreliquid-a13-argb-240mm-cpu-liquid-cooler-black",
   "specs": "AIO liquid, 240mm radiator, ARGB, black",
   "stock": "in stock",
-  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=516,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png"
+  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=1200,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png"
  },
  {
   "category": "Cooler",
@@ -7609,7 +7609,7 @@
   "day": "2026-12-19",
   "url": "https://comzone.in/product/ant-esports-ice-c621-argb-120mm-dual-tower-cpu-air-cooler/",
   "specs": "Air, 120mm dual tower, ARGB, black",
-  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809&width=400"
+  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809"
  },
  {
   "category": "Cooler",
@@ -7874,7 +7874,7 @@
   "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5060ti-o8g",
   "specs": "RTX 5060 Ti, 8GB GDDR7, triple fan",
   "stock": "out of stock",
-  "image": "https://www.prevo.lt/images/uploader/as/428x571.g/asus-prime-geforce-rtx-5060-ti-8gb-gddr7-oc-edition-nvidia-8-gb-geforce-rtx-5060-ti-gddr7-hdmi-ports-quantity-1-pci-express-50-2.png?v=1777354298"
+  "image": "https://www.prevo.lt/images/uploader/as/asus-prime-geforce-rtx-5060-ti-8gb-gddr7-oc-edition-nvidia-8-gb-geforce-rtx-5060-ti-gddr7-hdmi-ports-quantity-1-pci-express-50-2.png?v=1777354298"
  },
  {
   "category": "GPU",
@@ -8066,7 +8066,7 @@
   "url": "https://mdcomputers.in/product/asus-dual-graphics-card-rtx5070-o12g",
   "specs": "RTX 5070, 12GB GDDR7, 6144 CUDA cores, dual fan",
   "stock": "in stock",
-  "image": "https://www.prevo.lt/images/uploader/as/428x571.g/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586"
+  "image": "https://www.prevo.lt/images/uploader/as/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586"
  },
  {
   "category": "GPU",
@@ -8190,7 +8190,7 @@
   "day": "2026-12-19",
   "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?per_page=24&filter_gpu=rtx-5070",
   "specs": "RTX 5070, 12GB GDDR7, white",
-  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=516,format=auto/images/avante/GeForce-RTX-5070-AERO-OC-12G-03.png"
+  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=1200,format=auto/images/avante/GeForce-RTX-5070-AERO-OC-12G-03.png"
  },
  {
   "category": "GPU",
@@ -8902,7 +8902,7 @@
    "panel": "IPS"
   },
   "stock": "in stock",
-  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501-480x480.jpg"
+  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501.jpg"
  },
  {
   "category": "Monitor",
@@ -9979,7 +9979,7 @@
    "modular": "Fully Modular"
   },
   "stock": "in stock",
-  "image": "https://dawgflex.com/cdn/shop/files/daWg-P1000G-Pic-1_d16f308c-34aa-4cdf-903b-73e55f99aa52.png?v=1783666493&width=400"
+  "image": "https://dawgflex.com/cdn/shop/files/daWg-P1000G-Pic-1_d16f308c-34aa-4cdf-903b-73e55f99aa52.png?v=1783666493"
  },
  {
   "category": "PSU",
@@ -11587,7 +11587,7 @@
    "interface": "PCIe Gen4 NVMe"
   },
   "stock": "in stock",
-  "image": "https://elitehubs.com/cdn/shop/files/aleg-960-4tcs-image-2.jpg?v=1746188201&width=533"
+  "image": "https://elitehubs.com/cdn/shop/files/aleg-960-4tcs-image-2.jpg?v=1746188201"
  },
  {
   "category": "SSD",
@@ -12301,7 +12301,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7-13700kf_processor?limit=75",
   "specs": "16 cores / 24 threads, Socket LGA1700, unlocked, no integrated graphics",
-  "image": "https://atehno.md/files/items/thumb_500x500_atehno-pc-cpu-intel-core-i713700kf-98579020597321.png"
+  "image": "https://atehno.md/files/items/atehno-pc-cpu-intel-core-i713700kf-98579020597321.png"
  },
  {
   "category": "CPU",
@@ -12444,7 +12444,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5070-o12g",
   "specs": "GeForce RTX 5070 Prime OC, 12GB GDDR7, triple-fan",
-  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=500,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2"
+  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=1200,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2"
  },
  {
   "category": "GPU",
@@ -13885,7 +13885,7 @@
   "day": "2026-12-20",
   "url": "https://mdcomputers.in/product/asus-dual-graphics-card-rtx5070-o12g",
   "specs": "RTX 5070, 12GB GDDR7, 6144 CUDA cores, dual fan",
-  "image": "https://www.prevo.lt/images/uploader/as/428x571.g/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586",
+  "image": "https://www.prevo.lt/images/uploader/as/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586",
   "stock": "in stock"
  },
  {
@@ -13983,7 +13983,7 @@
   "day": "2026-12-20",
   "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5070-o12g",
   "specs": "GeForce RTX 5070 Prime OC, 12GB GDDR7, triple-fan",
-  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=500,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2",
+  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=1200,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2",
   "stock": "in stock"
  },
  {
@@ -14838,7 +14838,7 @@
   "day": "2026-12-20",
   "url": "https://comzone.in/product/adata-xpg-lancer-blade-16gb-5600mhz-cl46-ddr5-ram/",
   "specs": "16GB (1x16GB) DDR5 5600MHz CL46",
-  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2-400x400.png",
+  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2.png",
   "stock": "in stock"
  },
  {
@@ -15058,7 +15058,7 @@
   "day": "2026-12-20",
   "url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
   "specs": "CMK32GX4M2E3200C16, 2x16GB DDR4-3200 CL16 1.35V UDIMM, Intel XMP 2.0, aluminium heatspreader, limited lifetime warranty",
-  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK32GX4M2E3200C16/Gallery/VENG_LPX_BLK_02.webp",
   "stock": "in stock"
  },
  {
@@ -15480,7 +15480,7 @@
    "form_factor": "M.2 2280",
    "interface": "PCIe Gen4 NVMe"
   },
-  "image": "https://elitehubs.com/cdn/shop/files/aleg-960-4tcs-image-2.jpg?v=1746188201&width=533",
+  "image": "https://elitehubs.com/cdn/shop/files/aleg-960-4tcs-image-2.jpg?v=1746188201",
   "stock": "in stock"
  },
  {
@@ -17134,7 +17134,7 @@
   "day": "2026-12-20",
   "url": "https://www.theitdepot.com/Hardware/ant_esports_fg_750_80_plus_750w_gold_psu",
   "specs": "750W, 80 Plus Gold",
-  "image": "https://vishalperipherals.com/cdn/shop/files/71V_rWRlU-L._SL1500_1631a3ec-a788-4462-81d8-3d8dcd5ac539.jpg?v=1763635640&width=533",
+  "image": "https://vishalperipherals.com/cdn/shop/files/71V_rWRlU-L._SL1500_1631a3ec-a788-4462-81d8-3d8dcd5ac539.jpg?v=1763635640",
   "stock": "in stock"
  },
  {
@@ -17927,7 +17927,7 @@
    "rating": "80 Plus Gold",
    "modular": "Fully Modular"
   },
-  "image": "https://dawgflex.com/cdn/shop/files/daWg-P1000G-Pic-1_d16f308c-34aa-4cdf-903b-73e55f99aa52.png?v=1783666493&width=400",
+  "image": "https://dawgflex.com/cdn/shop/files/daWg-P1000G-Pic-1_d16f308c-34aa-4cdf-903b-73e55f99aa52.png?v=1783666493",
   "stock": "in stock"
  },
  {
@@ -20716,7 +20716,7 @@
   "day": "2026-12-20",
   "url": "https://elitehubs.com/products/msi-mag-coreliquid-a13-argb-240mm-cpu-liquid-cooler-black",
   "specs": "AIO liquid, 240mm radiator, ARGB, black",
-  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=516,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png",
+  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=1200,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png",
   "stock": "in stock"
  },
  {
@@ -20788,7 +20788,7 @@
   "day": "2026-12-20",
   "url": "https://comzone.in/product/ant-esports-ice-c621-argb-120mm-dual-tower-cpu-air-cooler/",
   "specs": "Air, 120mm dual tower, ARGB, black",
-  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809&width=400",
+  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809",
   "stock": "in stock"
  },
  {
@@ -22745,7 +22745,7 @@
   "day": "2026-12-21",
   "url": "https://comzone.in/product/ant-esports-ice-c621-argb-120mm-dual-tower-cpu-air-cooler/",
   "specs": "Air, 120mm dual tower, ARGB, black",
-  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809&width=400",
+  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809",
   "stock": "in stock"
  },
  {
@@ -23417,7 +23417,7 @@
   "day": "2026-12-21",
   "url": "https://elitehubs.com/products/msi-mag-coreliquid-a13-argb-240mm-cpu-liquid-cooler-black",
   "specs": "AIO liquid, 240mm radiator, ARGB, black",
-  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=516,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png",
+  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=1200,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png",
   "stock": "in stock"
  },
  {
@@ -24301,7 +24301,7 @@
   "day": "2026-12-21",
   "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?per_page=24&filter_gpu=rtx-5070",
   "specs": "RTX 5070, 12GB GDDR7, white",
-  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=516,format=auto/images/avante/GeForce-RTX-5070-AERO-OC-12G-03.png",
+  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=1200,format=auto/images/avante/GeForce-RTX-5070-AERO-OC-12G-03.png",
   "stock": "in stock"
  },
  {
@@ -24596,7 +24596,7 @@
   "day": "2026-12-21",
   "url": "https://mdcomputers.in/product/asus-dual-graphics-card-rtx5070-o12g",
   "specs": "RTX 5070, 12GB GDDR7, 6144 CUDA cores, dual fan",
-  "image": "https://www.prevo.lt/images/uploader/as/428x571.g/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586",
+  "image": "https://www.prevo.lt/images/uploader/as/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586",
   "stock": "in stock"
  },
  {
@@ -24694,7 +24694,7 @@
   "day": "2026-12-21",
   "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5070-o12g",
   "specs": "GeForce RTX 5070 Prime OC, 12GB GDDR7, triple-fan",
-  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=500,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2",
+  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=1200,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2",
   "stock": "in stock"
  },
  {
@@ -26358,7 +26358,7 @@
    "panel": "IPS"
   },
   "stock": "in stock",
-  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501-480x480.jpg"
+  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501.jpg"
  },
  {
   "category": "Monitor",
@@ -27737,7 +27737,7 @@
    "rating": "80 Plus Gold",
    "modular": "Fully Modular"
   },
-  "image": "https://dawgflex.com/cdn/shop/files/daWg-P1000G-Pic-1_d16f308c-34aa-4cdf-903b-73e55f99aa52.png?v=1783666493&width=400",
+  "image": "https://dawgflex.com/cdn/shop/files/daWg-P1000G-Pic-1_d16f308c-34aa-4cdf-903b-73e55f99aa52.png?v=1783666493",
   "stock": "in stock"
  },
  {
@@ -29243,7 +29243,7 @@
   "day": "2026-12-21",
   "url": "https://comzone.in/product/adata-xpg-lancer-blade-16gb-5600mhz-cl46-ddr5-ram/",
   "specs": "16GB (1x16GB) DDR5 5600MHz CL46",
-  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2-400x400.png",
+  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2.png",
   "stock": "in stock"
  },
  {
@@ -29451,7 +29451,7 @@
   "day": "2026-12-21",
   "url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
   "specs": "CMK32GX4M2E3200C16, 2x16GB DDR4-3200 CL16 1.35V UDIMM, Intel XMP 2.0, aluminium heatspreader, limited lifetime warranty",
-  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK32GX4M2E3200C16/Gallery/VENG_LPX_BLK_02.webp",
   "stock": "in stock"
  },
  {
@@ -31152,7 +31152,7 @@
   "day": "2026-12-22",
   "url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
   "specs": "CMK32GX4M2E3200C16, 2x16GB DDR4-3200 CL16 1.35V UDIMM, Intel XMP 2.0, aluminium heatspreader, limited lifetime warranty",
-  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK32GX4M2E3200C16/Gallery/VENG_LPX_BLK_02.webp",
   "stock": "in stock"
  },
  {
@@ -31212,7 +31212,7 @@
   "day": "2026-12-22",
   "url": "https://comzone.in/product/ant-esports-ice-c621-argb-120mm-dual-tower-cpu-air-cooler/",
   "specs": "Air, 120mm dual tower, ARGB, black",
-  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809&width=400",
+  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809",
   "stock": "in stock"
  },
  {
@@ -31236,7 +31236,7 @@
   "day": "2026-12-22",
   "url": "https://comzone.in/product/adata-xpg-lancer-blade-16gb-5600mhz-cl46-ddr5-ram/",
   "specs": "16GB (1x16GB) DDR5 5600MHz CL46",
-  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2-400x400.png",
+  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2.png",
   "stock": "in stock"
  },
  {
@@ -32310,7 +32310,7 @@
   "day": "2026-12-22",
   "url": "https://shop.clarioncomputers.in/product/xpg-novakey-64gb-32gb-x-2-6400mhz-ddr4-dual-chanel-desktop-memory",
   "specs": "64GB (2x32GB) DDR5-6400 CL32 32-39-39, Intel XMP 3.0 + AMD EXPO, Infinity Mirror RGB, AX5U6400C3232G-DCNKRBK",
-  "image": "https://cloudflare.shopincdn.ovh/tecnowow/cache/images/_product_catalogue_/4/3/0/4/6/480x480_q92_png9_cr0_fix1/xpg_novakey_rgb_ddr5_p_2000x2000_03-1-(1).png",
+  "image": "https://cloudflare.shopincdn.ovh/tecnowow/cache/images/_product_catalogue_/4/3/0/4/6/1200x1200_q92_png9_cr0_fix1/xpg_novakey_rgb_ddr5_p_2000x2000_03-1-(1).png",
   "stock": "in stock"
  },
  {
@@ -32608,7 +32608,7 @@
    "refresh_rate": "60Hz",
    "panel": "IPS"
   },
-  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501-480x480.jpg",
+  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501.jpg",
   "stock": "in stock"
  },
  {
@@ -36447,7 +36447,7 @@
   "day": "2026-12-22",
   "url": "https://elitehubs.com/products/msi-mag-coreliquid-a13-argb-240mm-cpu-liquid-cooler-black",
   "specs": "AIO liquid, 240mm radiator, ARGB, black",
-  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=516,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png",
+  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=1200,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png",
   "stock": "in stock"
  },
  {
@@ -36566,7 +36566,7 @@
   "day": "2026-12-22",
   "url": "https://www.theitdepot.com/Hardware/ant_esports_fg_750_80_plus_750w_gold_psu",
   "specs": "750W, 80 Plus Gold",
-  "image": "https://vishalperipherals.com/cdn/shop/files/71V_rWRlU-L._SL1500_1631a3ec-a788-4462-81d8-3d8dcd5ac539.jpg?v=1763635640&width=533",
+  "image": "https://vishalperipherals.com/cdn/shop/files/71V_rWRlU-L._SL1500_1631a3ec-a788-4462-81d8-3d8dcd5ac539.jpg?v=1763635640",
   "stock": "in stock"
  },
  {
@@ -36814,7 +36814,7 @@
   "day": "2026-12-22",
   "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7-13700kf_processor?limit=75",
   "specs": "16 cores / 24 threads, Socket LGA1700, unlocked, no integrated graphics",
-  "image": "https://atehno.md/files/items/thumb_500x500_atehno-pc-cpu-intel-core-i713700kf-98579020597321.png",
+  "image": "https://atehno.md/files/items/atehno-pc-cpu-intel-core-i713700kf-98579020597321.png",
   "stock": "in stock"
  },
  {
@@ -37828,7 +37828,7 @@
   "day": "2026-12-22",
   "url": "https://mdcomputers.in/product/asus-dual-graphics-card-rtx5070-o12g",
   "specs": "RTX 5070, 12GB GDDR7, 6144 CUDA cores, dual fan",
-  "image": "https://www.prevo.lt/images/uploader/as/428x571.g/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586",
+  "image": "https://www.prevo.lt/images/uploader/as/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586",
   "stock": "in stock"
  },
  {
@@ -37876,7 +37876,7 @@
   "day": "2026-12-22",
   "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5070-o12g",
   "specs": "GeForce RTX 5070 Prime OC, 12GB GDDR7, triple-fan",
-  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=500,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2",
+  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=1200,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2",
   "stock": "in stock"
  },
  {
@@ -38295,7 +38295,7 @@
    "rating": "80 Plus Gold",
    "modular": "Fully Modular"
   },
-  "image": "https://dawgflex.com/cdn/shop/files/daWg-P1000G-Pic-1_d16f308c-34aa-4cdf-903b-73e55f99aa52.png?v=1783666493&width=400",
+  "image": "https://dawgflex.com/cdn/shop/files/daWg-P1000G-Pic-1_d16f308c-34aa-4cdf-903b-73e55f99aa52.png?v=1783666493",
   "stock": "in stock"
  },
  {
@@ -40801,7 +40801,7 @@
   "day": "2026-12-22",
   "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?per_page=24&filter_gpu=rtx-5070",
   "specs": "RTX 5070, 12GB GDDR7, white",
-  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=516,format=auto/images/avante/GeForce-RTX-5070-AERO-OC-12G-03.png",
+  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=1200,format=auto/images/avante/GeForce-RTX-5070-AERO-OC-12G-03.png",
   "stock": "in stock"
  },
  {
@@ -41722,7 +41722,7 @@
    "form_factor": "M.2 2280",
    "interface": "PCIe Gen4 NVMe"
   },
-  "image": "https://elitehubs.com/cdn/shop/files/aleg-960-4tcs-image-2.jpg?v=1746188201&width=533",
+  "image": "https://elitehubs.com/cdn/shop/files/aleg-960-4tcs-image-2.jpg?v=1746188201",
   "stock": "in stock"
  },
  {
@@ -42765,7 +42765,7 @@
   "url": "https://elitehubs.com/products/msi-geforce-rtx-5080-gaming-trio-oc-16gb-nvidia-graphic-card",
   "specs": "RTX 5080, 16GB GDDR7 256-bit, boost 2700 MHz, 10752 CUDA cores, G5080-16GTC",
   "stock": "in stock",
-  "image": "https://elitehubs.com/cdn/shop/files/1024_37.png?v=1737530311&width=533"
+  "image": "https://elitehubs.com/cdn/shop/files/1024_37.png?v=1737530311"
  },
  {
   "category": "GPU",
@@ -42849,7 +42849,7 @@
   "url": "https://www.vedantcomputers.com/intel-arc-a770-16gb-gddr6-graphics-card",
   "specs": "Arc A770, 16GB GDDR6 256-bit, 32 Xe-cores, 2100 MHz, 225W, PCIe 4.0 x16",
   "stock": "out of stock",
-  "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/intel/graphics-card/arc-a770-16gb/arc-770-16gb-2-350x350.jpg"
+  "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/intel/graphics-card/arc-a770-16gb/arc-770-16gb-2-800x800.jpg"
  },
  {
   "category": "GPU",
@@ -43485,7 +43485,7 @@
   "url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
   "stock": "in stock",
   "specs": "CMK32GX4M2E3200C16, 2x16GB DDR4-3200 CL16 1.35V UDIMM, Intel XMP 2.0, aluminium heatspreader, limited lifetime warranty",
-  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp"
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK32GX4M2E3200C16/Gallery/VENG_LPX_BLK_02.webp"
  },
  {
   "category": "CPU",
@@ -43915,7 +43915,7 @@
   "url": "https://mdcomputers.in/product/asus-dual-graphics-card-rtx5070-o12g",
   "stock": "in stock",
   "specs": "RTX 5070, 12GB GDDR7, 6144 CUDA cores, dual fan",
-  "image": "https://www.prevo.lt/images/uploader/as/428x571.g/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586"
+  "image": "https://www.prevo.lt/images/uploader/as/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586"
  },
  {
   "category": "CPU",
@@ -43970,7 +43970,7 @@
   "url": "https://comzone.in/product/adata-xpg-lancer-blade-16gb-5600mhz-cl46-ddr5-ram/",
   "stock": "in stock",
   "specs": "16GB (1x16GB) DDR5 5600MHz CL46",
-  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2-400x400.png"
+  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2.png"
  },
  {
   "category": "RAM",
@@ -45900,7 +45900,7 @@
    "form_factor": "M.2 2280",
    "interface": "PCIe Gen4 NVMe"
   },
-  "image": "https://elitehubs.com/cdn/shop/files/aleg-960-4tcs-image-2.jpg?v=1746188201&width=533"
+  "image": "https://elitehubs.com/cdn/shop/files/aleg-960-4tcs-image-2.jpg?v=1746188201"
  },
  {
   "category": "SSD",
@@ -46008,7 +46008,7 @@
   "url": "https://shop.clarioncomputers.in/product/xpg-novakey-64gb-32gb-x-2-6400mhz-ddr4-dual-chanel-desktop-memory",
   "stock": "in stock",
   "specs": "64GB (2x32GB) DDR5-6400 CL32 32-39-39, Intel XMP 3.0 + AMD EXPO, Infinity Mirror RGB, AX5U6400C3232G-DCNKRBK",
-  "image": "https://cloudflare.shopincdn.ovh/tecnowow/cache/images/_product_catalogue_/4/3/0/4/6/480x480_q92_png9_cr0_fix1/xpg_novakey_rgb_ddr5_p_2000x2000_03-1-(1).png"
+  "image": "https://cloudflare.shopincdn.ovh/tecnowow/cache/images/_product_catalogue_/4/3/0/4/6/1200x1200_q92_png9_cr0_fix1/xpg_novakey_rgb_ddr5_p_2000x2000_03-1-(1).png"
  },
  {
   "category": "CPU",
@@ -46666,7 +46666,7 @@
   "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5070-o12g",
   "stock": "in stock",
   "specs": "GeForce RTX 5070 Prime OC, 12GB GDDR7, triple-fan",
-  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=500,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2"
+  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=1200,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2"
  },
  {
   "category": "GPU",
@@ -47419,7 +47419,7 @@
   "url": "https://www.theitdepot.com/Hardware/ant_esports_fg_750_80_plus_750w_gold_psu",
   "stock": "in stock",
   "specs": "750W, 80 Plus Gold",
-  "image": "https://vishalperipherals.com/cdn/shop/files/71V_rWRlU-L._SL1500_1631a3ec-a788-4462-81d8-3d8dcd5ac539.jpg?v=1763635640&width=533"
+  "image": "https://vishalperipherals.com/cdn/shop/files/71V_rWRlU-L._SL1500_1631a3ec-a788-4462-81d8-3d8dcd5ac539.jpg?v=1763635640"
  },
  {
   "category": "Cooler",
@@ -47510,7 +47510,7 @@
   "url": "https://comzone.in/product/ant-esports-ice-c621-argb-120mm-dual-tower-cpu-air-cooler/",
   "stock": "in stock",
   "specs": "Air, 120mm dual tower, ARGB, black",
-  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809&width=400"
+  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809"
  },
  {
   "category": "Cooler",
@@ -50717,7 +50717,7 @@
   "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7-13700kf_processor?limit=75",
   "stock": "in stock",
   "specs": "16 cores / 24 threads, Socket LGA1700, unlocked, no integrated graphics",
-  "image": "https://atehno.md/files/items/thumb_500x500_atehno-pc-cpu-intel-core-i713700kf-98579020597321.png"
+  "image": "https://atehno.md/files/items/atehno-pc-cpu-intel-core-i713700kf-98579020597321.png"
  },
  {
   "category": "CPU",
@@ -52263,7 +52263,7 @@
   "url": "https://elitehubs.com/products/msi-mag-coreliquid-a13-argb-240mm-cpu-liquid-cooler-black",
   "stock": "in stock",
   "specs": "AIO liquid, 240mm radiator, ARGB, black",
-  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=516,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png"
+  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=1200,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png"
  },
  {
   "category": "Cabinet",
@@ -52714,7 +52714,7 @@
   "url": "https://elitehubs.com/products/msi-geforce-rtx-5080-gaming-trio-oc-16gb-nvidia-graphic-card",
   "stock": "in stock",
   "specs": "RTX 5080, 16GB GDDR7 256-bit, boost 2700 MHz, 10752 CUDA cores, G5080-16GTC",
-  "image": "https://elitehubs.com/cdn/shop/files/1024_37.png?v=1737530311&width=533"
+  "image": "https://elitehubs.com/cdn/shop/files/1024_37.png?v=1737530311"
  },
  {
   "category": "Motherboard",
@@ -53107,7 +53107,7 @@
    "rating": "80 Plus Gold",
    "modular": "Fully Modular"
   },
-  "image": "https://dawgflex.com/cdn/shop/files/daWg-P1000G-Pic-1_d16f308c-34aa-4cdf-903b-73e55f99aa52.png?v=1783666493&width=400"
+  "image": "https://dawgflex.com/cdn/shop/files/daWg-P1000G-Pic-1_d16f308c-34aa-4cdf-903b-73e55f99aa52.png?v=1783666493"
  },
  {
   "category": "PSU",
@@ -53645,7 +53645,7 @@
    "refresh_rate": "60Hz",
    "panel": "IPS"
   },
-  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501-480x480.jpg"
+  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501.jpg"
  },
  {
   "category": "SSD",
@@ -54889,7 +54889,7 @@
   "day": "2026-12-24",
   "url": "https://mdcomputers.in/product/intel-i5-13500-bx8071513500-desktop-processor",
   "specs": "14 cores (6P+8E)/20 threads, LGA1700, up to 4.8 GHz, UHD Graphics 770, 65W",
-  "image": "https://defis.ua/image/cache/webp/catalog/2/23/23564-500x500.webp",
+  "image": "https://defis.ua/image/cache/webp/catalog/2/23/23564.webp",
   "stock": "out of stock"
  },
  {
@@ -55174,7 +55174,7 @@
   "day": "2026-12-24",
   "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5060ti-o8g",
   "specs": "RTX 5060 Ti, 8GB GDDR7, triple fan",
-  "image": "https://www.prevo.lt/images/uploader/as/428x571.g/asus-prime-geforce-rtx-5060-ti-8gb-gddr7-oc-edition-nvidia-8-gb-geforce-rtx-5060-ti-gddr7-hdmi-ports-quantity-1-pci-express-50-2.png?v=1777354298",
+  "image": "https://www.prevo.lt/images/uploader/as/asus-prime-geforce-rtx-5060-ti-8gb-gddr7-oc-edition-nvidia-8-gb-geforce-rtx-5060-ti-gddr7-hdmi-ports-quantity-1-pci-express-50-2.png?v=1777354298",
   "stock": "out of stock"
  },
  {
@@ -56545,7 +56545,7 @@
   "day": "2026-12-24",
   "url": "https://greenapplecompunet.com/product/asus-dual-rtx-5070-12gb-gddr7-oc-edition-graphics-card/",
   "specs": "RTX 5070, 12GB GDDR7, 6144 CUDA cores, dual fan",
-  "image": "https://www.prevo.lt/images/uploader/as/428x571.g/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586",
+  "image": "https://www.prevo.lt/images/uploader/as/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586",
   "stock": "in stock"
  },
  {
@@ -56617,7 +56617,7 @@
   "day": "2026-12-24",
   "url": "https://theitgear.com/graphics-card/asus-prime-geforce-rtx-5070-oc-12gb-graphics-card",
   "specs": "GeForce RTX 5070 Prime OC, 12GB GDDR7, triple-fan",
-  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=500,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2",
+  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=1200,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2",
   "stock": "in stock"
  },
  {
@@ -56941,7 +56941,7 @@
   "url": "https://fgtechstore.com/product/lexar-16gb-ddr5-5600mhz-udimm/",
   "specs": "16GB, DDR5-5600, CL46, 288-pin UDIMM, 1.1V, LD5U16G56C46ST-BGS",
   "stock": "in stock",
-  "image": "https://i.pepita.hu/images/product/30434114/product-image_175502183_500x500.jpg"
+  "image": "https://i.pepita.hu/images/product/30434114/product-image_175502183_1200x630.jpg"
  },
  {
   "category": "RAM",
@@ -57191,7 +57191,7 @@
   "day": "2026-12-24",
   "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?per_page=24&filter_gpu=rtx-5070",
   "specs": "RTX 5070, 12GB GDDR7, white",
-  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=516,format=auto/images/avante/GeForce-RTX-5070-AERO-OC-12G-03.png",
+  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=1200,format=auto/images/avante/GeForce-RTX-5070-AERO-OC-12G-03.png",
   "stock": "in stock"
  },
  {
@@ -57965,7 +57965,7 @@
   "brand": "Corsair",
   "category": "RAM",
   "day": "2026-12-24",
-  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M1E3200C16/Gallery/VENG_LPX_BLK_02.webp",
   "part": "Corsair Vengeance LPX 16GB DDR4-3200",
   "price_inr": 10850,
   "source": "PrimeABGB",
@@ -59955,7 +59955,7 @@
   "url": "https://shop.clarioncomputers.in/product/xpg-novakey-64gb-32gb-x-2-6400mhz-ddr4-dual-chanel-desktop-memory",
   "stock": "in stock",
   "specs": "64GB (2x32GB) DDR5-6400 CL32 32-39-39, Intel XMP 3.0 + AMD EXPO, Infinity Mirror RGB, AX5U6400C3232G-DCNKRBK",
-  "image": "https://cloudflare.shopincdn.ovh/tecnowow/cache/images/_product_catalogue_/4/3/0/4/6/480x480_q92_png9_cr0_fix1/xpg_novakey_rgb_ddr5_p_2000x2000_03-1-(1).png"
+  "image": "https://cloudflare.shopincdn.ovh/tecnowow/cache/images/_product_catalogue_/4/3/0/4/6/1200x1200_q92_png9_cr0_fix1/xpg_novakey_rgb_ddr5_p_2000x2000_03-1-(1).png"
  },
  {
   "category": "RAM",
@@ -60616,7 +60616,7 @@
   "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7-13700kf_processor?limit=75",
   "stock": "in stock",
   "specs": "16 cores / 24 threads, Socket LGA1700, unlocked, no integrated graphics",
-  "image": "https://atehno.md/files/items/thumb_500x500_atehno-pc-cpu-intel-core-i713700kf-98579020597321.png"
+  "image": "https://atehno.md/files/items/atehno-pc-cpu-intel-core-i713700kf-98579020597321.png"
  },
  {
   "category": "CPU",
@@ -60897,7 +60897,7 @@
   "url": "https://www.vedantcomputers.com/intel-arc-a770-16gb-gddr6-graphics-card",
   "specs": "Arc A770, 16GB GDDR6 256-bit, 32 Xe-cores, 2100 MHz, 225W, PCIe 4.0 x16",
   "stock": "out of stock",
-  "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/intel/graphics-card/arc-a770-16gb/arc-770-16gb-2-350x350.jpg"
+  "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/intel/graphics-card/arc-a770-16gb/arc-770-16gb-2-800x800.jpg"
  },
  {
   "category": "Cabinet",
@@ -62489,7 +62489,7 @@
    "refresh_rate": "60Hz",
    "panel": "IPS"
   },
-  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501-480x480.jpg",
+  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501.jpg",
   "price_inr": 15490,
   "day": "2026-12-24",
   "stock": "in stock"
@@ -63046,7 +63046,7 @@
   "source": "Comzone",
   "url": "https://comzone.in/product/adata-xpg-lancer-blade-16gb-5600mhz-cl46-ddr5-ram/",
   "specs": "16GB (1x16GB) DDR5 5600MHz CL46",
-  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2-400x400.png",
+  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2.png",
   "price_inr": 24500,
   "day": "2026-12-24",
   "stock": "in stock"
@@ -63070,7 +63070,7 @@
   "source": "Comzone",
   "url": "https://comzone.in/product/ant-esports-ice-c621-argb-120mm-dual-tower-cpu-air-cooler/",
   "specs": "Air, 120mm dual tower, ARGB, black",
-  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809&width=400",
+  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809",
   "price_inr": 2600,
   "day": "2026-12-24",
   "stock": "in stock"
@@ -63094,7 +63094,7 @@
   "source": "Comzone",
   "url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
   "specs": "CMK32GX4M2E3200C16, 2x16GB DDR4-3200 CL16 1.35V UDIMM, Intel XMP 2.0, aluminium heatspreader, limited lifetime warranty",
-  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK32GX4M2E3200C16/Gallery/VENG_LPX_BLK_02.webp",
   "price_inr": 26300,
   "day": "2026-12-24",
   "stock": "in stock"
@@ -63456,7 +63456,7 @@
   "source": "EliteHubs",
   "url": "https://elitehubs.com/products/msi-mag-coreliquid-a13-argb-240mm-cpu-liquid-cooler-black",
   "specs": "AIO liquid, 240mm radiator, ARGB, black",
-  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=516,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png",
+  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=1200,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png",
   "price_inr": 5595,
   "day": "2026-12-24",
   "stock": "in stock"
@@ -63468,7 +63468,7 @@
   "source": "EliteHubs",
   "url": "https://elitehubs.com/products/msi-geforce-rtx-5080-gaming-trio-oc-16gb-nvidia-graphic-card",
   "specs": "RTX 5080, 16GB GDDR7 256-bit, boost 2700 MHz, 10752 CUDA cores, G5080-16GTC",
-  "image": "https://elitehubs.com/cdn/shop/files/1024_37.png?v=1737530311&width=533",
+  "image": "https://elitehubs.com/cdn/shop/files/1024_37.png?v=1737530311",
   "price_inr": 289355,
   "day": "2026-12-24",
   "stock": "in stock"
@@ -65881,7 +65881,7 @@
    "rating": "80 Plus Gold",
    "modular": "Fully Modular"
   },
-  "image": "https://dawgflex.com/cdn/shop/files/daWg-P1000G-Pic-1_d16f308c-34aa-4cdf-903b-73e55f99aa52.png?v=1783666493&width=400",
+  "image": "https://dawgflex.com/cdn/shop/files/daWg-P1000G-Pic-1_d16f308c-34aa-4cdf-903b-73e55f99aa52.png?v=1783666493",
   "price_inr": 10680,
   "day": "2026-12-24",
   "stock": "in stock"
@@ -67451,7 +67451,7 @@
   "source": "TheITDepot",
   "url": "https://www.theitdepot.com/Hardware/ant_esports_fg_750_80_plus_750w_gold_psu",
   "specs": "750W, 80 Plus Gold",
-  "image": "https://vishalperipherals.com/cdn/shop/files/71V_rWRlU-L._SL1500_1631a3ec-a788-4462-81d8-3d8dcd5ac539.jpg?v=1763635640&width=533",
+  "image": "https://vishalperipherals.com/cdn/shop/files/71V_rWRlU-L._SL1500_1631a3ec-a788-4462-81d8-3d8dcd5ac539.jpg?v=1763635640",
   "price_inr": 5525,
   "day": "2026-12-24",
   "stock": "in stock"
@@ -69961,7 +69961,7 @@
    "form_factor": "M.2 2280",
    "interface": "PCIe Gen4 NVMe"
   },
-  "image": "https://elitehubs.com/cdn/shop/files/aleg-960-4tcs-image-2.jpg?v=1746188201&width=533"
+  "image": "https://elitehubs.com/cdn/shop/files/aleg-960-4tcs-image-2.jpg?v=1746188201"
  },
  {
   "category": "SSD",
@@ -70066,7 +70066,7 @@
   "url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-16gb-16gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk16gx4m1e3200c16",
   "stock": "in stock",
   "specs": "16GB (1x16GB), DDR4-3200, CL16, low-profile UDIMM",
-  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp"
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M1E3200C16/Gallery/VENG_LPX_BLK_02.webp"
  },
  {
   "category": "SSD",
@@ -71676,7 +71676,7 @@
   "source": "Clarion Computers",
   "url": "https://shop.clarioncomputers.in/product/xpg-novakey-64gb-32gb-x-2-6400mhz-ddr4-dual-chanel-desktop-memory",
   "specs": "64GB (2x32GB) DDR5-6400 CL32 32-39-39, Intel XMP 3.0 + AMD EXPO, Infinity Mirror RGB, AX5U6400C3232G-DCNKRBK",
-  "image": "https://cloudflare.shopincdn.ovh/tecnowow/cache/images/_product_catalogue_/4/3/0/4/6/480x480_q92_png9_cr0_fix1/xpg_novakey_rgb_ddr5_p_2000x2000_03-1-(1).png",
+  "image": "https://cloudflare.shopincdn.ovh/tecnowow/cache/images/_product_catalogue_/4/3/0/4/6/1200x1200_q92_png9_cr0_fix1/xpg_novakey_rgb_ddr5_p_2000x2000_03-1-(1).png",
   "price_inr": 137790,
   "day": "2026-12-25",
   "stock": "in stock"
@@ -72694,7 +72694,7 @@
    "refresh_rate": "60Hz",
    "panel": "IPS"
   },
-  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501-480x480.jpg",
+  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501.jpg",
   "price_inr": 15490,
   "day": "2026-12-25",
   "stock": "in stock"
@@ -73596,7 +73596,7 @@
   "source": "Comzone",
   "url": "https://comzone.in/product/adata-xpg-lancer-blade-16gb-5600mhz-cl46-ddr5-ram/",
   "specs": "16GB (1x16GB) DDR5 5600MHz CL46",
-  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2-400x400.png",
+  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2.png",
   "price_inr": 24500,
   "day": "2026-12-25",
   "stock": "in stock"
@@ -73632,7 +73632,7 @@
   "source": "Comzone",
   "url": "https://comzone.in/product/ant-esports-ice-c621-argb-120mm-dual-tower-cpu-air-cooler/",
   "specs": "Air, 120mm dual tower, ARGB, black",
-  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809&width=400",
+  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809",
   "price_inr": 2600,
   "day": "2026-12-25",
   "stock": "in stock"
@@ -73656,7 +73656,7 @@
   "source": "Comzone",
   "url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
   "specs": "CMK32GX4M2E3200C16, 2x16GB DDR4-3200 CL16 1.35V UDIMM, Intel XMP 2.0, aluminium heatspreader, limited lifetime warranty",
-  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK32GX4M2E3200C16/Gallery/VENG_LPX_BLK_02.webp",
   "price_inr": 26300,
   "day": "2026-12-25",
   "stock": "in stock"
@@ -74059,7 +74059,7 @@
   "source": "EliteHubs",
   "url": "https://elitehubs.com/products/msi-mag-coreliquid-a13-argb-240mm-cpu-liquid-cooler-black",
   "specs": "AIO liquid, 240mm radiator, ARGB, black",
-  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=516,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png",
+  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=1200,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png",
   "price_inr": 5595,
   "day": "2026-12-25",
   "stock": "in stock"
@@ -74071,7 +74071,7 @@
   "source": "EliteHubs",
   "url": "https://elitehubs.com/products/msi-geforce-rtx-5080-gaming-trio-oc-16gb-nvidia-graphic-card",
   "specs": "RTX 5080, 16GB GDDR7 256-bit, boost 2700 MHz, 10752 CUDA cores, G5080-16GTC",
-  "image": "https://elitehubs.com/cdn/shop/files/1024_37.png?v=1737530311&width=533",
+  "image": "https://elitehubs.com/cdn/shop/files/1024_37.png?v=1737530311",
   "price_inr": 289355,
   "day": "2026-12-25",
   "stock": "in stock"
@@ -74316,7 +74316,7 @@
   "price_inr": 31499,
   "day": "2026-12-25",
   "stock": "in stock",
-  "image": "https://i.pepita.hu/images/product/30434114/product-image_175502183_500x500.jpg"
+  "image": "https://i.pepita.hu/images/product/30434114/product-image_175502183_1200x630.jpg"
  },
  {
   "category": "RAM",
@@ -74842,7 +74842,7 @@
   "source": "Green Apple Compunet",
   "url": "https://greenapplecompunet.com/product/asus-dual-rtx-5070-12gb-gddr7-oc-edition-graphics-card/",
   "specs": "RTX 5070, 12GB GDDR7, 6144 CUDA cores, dual fan",
-  "image": "https://www.prevo.lt/images/uploader/as/428x571.g/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586",
+  "image": "https://www.prevo.lt/images/uploader/as/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586",
   "price_inr": 118990,
   "day": "2026-12-25",
   "stock": "in stock"
@@ -77189,7 +77189,7 @@
   "source": "The IT Gear",
   "url": "https://theitgear.com/graphics-card/asus-prime-geforce-rtx-5070-oc-12gb-graphics-card",
   "specs": "GeForce RTX 5070 Prime OC, 12GB GDDR7, triple-fan",
-  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=500,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2",
+  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=1200,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2",
   "price_inr": 126399,
   "day": "2026-12-25",
   "stock": "in stock"
@@ -77582,7 +77582,7 @@
   "source": "TheITDepot",
   "url": "https://www.theitdepot.com/Hardware/ant_esports_fg_750_80_plus_750w_gold_psu",
   "specs": "750W, 80 Plus Gold",
-  "image": "https://vishalperipherals.com/cdn/shop/files/71V_rWRlU-L._SL1500_1631a3ec-a788-4462-81d8-3d8dcd5ac539.jpg?v=1763635640&width=533",
+  "image": "https://vishalperipherals.com/cdn/shop/files/71V_rWRlU-L._SL1500_1631a3ec-a788-4462-81d8-3d8dcd5ac539.jpg?v=1763635640",
   "price_inr": 5525,
   "day": "2026-12-25",
   "stock": "in stock"
@@ -78223,7 +78223,7 @@
   "source": "TheITDepot",
   "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7-13700kf_processor?limit=75",
   "specs": "16 cores / 24 threads, Socket LGA1700, unlocked, no integrated graphics",
-  "image": "https://atehno.md/files/items/thumb_500x500_atehno-pc-cpu-intel-core-i713700kf-98579020597321.png",
+  "image": "https://atehno.md/files/items/atehno-pc-cpu-intel-core-i713700kf-98579020597321.png",
   "price_inr": 40999,
   "day": "2026-12-26",
   "stock": "in stock"
@@ -80100,7 +80100,7 @@
   "source": "Clarion Computers",
   "url": "https://shop.clarioncomputers.in/product/xpg-novakey-64gb-32gb-x-2-6400mhz-ddr4-dual-chanel-desktop-memory",
   "specs": "64GB (2x32GB) DDR5-6400 CL32 32-39-39, Intel XMP 3.0 + AMD EXPO, Infinity Mirror RGB, AX5U6400C3232G-DCNKRBK",
-  "image": "https://cloudflare.shopincdn.ovh/tecnowow/cache/images/_product_catalogue_/4/3/0/4/6/480x480_q92_png9_cr0_fix1/xpg_novakey_rgb_ddr5_p_2000x2000_03-1-(1).png",
+  "image": "https://cloudflare.shopincdn.ovh/tecnowow/cache/images/_product_catalogue_/4/3/0/4/6/1200x1200_q92_png9_cr0_fix1/xpg_novakey_rgb_ddr5_p_2000x2000_03-1-(1).png",
   "price_inr": 137790,
   "day": "2026-12-26",
   "stock": "in stock"
@@ -81101,7 +81101,7 @@
    "refresh_rate": "60Hz",
    "panel": "IPS"
   },
-  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501-480x480.jpg",
+  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501.jpg",
   "price_inr": 15490,
   "day": "2026-12-26",
   "stock": "in stock"
@@ -82055,7 +82055,7 @@
   "source": "Comzone",
   "url": "https://comzone.in/product/adata-xpg-lancer-blade-16gb-5600mhz-cl46-ddr5-ram/",
   "specs": "16GB (1x16GB) DDR5 5600MHz CL46",
-  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2-400x400.png",
+  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2.png",
   "price_inr": 24500,
   "day": "2026-12-26",
   "stock": "in stock"
@@ -82091,7 +82091,7 @@
   "source": "Comzone",
   "url": "https://comzone.in/product/ant-esports-ice-c621-argb-120mm-dual-tower-cpu-air-cooler/",
   "specs": "Air, 120mm dual tower, ARGB, black",
-  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809&width=400",
+  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809",
   "price_inr": 2600,
   "day": "2026-12-26",
   "stock": "in stock"
@@ -82115,7 +82115,7 @@
   "source": "Comzone",
   "url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
   "specs": "CMK32GX4M2E3200C16, 2x16GB DDR4-3200 CL16 1.35V UDIMM, Intel XMP 2.0, aluminium heatspreader, limited lifetime warranty",
-  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK32GX4M2E3200C16/Gallery/VENG_LPX_BLK_02.webp",
   "price_inr": 26300,
   "day": "2026-12-26",
   "stock": "in stock"
@@ -82518,7 +82518,7 @@
   "source": "EliteHubs",
   "url": "https://elitehubs.com/products/msi-mag-coreliquid-a13-argb-240mm-cpu-liquid-cooler-black",
   "specs": "AIO liquid, 240mm radiator, ARGB, black",
-  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=516,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png",
+  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=1200,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png",
   "price_inr": 5595,
   "day": "2026-12-26",
   "stock": "in stock"
@@ -82530,7 +82530,7 @@
   "source": "EliteHubs",
   "url": "https://elitehubs.com/products/msi-geforce-rtx-5080-gaming-trio-oc-16gb-nvidia-graphic-card",
   "specs": "RTX 5080, 16GB GDDR7 256-bit, boost 2700 MHz, 10752 CUDA cores, G5080-16GTC",
-  "image": "https://elitehubs.com/cdn/shop/files/1024_37.png?v=1737530311&width=533",
+  "image": "https://elitehubs.com/cdn/shop/files/1024_37.png?v=1737530311",
   "price_inr": 289355,
   "day": "2026-12-26",
   "stock": "in stock"
@@ -82775,7 +82775,7 @@
   "price_inr": 31499,
   "day": "2026-12-26",
   "stock": "in stock",
-  "image": "https://i.pepita.hu/images/product/30434114/product-image_175502183_500x500.jpg"
+  "image": "https://i.pepita.hu/images/product/30434114/product-image_175502183_1200x630.jpg"
  },
  {
   "category": "RAM",
@@ -83289,7 +83289,7 @@
   "source": "Green Apple Compunet",
   "url": "https://greenapplecompunet.com/product/asus-dual-rtx-5070-12gb-gddr7-oc-edition-graphics-card/",
   "specs": "RTX 5070, 12GB GDDR7, 6144 CUDA cores, dual fan",
-  "image": "https://www.prevo.lt/images/uploader/as/428x571.g/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586",
+  "image": "https://www.prevo.lt/images/uploader/as/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586",
   "price_inr": 118990,
   "day": "2026-12-26",
   "stock": "in stock"
@@ -85666,7 +85666,7 @@
   "source": "Vedant Computers",
   "url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-16gb-16gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk16gx4m1e3200c16",
   "specs": "16GB (1x16GB), DDR4-3200, CL16, low-profile UDIMM",
-  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M1E3200C16/Gallery/VENG_LPX_BLK_02.webp",
   "price_inr": 11100,
   "day": "2026-12-26",
   "stock": "in stock"
@@ -86815,7 +86815,7 @@
    "rating": "80 Plus Gold",
    "modular": "Fully Modular"
   },
-  "image": "https://dawgflex.com/cdn/shop/files/daWg-P1000G-Pic-1_d16f308c-34aa-4cdf-903b-73e55f99aa52.png?v=1783666493&width=400",
+  "image": "https://dawgflex.com/cdn/shop/files/daWg-P1000G-Pic-1_d16f308c-34aa-4cdf-903b-73e55f99aa52.png?v=1783666493",
   "price_inr": 10680,
   "day": "2026-12-26",
   "stock": "in stock"
@@ -87724,7 +87724,7 @@
   "source": "The IT Gear",
   "url": "https://theitgear.com/graphics-card/asus-prime-geforce-rtx-5070-oc-12gb-graphics-card",
   "specs": "GeForce RTX 5070 Prime OC, 12GB GDDR7, triple-fan",
-  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=500,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2",
+  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=1200,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2",
   "price_inr": 126399,
   "day": "2026-12-26",
   "stock": "in stock"
@@ -88074,7 +88074,7 @@
   "source": "TheITDepot",
   "url": "https://www.theitdepot.com/Hardware/ant_esports_fg_750_80_plus_750w_gold_psu",
   "specs": "750W, 80 Plus Gold",
-  "image": "https://vishalperipherals.com/cdn/shop/files/71V_rWRlU-L._SL1500_1631a3ec-a788-4462-81d8-3d8dcd5ac539.jpg?v=1763635640&width=533",
+  "image": "https://vishalperipherals.com/cdn/shop/files/71V_rWRlU-L._SL1500_1631a3ec-a788-4462-81d8-3d8dcd5ac539.jpg?v=1763635640",
   "price_inr": 5525,
   "day": "2026-12-26",
   "stock": "in stock"
@@ -88694,7 +88694,7 @@
   "source": "Comzone",
   "url": "https://comzone.in/product/adata-xpg-lancer-blade-16gb-5600mhz-cl46-ddr5-ram/",
   "specs": "16GB (1x16GB) DDR5 5600MHz CL46",
-  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2-400x400.png",
+  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2.png",
   "price_inr": 24500,
   "day": "2026-12-27",
   "stock": "in stock"
@@ -88730,7 +88730,7 @@
   "source": "Comzone",
   "url": "https://comzone.in/product/ant-esports-ice-c621-argb-120mm-dual-tower-cpu-air-cooler/",
   "specs": "Air, 120mm dual tower, ARGB, black",
-  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809&width=400",
+  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809",
   "price_inr": 2600,
   "day": "2026-12-27",
   "stock": "in stock"
@@ -88754,7 +88754,7 @@
   "source": "Comzone",
   "url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
   "specs": "CMK32GX4M2E3200C16, 2x16GB DDR4-3200 CL16 1.35V UDIMM, Intel XMP 2.0, aluminium heatspreader, limited lifetime warranty",
-  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK32GX4M2E3200C16/Gallery/VENG_LPX_BLK_02.webp",
   "price_inr": 26300,
   "day": "2026-12-27",
   "stock": "in stock"
@@ -89056,7 +89056,7 @@
   "price_inr": 31499,
   "day": "2026-12-27",
   "stock": "in stock",
-  "image": "https://i.pepita.hu/images/product/30434114/product-image_175502183_500x500.jpg"
+  "image": "https://i.pepita.hu/images/product/30434114/product-image_175502183_1200x630.jpg"
  },
  {
   "category": "RAM",
@@ -89611,7 +89611,7 @@
   "source": "The IT Gear",
   "url": "https://theitgear.com/graphics-card/asus-prime-geforce-rtx-5070-oc-12gb-graphics-card",
   "specs": "GeForce RTX 5070 Prime OC, 12GB GDDR7, triple-fan",
-  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=500,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2",
+  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=1200,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2",
   "price_inr": 126399,
   "day": "2026-12-27",
   "stock": "in stock"
@@ -90077,7 +90077,7 @@
   "url": "https://shop.clarioncomputers.in/product/hikvision-t300s-2tb-portable-ssd",
   "specs": "2TB portable USB SSD",
   "stock": "in stock",
-  "image": "https://cdn.zeptonow.com/production/ik-seo/tr:w-470,ar-679-679,pr-true,f-auto,q-40,dpr-2/cms/product_variant/4a803521-fc9a-4684-a5dc-c0c8f97e9c9c/Hikvision-2-TB-Portable-External-SSD-Metal-Body-USB-3-1-Shock-Drop-Protection-USB-Type-C-T300S.jpg"
+  "image": "https://cdn.zeptonow.com/production/ik-seo/tr:w-1080,ar-679-679,pr-true,f-auto,q-40,dpr-2/cms/product_variant/4a803521-fc9a-4684-a5dc-c0c8f97e9c9c/Hikvision-2-TB-Portable-External-SSD-Metal-Body-USB-3-1-Shock-Drop-Protection-USB-Type-C-T300S.jpg"
  },
  {
   "category": "SSD",
@@ -91247,7 +91247,7 @@
   "source": "Clarion Computers",
   "url": "https://shop.clarioncomputers.in/product/xpg-novakey-64gb-32gb-x-2-6400mhz-ddr4-dual-chanel-desktop-memory",
   "specs": "64GB (2x32GB) DDR5-6400 CL32 32-39-39, Intel XMP 3.0 + AMD EXPO, Infinity Mirror RGB, AX5U6400C3232G-DCNKRBK",
-  "image": "https://cloudflare.shopincdn.ovh/tecnowow/cache/images/_product_catalogue_/4/3/0/4/6/480x480_q92_png9_cr0_fix1/xpg_novakey_rgb_ddr5_p_2000x2000_03-1-(1).png",
+  "image": "https://cloudflare.shopincdn.ovh/tecnowow/cache/images/_product_catalogue_/4/3/0/4/6/1200x1200_q92_png9_cr0_fix1/xpg_novakey_rgb_ddr5_p_2000x2000_03-1-(1).png",
   "price_inr": 137790,
   "day": "2026-12-27",
   "stock": "in stock"
@@ -92248,7 +92248,7 @@
    "refresh_rate": "60Hz",
    "panel": "IPS"
   },
-  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501-480x480.jpg",
+  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501.jpg",
   "price_inr": 15490,
   "day": "2026-12-27",
   "stock": "in stock"
@@ -93532,7 +93532,7 @@
   "source": "EliteHubs",
   "url": "https://elitehubs.com/products/msi-mag-coreliquid-a13-argb-240mm-cpu-liquid-cooler-black",
   "specs": "AIO liquid, 240mm radiator, ARGB, black",
-  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=516,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png",
+  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=1200,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png",
   "price_inr": 5595,
   "day": "2026-12-27",
   "stock": "in stock"
@@ -93544,7 +93544,7 @@
   "source": "EliteHubs",
   "url": "https://elitehubs.com/products/msi-geforce-rtx-5080-gaming-trio-oc-16gb-nvidia-graphic-card",
   "specs": "RTX 5080, 16GB GDDR7 256-bit, boost 2700 MHz, 10752 CUDA cores, G5080-16GTC",
-  "image": "https://elitehubs.com/cdn/shop/files/1024_37.png?v=1737530311&width=533",
+  "image": "https://elitehubs.com/cdn/shop/files/1024_37.png?v=1737530311",
   "price_inr": 289355,
   "day": "2026-12-27",
   "stock": "in stock"
@@ -93789,7 +93789,7 @@
   "source": "Green Apple Compunet",
   "url": "https://greenapplecompunet.com/product/asus-dual-rtx-5070-12gb-gddr7-oc-edition-graphics-card/",
   "specs": "RTX 5070, 12GB GDDR7, 6144 CUDA cores, dual fan",
-  "image": "https://www.prevo.lt/images/uploader/as/428x571.g/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586",
+  "image": "https://www.prevo.lt/images/uploader/as/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586",
   "price_inr": 118990,
   "day": "2026-12-27",
   "stock": "in stock"
@@ -96799,7 +96799,7 @@
   "source": "TheITDepot",
   "url": "https://www.theitdepot.com/Hardware/ant_esports_fg_750_80_plus_750w_gold_psu",
   "specs": "750W, 80 Plus Gold",
-  "image": "https://vishalperipherals.com/cdn/shop/files/71V_rWRlU-L._SL1500_1631a3ec-a788-4462-81d8-3d8dcd5ac539.jpg?v=1763635640&width=533",
+  "image": "https://vishalperipherals.com/cdn/shop/files/71V_rWRlU-L._SL1500_1631a3ec-a788-4462-81d8-3d8dcd5ac539.jpg?v=1763635640",
   "price_inr": 5525,
   "day": "2026-12-27",
   "stock": "in stock"
@@ -96907,7 +96907,7 @@
   "source": "TheITDepot",
   "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7-13700kf_processor?limit=75",
   "specs": "16 cores / 24 threads, Socket LGA1700, unlocked, no integrated graphics",
-  "image": "https://atehno.md/files/items/thumb_500x500_atehno-pc-cpu-intel-core-i713700kf-98579020597321.png",
+  "image": "https://atehno.md/files/items/atehno-pc-cpu-intel-core-i713700kf-98579020597321.png",
   "price_inr": 40999,
   "day": "2026-12-27",
   "stock": "in stock"
@@ -96999,7 +96999,7 @@
   "source": "Vedant Computers",
   "url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-16gb-16gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk16gx4m1e3200c16",
   "specs": "16GB (1x16GB), DDR4-3200, CL16, low-profile UDIMM",
-  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M1E3200C16/Gallery/VENG_LPX_BLK_02.webp",
   "price_inr": 11100,
   "day": "2026-12-27",
   "stock": "in stock"
@@ -97222,7 +97222,7 @@
   "url": "https://mdcomputers.in/product/nzxt-c1200-gold-modular-smps-pa-2g2bb-uk",
   "specs": "1200W, 80 Plus Gold, ATX 3.1, 12V-2x6 600W, 135mm FDB fan with Zero Fan Mode, Japanese capacitors, 10-year warranty",
   "stock": "in stock",
-  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=516,format=auto/images/avante/PA-2G2BB-UK.png"
+  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=1200,format=auto/images/avante/PA-2G2BB-UK.png"
  },
  {
   "category": "PSU",
@@ -98151,7 +98151,7 @@
    "form_factor": "M.2 2280",
    "interface": "PCIe Gen4 NVMe"
   },
-  "image": "https://elitehubs.com/cdn/shop/files/aleg-960-4tcs-image-2.jpg?v=1746188201&width=533"
+  "image": "https://elitehubs.com/cdn/shop/files/aleg-960-4tcs-image-2.jpg?v=1746188201"
  },
  {
   "category": "SSD",
@@ -99480,7 +99480,7 @@
   "url": "https://www.vedantcomputers.com/intel-arc-a770-16gb-gddr6-graphics-card",
   "stock": "out of stock",
   "specs": "Arc A770, 16GB GDDR6 256-bit, 32 Xe-cores, 2100 MHz, 225W, PCIe 4.0 x16",
-  "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/intel/graphics-card/arc-a770-16gb/arc-770-16gb-2-350x350.jpg"
+  "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/intel/graphics-card/arc-a770-16gb/arc-770-16gb-2-800x800.jpg"
  },
  {
   "category": "Motherboard",
@@ -101011,7 +101011,7 @@
   "url": "https://mdcomputers.in/product/intel-i5-13500-bx8071513500-desktop-processor",
   "stock": "out of stock",
   "specs": "14 cores (6P+8E)/20 threads, LGA1700, up to 4.8 GHz, UHD Graphics 770, 65W",
-  "image": "https://defis.ua/image/cache/webp/catalog/2/23/23564-500x500.webp"
+  "image": "https://defis.ua/image/cache/webp/catalog/2/23/23564.webp"
  },
  {
   "category": "Cabinet",
@@ -101309,7 +101309,7 @@
    "rating": "80 Plus Gold",
    "modular": "Fully Modular"
   },
-  "image": "https://dawgflex.com/cdn/shop/files/daWg-P1000G-Pic-1_d16f308c-34aa-4cdf-903b-73e55f99aa52.png?v=1783666493&width=400"
+  "image": "https://dawgflex.com/cdn/shop/files/daWg-P1000G-Pic-1_d16f308c-34aa-4cdf-903b-73e55f99aa52.png?v=1783666493"
  },
  {
   "category": "SSD",
@@ -103292,7 +103292,7 @@
   "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5060ti-o8g",
   "stock": "out of stock",
   "specs": "RTX 5060 Ti, 8GB GDDR7, triple fan",
-  "image": "https://www.prevo.lt/images/uploader/as/428x571.g/asus-prime-geforce-rtx-5060-ti-8gb-gddr7-oc-edition-nvidia-8-gb-geforce-rtx-5060-ti-gddr7-hdmi-ports-quantity-1-pci-express-50-2.png?v=1777354298"
+  "image": "https://www.prevo.lt/images/uploader/as/asus-prime-geforce-rtx-5060-ti-8gb-gddr7-oc-edition-nvidia-8-gb-geforce-rtx-5060-ti-gddr7-hdmi-ports-quantity-1-pci-express-50-2.png?v=1777354298"
  },
  {
   "category": "PSU",
@@ -105521,7 +105521,7 @@
   "source": "Clarion Computers",
   "url": "https://shop.clarioncomputers.in/product/xpg-novakey-64gb-32gb-x-2-6400mhz-ddr4-dual-chanel-desktop-memory",
   "specs": "64GB (2x32GB) DDR5-6400 CL32 32-39-39, Intel XMP 3.0 + AMD EXPO, Infinity Mirror RGB, AX5U6400C3232G-DCNKRBK",
-  "image": "https://cloudflare.shopincdn.ovh/tecnowow/cache/images/_product_catalogue_/4/3/0/4/6/480x480_q92_png9_cr0_fix1/xpg_novakey_rgb_ddr5_p_2000x2000_03-1-(1).png",
+  "image": "https://cloudflare.shopincdn.ovh/tecnowow/cache/images/_product_catalogue_/4/3/0/4/6/1200x1200_q92_png9_cr0_fix1/xpg_novakey_rgb_ddr5_p_2000x2000_03-1-(1).png",
   "price_inr": 137790,
   "day": "2026-12-28",
   "stock": "in stock"
@@ -106230,7 +106230,7 @@
   "price_inr": 18999,
   "day": "2026-12-28",
   "stock": "in stock",
-  "image": "https://cdn.zeptonow.com/production/ik-seo/tr:w-470,ar-679-679,pr-true,f-auto,q-40,dpr-2/cms/product_variant/4a803521-fc9a-4684-a5dc-c0c8f97e9c9c/Hikvision-2-TB-Portable-External-SSD-Metal-Body-USB-3-1-Shock-Drop-Protection-USB-Type-C-T300S.jpg"
+  "image": "https://cdn.zeptonow.com/production/ik-seo/tr:w-1080,ar-679-679,pr-true,f-auto,q-40,dpr-2/cms/product_variant/4a803521-fc9a-4684-a5dc-c0c8f97e9c9c/Hikvision-2-TB-Portable-External-SSD-Metal-Body-USB-3-1-Shock-Drop-Protection-USB-Type-C-T300S.jpg"
  },
  {
   "category": "CPU",
@@ -106660,7 +106660,7 @@
    "refresh_rate": "60Hz",
    "panel": "IPS"
   },
-  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501-480x480.jpg",
+  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501.jpg",
   "price_inr": 15490,
   "day": "2026-12-28",
   "stock": "in stock"
@@ -108003,7 +108003,7 @@
   "source": "Comzone",
   "url": "https://comzone.in/product/adata-xpg-lancer-blade-16gb-5600mhz-cl46-ddr5-ram/",
   "specs": "16GB (1x16GB) DDR5 5600MHz CL46",
-  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2-400x400.png",
+  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2.png",
   "price_inr": 24500,
   "day": "2026-12-28",
   "stock": "in stock"
@@ -108039,7 +108039,7 @@
   "source": "Comzone",
   "url": "https://comzone.in/product/ant-esports-ice-c621-argb-120mm-dual-tower-cpu-air-cooler/",
   "specs": "Air, 120mm dual tower, ARGB, black",
-  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809&width=400",
+  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809",
   "price_inr": 2600,
   "day": "2026-12-28",
   "stock": "in stock"
@@ -108063,7 +108063,7 @@
   "source": "Comzone",
   "url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
   "specs": "CMK32GX4M2E3200C16, 2x16GB DDR4-3200 CL16 1.35V UDIMM, Intel XMP 2.0, aluminium heatspreader, limited lifetime warranty",
-  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK32GX4M2E3200C16/Gallery/VENG_LPX_BLK_02.webp",
   "price_inr": 26300,
   "day": "2026-12-28",
   "stock": "in stock"
@@ -108448,7 +108448,7 @@
   "source": "EliteHubs",
   "url": "https://elitehubs.com/products/msi-mag-coreliquid-a13-argb-240mm-cpu-liquid-cooler-black",
   "specs": "AIO liquid, 240mm radiator, ARGB, black",
-  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=516,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png",
+  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=1200,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png",
   "price_inr": 5595,
   "day": "2026-12-28",
   "stock": "in stock"
@@ -108460,7 +108460,7 @@
   "source": "EliteHubs",
   "url": "https://elitehubs.com/products/msi-geforce-rtx-5080-gaming-trio-oc-16gb-nvidia-graphic-card",
   "specs": "RTX 5080, 16GB GDDR7 256-bit, boost 2700 MHz, 10752 CUDA cores, G5080-16GTC",
-  "image": "https://elitehubs.com/cdn/shop/files/1024_37.png?v=1737530311&width=533",
+  "image": "https://elitehubs.com/cdn/shop/files/1024_37.png?v=1737530311",
   "price_inr": 289355,
   "day": "2026-12-28",
   "stock": "in stock"
@@ -108705,7 +108705,7 @@
   "price_inr": 31499,
   "day": "2026-12-28",
   "stock": "in stock",
-  "image": "https://i.pepita.hu/images/product/30434114/product-image_175502183_500x500.jpg"
+  "image": "https://i.pepita.hu/images/product/30434114/product-image_175502183_1200x630.jpg"
  },
  {
   "category": "RAM",
@@ -109219,7 +109219,7 @@
   "source": "Green Apple Compunet",
   "url": "https://greenapplecompunet.com/product/asus-dual-rtx-5070-12gb-gddr7-oc-edition-graphics-card/",
   "specs": "RTX 5070, 12GB GDDR7, 6144 CUDA cores, dual fan",
-  "image": "https://www.prevo.lt/images/uploader/as/428x571.g/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586",
+  "image": "https://www.prevo.lt/images/uploader/as/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586",
   "price_inr": 118990,
   "day": "2026-12-28",
   "stock": "in stock"
@@ -112346,7 +112346,7 @@
   "source": "The IT Gear",
   "url": "https://theitgear.com/graphics-card/asus-prime-geforce-rtx-5070-oc-12gb-graphics-card",
   "specs": "GeForce RTX 5070 Prime OC, 12GB GDDR7, triple-fan",
-  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=500,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2",
+  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=1200,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2",
   "price_inr": 126399,
   "day": "2026-12-28",
   "stock": "in stock"
@@ -112684,7 +112684,7 @@
   "source": "TheITDepot",
   "url": "https://www.theitdepot.com/Hardware/ant_esports_fg_750_80_plus_750w_gold_psu",
   "specs": "750W, 80 Plus Gold",
-  "image": "https://vishalperipherals.com/cdn/shop/files/71V_rWRlU-L._SL1500_1631a3ec-a788-4462-81d8-3d8dcd5ac539.jpg?v=1763635640&width=533",
+  "image": "https://vishalperipherals.com/cdn/shop/files/71V_rWRlU-L._SL1500_1631a3ec-a788-4462-81d8-3d8dcd5ac539.jpg?v=1763635640",
   "price_inr": 5525,
   "day": "2026-12-28",
   "stock": "in stock"
@@ -112792,7 +112792,7 @@
   "source": "TheITDepot",
   "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7-13700kf_processor?limit=75",
   "specs": "16 cores / 24 threads, Socket LGA1700, unlocked, no integrated graphics",
-  "image": "https://atehno.md/files/items/thumb_500x500_atehno-pc-cpu-intel-core-i713700kf-98579020597321.png",
+  "image": "https://atehno.md/files/items/atehno-pc-cpu-intel-core-i713700kf-98579020597321.png",
   "price_inr": 40999,
   "day": "2026-12-28",
   "stock": "in stock"
@@ -113033,7 +113033,7 @@
   "source": "Vedant Computers",
   "url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-16gb-16gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk16gx4m1e3200c16",
   "specs": "16GB (1x16GB), DDR4-3200, CL16, low-profile UDIMM",
-  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M1E3200C16/Gallery/VENG_LPX_BLK_02.webp",
   "price_inr": 11100,
   "day": "2026-12-28",
   "stock": "in stock"
@@ -113373,7 +113373,7 @@
   "source": "Green Apple Compunet",
   "url": "https://greenapplecompunet.com/product/asus-dual-rtx-5070-12gb-gddr7-oc-edition-graphics-card/",
   "specs": "RTX 5070, 12GB GDDR7, 6144 CUDA cores, dual fan",
-  "image": "https://www.prevo.lt/images/uploader/as/428x571.g/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586",
+  "image": "https://www.prevo.lt/images/uploader/as/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586",
   "price_inr": 118990,
   "day": "2026-12-29",
   "stock": "in stock"
@@ -113415,7 +113415,7 @@
   "source": "The IT Gear",
   "url": "https://theitgear.com/graphics-card/asus-prime-geforce-rtx-5070-oc-12gb-graphics-card",
   "specs": "GeForce RTX 5070 Prime OC, 12GB GDDR7, triple-fan",
-  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=500,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2",
+  "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=1200,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2",
   "price_inr": 126399,
   "day": "2026-12-29",
   "stock": "in stock"
@@ -114661,7 +114661,7 @@
   "source": "TheITDepot",
   "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7-13700kf_processor?limit=75",
   "specs": "16 cores / 24 threads, Socket LGA1700, unlocked, no integrated graphics",
-  "image": "https://atehno.md/files/items/thumb_500x500_atehno-pc-cpu-intel-core-i713700kf-98579020597321.png",
+  "image": "https://atehno.md/files/items/atehno-pc-cpu-intel-core-i713700kf-98579020597321.png",
   "price_inr": 40999,
   "day": "2026-12-29",
   "stock": "in stock"
@@ -115195,7 +115195,7 @@
   "source": "EliteHubs",
   "url": "https://elitehubs.com/products/msi-geforce-rtx-5080-gaming-trio-oc-16gb-nvidia-graphic-card",
   "specs": "RTX 5080, 16GB GDDR7 256-bit, boost 2700 MHz, 10752 CUDA cores, G5080-16GTC",
-  "image": "https://elitehubs.com/cdn/shop/files/1024_37.png?v=1737530311&width=533",
+  "image": "https://elitehubs.com/cdn/shop/files/1024_37.png?v=1737530311",
   "price_inr": 289355,
   "day": "2026-12-29",
   "stock": "in stock"
@@ -115382,7 +115382,7 @@
   "source": "Comzone",
   "url": "https://comzone.in/product/adata-xpg-lancer-blade-16gb-5600mhz-cl46-ddr5-ram/",
   "specs": "16GB (1x16GB) DDR5 5600MHz CL46",
-  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2-400x400.png",
+  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2.png",
   "price_inr": 24500,
   "day": "2026-12-29",
   "stock": "in stock"
@@ -115466,7 +115466,7 @@
   "source": "Clarion Computers",
   "url": "https://shop.clarioncomputers.in/product/xpg-novakey-64gb-32gb-x-2-6400mhz-ddr4-dual-chanel-desktop-memory",
   "specs": "64GB (2x32GB) DDR5-6400 CL32 32-39-39, Intel XMP 3.0 + AMD EXPO, Infinity Mirror RGB, AX5U6400C3232G-DCNKRBK",
-  "image": "https://cloudflare.shopincdn.ovh/tecnowow/cache/images/_product_catalogue_/4/3/0/4/6/480x480_q92_png9_cr0_fix1/xpg_novakey_rgb_ddr5_p_2000x2000_03-1-(1).png",
+  "image": "https://cloudflare.shopincdn.ovh/tecnowow/cache/images/_product_catalogue_/4/3/0/4/6/1200x1200_q92_png9_cr0_fix1/xpg_novakey_rgb_ddr5_p_2000x2000_03-1-(1).png",
   "price_inr": 137790,
   "day": "2026-12-29",
   "stock": "in stock"
@@ -115675,7 +115675,7 @@
   "source": "Comzone",
   "url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
   "specs": "CMK32GX4M2E3200C16, 2x16GB DDR4-3200 CL16 1.35V UDIMM, Intel XMP 2.0, aluminium heatspreader, limited lifetime warranty",
-  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK32GX4M2E3200C16/Gallery/VENG_LPX_BLK_02.webp",
   "price_inr": 26300,
   "day": "2026-12-29",
   "stock": "in stock"
@@ -116024,7 +116024,7 @@
   "price_inr": 31499,
   "day": "2026-12-29",
   "stock": "in stock",
-  "image": "https://i.pepita.hu/images/product/30434114/product-image_175502183_500x500.jpg"
+  "image": "https://i.pepita.hu/images/product/30434114/product-image_175502183_1200x630.jpg"
  },
  {
   "category": "RAM",
@@ -116849,7 +116849,7 @@
   "brand": "Gigabyte",
   "part": "Gigabyte RTX 5070 Aero OC 12GB GDDR7 Graphics Card (White)",
   "specs": "RTX 5070, 12GB GDDR7, white",
-  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=516,format=auto/images/avante/GeForce-RTX-5070-AERO-OC-12G-03.png",
+  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=1200,format=auto/images/avante/GeForce-RTX-5070-AERO-OC-12G-03.png",
   "price_inr": 117590,
   "source": "ModxComputers",
   "day": "2026-12-29",
@@ -119076,7 +119076,7 @@
   "price_inr": 18999,
   "day": "2026-12-29",
   "stock": "in stock",
-  "image": "https://cdn.zeptonow.com/production/ik-seo/tr:w-470,ar-679-679,pr-true,f-auto,q-40,dpr-2/cms/product_variant/4a803521-fc9a-4684-a5dc-c0c8f97e9c9c/Hikvision-2-TB-Portable-External-SSD-Metal-Body-USB-3-1-Shock-Drop-Protection-USB-Type-C-T300S.jpg"
+  "image": "https://cdn.zeptonow.com/production/ik-seo/tr:w-1080,ar-679-679,pr-true,f-auto,q-40,dpr-2/cms/product_variant/4a803521-fc9a-4684-a5dc-c0c8f97e9c9c/Hikvision-2-TB-Portable-External-SSD-Metal-Body-USB-3-1-Shock-Drop-Protection-USB-Type-C-T300S.jpg"
  },
  {
   "category": "SSD",
@@ -119420,7 +119420,7 @@
    "refresh_rate": "60Hz",
    "panel": "IPS"
   },
-  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501-480x480.jpg",
+  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501.jpg",
   "price_inr": 15490,
   "day": "2026-12-29",
   "stock": "in stock"
@@ -120101,7 +120101,7 @@
   "source": "Comzone",
   "url": "https://comzone.in/product/ant-esports-ice-c621-argb-120mm-dual-tower-cpu-air-cooler/",
   "specs": "Air, 120mm dual tower, ARGB, black",
-  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809&width=400",
+  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809",
   "price_inr": 2600,
   "day": "2026-12-29",
   "stock": "in stock"
@@ -120283,7 +120283,7 @@
   "source": "EliteHubs",
   "url": "https://elitehubs.com/products/msi-mag-coreliquid-a13-argb-240mm-cpu-liquid-cooler-black",
   "specs": "AIO liquid, 240mm radiator, ARGB, black",
-  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=516,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png",
+  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=1200,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png",
   "price_inr": 5595,
   "day": "2026-12-29",
   "stock": "in stock"
@@ -122828,7 +122828,7 @@
   "source": "TheITDepot",
   "url": "https://www.theitdepot.com/Hardware/ant_esports_fg_750_80_plus_750w_gold_psu",
   "specs": "750W, 80 Plus Gold",
-  "image": "https://vishalperipherals.com/cdn/shop/files/71V_rWRlU-L._SL1500_1631a3ec-a788-4462-81d8-3d8dcd5ac539.jpg?v=1763635640&width=533",
+  "image": "https://vishalperipherals.com/cdn/shop/files/71V_rWRlU-L._SL1500_1631a3ec-a788-4462-81d8-3d8dcd5ac539.jpg?v=1763635640",
   "price_inr": 5525,
   "day": "2026-12-29",
   "stock": "in stock"
@@ -123286,7 +123286,7 @@
   "source": "Vedant Computers",
   "url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-16gb-16gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk16gx4m1e3200c16",
   "specs": "16GB (1x16GB), DDR4-3200, CL16, low-profile UDIMM",
-  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M1E3200C16/Gallery/VENG_LPX_BLK_02.webp",
   "price_inr": 11100,
   "day": "2026-12-29",
   "stock": "in stock"
@@ -124760,7 +124760,7 @@
   "url": "https://mdcomputers.in/product/intel-i5-13500-bx8071513500-desktop-processor",
   "stock": "out of stock",
   "specs": "14 cores (6P+8E)/20 threads, LGA1700, up to 4.8 GHz, UHD Graphics 770, 65W",
-  "image": "https://defis.ua/image/cache/webp/catalog/2/23/23564-500x500.webp"
+  "image": "https://defis.ua/image/cache/webp/catalog/2/23/23564.webp"
  },
  {
   "category": "CPU",
@@ -125891,7 +125891,7 @@
   "url": "https://mdcomputers.in/product/nzxt-c1200-gold-modular-smps-pa-2g2bb-uk",
   "specs": "1200W, 80 Plus Gold, ATX 3.1, 12V-2x6 600W, 135mm FDB fan with Zero Fan Mode, Japanese capacitors, 10-year warranty",
   "stock": "in stock",
-  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=516,format=auto/images/avante/PA-2G2BB-UK.png"
+  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=1200,format=auto/images/avante/PA-2G2BB-UK.png"
  },
  {
   "category": "PSU",
@@ -129082,7 +129082,7 @@
   "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5060ti-o8g",
   "stock": "out of stock",
   "specs": "RTX 5060 Ti, 8GB GDDR7, triple fan",
-  "image": "https://www.prevo.lt/images/uploader/as/428x571.g/asus-prime-geforce-rtx-5060-ti-8gb-gddr7-oc-edition-nvidia-8-gb-geforce-rtx-5060-ti-gddr7-hdmi-ports-quantity-1-pci-express-50-2.png?v=1777354298"
+  "image": "https://www.prevo.lt/images/uploader/as/asus-prime-geforce-rtx-5060-ti-8gb-gddr7-oc-edition-nvidia-8-gb-geforce-rtx-5060-ti-gddr7-hdmi-ports-quantity-1-pci-express-50-2.png?v=1777354298"
  },
  {
   "category": "Monitor",
@@ -129279,7 +129279,7 @@
   "url": "https://www.vedantcomputers.com/intel-arc-a770-16gb-gddr6-graphics-card",
   "stock": "out of stock",
   "specs": "Arc A770, 16GB GDDR6 256-bit, 32 Xe-cores, 2100 MHz, 225W, PCIe 4.0 x16",
-  "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/intel/graphics-card/arc-a770-16gb/arc-770-16gb-2-350x350.jpg"
+  "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/intel/graphics-card/arc-a770-16gb/arc-770-16gb-2-800x800.jpg"
  },
  {
   "category": "Monitor",
@@ -130008,7 +130008,7 @@
   "url": "https://mdcomputers.in/product/corsair-vengeance-lpx-32gb-ddr4-cmk32gx4m2e3200c16",
   "stock": "in stock",
   "specs": "CMK32GX4M2E3200C16, 2x16GB DDR4-3200 CL16 1.35V UDIMM, Intel XMP 2.0, aluminium heatspreader, limited lifetime warranty",
-  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp"
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK32GX4M2E3200C16/Gallery/VENG_LPX_BLK_02.webp"
  },
  {
   "category": "GPU",
@@ -130594,7 +130594,7 @@
   "price_inr": 19249,
   "source": "PrimeABGB",
   "day": "2026-12-30",
-  "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Intel-Core-i9-11900F-11th-Generation-Rocket-Lake-Processor-OEM-Pack-no-Stock-Cooler-300x300.jpg",
+  "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Intel-Core-i9-11900F-11th-Generation-Rocket-Lake-Processor-OEM-Pack-no-Stock-Cooler.jpg",
   "specs": "8 cores/16 threads, 2.50GHz base/5.20GHz max turbo, LGA1200, 16MB Smart Cache, 65W, DDR4-3200, no iGPU, OEM pack no cooler",
   "url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i9-11900f-11th-generation-rocket-lake-processor-oem-pack-no-stock-cooler/",
   "stock": "out of stock"
@@ -130834,7 +130834,7 @@
   "price_inr": 66882,
   "source": "PrimeABGB",
   "day": "2026-12-30",
-  "image": "https://cdn11.bigcommerce.com/s-ms4wz8cgi2/images/stencil/590x590/products/128564/38633/RTX_5060_Ti_Battle_AX_DUO_16GB-V__57016.1759202605.jpg?c=1",
+  "image": "https://cdn11.bigcommerce.com/s-ms4wz8cgi2/images/stencil/1280x1280/products/128564/38633/RTX_5060_Ti_Battle_AX_DUO_16GB-V__57016.1759202605.jpg?c=1",
   "specs": "RTX 5060 Ti, 16GB GDDR7, 128-bit, 4608 CUDA cores, boost 2572MHz, 180W, dual-fan",
   "url": "https://www.primeabgb.com/online-price-reviews-india/colorful-geforce-rtx-5060-ti-battle-ax-duo-16gb-v-graphics-card/",
   "stock": "out of stock"
@@ -131158,7 +131158,7 @@
   "price_inr": 32521,
   "source": "PrimeABGB",
   "day": "2026-12-30",
-  "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Adata-Legend-900-Pro-2TB-NVMe-Gen4-SSD-SLEG-900P-2TCS-300x300.png",
+  "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Adata-Legend-900-Pro-2TB-NVMe-Gen4-SSD-SLEG-900P-2TCS.png",
   "specs": {
    "capacity": "2TB",
    "form_factor": "M.2 2280",
@@ -131179,7 +131179,7 @@
   "price_inr": 16260,
   "source": "PrimeABGB",
   "day": "2026-12-30",
-  "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/ADATA-Ultimate-SU650-1TB-M.2-SATA-Internal-SSD-ASU650NS38-1TT-C-300x300.jpg",
+  "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/ADATA-Ultimate-SU650-1TB-M.2-SATA-Internal-SSD-ASU650NS38-1TT-C.jpg",
   "specs": {
    "capacity": "1TB",
    "form_factor": "M.2 2280",
@@ -131200,7 +131200,7 @@
   "price_inr": 19763,
   "source": "PrimeABGB",
   "day": "2026-12-30",
-  "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Adata-Ultimate-SU800-1TB-SATA-III-Internal-Solid-State-Drive-ASU800SS-1TT-C-300x300.jpg",
+  "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Adata-Ultimate-SU800-1TB-SATA-III-Internal-Solid-State-Drive-ASU800SS-1TT-C.jpg",
   "specs": {
    "capacity": "1TB",
    "form_factor": "2.5-inch",
@@ -131221,7 +131221,7 @@
   "price_inr": 19797,
   "source": "PrimeABGB",
   "day": "2026-12-30",
-  "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Corsair-1TB-MP600-ELITE-NVMe-PCIe-4.0-M.2-Internal-SSD-Heatsink-CSSD-F1000GBMP600EHS-300x300.jpg",
+  "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Corsair-1TB-MP600-ELITE-NVMe-PCIe-4.0-M.2-Internal-SSD-Heatsink-CSSD-F1000GBMP600EHS.jpg",
   "specs": {
    "capacity": "1TB",
    "form_factor": "M.2 2280 with heatsink",
@@ -131242,7 +131242,7 @@
   "price_inr": 31907,
   "source": "PrimeABGB",
   "day": "2026-12-30",
-  "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Corsair-2TB-MP600-ELITE-NVMe-PCIe-4.0-M.2-Internal-SSD-CSSD-F2000GBMP600ENH-300x300.jpg",
+  "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Corsair-2TB-MP600-ELITE-NVMe-PCIe-4.0-M.2-Internal-SSD-CSSD-F2000GBMP600ENH.jpg",
   "specs": {
    "capacity": "2TB",
    "form_factor": "M.2 2280, no heatsink",
@@ -131325,7 +131325,7 @@
   "price_inr": 15500,
   "source": "PrimeABGB",
   "day": "2026-12-30",
-  "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Corsair-RM1000x-Gold-ATX-3.1-1000W-Fully-Modular-Power-Supply-CP-9020271-IN-300x300.jpg",
+  "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Corsair-RM1000x-Gold-ATX-3.1-1000W-Fully-Modular-Power-Supply-CP-9020271-IN.jpg",
   "specs": {
    "wattage": "1000W",
    "efficiency": "Cybenetics Gold",
@@ -131346,7 +131346,7 @@
   "price_inr": 20799,
   "source": "PrimeABGB",
   "day": "2026-12-30",
-  "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Corsair-SF-Series-SF1000-Fully-Modular-80-Plus-Platinum-ATX-3.1-SFX-Power-Supply-CP-9020257-IN-300x300.jpg",
+  "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Corsair-SF-Series-SF1000-Fully-Modular-80-Plus-Platinum-ATX-3.1-SFX-Power-Supply-CP-9020257-IN.jpg",
   "specs": {
    "wattage": "1000W",
    "efficiency": "80 PLUS / Cybenetics Platinum",
@@ -131449,7 +131449,7 @@
   "price_inr": 6500,
   "source": "MDComputers",
   "day": "2026-12-30",
-  "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/ant-esports/power-supply/fg850-v2/fg850-v2-1-350x350.jpg",
+  "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/ant-esports/power-supply/fg850-v2/fg850-v2-1-800x800.jpg",
   "specs": {
    "wattage": "850W",
    "efficiency": "80 PLUS Gold",
