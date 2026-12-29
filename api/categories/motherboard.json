@@ -3560,10 +3560,10 @@
    ]
   }
  ],
- "records": 9878,
+ "records": 9877,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1241,
+  "checked_today": 1240,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Motherboard"

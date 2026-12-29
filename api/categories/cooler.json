@@ -279,7 +279,7 @@
    "category": "Cooler",
    "brand": "Ant Esports",
    "specs": "240mm White AIO, ARGB tubing, 2x120mm PWM fans, radiator 277x120x27mm, LGA1700/1200/115X, AM5/AM4, 3-year warranty",
-   "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/ant-esports/cpu-cooler/ice-glow-240-argb-white/ice-glow-240-argb-white-1-350x350.jpg",
+   "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/ant-esports/cpu-cooler/ice-glow-240-argb-white/ice-glow-240-argb-white-1-800x800.jpg",
    "cheapest_inr": 6600,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/ant-esports-ice-glow-240mm-white-liquid-cooler",
@@ -3434,10 +3434,10 @@
    ]
   }
  ],
- "records": 9878,
+ "records": 9877,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1241,
+  "checked_today": 1240,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Cooler"

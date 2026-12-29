@@ -149,7 +149,7 @@
     "form_factor": "M.2",
     "interface": "NVMe"
    },
-   "image": "https://liago.com/cdn/shop/files/1_7d1161c9-91a4-4a85-b88c-b247cdd1cb70_533x.png?v=1764745576",
+   "image": "https://liago.com/cdn/shop/files/1_7d1161c9-91a4-4a85-b88c-b247cdd1cb70.png?v=1764745576",
    "cheapest_inr": 4229,
    "cheapest_store": "KRG Kart",
    "cheapest_url": "https://krgkart.com/product/aarvex-ax950-pro-series-256gb-m-2-nvm-ssd/",
@@ -1223,7 +1223,7 @@
     "heatsink": "Yes",
     "model": "CT1000P310SSD5"
    },
-   "image": "https://5.imimg.com/data5/SELLER/Default/2025/10/553226662/ZS/LH/VZ/137211971/crucial-p310-1tb-nvme-gen4-ssd-with-heatsink-500x500.png",
+   "image": "https://computechstore.in/media/uploads/wp/2025/05/Crucial-P310-1TB-PCIe-Gen4-NVMe-2280-M.2-with-heatsink-Internal-Solid-State-Drive-1.jpg",
    "cheapest_inr": 15900,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/crucial-p310-1tb-pcie-gen4-nvme-m-2-2280-ssd-with-heatsink/",
@@ -1451,7 +1451,7 @@
     "interface": "PCIe Gen3 x4 NVMe",
     "model": "EVMNV/128GB"
    },
-   "image": "https://vishalperipherals.com/cdn/shop/files/71HlcauVTgL._SX679.jpg?v=1766140937&width=533",
+   "image": "https://vishalperipherals.com/cdn/shop/files/71HlcauVTgL._SX679.jpg?v=1766140937",
    "cheapest_inr": 2636,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/evm-128gb-m2-nvme/",
@@ -1510,7 +1510,7 @@
     "interface": "SATA",
     "model": "EVMM2/512GB"
    },
-   "image": "https://5.imimg.com/data5/SELLER/Default/2024/7/432587052/BK/JO/AF/8998664/evm-ssd-m-2-500x500.jpg",
+   "image": "https://5.imimg.com/data5/SELLER/Default/2024/7/432587052/BK/JO/AF/8998664/evm-ssd-m-2.jpg",
    "cheapest_inr": 5522,
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/evm-512gb-m-2-sata-ssd-evmm2-512gb/",
@@ -1534,7 +1534,7 @@
    "category": "SSD",
    "brand": "EVM",
    "specs": "512GB NVMe PCIe M.2 2280 internal SSD desktop/laptop",
-   "image": "https://vishalperipherals.com/cdn/shop/files/51SGy2XYNxL._SX679.jpg?v=1762172935&width=533",
+   "image": "https://vishalperipherals.com/cdn/shop/files/51SGy2XYNxL._SX679.jpg?v=1762172935",
    "cheapest_inr": 7384,
    "cheapest_store": "Avika Retails",
    "cheapest_url": "https://avikaretails.in/product/evm-512gb-nvme-ssd-m-2-internal-memory/",
@@ -3897,10 +3897,10 @@
    ]
   }
  ],
- "records": 9878,
+ "records": 9877,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1241,
+  "checked_today": 1240,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "SSD"

@@ -1595,7 +1595,7 @@
    "category": "GPU",
    "brand": "Gigabyte",
    "specs": "RTX 5060, 8GB GDDR7, 128-bit, dual-fan, factory OC 2550MHz core clock",
-   "image": "https://elitehubs.com/cdn/shop/files/1000_c8715d7c-a3d3-4bf5-ab69-93f906b39e23.webp?v=1744887531&width=533",
+   "image": "https://elitehubs.com/cdn/shop/files/1000_c8715d7c-a3d3-4bf5-ab69-93f906b39e23.webp?v=1744887531",
    "cheapest_inr": 54598,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/gigabyte-geforce-rtx-5060-eagle-oc/",
@@ -2214,7 +2214,7 @@
    "category": "GPU",
    "brand": "Inno3D",
    "specs": "RTX 5060, 8GB GDDR7, 3840 CUDA cores, SFF",
-   "image": "https://cdn.inet.se/product/688x386/5415931_psl4ki.png",
+   "image": "https://inno3d.com/sites/default/files/2025-09/5060_TWIN_X2OC_v2_set.png",
    "cheapest_inr": 57069,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/inno3d-rtx5060-twin-x2-oc-v2-graphics-card-n50602-08d7x-195071n",
@@ -3730,10 +3730,10 @@
    ]
   }
  ],
- "records": 9878,
+ "records": 9877,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1241,
+  "checked_today": 1240,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "GPU"

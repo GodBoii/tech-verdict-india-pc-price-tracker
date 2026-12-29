@@ -248,7 +248,7 @@
    "category": "CPU",
    "brand": "AMD",
    "specs": "6 cores / 12 threads, AM4, up to 4.4 GHz, Radeon Graphics",
-   "image": "https://krgkart.com/wp-content/uploads/2026/12/AMD-Ryzen-5-5500GT-Desktop-Processor-with-CPU-Cooler-Front-300x300.webp",
+   "image": "https://shop.clarioncomputers.in/storage/media/ThthdTOPbb7tlNo4qB315O2udNmpD73mIt9hlqzu.jpg",
    "cheapest_inr": 14650,
    "cheapest_store": "KRG Kart",
    "cheapest_url": "https://krgkart.com/product/amd-ryzen-5-5500gt-desktop-processor-with-cpu-cooler-6-cores-12-threads-am4-cpu-socket/",
@@ -602,7 +602,7 @@
    "category": "CPU",
    "brand": "AMD",
    "specs": "6 cores / 12 threads, 4.3 GHz base, Socket AM5, Radeon 760M integrated graphics, NPU",
-   "image": "https://ovogame.ir/_next/image?url=https%3A%2F%2Fovogame.ir%2Fmedia%2FImages%2FProducts%2F2025%2F10%2Fcpu-amd-ryzen5-8600g-tray-pckosar-2.jpg&w=96&q=75",
+   "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/amd/cpu/100-100001237box/100-100001237box_1-800x800.jpg",
    "cheapest_inr": 19789,
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/amd-ryzen-5-8600g-processor-100-100001237box",
@@ -841,7 +841,7 @@
    "category": "CPU",
    "brand": "AMD",
    "specs": "8 cores / 16 threads, AM5, up to 5.3 GHz",
-   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/10/amd-ryzen-7-7700-oem-processor-300x300.png",
+   "image": "https://img.modxcomputers.com/modx-images/1798109965523-41_dfe2abc5-6540-4538-92d0-98dc9f4b461a.jpg",
    "cheapest_inr": 20990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/processor/products/amd-ryzen-7-7700-8core-53ghz-processor-bitkart",
@@ -2692,7 +2692,7 @@
    "category": "CPU",
    "brand": "Intel",
    "specs": "12 cores (8P+4E)/20 threads, LGA1700, 3.6/5.0 GHz, UHD Graphics 770, 125W",
-   "image": "https://rbtechngames.com/wp-content/uploads/2023/12/rbtech_intel_12700K-510x510.webp",
+   "image": "https://rbtechngames.com/wp-content/uploads/2023/12/rbtech_intel_12700K.webp",
    "cheapest_inr": 31700,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-i7-12700k-bx8071512700k-desktop-processor",
@@ -3406,10 +3406,10 @@
    ]
   }
  ],
- "records": 9878,
+ "records": 9877,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1241,
+  "checked_today": 1240,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "CPU"

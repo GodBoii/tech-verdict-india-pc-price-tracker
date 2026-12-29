@@ -547,7 +547,7 @@
     "Efficiency": "80 Plus Gold",
     "Wattage": "650W"
    },
-   "image": "https://www.ultratech.com.bd/image/cache/catalog/Antec/antec-g650-650w-80-plus-gold-semi-modular-power-supply-5-500x500.jpg",
+   "image": "https://img.modxcomputers.com/modx/1753702237166-Antec-G650-650-Watt-80-Plus-Gold-Semi-Modular.webp",
    "cheapest_inr": 5292,
    "cheapest_store": "Aadinath Peripherals",
    "cheapest_url": "https://aadinathperipheral.com/product/antec-g650-650w-gold-semi-modular/",
@@ -799,7 +799,7 @@
    "category": "PSU",
    "brand": "Cooler Master",
    "specs": "1300W, 80 Plus Platinum, ATX 3.1, 90-degree 12V-2x6, Mobius fan, zero-RPM mode, 12-year warranty",
-   "image": "https://www.theitdepot.com/image/cache/catalog/images/March%202026/TID8738_1-550x550.gif",
+   "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dwd7115032/Assets/v-platinum-1300-v2/large/v-platinum-1300-v2-gallery-01.png",
    "cheapest_inr": 26000,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/cooler-master-v-platinum-1300-v2-modular-smps-mpz-d002-afap-bin/smps",
@@ -1087,7 +1087,7 @@
    "category": "PSU",
    "brand": "Corsair",
    "specs": "850W, 80 Plus Gold, fully modular, White",
-   "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/corsair/power-supply/cp-9020232-in/cp-9020232-in-1-350x350.jpg",
+   "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/corsair/power-supply/cp-9020232-in/cp-9020232-in-1-800x800.jpg",
    "cheapest_inr": 12200,
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/corsair-rm850-white-850-watt-80-plus-gold-fully-modular-power-supply-cp-9020232-in/",
@@ -1991,7 +1991,7 @@
     "rating": "80 Plus Gold",
     "modular": "Fully Modular"
    },
-   "image": "https://netcodex.ph/wp-content/uploads/2026/01/1024-4-30-500x500.png.webp",
+   "image": "https://img.modxcomputers.com/modx/1786951078695-117255183811024(2).png",
    "cheapest_inr": 14690,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/msi-mag-a1000gls-pcie5-80-plus-gold-full-modular-/",
@@ -2530,19 +2530,19 @@
     "modular": "Fully Modular"
    },
    "image": "https://dawgflex.com/cdn/shop/files/daWg-P1000G-Pic-1_d16f308c-34aa-4cdf-903b-73e55f99aa52.png?v=1783666493&width=400",
-   "cheapest_inr": 11999,
+   "cheapest_inr": 10699,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/dawg-p1000g-gold-modular-smps",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-28",
    "lowest_recorded_inr": 10680,
-   "highest_recorded_inr": 11999,
-   "records": 9,
+   "highest_recorded_inr": 10699,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 11999,
-     "day": "2026-12-29",
+     "price_inr": 10699,
+     "day": "2026-12-28",
      "url": "https://mdcomputers.in/product/dawg-p1000g-gold-modular-smps",
      "stock": "in stock"
     }
@@ -3197,7 +3197,7 @@
     "rating": "80 Plus Bronze",
     "modular": "Fully Modular"
    },
-   "image": "https://media.s-bol.com/x3PkP03QMRnq/6RXNXJQ/550x631.jpg",
+   "image": "https://techcureindia.com/cdn/shop/files/asus-tuf-gaming-evo-bronze-750-watt-atx-3-1-fully-modular-sm-1.jpg?v=1793203636",
    "cheapest_inr": 9399,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-tuf-gaming-evo-750w-bronze-modular-smps",
@@ -3786,10 +3786,10 @@
    ]
   }
  ],
- "records": 9878,
+ "records": 9877,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1241,
+  "checked_today": 1240,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "PSU"

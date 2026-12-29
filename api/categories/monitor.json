@@ -570,7 +570,7 @@
    "category": "Monitor",
    "brand": "ASUS",
    "specs": "28in 3840x2160 Fast IPS, 144Hz, 1ms GTG, HDMI 2.1, G-Sync Compatible/FreeSync Premium",
-   "image": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/0b37b588-d490-45a4-8ea0-ba74d7c526d4.__CR0,0,300,400_PT0_SX300_V1___.jpg",
+   "image": "https://static.bhphoto.com/images/rich_content/desktop/IMG_1905149.jpg",
    "cheapest_inr": 75299,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/asus-tuf-gaming-vg28uql1a/",
@@ -2796,7 +2796,7 @@
     "Response time": "1ms GtG",
     "Size": "27in"
    },
-   "image": "https://www.lg.com/content/dam/channel/wcms/in/monitors/gaming/27g523b-b/gallery/350/ultragear-gaming-27g523b-2026-gallery-basic.jpg",
+   "image": "https://www.lg.com/content/dam/channel/wcms/in/monitors/gaming/27g523b-b/gallery/2010/ultragear-gaming-27g523b-2026-gallery-gallery-01.jpg/jcr:content/renditions/thum-1600x1062.jpeg?w=800",
    "cheapest_inr": 13150,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lg-ultragear-g5-27-inch-monitor-27g523b-b",
@@ -3781,10 +3781,10 @@
    ]
   }
  ],
- "records": 9878,
+ "records": 9877,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1241,
+  "checked_today": 1240,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Monitor"

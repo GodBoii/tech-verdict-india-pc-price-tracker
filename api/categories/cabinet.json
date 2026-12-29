@@ -1455,7 +1455,7 @@
    "category": "Cabinet",
    "brand": "Corsair",
    "specs": "ATX/Micro-ATX/Mini-ITX mid-tower, red LED 120mm front fan included, side panel window, GPU up to 420mm, CPU cooler up to 150mm",
-   "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/corsair/cabinet/cc-9011050-ww/cc-9011050-ww-1-350x350.jpg",
+   "image": "https://assets.corsair.com/image/upload/f_auto,q_auto/content/CC-9011050-WW-SPEC01-001.png",
    "cheapest_inr": 2965,
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/corsair-carbide-series-spec-01-led-mid-tower-gaming-case-red-cc-9011050-ww",
@@ -3350,7 +3350,7 @@
     "fans": "3 ARGB",
     "color": "Black"
    },
-   "image": "https://img.modxcomputers.com/modx/1763717505053-81txVnG-G4L._SX522_.jpg",
+   "image": "https://computechstore.in/media/uploads/wp/2025/10/TAG-Gamerz-Starlight-Mid-Tower-M-ATX-Gaming-Cabinet-Black-1.jpg",
    "cheapest_inr": 3714,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/tag-gamerz-starlight-midtower-cabinet-black/",
@@ -3693,10 +3693,10 @@
    ]
   }
  ],
- "records": 9878,
+ "records": 9877,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1241,
+  "checked_today": 1240,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Cabinet"
