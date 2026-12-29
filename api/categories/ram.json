@@ -1089,15 +1089,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/corsair-ram-vengeance-16gb-cmk16gx5m1e6000z36",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 25498,
    "highest_recorded_inr": 27999,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 27999,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/corsair-ram-vengeance-16gb-cmk16gx5m1e6000z36",
      "stock": "in stock"
     }
@@ -1233,15 +1233,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-16gb-16gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk16gx4m1e3200c16",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 10850,
    "highest_recorded_inr": 12517,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 11100,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-16gb-16gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk16gx4m1e3200c16",
      "stock": "in stock"
     }
@@ -1287,15 +1287,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-8gb-8gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk8gx4m1e3200c16",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 6930,
    "highest_recorded_inr": 6930,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 6930,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-8gb-8gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk8gx4m1e3200c16",
      "stock": "in stock"
     }
@@ -1396,15 +1396,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/corsair-vengeance-rgb-grey-16gb-6000mhz-cl38-ddr5-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 28750,
    "highest_recorded_inr": 28750,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 28750,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/corsair-vengeance-rgb-grey-16gb-6000mhz-cl38-ddr5-ram/",
      "stock": "in stock"
     }
@@ -3521,10 +3521,10 @@
    ]
   }
  ],
- "records": 9180,
+ "records": 9382,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 573,
+  "checked_today": 775,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "RAM"
