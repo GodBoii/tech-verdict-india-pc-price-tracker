@@ -1562,6 +1562,16 @@ footer.wrap .flinks a:focus-visible,footer.wrap .flinks a.socicon:focus-visible{
  html{scroll-behavior:auto}
 }
 </style>
+
+<style>
+/* White-background removal treatment (2026-12-30): hotlinked product photos
+   sit on white; multiply blend makes white take the warm well colour, so the
+   white rectangle disappears in light AND dark (ivory studio well in dark).
+   No crop/distortion; transparent PNGs unaffected. */
+.img,.dthumb,.sheetimgwrap,.cmpthumb,.wishthumb{background:radial-gradient(420px 240px at 50% 0%,#fffdf6 0%,#faf0d8 58%,#f0e1bc 100%)}
+body.dark .img,body.dark .dthumb,body.dark .sheetimgwrap,body.dark .cmpthumb,body.dark .wishthumb{background:radial-gradient(420px 240px at 50% 0%,#f8f1de 0%,#eee0bd 58%,#e2d0a4 100%)}
+.img img,.dthumb img,.sheetimgwrap img,.cmpthumb img,.wishthumb img{mix-blend-mode:multiply}
+</style>
 </head>
 <body>
 <a class="skiplink" href="#prices">Skip to prices</a>
