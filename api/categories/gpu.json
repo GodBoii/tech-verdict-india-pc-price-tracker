@@ -121,8 +121,8 @@
    "stock": "out of stock",
    "last_checked": "2026-12-29",
    "lowest_recorded_inr": 42990,
-   "highest_recorded_inr": 42990,
-   "records": 6,
+   "highest_recorded_inr": 43110,
+   "records": 7,
    "stores": [
     {
      "store": "Clarion Computers",
@@ -130,6 +130,13 @@
      "day": "2026-12-29",
      "url": "https://shop.clarioncomputers.in/product/asrock-challenger-arc-b580-oc-12gb-gddr6-graphics-card",
      "stock": "out of stock"
+    },
+    {
+     "store": "ModxComputers",
+     "price_inr": 43110,
+     "day": "2026-12-29",
+     "url": "https://modxcomputers.com/product/intel-arc-b580-challenger-12gb-oc/",
+     "stock": "in stock"
     }
    ]
   },
@@ -416,7 +423,7 @@
    "last_checked": "2026-12-29",
    "lowest_recorded_inr": 60499,
    "highest_recorded_inr": 63799,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
@@ -424,6 +431,13 @@
      "day": "2026-12-29",
      "url": "https://computechstore.in/product/asus-dual-rtx-5060-ti-8gb-oc/",
      "stock": "in stock"
+    },
+    {
+     "store": "MDComputers",
+     "price_inr": 60680,
+     "day": "2026-12-29",
+     "url": "https://mdcomputers.in/product/asus-dual-graphics-card-rtx5060ti-o8g",
+     "stock": "out of stock"
     }
    ]
   },
@@ -622,14 +636,21 @@
    "stock": "in stock",
    "last_checked": "2026-12-29",
    "lowest_recorded_inr": 57949,
-   "highest_recorded_inr": 57949,
-   "records": 11,
+   "highest_recorded_inr": 61999,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 57949,
      "day": "2026-12-29",
      "url": "https://computechstore.in/product/asus-prime-rtx-5060-oc-8gb/",
+     "stock": "in stock"
+    },
+    {
+     "store": "Clarion Computers",
+     "price_inr": 61999,
+     "day": "2026-12-29",
+     "url": "https://shop.clarioncomputers.in/product/asus-prime-rtx-5060-oc-8gb-gddr7-graphic-card",
      "stock": "in stock"
     }
    ]
@@ -2084,15 +2105,22 @@
     "Stream Processors": "2048"
    },
    "image": "https://shop.clarioncomputers.in/storage/media/xD1W3VVWEulSEH0w7rSJMPyvtfaPTLNkFnI88wK5.jpg",
-   "cheapest_inr": 42990,
-   "cheapest_store": "Clarion Computers",
-   "cheapest_url": "https://shop.clarioncomputers.in/product/gigabyte-radeon-rx-7600-gaming-oc-8gb-gddr6-graphics-card",
+   "cheapest_inr": 41900,
+   "cheapest_store": "Vedant Computers",
+   "cheapest_url": "https://www.vedantcomputers.com/gigabyte-radeon-rx-7600-gaming-oc-8gb-gddr6-gv-r76gaming-oc-8gd",
    "stock": "in stock",
    "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 42990,
+   "lowest_recorded_inr": 41900,
    "highest_recorded_inr": 43390,
-   "records": 11,
+   "records": 12,
    "stores": [
+    {
+     "store": "Vedant Computers",
+     "price_inr": 41900,
+     "day": "2026-12-29",
+     "url": "https://www.vedantcomputers.com/gigabyte-radeon-rx-7600-gaming-oc-8gb-gddr6-gv-r76gaming-oc-8gd",
+     "stock": "in stock"
+    },
     {
      "store": "Clarion Computers",
      "price_inr": 42990,
@@ -2489,7 +2517,7 @@
    "category": "GPU",
    "brand": "MSI",
    "specs": "RTX 5060 Ti, 8GB GDDR7",
-   "image": "",
+   "image": "https://storage-asset.msi.com/global/picture/product/product_17446980156608fa74cd9c631b8e3c716bdcca6093.webp",
    "cheapest_inr": 62949,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/msi-geforce-rtx-5060-ti-8g-ventus-2x-plus-graphics-card/",
@@ -2513,7 +2541,7 @@
    "category": "GPU",
    "brand": "MSI",
    "specs": "8GB GDDR7, 128-bit, boost 2527MHz, non-Ti",
-   "image": "",
+   "image": "https://media.ldlc.com/r1600/ld/products/00/06/24/19/LD0006241951.jpg",
    "cheapest_inr": 57950,
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/msi-rtx-5060-ventus-2x-oc-8gb-gddr7-graphics-card-g5060-8v2c/",
@@ -2633,7 +2661,7 @@
    "category": "GPU",
    "brand": "Nextron",
    "specs": "Radeon RX 550, 4GB GDDR5",
-   "image": "",
+   "image": "https://wekartonline.com/cdn/shop/files/nextron-rx550-7.webp?v=1797691502&width=1445",
    "cheapest_inr": 9990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/nextron-amd-radeon-rx550-4gb-ddr5-graphics-card",
@@ -3153,7 +3181,7 @@
    "category": "GPU",
    "brand": "Sapphire",
    "specs": "RX 9060 XT, 16GB GDDR6 128-bit, boost up to 3320 MHz, 2048 stream processors, PCIe 5.0, 11350-01-20G",
-   "image": "",
+   "image": "https://doc.smarty.sk/pic/O01H000N01-600-600.webp",
    "cheapest_inr": 55680,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/sapphire-nitro-plus-graphics-card-rx-9060-xt-11350-01-20g",
@@ -3309,15 +3337,22 @@
     "model": "11348-03-20G"
    },
    "image": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11348_03_rx9070xt_pulse_16ggddr6/rx9070xt_pulse_photo_c01_800x500.ashx?v",
-   "cheapest_inr": 113450,
-   "cheapest_store": "SCL Gaming",
-   "cheapest_url": "https://sclgaming.in/product/sapphire-pulse-amd-radeon-rx-9070-xt-16gb-gddr6-graphics-card/",
+   "cheapest_inr": 111231,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/sapphire-pulse-graphics-card-rx-9070-xt-11348-03-20g",
    "stock": "in stock",
    "last_checked": "2026-12-29",
    "lowest_recorded_inr": 109950,
    "highest_recorded_inr": 113450,
-   "records": 8,
+   "records": 9,
    "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 111231,
+     "day": "2026-12-29",
+     "url": "https://mdcomputers.in/product/sapphire-pulse-graphics-card-rx-9070-xt-11348-03-20g",
+     "stock": "in stock"
+    },
     {
      "store": "SCL Gaming",
      "price_inr": 113450,
@@ -3356,7 +3391,7 @@
    "category": "GPU",
    "brand": "Sapphire",
    "specs": "Radeon RX 9070 XT, 16GB GDDR6, RDNA 4",
-   "image": "",
+   "image": "https://www.pbtech.co.nz/imgprod/V/G/VGASAP390711.jpg?h=1498568523",
    "cheapest_inr": 110990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/sapphire-pure-radeon-rx-9070xt-16gb-ddr6-graphics-card-powered-by-amd-rdna-4",
@@ -3435,14 +3470,21 @@
    "stock": "in stock",
    "last_checked": "2026-12-29",
    "lowest_recorded_inr": 54996,
-   "highest_recorded_inr": 56999,
-   "records": 11,
+   "highest_recorded_inr": 58273,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 54996,
      "day": "2026-12-29",
      "url": "https://computechstore.in/product/zotac-rtx-5060-amp-8gb/",
+     "stock": "in stock"
+    },
+    {
+     "store": "MDComputers",
+     "price_inr": 58273,
+     "day": "2026-12-29",
+     "url": "https://mdcomputers.in/product/zotac-rtx-5060-amp-graphics-card-zt-b50600f-10m",
      "stock": "in stock"
     }
    ]
@@ -3688,10 +3730,10 @@
    ]
   }
  ],
- "records": 9846,
+ "records": 9877,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1239,
+  "checked_today": 1240,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "GPU"

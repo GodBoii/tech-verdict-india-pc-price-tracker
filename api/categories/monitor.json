@@ -486,15 +486,22 @@
    "brand": "ASUS",
    "specs": "23.8-inch Fast IPS, 1920x1080, 180Hz, 1ms GTG, 99% sRGB, FreeSync Premium, 2x HDMI, DP, speakers",
    "image": "https://dlcdnwebimgs.asus.com/gain/1292674f-ed78-43e1-b6f2-573192db5f6b/w1000",
-   "cheapest_inr": 11850,
-   "cheapest_store": "SCL Gaming",
-   "cheapest_url": "https://sclgaming.in/product/asus-tuf-gaming-vg249q3a-24-inch-gaming-monitor-tuf-gaming-vg249q3a/",
-   "stock": "in stock",
+   "cheapest_inr": 10749,
+   "cheapest_store": "Vedant Computers",
+   "cheapest_url": "https://www.vedantcomputers.com/asus-tuf-gaming-vg249q3a",
+   "stock": "out of stock",
    "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 11850,
+   "lowest_recorded_inr": 10749,
    "highest_recorded_inr": 11850,
-   "records": 8,
+   "records": 9,
    "stores": [
+    {
+     "store": "Vedant Computers",
+     "price_inr": 10749,
+     "day": "2026-12-29",
+     "url": "https://www.vedantcomputers.com/asus-tuf-gaming-vg249q3a",
+     "stock": "out of stock"
+    },
     {
      "store": "SCL Gaming",
      "price_inr": 11850,
@@ -817,14 +824,21 @@
    "stock": "in stock",
    "last_checked": "2026-12-29",
    "lowest_recorded_inr": 8974,
-   "highest_recorded_inr": 8979,
-   "records": 11,
+   "highest_recorded_inr": 9999,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 8974,
      "day": "2026-12-29",
      "url": "https://computechstore.in/product/acer-nitro-vg240y-x1/",
+     "stock": "in stock"
+    },
+    {
+     "store": "Clarion Computers",
+     "price_inr": 9999,
+     "day": "2026-12-29",
+     "url": "https://shop.clarioncomputers.in/product/acer-nitro-vg240y-x1-24-inch-fhd-200hz-05ms-gaming-monitor-with-speakers",
      "stock": "in stock"
     }
    ]
@@ -2084,7 +2098,7 @@
    "category": "Monitor",
    "brand": "Dell",
    "specs": "27 inch, 1920x1080, IPS, 240Hz, 0.5ms",
-   "image": "",
+   "image": "https://shop.clarioncomputers.in/storage/media/v3WA84lR6TDYwijxDlmxUV38ITLgCkyEr5y5eMIN.jpg.webp",
    "cheapest_inr": 14149,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/dell-se2726hgs-27-inch-fhd-240hz-05ms-ips-gaming-monitor",
@@ -2501,8 +2515,8 @@
    "stock": "in stock",
    "last_checked": "2026-12-29",
    "lowest_recorded_inr": 10790,
-   "highest_recorded_inr": 10790,
-   "records": 10,
+   "highest_recorded_inr": 11300,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
@@ -2510,6 +2524,13 @@
      "day": "2026-12-29",
      "url": "https://shop.clarioncomputers.in/product/lg-ultragear-24gs60f-b-24-inch-fhd-180hz-1ms-ips-gaming-monitor",
      "stock": "in stock"
+    },
+    {
+     "store": "MDComputers",
+     "price_inr": 11300,
+     "day": "2026-12-29",
+     "url": "https://mdcomputers.in/product/lg-ultragear-24-inch-monitor-24gs60f-bb?page=290",
+     "stock": "out of stock"
     }
    ]
   },
@@ -2744,7 +2765,7 @@
     "refresh_rate": "240Hz",
     "panel": "OLED"
    },
-   "image": "",
+   "image": "https://shop.clarioncomputers.in/storage/media/PmoIonZrzMGh9dGdLuu99f34jHpwGU6u9gomOMJG.jpg",
    "cheapest_inr": 99990,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lg-ultragear-39-inch-curved-gaming-monitor-39gx900a-b",
@@ -3478,15 +3499,22 @@
    "brand": "Samsung",
    "specs": "27-inch curved VA, 2560x1440, 165Hz, 1ms MPRT, 1000R curve, HDR10, FreeSync Premium",
    "image": "https://images.samsung.com/is/image/samsung/p6pim/de/ls27cg554euxen/gallery/de-odyssey-g5-g55c-ls27cg554euxen-539198539?$Q90_2052_1641_JPG$",
-   "cheapest_inr": 17499,
-   "cheapest_store": "Bitkart",
-   "cheapest_url": "https://bitkart.com/products/68-5-cm-27-odyssey-g5-qhd-curved-gaming-monitor-with-165hz-refresh-rate",
+   "cheapest_inr": 16650,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/samsung-odyssey-g5-27-inch-gaming-monitor-ls27cg550ewxxl",
    "stock": "in stock",
    "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 17499,
+   "lowest_recorded_inr": 16650,
    "highest_recorded_inr": 17499,
-   "records": 9,
+   "records": 10,
    "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 16650,
+     "day": "2026-12-29",
+     "url": "https://mdcomputers.in/product/samsung-odyssey-g5-27-inch-gaming-monitor-ls27cg550ewxxl",
+     "stock": "in stock"
+    },
     {
      "store": "Bitkart",
      "price_inr": 17499,
@@ -3753,10 +3781,10 @@
    ]
   }
  ],
- "records": 9846,
+ "records": 9877,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1239,
+  "checked_today": 1240,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Monitor"
