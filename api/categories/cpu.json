@@ -61,15 +61,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_3_3200g_with_radeon_vega_8_graphics?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 6380,
    "highest_recorded_inr": 6380,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 6380,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_3_3200g_with_radeon_vega_8_graphics?limit=75",
      "stock": "in stock"
     }
@@ -157,15 +157,15 @@
    "cheapest_store": "Gamesncomps",
    "cheapest_url": "https://gamesncomps.com/product/amd-ryzen-5-3600/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 8199,
    "highest_recorded_inr": 8199,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "Gamesncomps",
      "price_inr": 8199,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://gamesncomps.com/product/amd-ryzen-5-3600/",
      "stock": "in stock"
     }
@@ -205,15 +205,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-5500-desktop-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 10540,
    "highest_recorded_inr": 11490,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 10540,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-5500-desktop-processor/",
      "stock": "in stock"
     }
@@ -305,15 +305,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-5-5600f-6-cores-12-threads-desktop-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 13539,
    "highest_recorded_inr": 13539,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 13539,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/amd-ryzen-5-5600f-6-cores-12-threads-desktop-processor/",
      "stock": "in stock"
     }
@@ -325,26 +325,19 @@
    "brand": "AMD",
    "specs": "6 cores, 12 threads, Zen 3, 3.9 GHz base, up to 4.4 GHz boost, AM4, Radeon graphics (7 CU), 19MB cache, DDR4, 65W",
    "image": "https://tpucdn.com/cpu-specs/images/chips/2471-package.jpg",
-   "cheapest_inr": 19649,
-   "cheapest_store": "Green Apple Compunet",
-   "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-5-5600g-processor/",
+   "cheapest_inr": 20212,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-5600g-desktop-processor-integrated-radeon-graphics-100-100000252box/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 19220,
    "highest_recorded_inr": 20460,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
-     "store": "Green Apple Compunet",
-     "price_inr": 19649,
-     "day": "2026-12-29",
-     "url": "https://greenapplecompunet.com/product/amd-ryzen-5-5600g-processor/",
-     "stock": "in stock"
-    },
-    {
      "store": "PrimeABGB",
-     "price_inr": 20460,
-     "day": "2026-12-29",
+     "price_inr": 20212,
+     "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-5600g-desktop-processor-integrated-radeon-graphics-100-100000252box/",
      "stock": "in stock"
     }
@@ -360,15 +353,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-5-5600ge-tray-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 20065,
    "highest_recorded_inr": 20065,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 20065,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/amd-ryzen-5-5600ge-tray-processor/",
      "stock": "in stock"
     }
@@ -413,15 +406,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-5600x-desktop-processor-6-cores-12-threads-3-7ghz/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 13699,
    "highest_recorded_inr": 14384,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 14384,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-5600x-desktop-processor-6-cores-12-threads-3-7ghz/",
      "stock": "in stock"
     }
@@ -602,15 +595,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-5-8400f-tray-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 11392,
    "highest_recorded_inr": 11392,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 11392,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/amd-ryzen-5-8400f-tray-processor/",
      "stock": "in stock"
     }
@@ -670,26 +663,19 @@
    "brand": "AMD",
    "specs": "6 cores / 12 threads, 4.3 GHz base, Socket AM5, Radeon 760M integrated graphics, NPU",
    "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/amd/cpu/100-100001237box/100-100001237box_1-800x800.jpg",
-   "cheapest_inr": 19789,
-   "cheapest_store": "Vedant Computers",
-   "cheapest_url": "https://www.vedantcomputers.com/amd-ryzen-5-8600g-processor-100-100001237box",
+   "cheapest_inr": 20229,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_5_8600g_4.3ghz_processor?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 19789,
    "highest_recorded_inr": 20229,
-   "records": 11,
+   "records": 12,
    "stores": [
-    {
-     "store": "Vedant Computers",
-     "price_inr": 19789,
-     "day": "2026-12-29",
-     "url": "https://www.vedantcomputers.com/amd-ryzen-5-8600g-processor-100-100001237box",
-     "stock": "in stock"
-    },
     {
      "store": "TheITDepot",
      "price_inr": 20229,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_5_8600g_4.3ghz_processor?limit=75",
      "stock": "in stock"
     }
@@ -729,15 +715,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-5-pro-5655g-tray-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 19593,
    "highest_recorded_inr": 19593,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 19593,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/amd-ryzen-5-pro-5655g-tray-processor/",
      "stock": "in stock"
     }
@@ -762,15 +748,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-7-3700x-3rd-gen-desktop-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 15699,
    "highest_recorded_inr": 15699,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 15699,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-7-3700x-3rd-gen-desktop-processor/",
      "stock": "in stock"
     }
@@ -786,15 +772,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-7-5700-tray-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 15050,
    "highest_recorded_inr": 15050,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 15050,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/amd-ryzen-7-5700-tray-processor/",
      "stock": "in stock"
     }
@@ -908,15 +894,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/amd-ryzen-7-5800x3d-processor-10th-anniversary-edition-with-carbice-ice-pad/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 36800,
    "highest_recorded_inr": 36800,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 36800,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://uniqinfotech.in/amd-ryzen-7-5800x3d-processor-10th-anniversary-edition-with-carbice-ice-pad/",
      "stock": "in stock"
     }
@@ -1089,15 +1075,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_7_8700f_4.1_ghz_processor?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 26480,
    "highest_recorded_inr": 26480,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 26480,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_7_8700f_4.1_ghz_processor?limit=75",
      "stock": "in stock"
     }
@@ -1109,26 +1095,19 @@
    "brand": "AMD",
    "specs": "8 cores / 16 threads, 4.2 GHz base, Socket AM5, Radeon 780M integrated graphics, NPU",
    "image": "https://img.icdn.hu/_/w480/plain/product/2024-04/980951/3215512_amd-ryzen-7-8700g-420ghz-am5-oem-100-000001236.webp@webp",
-   "cheapest_inr": 28800,
-   "cheapest_store": "MDComputers",
-   "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-7-8700g-100-100001236box-desktop-processor",
+   "cheapest_inr": 30090,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_7_8700g_4.2ghz_processor?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 28800,
    "highest_recorded_inr": 30090,
-   "records": 11,
+   "records": 12,
    "stores": [
-    {
-     "store": "MDComputers",
-     "price_inr": 28800,
-     "day": "2026-12-29",
-     "url": "https://mdcomputers.in/product/amd-ryzen-7-8700g-100-100001236box-desktop-processor",
-     "stock": "in stock"
-    },
     {
      "store": "TheITDepot",
      "price_inr": 30090,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_7_8700g_4.2ghz_processor?limit=75",
      "stock": "in stock"
     }
@@ -1168,15 +1147,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/index.php?route=product/product&product_id=5905&search=AMD+Ryzen+7+9700X&description=true",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 26999,
    "highest_recorded_inr": 28299,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 28299,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/index.php?route=product/product&product_id=5905&search=AMD+Ryzen+7+9700X&description=true",
      "stock": "in stock"
     }
@@ -1374,26 +1353,19 @@
    "brand": "AMD",
    "specs": "12 cores / 24 threads, Zen 4, Socket AM5, DDR5, PCIe 5.0",
    "image": "https://cdn.thefpsreview.com/wp-content/uploads/2022/09/7900X_fe_1.png",
-   "cheapest_inr": 34039,
-   "cheapest_store": "Vedant Computers",
-   "cheapest_url": "https://www.vedantcomputers.com/pc-components/processor/amd-ryzen-9-7900x-processor",
+   "cheapest_inr": 37350,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_9_7900x_desktop_processor?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 34039,
    "highest_recorded_inr": 37350,
-   "records": 10,
+   "records": 11,
    "stores": [
-    {
-     "store": "Vedant Computers",
-     "price_inr": 34039,
-     "day": "2026-12-29",
-     "url": "https://www.vedantcomputers.com/pc-components/processor/amd-ryzen-9-7900x-processor",
-     "stock": "in stock"
-    },
     {
      "store": "TheITDepot",
      "price_inr": 37350,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_9_7900x_desktop_processor?limit=75",
      "stock": "in stock"
     }
@@ -1413,15 +1385,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-9-7900x3d-am5-gaming-desktop-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 45900,
    "highest_recorded_inr": 45900,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 45900,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/amd-ryzen-9-7900x3d-am5-gaming-desktop-processor/",
      "stock": "in stock"
     }
@@ -1461,15 +1433,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_9_7950x3d_desktop_processor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 66198,
    "highest_recorded_inr": 66198,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 66198,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_9_7950x3d_desktop_processor",
      "stock": "in stock"
     }
@@ -1485,15 +1457,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Processor?product_id=5897&limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 42130,
    "highest_recorded_inr": 42130,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 42130,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/Hardware/Processor?product_id=5897&limit=75",
      "stock": "in stock"
     }
@@ -1661,15 +1633,15 @@
    "cheapest_store": "ITGadgetsOnline",
    "cheapest_url": "https://itgadgetsonline.com/product/amd-ryzen-threadripper-7960x/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 129620,
    "highest_recorded_inr": 129620,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "ITGadgetsOnline",
      "price_inr": 129620,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://itgadgetsonline.com/product/amd-ryzen-threadripper-7960x/",
      "stock": "in stock"
     }
@@ -1685,15 +1657,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_threadripper_7970x_4_ghz_processor_oem_pack",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 212015,
    "highest_recorded_inr": 212015,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 212015,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_threadripper_7970x_4_ghz_processor_oem_pack",
      "stock": "in stock"
     }
@@ -1713,15 +1685,15 @@
    "cheapest_store": "Mehta Brothers",
    "cheapest_url": "https://mehtabrothers.in/products/amd-ryzen-threadripper-7980x-64-core-128-thread-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 522950,
    "highest_recorded_inr": 522950,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "Mehta Brothers",
      "price_inr": 522950,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://mehtabrothers.in/products/amd-ryzen-threadripper-7980x-64-core-128-thread-processor",
      "stock": "in stock"
     }
@@ -1733,19 +1705,19 @@
    "brand": "AMD",
    "specs": "24 cores / 48 threads, sTR5, up to 5.4 GHz",
    "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-threadripper-9960x-1.jpg",
-   "cheapest_inr": 144780,
+   "cheapest_inr": 143280,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-9960x-24-core-str5-workstation-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 144780,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 143280,
    "highest_recorded_inr": 144780,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
-     "price_inr": 144780,
-     "day": "2026-12-29",
+     "price_inr": 143280,
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-9960x-24-core-str5-workstation-processor/",
      "stock": "in stock"
     }
@@ -1805,19 +1777,19 @@
    "brand": "AMD",
    "specs": "24 cores / 48 threads, sTR5, up to 5.3 GHz",
    "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-threadripper-pro-7965wx-1.jpg",
-   "cheapest_inr": 269329,
+   "cheapest_inr": 261280,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-pro-7965wx-24-core-str5-workstation-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 269329,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 261280,
    "highest_recorded_inr": 269329,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
-     "price_inr": 269329,
-     "day": "2026-12-29",
+     "price_inr": 261280,
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-pro-7965wx-24-core-str5-workstation-processor/",
      "stock": "in stock"
     }
@@ -1829,19 +1801,19 @@
    "brand": "AMD",
    "specs": "16 cores / 32 threads, sTR5, up to 5.4 GHz",
    "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-threadripper-pro-9955wx-1.jpg",
-   "cheapest_inr": 164250,
+   "cheapest_inr": 159800,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-pro-9955wx-16-core-str5-workstation-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 164250,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 159800,
    "highest_recorded_inr": 164250,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
-     "price_inr": 164250,
-     "day": "2026-12-29",
+     "price_inr": 159800,
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-pro-9955wx-16-core-str5-workstation-processor/",
      "stock": "in stock"
     }
@@ -1853,19 +1825,19 @@
    "brand": "AMD",
    "specs": "24 cores / 48 threads, sTR5, up to 5.4 GHz",
    "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-threadripper-pro-9965wx-1.jpg",
-   "cheapest_inr": 295349,
+   "cheapest_inr": 283700,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-pro-9965wx-24-core-str5-workstation-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 295349,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 283700,
    "highest_recorded_inr": 295349,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
-     "price_inr": 295349,
-     "day": "2026-12-29",
+     "price_inr": 283700,
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-pro-9965wx-24-core-str5-workstation-processor/",
      "stock": "in stock"
     }
@@ -1901,19 +1873,19 @@
    "brand": "AMD",
    "specs": "64 cores / 128 threads, sTR5, up to 5.4 GHz",
    "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-threadripper-pro-9985wx-1.jpg",
-   "cheapest_inr": 804990,
+   "cheapest_inr": 803490,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-pro-9985wx-64-core-str5-workstation-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 804990,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 803490,
    "highest_recorded_inr": 804990,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
-     "price_inr": 804990,
-     "day": "2026-12-29",
+     "price_inr": 803490,
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-pro-9985wx-64-core-str5-workstation-processor/",
      "stock": "in stock"
     }
@@ -2472,15 +2444,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/intel-core-i3-10100-oem-new-fresh-unit-without-fan/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 8990,
    "highest_recorded_inr": 8990,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 8990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/intel-core-i3-10100-oem-new-fresh-unit-without-fan/",
      "stock": "in stock"
     }
@@ -2496,15 +2468,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/intel-core-i3-10100f-desktop-processor-up-to-4-30-ghz-4-cores-8-threads-lga1200/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 8265,
    "highest_recorded_inr": 8265,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 8265,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/intel-core-i3-10100f-desktop-processor-up-to-4-30-ghz-4-cores-8-threads-lga1200/",
      "stock": "in stock"
     }
@@ -2524,15 +2496,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/intel-core-i3-10105-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 11600,
    "highest_recorded_inr": 11600,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 11600,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/intel-core-i3-10105-processor/",
      "stock": "in stock"
     }
@@ -2572,15 +2544,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i3-12100_3.3_ghz_processor?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 13399,
    "highest_recorded_inr": 14750,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 13399,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i3-12100_3.3_ghz_processor?limit=75",
      "stock": "in stock"
     }
@@ -2648,15 +2620,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/intel-core-i3-13100f-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 10500,
    "highest_recorded_inr": 10500,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 10500,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/intel-core-i3-13100f-processor/",
      "stock": "in stock"
     }
@@ -2696,15 +2668,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i3_14100f_3.5_ghz_processor?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 10595,
    "highest_recorded_inr": 10790,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 10595,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i3_14100f_3.5_ghz_processor?limit=75",
      "stock": "in stock"
     }
@@ -2720,15 +2692,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i5-10400_2.90_ghz_processor?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 14790,
    "highest_recorded_inr": 14790,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 14790,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i5-10400_2.90_ghz_processor?limit=75",
      "stock": "in stock"
     }
@@ -2768,15 +2740,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/intel-core-i5-11400-processor-oem-without-fan/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 15100,
    "highest_recorded_inr": 15100,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 15100,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/intel-core-i5-11400-processor-oem-without-fan/",
      "stock": "in stock"
     }
@@ -2796,15 +2768,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/intel-core-i5-11400f-desktop-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 11999,
    "highest_recorded_inr": 11999,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 11999,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/intel-core-i5-11400f-desktop-processor/",
      "stock": "in stock"
     }
@@ -3105,15 +3077,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i5-13600kf_processor?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 27700,
    "highest_recorded_inr": 27700,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 27700,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i5-13600kf_processor?limit=75",
      "stock": "in stock"
     }
@@ -3179,15 +3151,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i5_14400f_2.5ghz_processor?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 15410,
    "highest_recorded_inr": 15686,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 15410,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i5_14400f_2.5ghz_processor?limit=75",
      "stock": "in stock"
     }
@@ -3251,15 +3223,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i5-14600k-3-5-ghz-14-core-lga-1700-processor-bx8071514600k/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 30380,
    "highest_recorded_inr": 33660,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 30380,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i5-14600k-3-5-ghz-14-core-lga-1700-processor-bx8071514600k/",
      "stock": "in stock"
     }
@@ -3347,15 +3319,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7-12700_2.1ghz_processor?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 34999,
    "highest_recorded_inr": 34999,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 34999,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7-12700_2.1ghz_processor?limit=75",
      "stock": "in stock"
     }
@@ -3371,15 +3343,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i7-12700-12-core-2-10ghz-10nm-alder-lake-lga1700-desktop-processor-bx8071512700/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 35099,
    "highest_recorded_inr": 35099,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 35099,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i7-12700-12-core-2-10ghz-10nm-alder-lake-lga1700-desktop-processor-bx8071512700/",
      "stock": "in stock"
     }
@@ -3395,15 +3367,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7-12700f_2.10_ghz_processor?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 31900,
    "highest_recorded_inr": 31900,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 31900,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7-12700f_2.10_ghz_processor?limit=75",
      "stock": "in stock"
     }
@@ -3513,19 +3485,19 @@
    "brand": "Intel",
    "specs": "16 cores (8P+8E)/24 threads, LGA1700, 3.4/5.4 GHz, UHD Graphics 770, 125W",
    "image": "https://torg-pc.ru/upload/iblock/49d/nrukwr32svmtug2eb4ly8aoyqp74sstf/Core-i7-13700K.webp",
-   "cheapest_inr": 33930,
+   "cheapest_inr": 33340,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/intel-core-i7-13700k-desktop-processor-up-to-5-40-ghz-16-cores-24-threads-lga1700/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 31450,
    "highest_recorded_inr": 33930,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "Green Apple Compunet",
-     "price_inr": 33930,
-     "day": "2026-12-29",
+     "price_inr": 33340,
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/intel-core-i7-13700k-desktop-processor-up-to-5-40-ghz-16-cores-24-threads-lga1700/",
      "stock": "in stock"
     }
@@ -3541,15 +3513,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7-13700kf_processor?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 40999,
    "highest_recorded_inr": 40999,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 40999,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7-13700kf_processor?limit=75",
      "stock": "in stock"
     }
@@ -3565,15 +3537,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7_14700_2.1ghz_processor?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 50999,
    "highest_recorded_inr": 50999,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 50999,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7_14700_2.1ghz_processor?limit=75",
      "stock": "in stock"
     }
@@ -3620,15 +3592,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7_14700k_3.4_ghz_processor?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 45150,
    "highest_recorded_inr": 45150,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 45150,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7_14700k_3.4_ghz_processor?limit=75",
      "stock": "in stock"
     }
@@ -3692,15 +3664,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i9-10980xe_extreme_edition_3.00_ghz_processor?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 74150,
    "highest_recorded_inr": 74150,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 74150,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i9-10980xe_extreme_edition_3.00_ghz_processor?limit=75",
      "stock": "in stock"
     }
@@ -3812,15 +3784,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/intel-core-i9-12900ks-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 33949,
    "highest_recorded_inr": 33949,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 33949,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/intel-core-i9-12900ks-processor/",
      "stock": "in stock"
     }
@@ -4000,26 +3972,19 @@
    "brand": "Intel",
    "specs": "24 cores (8P+16E) / 32 threads, LGA 1700, up to 6.0GHz Thermal Velocity Boost, 36MB L3 cache, DDR4-3200/DDR5-5600, Intel UHD Graphics 770, 125W TDP, no cooler included",
    "image": "https://technomir-dn.ru/images/thumbnails/1467/1200/detailed/35510/8873404_0_1751403619.webp",
-   "cheapest_inr": 46100,
-   "cheapest_store": "MDComputers",
-   "cheapest_url": "https://mdcomputers.in/product/intel-i9-14900k-bx8071514900k-desktop-processor",
+   "cheapest_inr": 46128,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i9-14900k-raptor-lake-refresh-processor-bx8071514900k/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 46100,
    "highest_recorded_inr": 46128,
-   "records": 11,
+   "records": 12,
    "stores": [
-    {
-     "store": "MDComputers",
-     "price_inr": 46100,
-     "day": "2026-12-29",
-     "url": "https://mdcomputers.in/product/intel-i9-14900k-bx8071514900k-desktop-processor",
-     "stock": "in stock"
-    },
     {
      "store": "PrimeABGB",
      "price_inr": 46128,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i9-14900k-raptor-lake-refresh-processor-bx8071514900k/",
      "stock": "in stock"
     }
@@ -4109,15 +4074,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/intel-pentium-g4560-desktop-processor-3-50-ghz-2-cores-4-threads-lga1151/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 2660,
    "highest_recorded_inr": 2660,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 2660,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/intel-pentium-g4560-desktop-processor-3-50-ghz-2-cores-4-threads-lga1151/",
      "stock": "in stock"
     }
@@ -4137,15 +4102,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/intel-pentium-gold-g6400-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 5898,
    "highest_recorded_inr": 5898,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 5898,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/intel-pentium-gold-g6400-processor/",
      "stock": "in stock"
     }
@@ -4165,15 +4130,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/intel-pentium-gold-g6405-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 5050,
    "highest_recorded_inr": 5050,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 5050,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/intel-pentium-gold-g6405-processor/",
      "stock": "in stock"
     }
@@ -4204,10 +4169,10 @@
    ]
   }
  ],
- "records": 10417,
+ "records": 10756,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 553,
+  "checked_today": 892,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "CPU"
