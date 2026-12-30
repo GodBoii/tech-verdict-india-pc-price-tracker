@@ -149,15 +149,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/adata-xpg-lancer-blade-16gb-5600mhz-cl46-ddr5-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 24500,
    "highest_recorded_inr": 24500,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 24500,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://comzone.in/product/adata-xpg-lancer-blade-16gb-5600mhz-cl46-ddr5-ram/",
      "stock": "in stock"
     }
@@ -610,15 +610,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/acer-predator-vesta-ii-64gb-ddr5-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 134495,
    "highest_recorded_inr": 134499,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 134495,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/acer-predator-vesta-ii-64gb-ddr5-black/",
      "stock": "in stock"
     }
@@ -634,15 +634,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/acer-predator-vesta-ii-rgb-32g-16x2-60-s/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 58599,
    "highest_recorded_inr": 67499,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 58599,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/acer-predator-vesta-ii-rgb-32g-16x2-60-s/",
      "stock": "in stock"
     }
@@ -1286,26 +1286,19 @@
    "brand": "Corsair",
    "specs": "CMK32GX4M2E3200C16, 2x16GB DDR4-3200 CL16 1.35V UDIMM, Intel XMP 2.0, aluminium heatspreader, limited lifetime warranty",
    "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK32GX4M2E3200C16/Gallery/VENG_LPX_BLK_02.webp",
-   "cheapest_inr": 24999,
-   "cheapest_store": "MDComputers",
-   "cheapest_url": "https://mdcomputers.in/product/corsair-vengeance-lpx-32gb-ddr4-cmk32gx4m2e3200c16",
+   "cheapest_inr": 26300,
+   "cheapest_store": "Comzone",
+   "cheapest_url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 24999,
    "highest_recorded_inr": 26300,
-   "records": 12,
+   "records": 13,
    "stores": [
-    {
-     "store": "MDComputers",
-     "price_inr": 24999,
-     "day": "2026-12-29",
-     "url": "https://mdcomputers.in/product/corsair-vengeance-lpx-32gb-ddr4-cmk32gx4m2e3200c16",
-     "stock": "in stock"
-    },
     {
      "store": "Comzone",
      "price_inr": 26300,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
      "stock": "in stock"
     }
@@ -1524,15 +1517,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/crucial-pro-16gb-32-memory/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 12449,
    "highest_recorded_inr": 12449,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 12449,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/crucial-pro-16gb-32-memory/",
      "stock": "in stock"
     }
@@ -1719,15 +1712,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/g-skill-aegis-8gb-3200mhz-cl16-ddr4-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 5750,
    "highest_recorded_inr": 5750,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 5750,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://comzone.in/product/g-skill-aegis-8gb-3200mhz-cl16-ddr4-ram/",
      "stock": "in stock"
     }
@@ -1772,15 +1765,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/g-skill-flare-x5-32gb-32gbx1-6000mhz/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 53899,
    "highest_recorded_inr": 53899,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 53899,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.ezpzsolutions.in/g-skill-flare-x5-32gb-32gbx1-6000mhz/",
      "stock": "in stock"
     }
@@ -1820,15 +1813,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/g-skill-ripjaws-s5-16gb-5200mhz-cl40-ddr5-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 24300,
    "highest_recorded_inr": 26990,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 24300,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://comzone.in/product/g-skill-ripjaws-s5-16gb-5200mhz-cl40-ddr5-ram/",
      "stock": "in stock"
     }
@@ -1995,15 +1988,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/g-skill-ripjaws-v-16gb-3200mhz-cl16-ddr4-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 12050,
    "highest_recorded_inr": 12199,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 12050,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://comzone.in/product/g-skill-ripjaws-v-16gb-3200mhz-cl16-ddr4-ram/",
      "stock": "in stock"
     }
@@ -2423,15 +2416,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/kingston-fury-beast-16gb-3200mhz/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 13999,
    "highest_recorded_inr": 13999,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 13999,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/kingston-fury-beast-16gb-3200mhz/",
      "stock": "in stock"
     }
@@ -2533,15 +2526,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/kingston-fury-beast-rgb-32gb-kf560c30bbeak2-32/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 65749,
    "highest_recorded_inr": 65749,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 65749,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/kingston-fury-beast-rgb-32gb-kf560c30bbeak2-32/",
      "stock": "in stock"
     }
@@ -2581,15 +2574,15 @@
    "cheapest_store": "FGTech Store",
    "cheapest_url": "https://fgtechstore.com/product/lexar-16gb-ddr5-5600mhz-udimm/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 31499,
    "highest_recorded_inr": 31499,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "FGTech Store",
      "price_inr": 31499,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://fgtechstore.com/product/lexar-16gb-ddr5-5600mhz-udimm/",
      "stock": "in stock"
     }
@@ -2605,15 +2598,15 @@
    "cheapest_store": "FGTech Store",
    "cheapest_url": "https://fgtechstore.com/product/lexar-16gb-ddr4-3200mhz-desktop-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 11999,
    "highest_recorded_inr": 11999,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "FGTech Store",
      "price_inr": 11999,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://fgtechstore.com/product/lexar-16gb-ddr4-3200mhz-desktop-ram/",
      "stock": "in stock"
     }
@@ -2629,15 +2622,15 @@
    "cheapest_store": "FGTech Store",
    "cheapest_url": "https://fgtechstore.com/product/lexar-8gb-ddr4-3200mhz-desktop-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 5999,
    "highest_recorded_inr": 5999,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "FGTech Store",
      "price_inr": 5999,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://fgtechstore.com/product/lexar-8gb-ddr4-3200mhz-desktop-ram/",
      "stock": "in stock"
     }
@@ -2653,15 +2646,15 @@
    "cheapest_store": "FGTech Store",
    "cheapest_url": "https://fgtechstore.com/product/lexar-8gb-ddr5-5600mhz-sodimm/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 14499,
    "highest_recorded_inr": 14499,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "FGTech Store",
      "price_inr": 14499,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://fgtechstore.com/product/lexar-8gb-ddr5-5600mhz-sodimm/",
      "stock": "in stock"
     }
@@ -2710,15 +2703,15 @@
    "cheapest_store": "Easyshoppi",
    "cheapest_url": "https://www.easyshoppi.com/product/lexar-thor-gen2-oc-ddr5-6000-cl38-16gb-2x8gb-desktop-ram-black",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 29199,
    "highest_recorded_inr": 29199,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Easyshoppi",
      "price_inr": 29199,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.easyshoppi.com/product/lexar-thor-gen2-oc-ddr5-6000-cl38-16gb-2x8gb-desktop-ram-black",
      "stock": "in stock"
     }
@@ -2767,15 +2760,15 @@
    "cheapest_store": "Easyshoppi",
    "cheapest_url": "https://www.easyshoppi.com/product/lexar-thor-ddr4-3200-cl16-16gb-2x8gb-desktop-ram-black",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 18199,
    "highest_recorded_inr": 18199,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Easyshoppi",
      "price_inr": 18199,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.easyshoppi.com/product/lexar-thor-ddr4-3200-cl16-16gb-2x8gb-desktop-ram-black",
      "stock": "in stock"
     }
@@ -2791,15 +2784,15 @@
    "cheapest_store": "Easyshoppi",
    "cheapest_url": "https://www.easyshoppi.com/product/lexar-thor-gen2-oc-ddr5-6000-cl38-8gb-1x8gb-desktop-ram-black",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 16199,
    "highest_recorded_inr": 16199,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Easyshoppi",
      "price_inr": 16199,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.easyshoppi.com/product/lexar-thor-gen2-oc-ddr5-6000-cl38-8gb-1x8gb-desktop-ram-black",
      "stock": "in stock"
     }
@@ -2929,15 +2922,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/patriot-viper-venom-rgb-16gb-16gbx1-6000mhz/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 27499,
    "highest_recorded_inr": 27499,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 27499,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.ezpzsolutions.in/patriot-viper-venom-rgb-16gb-16gbx1-6000mhz/",
      "stock": "in stock"
     }
@@ -3025,15 +3018,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/teamgroup-t-create-classic-32gb-16gbx2-6400mhz/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 58499,
    "highest_recorded_inr": 58499,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 58499,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.ezpzsolutions.in/teamgroup-t-create-classic-32gb-16gbx2-6400mhz/",
      "stock": "in stock"
     }
@@ -3073,15 +3066,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/teamgroup-t-create-expert-32gb-16gbx2-6400mhz-cl32/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 63399,
    "highest_recorded_inr": 63399,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 63399,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.ezpzsolutions.in/teamgroup-t-create-expert-32gb-16gbx2-6400mhz-cl32/",
      "stock": "in stock"
     }
@@ -3246,15 +3239,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/teamgroup-t-force-delta-rgb-16gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 13099,
    "highest_recorded_inr": 13999,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 13099,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/teamgroup-t-force-delta-rgb-16gb/",
      "stock": "in stock"
     }
@@ -3294,15 +3287,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/teamgroup-delta-rgb-16gb-ddr5-6000-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 28497,
    "highest_recorded_inr": 28849,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 28497,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/teamgroup-delta-rgb-16gb-ddr5-6000-white/",
      "stock": "in stock"
     }
@@ -3390,15 +3383,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/teamgroup-t-force-delta-rgb-ddr5-64gb-32gbx2-6000mhz-cl30/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 140599,
    "highest_recorded_inr": 140599,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 140599,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.ezpzsolutions.in/teamgroup-t-force-delta-rgb-ddr5-64gb-32gbx2-6000mhz-cl30/",
      "stock": "in stock"
     }
@@ -3616,15 +3609,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/teamgroup-t-force-vulcan-red-32gb-6000mhz-ddr5/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 50899,
    "highest_recorded_inr": 50899,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 50899,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.ezpzsolutions.in/teamgroup-t-force-vulcan-red-32gb-6000mhz-ddr5/",
      "stock": "in stock"
     }
@@ -3640,15 +3633,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/t-force-vulcan-z-16gb-3200mhz-grey/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 12399,
    "highest_recorded_inr": 12399,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 12399,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/t-force-vulcan-z-16gb-3200mhz-grey/",
      "stock": "in stock"
     }
@@ -3760,15 +3753,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/acer-predator-vesta-ii-32gb-6000mhz-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 62998,
    "highest_recorded_inr": 62998,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 62998,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/acer-predator-vesta-ii-32gb-6000mhz-ram/",
      "stock": "in stock"
     }
@@ -3799,10 +3792,10 @@
    ]
   }
  ],
- "records": 10146,
+ "records": 10297,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 284,
+  "checked_today": 433,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "RAM"

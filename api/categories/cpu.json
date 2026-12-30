@@ -552,15 +552,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/amd-ryzen-5-7600x-processor-with-radeon-graphics/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 16700,
    "highest_recorded_inr": 17236,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 16700,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://comzone.in/product/amd-ryzen-5-7600x-processor-with-radeon-graphics/",
      "stock": "in stock"
     }
@@ -2009,19 +2009,19 @@
    "brand": "Intel",
    "specs": "10 cores (6P+4E), 10 threads, up to 4.9 GHz, no integrated graphics, LGA1851, DDR5-6400, 20MB cache, 65W",
    "image": "https://www.ezpzsolutions.in/wp-content/uploads/2026/05/Intel-Core-Ultra-5-225F-1.jpg",
-   "cheapest_inr": 12959,
+   "cheapest_inr": 13549,
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/intel-core-ultra-5-225f/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 12959,
    "highest_recorded_inr": 13549,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Ezpz Solutions",
-     "price_inr": 12959,
-     "day": "2026-12-29",
+     "price_inr": 13549,
+     "day": "2026-12-30",
      "url": "https://www.ezpzsolutions.in/intel-core-ultra-5-225f/",
      "stock": "in stock"
     }
@@ -2068,15 +2068,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/intel-core-ultra-5-245kf-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 20000,
    "highest_recorded_inr": 20000,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 20000,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://comzone.in/product/intel-core-ultra-5-245kf-processor/",
      "stock": "in stock"
     }
@@ -2092,15 +2092,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/intel-core-ultra-5-250k-plus-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 22400,
    "highest_recorded_inr": 22400,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 22400,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://comzone.in/product/intel-core-ultra-5-250k-plus-processor/",
      "stock": "in stock"
     }
@@ -2464,23 +2464,16 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/intel-core-i3-14100-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 13800,
    "highest_recorded_inr": 14000,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 13800,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://comzone.in/product/intel-core-i3-14100-processor/",
-     "stock": "in stock"
-    },
-    {
-     "store": "MDComputers",
-     "price_inr": 14000,
-     "day": "2026-12-29",
-     "url": "https://mdcomputers.in/product/intel-i3-14100-bx8071514100-desktop-processor",
      "stock": "in stock"
     }
    ]
@@ -2778,26 +2771,19 @@
     "Threads": "16"
    },
    "image": "https://comzone.in/wp-content/uploads/2026/12/bx8071513400f-image-main.jpg",
-   "cheapest_inr": 15700,
-   "cheapest_store": "MDComputers",
-   "cheapest_url": "https://mdcomputers.in/product/intel-i5-13400f-bx8071513400f-desktop-processor",
+   "cheapest_inr": 16600,
+   "cheapest_store": "Comzone",
+   "cheapest_url": "https://comzone.in/product/intel-core-i5-13400f-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 15700,
    "highest_recorded_inr": 16600,
-   "records": 11,
+   "records": 12,
    "stores": [
-    {
-     "store": "MDComputers",
-     "price_inr": 15700,
-     "day": "2026-12-29",
-     "url": "https://mdcomputers.in/product/intel-i5-13400f-bx8071513400f-desktop-processor",
-     "stock": "in stock"
-    },
     {
      "store": "Comzone",
      "price_inr": 16600,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://comzone.in/product/intel-core-i5-13400f-processor/",
      "stock": "in stock"
     }
@@ -2905,26 +2891,19 @@
    "brand": "Intel",
    "specs": "10 cores (6P+4E), 16 threads, up to 4.7 GHz, UHD Graphics 730, LGA1700, DDR4/DDR5, 20MB cache, 65W",
    "image": "https://www.ezpzsolutions.in/wp-content/uploads/2026/06/Intel-Core-i5-14400-1.jpg",
-   "cheapest_inr": 17469,
-   "cheapest_store": "Green Apple Compunet",
-   "cheapest_url": "https://greenapplecompunet.com/product/intel-core-i5-14400-processor/",
+   "cheapest_inr": 18489,
+   "cheapest_store": "Ezpz Solutions",
+   "cheapest_url": "https://www.ezpzsolutions.in/intel-core-i5-14400-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 17469,
    "highest_recorded_inr": 18489,
-   "records": 11,
+   "records": 12,
    "stores": [
-    {
-     "store": "Green Apple Compunet",
-     "price_inr": 17469,
-     "day": "2026-12-29",
-     "url": "https://greenapplecompunet.com/product/intel-core-i5-14400-processor/",
-     "stock": "in stock"
-    },
     {
      "store": "Ezpz Solutions",
      "price_inr": 18489,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.ezpzsolutions.in/intel-core-i5-14400-processor/",
      "stock": "in stock"
     }
@@ -3403,15 +3382,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/intel-core-i9-10940x-bx8069510940x/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 52494,
    "highest_recorded_inr": 52494,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 52494,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/intel-core-i9-10940x-bx8069510940x/",
      "stock": "in stock"
     }
@@ -3475,15 +3454,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/intel-core-i9-12900-desktop-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 40499,
    "highest_recorded_inr": 40499,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 40499,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/intel-core-i9-12900-desktop-processor/",
      "stock": "in stock"
     }
@@ -3499,15 +3478,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/intel-core-i9-12900f-desktop-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 33636,
    "highest_recorded_inr": 33636,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 33636,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/intel-core-i9-12900f-desktop-processor/",
      "stock": "in stock"
     }
@@ -3571,15 +3550,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/intel-core-i9-13900-desktop-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 53159,
    "highest_recorded_inr": 53159,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 53159,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/intel-core-i9-13900-desktop-processor/",
      "stock": "in stock"
     }
@@ -3595,15 +3574,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/intel-core-i9-13900f/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 50598,
    "highest_recorded_inr": 50598,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 50598,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/intel-core-i9-13900f/",
      "stock": "in stock"
     }
@@ -3691,15 +3670,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/intel-core-i9-14900/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 56374,
    "highest_recorded_inr": 56374,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 56374,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/intel-core-i9-14900/",
      "stock": "in stock"
     }
@@ -3715,15 +3694,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/intel-core-i9-14900f/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 46594,
    "highest_recorded_inr": 46609,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 46594,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/intel-core-i9-14900f/",
      "stock": "in stock"
     }
@@ -3913,10 +3892,10 @@
    ]
   }
  ],
- "records": 10146,
+ "records": 10297,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 284,
+  "checked_today": 433,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "CPU"

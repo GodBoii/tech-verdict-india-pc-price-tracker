@@ -647,15 +647,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/asus-tuf-gaming-vg279qr/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 19999,
    "highest_recorded_inr": 19999,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 19999,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/asus-tuf-gaming-vg279qr/",
      "stock": "in stock"
     }
@@ -671,15 +671,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/asus-tuf-gaming-vg28uql1a/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 75299,
    "highest_recorded_inr": 75299,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 75299,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/asus-tuf-gaming-vg28uql1a/",
      "stock": "in stock"
     }
@@ -748,15 +748,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/acer-ek220q-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 5599,
    "highest_recorded_inr": 5599,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 5599,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/acer-ek220q-monitor/",
      "stock": "in stock"
     }
@@ -918,23 +918,16 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/acer-nitro-vg240y-x1/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 8974,
    "highest_recorded_inr": 9999,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 8974,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/acer-nitro-vg240y-x1/",
-     "stock": "in stock"
-    },
-    {
-     "store": "Clarion Computers",
-     "price_inr": 9999,
-     "day": "2026-12-29",
-     "url": "https://shop.clarioncomputers.in/product/acer-nitro-vg240y-x1-24-inch-fhd-200hz-05ms-gaming-monitor-with-speakers",
      "stock": "in stock"
     }
    ]
@@ -984,15 +977,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/acer-nitro-vg270u-x1-27-inch-gaming-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 15499,
    "highest_recorded_inr": 15499,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 15499,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/acer-nitro-vg270u-x1-27-inch-gaming-monitor/",
      "stock": "in stock"
     }
@@ -1529,15 +1522,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/benq-ex271qz-27-inch-2k-3rd-gen-qd-oled-500hz-gaming-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 78459,
    "highest_recorded_inr": 78464,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 78459,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/benq-ex271qz-27-inch-2k-3rd-gen-qd-oled-500hz-gaming-monitor/",
      "stock": "in stock"
     }
@@ -1804,15 +1797,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/zowie-xl2586x-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 95898,
    "highest_recorded_inr": 95898,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 95898,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/zowie-xl2586x-monitor/",
      "stock": "in stock"
     }
@@ -1852,15 +1845,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/dell-alienware-aw2725d-27-inch-qhd-qd-oled-280hz/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 56199,
    "highest_recorded_inr": 56199,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 56199,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/dell-alienware-aw2725d-27-inch-qhd-qd-oled-280hz/",
      "stock": "in stock"
     }
@@ -2021,15 +2014,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/dell-p2725de-27inch-2k-wqhd-monitor-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 28499,
    "highest_recorded_inr": 28499,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 28499,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/dell-p2725de-27inch-2k-wqhd-monitor-black/",
      "stock": "in stock"
     }
@@ -2373,15 +2366,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/hp-s5-527sh-fhd-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 14199,
    "highest_recorded_inr": 14199,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 14199,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/hp-s5-527sh-fhd-monitor/",
      "stock": "in stock"
     }
@@ -2397,15 +2390,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/lg-22mr410-b-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 5791,
    "highest_recorded_inr": 5791,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 5791,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/lg-22mr410-b-monitor/",
      "stock": "in stock"
     }
@@ -3225,15 +3218,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/msi-optix-mag271cr/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 29000,
    "highest_recorded_inr": 29000,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 29000,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/msi-optix-mag271cr/",
      "stock": "in stock"
     }
@@ -3249,15 +3242,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/msi-pro-mp251-e14l-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 7089,
    "highest_recorded_inr": 7089,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 7089,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/msi-pro-mp251-e14l-monitor/",
      "stock": "in stock"
     }
@@ -3544,15 +3537,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/samsung-odyssey-g3-ls27ag320nwxxl/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 13899,
    "highest_recorded_inr": 13899,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 13899,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/samsung-odyssey-g3-ls27ag320nwxxl/",
      "stock": "in stock"
     }
@@ -3966,10 +3959,10 @@
    ]
   }
  ],
- "records": 10146,
+ "records": 10297,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 284,
+  "checked_today": 433,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Monitor"
