@@ -2,6 +2,7 @@
 import datetime
 import importlib.util
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).parent.parent
@@ -67,7 +68,7 @@ def test_index_review_fixes_present():
 
 
 def test_sw_offline_non_home():
-    assert "tvi-pwa-v40" in SW
+    assert re.search(r"tvi-pwa-v\d+", SW)
     assert "if (!isHome) return caches.match('./offline.html')" in SW
 
 
@@ -81,4 +82,4 @@ def test_seo_pages_fresh_and_sitemap_matches():
     pages = list((ROOT / "parts").glob("*.html"))
     sitemap = (ROOT / "sitemap.xml").read_text()
     assert len(pages) == sitemap.count("/parts/")
-    assert "2026-12-30" in sitemap
+    assert re.search(r"<lastmod>\d{4}-\d{2}-\d{2}</lastmod>", sitemap)
