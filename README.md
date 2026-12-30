@@ -6,7 +6,7 @@
 
 ### PC prices, decoded for India.
 
-Real prices for **1,381 PC parts** (9,971 dated price records) from **40 direct Indian stores** —
+Real prices for **1,381 PC parts** (9,970 dated price records) from **40 direct Indian stores** —
 every price with its **source and date**, and one clear
 **BUY / WAIT / SKIP** verdict before you spend.
 

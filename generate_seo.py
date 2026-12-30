@@ -119,6 +119,19 @@ PAGES = {
  "msi-mag-a750gl-price-in-india": "MSI MAG A750GL 750W Gold",
  "msi-mag-a850gl-price-in-india": "MSI MAG A850GL PCIE5",
 }
+def json_ld(obj):
+    """JSON safe to embed in <script>: a part name containing </script>
+    (or <!--) must not break out of the JSON-LD block."""
+    return (json.dumps(obj, ensure_ascii=False)
+            .replace("<", "\\u003c").replace(">", "\\u003e")
+            .replace("&", "\\u0026")
+            .replace("\u2028", "\\u2028").replace("\u2029", "\\u2029"))
+
+def safe_url(u):
+    """Only http(s) data URLs may become href/src (no javascript:)."""
+    u = str(u or "").strip()
+    return u if u.lower().startswith(("https://", "http://")) else ""
+
 def fmt(n): return "₹" + f"{n:,}".replace(",", ",")  # en-IN grouping below
 def inr(n):
     s = str(n)
@@ -148,7 +161,7 @@ def page(slug, part, rows, total_parts, related=()):
     desc = (f"{part} recorded at {inr(latest['price_inr'])} at {latest['source']} on {latest['day']}. "
             f"Verdict: {v}. Recorded low {inr(low)}, usual {inr(med)}. Real prices from Indian stores, source and date on every part.")
     offer = {"@type": "Offer", "priceCurrency": "INR", "price": latest["price_inr"],
-             "url": latest.get("url") or f"{BASE}/", "seller": {"@type": "Organization", "name": latest["source"]}}
+             "url": safe_url(latest.get("url")) or f"{BASE}/", "seller": {"@type": "Organization", "name": latest["source"]}}
     stock = str(latest.get("stock", "")).lower()
     if "out" in stock: offer["availability"] = "https://schema.org/OutOfStock"
     elif "in stock" in stock: offer["availability"] = "https://schema.org/InStock"
@@ -157,16 +170,16 @@ def page(slug, part, rows, total_parts, related=()):
           "image": latest.get("image", ""), "offers": offer}
     hist = "".join(
         f"<tr><td>{e(r['day'])}</td><td class='num'><b>{inr(r['price_inr'])}</b></td><td>"
-        + (f"<a target='_blank' rel='noopener sponsored' href='{e(r['url'])}'>{e(r['source'])} ↗</a>" if r.get("url") else e(r["source"]))
+        + (f"<a target='_blank' rel='noopener sponsored' href='{e(safe_url(r['url']))}'>{e(r['source'])} ↗</a>" if safe_url(r.get("url")) else e(r["source"]))
         + "</td></tr>" for r in reversed(rows))
-    store_btn = (f"<a class='btn primary' target='_blank' rel='noopener sponsored' href='{e(latest['url'])}'>Check store ↗</a>"
-                 if latest.get("url") else "")
+    store_btn = (f"<a class='btn primary' target='_blank' rel='noopener sponsored' href='{e(safe_url(latest['url']))}'>Check store ↗</a>"
+                 if safe_url(latest.get("url")) else "")
     related_html = ""
     if related:
         links = " · ".join(f"<a href='{e(s)}.html'>{e(p)}</a>" for s, p in related)
         related_html = f"<h2>More tracked prices</h2><p class='meta'>{links}</p>"
-    img = (f"<div class='imgwrap'><img src='{e(latest['image'])}' alt='{e(part)}' loading='lazy'></div>"
-           if latest.get("image") else "")
+    img = (f"<div class='imgwrap'><img src='{e(safe_url(latest['image']))}' alt='{e(part)}' loading='lazy'></div>"
+           if safe_url(latest.get("image")) else "")
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -176,9 +189,9 @@ def page(slug, part, rows, total_parts, related=()):
 <link rel="icon" href="../logo-round.png">
 <meta property="og:type" content="product"><meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{BASE}/parts/{slug}.html">
-<meta property="og:image" content="{e(latest.get('image') or BASE + '/logo-round.png')}">
+<meta property="og:image" content="{e(safe_url(latest.get('image')) or BASE + '/logo-round.png')}">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{json.dumps(ld)}</script>
+<script type="application/ld+json">{json_ld(ld)}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
