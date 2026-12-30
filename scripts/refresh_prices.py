@@ -103,20 +103,39 @@ def shopify_json_url(url):
 
 
 def parse_shopify(text):
-    """Shopify .js: price in paise, available bool, title."""
+    """Shopify .js: price in paise, available bool, title.
+
+    Stock is never invented: "in" requires an explicit available=true on
+    a variant (or the product when it has no variants). Missing/unknown
+    availability returns stock=None so the caller skips the record.
+    """
     try:
         d = json.loads(text)
     except Exception:
         return None
     if not isinstance(d, dict) or "price" not in d:
         return None
+    title = d.get("title", "")
     variants = d.get("variants") or []
-    avail = [v for v in variants if v.get("available")]
-    if variants and not avail:
-        return {"price": None, "stock": "out", "title": d.get("title", "")}
-    price_paise = (avail[0]["price"] if avail else d["price"])
-    return {"price": round(price_paise / 100), "stock": "in",
-            "title": d.get("title", "")}
+    if variants:
+        avail = [v for v in variants if v.get("available") is True]
+        if not avail:
+            if all(v.get("available") is False for v in variants):
+                return {"price": None, "stock": "out", "title": title}
+            return {"price": None, "stock": None, "title": title}
+        prices = {v.get("price") for v in avail if v.get("price") is not None}
+        if len(prices) != 1:
+            # Several available variants at different prices: the exact
+            # tracked variant cannot be identified from this payload.
+            return {"price": None, "stock": None, "title": title}
+        return {"price": round(prices.pop() / 100), "stock": "in",
+                "title": title}
+    if d.get("available") is True:
+        return {"price": round(d["price"] / 100), "stock": "in",
+                "title": title}
+    if d.get("available") is False:
+        return {"price": None, "stock": "out", "title": title}
+    return {"price": None, "stock": None, "title": title}
 
 
 def _walk_jsonld(node, out):
