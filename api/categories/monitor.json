@@ -119,15 +119,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/aoc-27g11ze2-27-inch-gaming-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 11299,
    "highest_recorded_inr": 11399,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 11299,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/aoc-27g11ze2-27-inch-gaming-monitor/",
      "stock": "in stock"
     }
@@ -558,10 +558,10 @@
    "brand": "ASUS",
    "specs": "23.8-inch Fast IPS, 1920x1080, 180Hz, 1ms GTG, 99% sRGB, FreeSync Premium, 2x HDMI, DP, speakers",
    "image": "https://dlcdnwebimgs.asus.com/gain/1292674f-ed78-43e1-b6f2-573192db5f6b/w1000",
-   "cheapest_inr": 10749,
-   "cheapest_store": "Vedant Computers",
-   "cheapest_url": "https://www.vedantcomputers.com/asus-tuf-gaming-vg249q3a",
-   "stock": "out of stock",
+   "cheapest_inr": 11850,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/asus-tuf-gaming-vg249q3a-24-inch-gaming-monitor-tuf-gaming-vg249q3a/",
+   "stock": "in stock",
    "last_checked": "2026-12-29",
    "lowest_recorded_inr": 10749,
    "highest_recorded_inr": 11850,
@@ -801,15 +801,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/acer-ek251q-p6-25-inch-full-hd-144hz-1ms-ips-panel-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 7899,
    "highest_recorded_inr": 7899,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 7899,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/acer-ek251q-p6-25-inch-full-hd-144hz-1ms-ips-panel-monitor",
      "stock": "in stock"
     }
@@ -859,15 +859,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/acer-ed340cur-x0-34-inch-uwqhd-200hz-1ms-va-panel-gaming-monitor-with-stereo-speakers",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 23390,
    "highest_recorded_inr": 23390,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 23390,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/acer-ed340cur-x0-34-inch-uwqhd-200hz-1ms-va-panel-gaming-monitor-with-stereo-speakers",
      "stock": "in stock"
     }
@@ -888,15 +888,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/acer-ed343cur-j0-34-inch-uwqhd-120hz-1ms-va-panel-monitor-with-stereo-speakers",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 21990,
    "highest_recorded_inr": 21990,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 21990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/acer-ed343cur-j0-34-inch-uwqhd-120hz-1ms-va-panel-monitor-with-stereo-speakers",
      "stock": "in stock"
     }
@@ -954,15 +954,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/acer-nitro-vg270-x1-27-inch-fhd-200hz-05ms-gaming-monitor-with-speakers",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 11390,
    "highest_recorded_inr": 11390,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 11390,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/acer-nitro-vg270-x1-27-inch-fhd-200hz-05ms-gaming-monitor-with-speakers",
      "stock": "in stock"
     }
@@ -1032,15 +1032,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/acer-nitro-xv272u-f3-27-inch-wqhd-300hz-05ms-ips-panel-gaming-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 20390,
    "highest_recorded_inr": 20390,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 20390,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/acer-nitro-xv272u-f3-27-inch-wqhd-300hz-05ms-ips-panel-gaming-monitor",
      "stock": "in stock"
     }
@@ -1192,15 +1192,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-gw2291-22-inch-100hz-5ms-fhd-ips-panel-monitor-black",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 7020,
    "highest_recorded_inr": 7020,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 7020,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/benq-gw2291-22-inch-100hz-5ms-fhd-ips-panel-monitor-black",
      "stock": "in stock"
     }
@@ -1216,15 +1216,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-gw2490-24-inch-fhd-100hz-5ms-ips-panel-home-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 8990,
    "highest_recorded_inr": 8990,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 8990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/benq-gw2490-24-inch-fhd-100hz-5ms-ips-panel-home-monitor",
      "stock": "in stock"
     }
@@ -1240,15 +1240,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-gw2490t-24-inch-fhd-professional-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 11549,
    "highest_recorded_inr": 11549,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 11549,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/benq-gw2490t-24-inch-fhd-professional-monitor",
      "stock": "in stock"
     }
@@ -1269,15 +1269,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-gw2490tc-24-inch-fhd-144hz-5ms-ips-panel-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 12699,
    "highest_recorded_inr": 12699,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 12699,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/benq-gw2490tc-24-inch-fhd-144hz-5ms-ips-panel-monitor",
      "stock": "in stock"
     }
@@ -1293,15 +1293,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-gw2491-24-inch-fhd-100hz-5ms-ips-panel-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 8190,
    "highest_recorded_inr": 8190,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 8190,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/benq-gw2491-24-inch-fhd-100hz-5ms-ips-panel-monitor",
      "stock": "in stock"
     }
@@ -1317,15 +1317,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-gw2790-27-inch-fhd-100hz-5ms-ips-panel-home-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 10990,
    "highest_recorded_inr": 10990,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 10990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/benq-gw2790-27-inch-fhd-100hz-5ms-ips-panel-home-monitor",
      "stock": "in stock"
     }
@@ -1346,15 +1346,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-gw2790c-27-inch-144hz-fhd-5ms-ips-panel-monitor-black-with-type-c",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 11599,
    "highest_recorded_inr": 11599,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 11599,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/benq-gw2790c-27-inch-144hz-fhd-5ms-ips-panel-monitor-black-with-type-c",
      "stock": "in stock"
     }
@@ -1399,15 +1399,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-gw2790tc-27inch-fhd-144hz-5ms-ips-panel-monitor-with-usb-c-white",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 14090,
    "highest_recorded_inr": 14090,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 14090,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/benq-gw2790tc-27inch-fhd-144hz-5ms-ips-panel-monitor-with-usb-c-white",
      "stock": "in stock"
     }
@@ -1428,15 +1428,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-gw2791-27inch-fhd-100hz-5ms-ips-panel-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 9999,
    "highest_recorded_inr": 9999,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 9999,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/benq-gw2791-27inch-fhd-100hz-5ms-ips-panel-monitor",
      "stock": "in stock"
     }
@@ -1476,15 +1476,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-mobiuz-ex251-25-inch-fhd1920x1080-220hz-1ms-ips-panel-gaming-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 12999,
    "highest_recorded_inr": 12999,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 12999,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/benq-mobiuz-ex251-25-inch-fhd1920x1080-220hz-1ms-ips-panel-gaming-monitor",
      "stock": "in stock"
     }
@@ -1500,15 +1500,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-mobiuz-ex271q-27-inch-qhd2560x1440-180hz-1ms-ips-panel-gaming-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 24090,
    "highest_recorded_inr": 24090,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 24090,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/benq-mobiuz-ex271q-27-inch-qhd2560x1440-180hz-1ms-ips-panel-gaming-monitor",
      "stock": "in stock"
     }
@@ -1558,15 +1558,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-mobiuz-ex271u-27-inch-uhd3840x2160-165hz-1ms-ips-panel-gaming-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 49990,
    "highest_recorded_inr": 49990,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 49990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/benq-mobiuz-ex271u-27-inch-uhd3840x2160-165hz-1ms-ips-panel-gaming-monitor",
      "stock": "in stock"
     }
@@ -1640,15 +1640,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-pd3225u-32-inch-4k-60hz-ips-panel-pro-designer-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 89600,
    "highest_recorded_inr": 89600,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 89600,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/benq-pd3225u-32-inch-4k-60hz-ips-panel-pro-designer-monitor",
      "stock": "in stock"
     }
@@ -1669,15 +1669,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-rd280u-28-inch-4k-uhd-60hz-5ms-ips-panel-monitor-with-type-c-backlight",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 50690,
    "highest_recorded_inr": 50690,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 50690,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/benq-rd280u-28-inch-4k-uhd-60hz-5ms-ips-panel-monitor-with-type-c-backlight",
      "stock": "in stock"
     }
@@ -1698,15 +1698,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-rd280ua-28-inch-4k-60hz-5ms-ips-panel-monitor-with-type-c-and-backlight",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 54590,
    "highest_recorded_inr": 54590,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 54590,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/benq-rd280ua-28-inch-4k-60hz-5ms-ips-panel-monitor-with-type-c-and-backlight",
      "stock": "in stock"
     }
@@ -1727,15 +1727,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-rd320ua-32-inch-4k3840x2160-60hz-5ms-ips-panel-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 67990,
    "highest_recorded_inr": 67990,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 67990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/benq-rd320ua-32-inch-4k3840x2160-60hz-5ms-ips-panel-monitor",
      "stock": "in stock"
     }
@@ -1756,15 +1756,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-sw272q-27-inch-qhd-60hz-ips-100-srgb-designer-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 61999,
    "highest_recorded_inr": 61999,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 61999,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/benq-sw272q-27-inch-qhd-60hz-ips-100-srgb-designer-monitor",
      "stock": "in stock"
     }
@@ -2050,15 +2050,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/dell-pro-e2026h-20-inch-hd-100hz-5ms-tn-panel-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 6249,
    "highest_recorded_inr": 6249,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 6249,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/dell-pro-e2026h-20-inch-hd-100hz-5ms-tn-panel-monitor",
      "stock": "in stock"
     }
@@ -2175,15 +2175,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/dell-se2426h-24-inch-fhd-144hz-4ms-ips-panel-gaming-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 8849,
    "highest_recorded_inr": 8849,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 8849,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/dell-se2426h-24-inch-fhd-144hz-4ms-ips-panel-gaming-monitor",
      "stock": "in stock"
     }
@@ -2199,15 +2199,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/dell-se2726hgs-27-inch-fhd-240hz-05ms-ips-gaming-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 14149,
    "highest_recorded_inr": 14149,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 14149,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/dell-se2726hgs-27-inch-fhd-240hz-05ms-ips-gaming-monitor",
      "stock": "in stock"
     }
@@ -2271,15 +2271,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/gigabyte-gs25f2a-24-5-inch-fhd-240hz-superspeed-ips-gaming-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 10699,
    "highest_recorded_inr": 10699,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 10699,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://bitkart.com/products/gigabyte-gs25f2a-24-5-inch-fhd-240hz-superspeed-ips-gaming-monitor",
      "stock": "in stock"
     }
@@ -2325,15 +2325,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/gigabyte-gs27qa-27-inch-180hz-1ms-ss-ips-panel-gaming-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 14990,
    "highest_recorded_inr": 14990,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 14990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/gigabyte-gs27qa-27-inch-180hz-1ms-ss-ips-panel-gaming-monitor",
      "stock": "in stock"
     }
@@ -2450,15 +2450,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/monitors/products/lg-27u411a-b-27-inch-full-hd-ips-120hz-monitor-with-hdr10",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 9599,
    "highest_recorded_inr": 9599,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 9599,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://bitkart.com/collections/monitors/products/lg-27u411a-b-27-inch-full-hd-ips-120hz-monitor-with-hdr10",
      "stock": "in stock"
     }
@@ -2479,15 +2479,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/lg-27u631a-b-27-inch-100hz-ips-qhd-monitor-with-usb-c-black",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 15490,
    "highest_recorded_inr": 15490,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 15490,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/lg-27u631a-b-27-inch-100hz-ips-qhd-monitor-with-usb-c-black",
      "stock": "in stock"
     }
@@ -2508,15 +2508,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/lg-32u631a-b-32-inch-qhd-100hz-ips-monitor-with-usb-c-black",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 19390,
    "highest_recorded_inr": 19390,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 19390,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/lg-32u631a-b-32-inch-qhd-100hz-ips-monitor-with-usb-c-black",
      "stock": "in stock"
     }
@@ -2585,15 +2585,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/lg-ultragear-24g411-b-24-inch-fhd-144hz-1ms-ips-panel-monitor-black",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 7990,
    "highest_recorded_inr": 7990,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 7990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/lg-ultragear-24g411-b-24-inch-fhd-144hz-1ms-ips-panel-monitor-black",
      "stock": "in stock"
     }
@@ -2609,24 +2609,17 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/lg-ultragear-24gs60f-b-24-inch-fhd-180hz-1ms-ips-gaming-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 10790,
    "highest_recorded_inr": 11300,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 10790,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/lg-ultragear-24gs60f-b-24-inch-fhd-180hz-1ms-ips-gaming-monitor",
      "stock": "in stock"
-    },
-    {
-     "store": "MDComputers",
-     "price_inr": 11300,
-     "day": "2026-12-29",
-     "url": "https://mdcomputers.in/product/lg-ultragear-24-inch-monitor-24gs60f-bb?page=290",
-     "stock": "out of stock"
     }
    ]
   },
@@ -2645,15 +2638,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/lg-ultragear-24gs65f-b-24-inch-fhd-180hz-1ms-ips-gaming-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 11690,
    "highest_recorded_inr": 11690,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 11690,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/lg-ultragear-24gs65f-b-24-inch-fhd-180hz-1ms-ips-gaming-monitor",
      "stock": "in stock"
     }
@@ -2700,15 +2693,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/lg-ultragear-27g411a-b-27-inch-fhd-144hz-1ms-ips-panel-gaming-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 9990,
    "highest_recorded_inr": 9990,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 9990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/lg-ultragear-27g411a-b-27-inch-fhd-144hz-1ms-ips-panel-gaming-monitor",
      "stock": "in stock"
     }
@@ -3073,15 +3066,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/msi-mag-275qpf-x30-27-inch-qhd-300hz-gaming-monitor-bitkart",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 25900,
    "highest_recorded_inr": 25900,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 25900,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://bitkart.com/products/msi-mag-275qpf-x30-27-inch-qhd-300hz-gaming-monitor-bitkart",
      "stock": "in stock"
     }
@@ -3285,15 +3278,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/msi-pro-mp253-25-inch-fhd-100hz-4ms-ips-panel-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 7599,
    "highest_recorded_inr": 7599,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 7599,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/msi-pro-mp253-25-inch-fhd-100hz-4ms-ips-panel-monitor",
      "stock": "in stock"
     }
@@ -3314,15 +3307,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/msi-pro-mp273-e14a-27-inch-fhd-144hz-1ms-ips-panel-productivity-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 9790,
    "highest_recorded_inr": 9790,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 9790,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/msi-pro-mp273-e14a-27-inch-fhd-144hz-1ms-ips-panel-productivity-monitor",
      "stock": "in stock"
     }
@@ -3343,15 +3336,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/msi-pro-mp273qw-e2-27-inch-qhd-100hz-1ms-ips-panel-business-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 13599,
    "highest_recorded_inr": 13599,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 13599,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/msi-pro-mp273qw-e2-27-inch-qhd-100hz-1ms-ips-panel-business-monitor",
      "stock": "in stock"
     }
@@ -3372,15 +3365,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/msi-pro-mp273up-e6-27-inch-4k-uhd-60hz-4ms-business-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 18149,
    "highest_recorded_inr": 18149,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 18149,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/msi-pro-mp273up-e6-27-inch-4k-uhd-60hz-4ms-business-monitor",
      "stock": "in stock"
     }
@@ -3401,15 +3394,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/msi-pro-mp273w-e14a-27-inch-fhd-144hz-1ms-ips-panel-productivity-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 9990,
    "highest_recorded_inr": 9990,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 9990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/msi-pro-mp273w-e14a-27-inch-fhd-144hz-1ms-ips-panel-productivity-monitor",
      "stock": "in stock"
     }
@@ -3497,15 +3490,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/samsung-ls24d300gawxxl-24-inch-fhd-100hz-5ms-ips-panel-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 7349,
    "highest_recorded_inr": 7349,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 7349,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/samsung-ls24d300gawxxl-24-inch-fhd-100hz-5ms-ips-panel-monitor",
      "stock": "in stock"
     }
@@ -3575,15 +3568,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/samsung-odyssey-g4-25-inch-300hz-1ms-fast-ips-gaming-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 13990,
    "highest_recorded_inr": 13990,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 13990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/samsung-odyssey-g4-25-inch-300hz-1ms-fast-ips-gaming-monitor",
      "stock": "in stock"
     }
@@ -3659,15 +3652,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/samsung-odyssey-g5-ls27fg530ewxxl-27-inch-qhd-200hz-ips-panel-gaming-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 16790,
    "highest_recorded_inr": 16790,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 16790,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/samsung-odyssey-g5-ls27fg530ewxxl-27-inch-qhd-200hz-ips-panel-gaming-monitor",
      "stock": "in stock"
     }
@@ -3856,15 +3849,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/samsung-m5-ls27fm501ewxxl-27-inch-fhd-60hz-5ms-ips-panel-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 15490,
    "highest_recorded_inr": 15490,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 15490,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/samsung-m5-ls27fm501ewxxl-27-inch-fhd-60hz-5ms-ips-panel-monitor",
      "stock": "in stock"
     }
@@ -3973,10 +3966,10 @@
    ]
   }
  ],
- "records": 9970,
+ "records": 10146,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 94,
+  "checked_today": 284,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Monitor"

@@ -438,26 +438,19 @@
     "igpu": "None"
    },
    "image": "https://www.pcmasters.de/system/photos/19808/full/AMD-Ryzen-5-7500F-Verpackung.jpg",
-   "cheapest_inr": 14989,
-   "cheapest_store": "Vedant Computers",
-   "cheapest_url": "https://www.vedantcomputers.com/amd-ryzen-5-7500f-100-000000597box",
+   "cheapest_inr": 15990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/amd-ryzen-5-7500f-6core-50ghz-processor-bitkart",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 14989,
    "highest_recorded_inr": 15990,
-   "records": 12,
+   "records": 13,
    "stores": [
-    {
-     "store": "Vedant Computers",
-     "price_inr": 14989,
-     "day": "2026-12-29",
-     "url": "https://www.vedantcomputers.com/amd-ryzen-5-7500f-100-000000597box",
-     "stock": "in stock"
-    },
     {
      "store": "Bitkart",
      "price_inr": 15990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://bitkart.com/products/amd-ryzen-5-7500f-6core-50ghz-processor-bitkart",
      "stock": "in stock"
     }
@@ -686,15 +679,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/amd-ryzen-5-9600x-6-core-12-threads-9000-series-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 19299,
    "highest_recorded_inr": 19990,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 19990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/amd-ryzen-5-9600x-6-core-12-threads-9000-series-desktop-processor",
      "stock": "in stock"
     }
@@ -791,23 +784,16 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/amd-ryzen-7-5700g-desktop-processor-with-radeon-graphics",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 22490,
    "highest_recorded_inr": 22900,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 22490,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/amd-ryzen-7-5700g-desktop-processor-with-radeon-graphics",
-     "stock": "in stock"
-    },
-    {
-     "store": "MDComputers",
-     "price_inr": 22900,
-     "day": "2026-12-29",
-     "url": "https://mdcomputers.in/product/amd-ryzen-7-5700g-100-100000263box-desktop-processor",
      "stock": "in stock"
     }
    ]
@@ -846,15 +832,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/amd-ryzen-7-5800x-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 21499,
    "highest_recorded_inr": 26499,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 21499,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/amd-ryzen-7-5800x-processor/",
      "stock": "in stock"
     }
@@ -894,15 +880,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/processor/products/amd-ryzen-7-7700-8core-53ghz-processor-bitkart",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 19180,
    "highest_recorded_inr": 20990,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 20990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://bitkart.com/collections/processor/products/amd-ryzen-7-7700-8core-53ghz-processor-bitkart",
      "stock": "in stock"
     }
@@ -1133,15 +1119,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/processor/products/amd-ryzen-7-9850x3d-with-radeon-graphics-8-core-16-thread-am5-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 52990,
    "highest_recorded_inr": 52990,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 52990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://bitkart.com/collections/processor/products/amd-ryzen-7-9850x3d-with-radeon-graphics-8-core-16-thread-am5-desktop-processor",
      "stock": "in stock"
     }
@@ -1162,15 +1148,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/amd-ryzen-9-5950x-processorc/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 35998,
    "highest_recorded_inr": 36499,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 35998,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/amd-ryzen-9-5950x-processorc/",
      "stock": "in stock"
     }
@@ -1341,15 +1327,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/amd-ryzen-9-9900x3d-12core-57ghz-processor-bitkart",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 58990,
    "highest_recorded_inr": 58990,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 58990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://bitkart.com/products/amd-ryzen-9-9900x3d-12core-57ghz-processor-bitkart",
      "stock": "in stock"
     }
@@ -1361,26 +1347,19 @@
    "brand": "AMD",
    "specs": "16 cores / 32 threads, Zen 5, AM5, 4.3GHz base up to 5.7GHz boost, 64MB L3 cache, 170W TDP, DDR5-5600, Radeon integrated graphics",
    "image": "https://img.modxcomputers.com/modx/1753702092273-AMD-Ryzen-9-9950X-Processor-with-Radeon-Graphics.jpg",
-   "cheapest_inr": 57690,
-   "cheapest_store": "Vedant Computers",
-   "cheapest_url": "https://www.vedantcomputers.com/amd-ryzen-9-9950x-100-100001277wof",
-   "stock": "out of stock",
-   "last_checked": "2026-12-29",
+   "cheapest_inr": 59990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/amd-ryzen-9-9950x-16core-57ghz-processor-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 57690,
    "highest_recorded_inr": 59990,
-   "records": 12,
+   "records": 13,
    "stores": [
-    {
-     "store": "Vedant Computers",
-     "price_inr": 57690,
-     "day": "2026-12-29",
-     "url": "https://www.vedantcomputers.com/amd-ryzen-9-9950x-100-100001277wof",
-     "stock": "out of stock"
-    },
     {
      "store": "Bitkart",
      "price_inr": 59990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://bitkart.com/products/amd-ryzen-9-9950x-16core-57ghz-processor-bitkart",
      "stock": "in stock"
     }
@@ -1420,15 +1399,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/amd-ryzen-9-9950x3d-16-cores-32-threads-desktop-cpu-with-140mb-3d-v-cache",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 72990,
    "highest_recorded_inr": 72990,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 72990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/amd-ryzen-9-9950x3d-16-cores-32-threads-desktop-cpu-with-140mb-3d-v-cache",
      "stock": "in stock"
     }
@@ -1574,15 +1553,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/amd-ryzen-threadripper-9980x-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 549389,
    "highest_recorded_inr": 549389,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 549389,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/amd-ryzen-threadripper-9980x-processor/",
      "stock": "in stock"
     }
@@ -1694,15 +1673,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/amd-ryzen-threadripper-pro-9975wx-tray/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 422884,
    "highest_recorded_inr": 422884,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 422884,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/amd-ryzen-threadripper-pro-9975wx-tray/",
      "stock": "in stock"
     }
@@ -1742,15 +1721,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/amd-ryzen-threadripper-pro-5965wx/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 192884,
    "highest_recorded_inr": 192884,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 192884,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/amd-ryzen-threadripper-pro-5965wx/",
      "stock": "in stock"
     }
@@ -1766,15 +1745,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/amd-ryzen-threadripper-pro-5975wx/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 164959,
    "highest_recorded_inr": 164959,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 164959,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/amd-ryzen-threadripper-pro-5975wx/",
      "stock": "in stock"
     }
@@ -1790,15 +1769,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/amd-ryzen-threadripper-pro-5995wx/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 399999,
    "highest_recorded_inr": 399999,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 399999,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/amd-ryzen-threadripper-pro-5995wx/",
      "stock": "in stock"
     }
@@ -1818,15 +1797,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/amd-threadripper-pro-9995wx-96-core-192-threads-oem-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 1225990,
    "highest_recorded_inr": 1225990,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 1225990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/amd-threadripper-pro-9995wx-96-core-192-threads-oem-desktop-processor",
      "stock": "in stock"
     }
@@ -2161,15 +2140,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/intel-core-ultra-7-265k-20-core-20-threads-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 28890,
    "highest_recorded_inr": 30499,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 28890,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/intel-core-ultra-7-265k-20-core-20-threads-desktop-processor",
      "stock": "in stock"
     }
@@ -3934,10 +3913,10 @@
    ]
   }
  ],
- "records": 9970,
+ "records": 10146,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 94,
+  "checked_today": 284,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "CPU"
