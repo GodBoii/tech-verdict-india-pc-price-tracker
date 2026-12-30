@@ -428,6 +428,32 @@
    ]
   },
   {
+   "part": "AMD Ryzen 5 5600X OEM Tray Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": {
+    "details": "6 cores/12 threads, Zen 3, up to 4.6 GHz, 32MB L3, AM4, no iGPU, OEM tray"
+   },
+   "image": "https://pub-r2.assets.gearvn.com/website/2026/12/01a2abeb-2ae9-785a-a29f-e8d249c04710-sp-cpu-amd-ryz-5-5600x-1.webp",
+   "cheapest_inr": 11652,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/amd-ryzen-5-5600x-oem-processor-6-cores-12-threads-max-boost-clock-up-to-46ghz-am4-socket-and-35mb-cache/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 11652,
+   "highest_recorded_inr": 11652,
+   "records": 1,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 11652,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/amd-ryzen-5-5600x-oem-processor-6-cores-12-threads-max-boost-clock-up-to-46ghz-am4-socket-and-35mb-cache/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "AMD Ryzen 5 7500F",
    "category": "CPU",
    "brand": "AMD",
@@ -823,6 +849,32 @@
    ]
   },
   {
+   "part": "AMD Ryzen 7 5700X3D Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": {
+    "details": "8 cores/16 threads, Zen 3 3D V-Cache, 3.0/4.1 GHz, 96MB L3, AM4, no iGPU, 105W"
+   },
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/AMD-Ryzen-7-5700X3D-Ryzen-7-5000-Series-8-Core-3.0-GHz-Socket-AM4-105W-None-Integrated-Graphics-Processor-100-100001503WOF.jpg",
+   "cheapest_inr": 20570,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/amd-ryzen-7-5700x3d/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 20570,
+   "highest_recorded_inr": 20570,
+   "records": 1,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 20570,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/amd-ryzen-7-5700x3d/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
    "part": "AMD Ryzen 7 5800X Processor",
    "category": "CPU",
    "brand": "AMD",
@@ -867,6 +919,32 @@
      "day": "2026-12-29",
      "url": "https://uniqinfotech.in/amd-ryzen-7-5800x3d-processor-10th-anniversary-edition-with-carbice-ice-pad/",
      "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 7 5800XT Processor 100-100001582BOX",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": {
+    "details": "8 cores/16 threads, Zen 3, 3.8/4.8 GHz, 32MB L3, AM4, DDR4-3200, no iGPU, 105W, Wraith Prism"
+   },
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/AMD-Ryzen-7-5800XT-Processor-100-100001582BOX-300x300.jpg",
+   "cheapest_inr": 24845,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-7-5800xt-processor-100-100001582box/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 24845,
+   "highest_recorded_inr": 24845,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 24845,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-7-5800xt-processor-100-100001582box/",
+     "stock": "out of stock"
     }
    ]
   },
@@ -976,6 +1054,32 @@
    ]
   },
   {
+   "part": "AMD Ryzen 7 7800X3D OEM Tray Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": {
+    "details": "8 cores/16 threads, Zen 4 3D V-Cache, up to 5.0 GHz, 96MB L3, AM5, iGPU, OEM tray"
+   },
+   "image": "https://mbpc.gg/cdn/shop/files/amd-ryzen-7-7800x3d-amd-socket-am5-gaming-graphics-processor-cpu_3.jpg?v=1732503919",
+   "cheapest_inr": 29390,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/amd-ryzen-7-7800x3d-gaming-processor-oem-pack-no-stock-cooler-fresh-unit/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 29390,
+   "highest_recorded_inr": 29390,
+   "records": 1,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 29390,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/amd-ryzen-7-7800x3d-gaming-processor-oem-pack-no-stock-cooler-fresh-unit/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "AMD Ryzen 7 8700F",
    "category": "CPU",
    "brand": "AMD",
@@ -1079,6 +1183,32 @@
    ]
   },
   {
+   "part": "AMD Ryzen 7 9700X OEM Tray Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": {
+    "details": "8 cores/16 threads, Zen 5, up to 5.5 GHz, 32MB L3, AM5, iGPU, OEM tray 100-100001404WOF-OEM"
+   },
+   "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2024/08/amd-ryzen-7-9700x-box.jpg",
+   "cheapest_inr": 24490,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/amd-ryzen-7-9700x-gaming-processor-oem-pack-no-stock-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 24490,
+   "highest_recorded_inr": 24490,
+   "records": 1,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 24490,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/amd-ryzen-7-9700x-gaming-processor-oem-pack-no-stock-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "AMD Ryzen 7 9800X3D",
    "category": "CPU",
    "brand": "AMD",
@@ -1130,6 +1260,58 @@
      "day": "2026-12-30",
      "url": "https://bitkart.com/collections/processor/products/amd-ryzen-7-9850x3d-with-radeon-graphics-8-core-16-thread-am5-desktop-processor",
      "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 9 5900X Desktop Processor (12 Cores/24 Threads/3.7GHz)",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": {
+    "details": "12 cores/24 threads, Zen 3, 3.7/4.8 GHz, 64MB L3, AM4, DDR4-3200, no iGPU, 105W"
+   },
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/AMD-Ryzen-9-5900X-Desktop-Processor.jpg",
+   "cheapest_inr": 23299,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-9-5900x-desktop-processor-12-cores-24-threads-3-7ghz/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 23299,
+   "highest_recorded_inr": 23299,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 23299,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-9-5900x-desktop-processor-12-cores-24-threads-3-7ghz/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 9 5900XT Processor 100-100001581WOF",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": {
+    "details": "16 cores/32 threads, Zen 3, 3.3/4.8 GHz, 64MB L3, AM4, DDR4-3200, no iGPU, 105W"
+   },
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/AMD-Ryzen-9-5900XT-Processor-100-100001581WOF-300x300.jpg",
+   "cheapest_inr": 31895,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-9-5900xt-processor-100-100001581wof/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 31895,
+   "highest_recorded_inr": 31895,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 31895,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-9-5900xt-processor-100-100001581wof/",
+     "stock": "out of stock"
     }
    ]
   },
@@ -1409,6 +1591,32 @@
      "price_inr": 72990,
      "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/amd-ryzen-9-9950x3d-16-cores-32-threads-desktop-cpu-with-140mb-3d-v-cache",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 9 9950X3D OEM Tray Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": {
+    "details": "16 cores/32 threads, Zen 5 3D V-Cache, up to 5.7 GHz, 128MB L3, AM5, iGPU, OEM tray 100-100000719WOF-OEM (boxed tracked distinct)"
+   },
+   "image": "https://mbpc.gg/cdn/shop/files/amd-ryzen-9-9950x3d-socket-am5-gaming-desktop-processor-cpu-1.jpg?v=1786474409&width=1946",
+   "cheapest_inr": 63690,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/amd-ryzen-9-9950x3d-am5-oem-fresh-unit-desktop-processor-57-ghz-16-cores-32-threads/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 63690,
+   "highest_recorded_inr": 63690,
+   "records": 1,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 63690,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/amd-ryzen-9-9950x3d-am5-oem-fresh-unit-desktop-processor-57-ghz-16-cores-32-threads/",
      "stock": "in stock"
     }
    ]
@@ -2735,6 +2943,32 @@
    ]
   },
   {
+   "part": "Intel Core i5-12600KF Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": {
+    "details": "10 cores (6P+4E)/16 threads, up to 4.9 GHz, 20MB cache, LGA1700, DDR4/DDR5, no iGPU, 125W"
+   },
+   "image": "https://img.terabyteshop.com.br/produto/g/processador-intel-core-i5-12600kf-37ghz-49ghz-turbo-12-geracao-10-cores-16-threads-lga-1700-bx8071512600kf_132469.jpg",
+   "cheapest_inr": 15320,
+   "cheapest_store": "ITGadgetsOnline",
+   "cheapest_url": "https://itgadgetsonline.com/product/tel-c0re-i5-12600kf-processor/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 15320,
+   "highest_recorded_inr": 15320,
+   "records": 1,
+   "stores": [
+    {
+     "store": "ITGadgetsOnline",
+     "price_inr": 15320,
+     "day": "2026-12-30",
+     "url": "https://itgadgetsonline.com/product/tel-c0re-i5-12600kf-processor/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
    "part": "Intel Core i5-13400 Processor",
    "category": "CPU",
    "brand": "Intel",
@@ -2905,6 +3139,32 @@
      "price_inr": 18489,
      "day": "2026-12-30",
      "url": "https://www.ezpzsolutions.in/intel-core-i5-14400-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i5-14400 OEM Tray Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": {
+    "details": "10 cores (6P+4E)/16 threads, up to 4.7 GHz, 20MB cache, LGA1700, UHD 730, OEM tray (14400F tray tracked distinct)"
+   },
+   "image": "https://www.custompc.gr/wp-content/uploads/2026/02/BX8071514400-1200x1200.webp",
+   "cheapest_inr": 16160,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/intel-core-i514400-lga1700-desktop-oem-processor-47-ghz-10-cores-16-threads/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 16160,
+   "highest_recorded_inr": 16160,
+   "records": 1,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 16160,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/intel-core-i514400-lga1700-desktop-oem-processor-47-ghz-10-cores-16-threads/",
      "stock": "in stock"
     }
    ]
@@ -3217,6 +3477,32 @@
      "price_inr": 35100,
      "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/intel-i7-13700-bx8071513700-desktop-processor",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i7-13700F Desktop Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": {
+    "details": "16 cores (8P+8E)/24 threads, up to 5.2 GHz, 30MB L3, LGA1700, no iGPU, BX8071513700F"
+   },
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2025/11/core-i7-13700F-3.jpg",
+   "cheapest_inr": 27385,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/intel-core-i7-13700f-desktop-processor/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 27385,
+   "highest_recorded_inr": 27385,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 27385,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/intel-core-i7-13700f-desktop-processor/",
      "stock": "out of stock"
     }
    ]
@@ -3788,6 +4074,32 @@
    ]
   },
   {
+   "part": "Intel Core i9-14900KS LGA1700 Desktop Processor (6.2 GHz / 24 Cores / 32 Threads)",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": {
+    "details": "24 cores (8P+16E)/32 threads, up to 6.2 GHz, 36MB L3, LGA1700, UHD 770, DDR4/DDR5, 150W, BX8071514900KS"
+   },
+   "image": "https://c1.neweggimages.com/BizIntell/item/CPU/Processors%20-%20Desktops/19-118-496/2v.jpg",
+   "cheapest_inr": 61489,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/intel-core-i9-14900ks-processor/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 61489,
+   "highest_recorded_inr": 61489,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 61489,
+     "day": "2026-12-30",
+     "url": "https://computechstore.in/product/intel-core-i9-14900ks-processor/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
    "part": "Intel Pentium G4560 Desktop Processor",
    "category": "CPU",
    "brand": "Intel",
@@ -3892,10 +4204,10 @@
    ]
   }
  ],
- "records": 10297,
+ "records": 10417,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 433,
+  "checked_today": 553,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "CPU"

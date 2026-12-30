@@ -1475,6 +1475,33 @@
    ]
   },
   {
+   "part": "Corsair 7000D Airflow ATX Full Tower Cabinet (White)",
+   "category": "Cabinet",
+   "brand": "Corsair",
+   "specs": {
+    "form_factor": "E-ATX Full Tower",
+    "colour": "White"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/products/AnyConv.com__cc-9011219-ww-image-main-600x600-1-2.jpg?v=1695322853",
+   "cheapest_inr": 26795,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/corsair-7000d-airflow-cabinet-white",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 26795,
+   "highest_recorded_inr": 26795,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 26795,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/corsair-7000d-airflow-cabinet-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Corsair 7000D Airflow ATX Full Tower Case",
    "category": "Cabinet",
    "brand": "Corsair",
@@ -2136,6 +2163,58 @@
    ]
   },
   {
+   "part": "Fractal Design Define 7 XL Solid E-ATX Full Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "Fractal Design",
+   "specs": {
+    "details": "E-ATX full tower, solid panels with sound damping, black, 3x Dynamic X2 GP-14 fans, radiator up to 480mm, GPU up to 530mm, up to 18 HDDs"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1797238045_6b1fad1d362e9.png?v=1797238051",
+   "cheapest_inr": 28990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/fractal-design-define-7xl-e-atx-solid-cabinet-black",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 28990,
+   "highest_recorded_inr": 28990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 28990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/fractal-design-define-7xl-e-atx-solid-cabinet-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Fractal Design Mood M-ITX Mini Tower Cabinet (Light Gray)",
+   "category": "Cabinet",
+   "brand": "Fractal Design",
+   "specs": {
+    "details": "Mini-ITX pillar mini-tower, light gray, fabric-covered enclosure, GPU up to 325mm, 2x2.5-inch + 1x3.5-inch drive mounts"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/fd-c-mod1n-01-image-02-600x600_result.webp?v=1728632880",
+   "cheapest_inr": 22298,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/fractal-design-mood-m-itx-mini-tower-cabinet-light-gray",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 22298,
+   "highest_recorded_inr": 22298,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 22298,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/fractal-design-mood-m-itx-mini-tower-cabinet-light-gray",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Fractal Design North Chalk White TG Clear",
    "category": "Cabinet",
    "brand": "Fractal Design",
@@ -2229,6 +2308,32 @@
      "price_inr": 13990,
      "day": "2026-12-30",
      "url": "https://bitkart.com/products/fractal-design-pop-2-vision-with-4-argb-fans-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Fractal Design Terra Mini-ITX Cabinet (Jade)",
+   "category": "Cabinet",
+   "brand": "Fractal Design",
+   "specs": {
+    "details": "Mini-ITX cabinet, Jade finish"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/Terra_jADE.png?v=1760531951",
+   "cheapest_inr": 27990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/terra-mini-itx-cabinet-jade",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 27990,
+   "highest_recorded_inr": 27990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 27990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/terra-mini-itx-cabinet-jade",
      "stock": "in stock"
     }
    ]
@@ -2330,6 +2435,32 @@
      "price_inr": 14740,
      "day": "2026-12-30",
      "url": "https://computechstore.in/product/nzxt-h7-flow-rgb-2024-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "HYTE Revolt 3 Mini-ITX Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "HYTE",
+   "specs": {
+    "details": "Mini-ITX cabinet, black"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1786015288_6a746e389cb31.png?v=1786015297",
+   "cheapest_inr": 13990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/hyte-revolt-3-mini-itx-cabinet-black",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 13990,
+   "highest_recorded_inr": 13990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 13990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/hyte-revolt-3-mini-itx-cabinet-black",
      "stock": "in stock"
     }
    ]
@@ -2485,6 +2616,32 @@
    ]
   },
   {
+   "part": "Lian Li A3-mATX Mini Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "Lian Li",
+   "specs": {
+    "details": "mATX mini-tower cabinet, black"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1759215871_68db80ff2b99f.png?v=1759382579",
+   "cheapest_inr": 9990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/lian-li-a3-matx-cabinet-black",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 9990,
+   "highest_recorded_inr": 9990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 9990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/lian-li-a3-matx-cabinet-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Lian Li A3-mATX White Mini Tower Case (G99-A3W-IN)",
    "category": "Cabinet",
    "brand": "Lian Li",
@@ -2504,6 +2661,32 @@
      "price_inr": 7049,
      "day": "2026-12-30",
      "url": "https://computechstore.in/product/lian-li-a3-matx-white-mini-tower-case-g99-a3w-in/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li A4-H2O Mini-ITX Cabinet (Silver) G99.A4H2OA4.IN",
+   "category": "Cabinet",
+   "brand": "Lian Li",
+   "specs": {
+    "details": "11L Mini-ITX, aluminium exterior, silver, PCIe 5.0 riser, top 2x120mm fans / 240mm radiator, SFX/SFX-L PSU, GPU up to 322mm, CPU cooler up to 55mm"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0864/6144/8507/files/a4h2o_001_605558ed-2bdf-4731-acf7-09b137dadcc5.jpg?v=1752058611",
+   "cheapest_inr": 15100,
+   "cheapest_store": "Vishal Peripherals",
+   "cheapest_url": "https://vishalperipherals.com/products/lian-li-a4-h2o-a4-m-itx-cabinet-silver",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 15100,
+   "highest_recorded_inr": 15100,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Vishal Peripherals",
+     "price_inr": 15100,
+     "day": "2026-12-30",
+     "url": "https://vishalperipherals.com/products/lian-li-a4-h2o-a4-m-itx-cabinet-silver",
      "stock": "in stock"
     }
    ]
@@ -3566,6 +3749,58 @@
    ]
   },
   {
+   "part": "Thermaltake Core P6 Tempered Glass Mid Tower Cabinet (White)",
+   "category": "Cabinet",
+   "brand": "Thermaltake",
+   "specs": {
+    "details": "Mid-tower cabinet, tempered glass, white"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1759342500_68dd6fa4afcff.png?v=1759382357",
+   "cheapest_inr": 15990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/thermaltake-core-p6-tempered-glass-mid-tower-white",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 15990,
+   "highest_recorded_inr": 15990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 15990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/thermaltake-core-p6-tempered-glass-mid-tower-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Thermaltake TR100 M-ITX Mini Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "Thermaltake",
+   "specs": {
+    "details": "Mini-ITX mini-tower case, black"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1761563231_68ff525f21263_76da386f-084f-4621-90b4-aab0cb135069.png?v=1765974501",
+   "cheapest_inr": 9900,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/tr100-black-m-itx-mini-tower-case",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 9900,
+   "highest_recorded_inr": 9900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 9900,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/tr100-black-m-itx-mini-tower-case",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Thermaltake The Tower 250 MITX Mini Tower Cabinet (Black)",
    "category": "Cabinet",
    "brand": "Thermaltake",
@@ -3585,6 +3820,32 @@
      "price_inr": 10678,
      "day": "2026-12-30",
      "url": "https://elitehubs.com/products/thermaltake-the-tower-250-mitx-mini-tower-cabinet-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Thermaltake The Tower 300 M-ATX Mini Tower Cabinet (White)",
+   "category": "Cabinet",
+   "brand": "Thermaltake",
+   "specs": {
+    "details": "M-ATX mini-tower cabinet, white"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1759215299_68db7ec3309b1.png?v=1759382349",
+   "cheapest_inr": 12990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/thermaltake-the-tower-300-m-atx-mini-tower-white",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 12990,
+   "highest_recorded_inr": 12990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 12990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/thermaltake-the-tower-300-m-atx-mini-tower-white",
      "stock": "in stock"
     }
    ]
@@ -3765,6 +4026,32 @@
    ]
   },
   {
+   "part": "ZOTAC GAMING ALLOY mATX Mini Tower Cabinet (White)",
+   "category": "Cabinet",
+   "brand": "Zotac",
+   "specs": {
+    "details": "mATX mini-tower cabinet, white"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1782819012_6a43a8c41d800.png?v=1782819021",
+   "cheapest_inr": 6990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/zotac-gaming-alloy-matx-cabinet-white",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 6990,
+   "highest_recorded_inr": 6990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 6990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/zotac-gaming-alloy-matx-cabinet-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Zebronics Apex Pro Premium Gaming Cabinet White",
    "category": "Cabinet",
    "brand": "Zebronics",
@@ -3885,10 +4172,10 @@
    ]
   }
  ],
- "records": 10297,
+ "records": 10417,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 433,
+  "checked_today": 553,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Cabinet"

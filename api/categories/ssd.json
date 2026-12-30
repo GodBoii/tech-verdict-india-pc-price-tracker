@@ -840,6 +840,32 @@
    ]
   },
   {
+   "part": "ADATA XPG Mars 980 Blade 1TB NVMe Gen5 SSD",
+   "category": "SSD",
+   "brand": "ADATA XPG",
+   "specs": {
+    "details": "1TB M.2 2280 PCIe Gen5x4, SMI SM2508, up to 14000/10000 MB/s, 3D NAND, 740TBW, 5-year warranty, SMAR-980B-1TCS"
+   },
+   "image": "https://dreamdigishop.com.tw/wp-content/uploads/2026/08/XPG-MARS-980-BLADE-1TB-768x768.jpg",
+   "cheapest_inr": 20750,
+   "cheapest_store": "Vedant Computers",
+   "cheapest_url": "https://www.vedantcomputers.com/adata-xpg-mars-980-blade-1tb-smar-980b-1tcs",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 20750,
+   "highest_recorded_inr": 20750,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Vedant Computers",
+     "price_inr": 20750,
+     "day": "2026-12-30",
+     "url": "https://www.vedantcomputers.com/adata-xpg-mars-980-blade-1tb-smar-980b-1tcs",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "ADATA XPG Spectrix S65G 1000GB NVMe Gen4 SSD",
    "category": "SSD",
    "brand": "ADATA",
@@ -1138,6 +1164,32 @@
      "price_inr": 31907,
      "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/corsair-2tb-mp600-elite-nvme-pcie-4-0-m-2-internal-ssd-cssd-f2000gbmp600enh/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair MP700 Elite 1TB NVMe Gen5 SSD",
+   "category": "SSD",
+   "brand": "Corsair",
+   "specs": {
+    "details": "1TB, M.2 2280, PCIe Gen5 NVMe 2.0, up to 10000/8500 MB/s read/write, 3D TLC, 600TBW, no heatsink, 5-year warranty, CSSD-F1000GBMP700ENH"
+   },
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/10/Corsair-MP700-Elite-1TB-NVMe-Gen5-Internal-SSD-CSSD-F1000GBMP700ENH.jpg",
+   "cheapest_inr": 30099,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/corsair-mp700-elite-1tb-nvme-gen5-internal-ssd-cssd-f1000gbmp700enh-2/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 30099,
+   "highest_recorded_inr": 30099,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 30099,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/corsair-mp700-elite-1tb-nvme-gen5-internal-ssd-cssd-f1000gbmp700enh-2/",
      "stock": "in stock"
     }
    ]
@@ -1489,6 +1541,32 @@
    ]
   },
   {
+   "part": "Crucial P510 1TB NVMe Gen5 SSD with Heatsink",
+   "category": "SSD",
+   "brand": "Crucial",
+   "specs": {
+    "details": "1TB, M.2 2280, PCIe Gen5 NVMe, up to 11000 MB/s read per store page, factory heatsink, CT1000P510SSD5"
+   },
+   "image": "https://img.modxcomputers.com/modx/1775738220934-Crucial-P510-1TB-PCIe-Gen5-NVMe-2280-M2-SSD-With-Heatsink-1.webp",
+   "cheapest_inr": 19100,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/crucial-p510-1tb-pcie-gen5-nvme-2280-m2-ssd-with-heatsink-/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 19100,
+   "highest_recorded_inr": 19100,
+   "records": 1,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 19100,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/crucial-p510-1tb-pcie-gen5-nvme-2280-m2-ssd-with-heatsink-/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Crucial P510 2TB NVMe Gen5 SSD",
    "category": "SSD",
    "brand": "Crucial",
@@ -1548,6 +1626,33 @@
    ]
   },
   {
+   "part": "Crucial T705 1TB NVMe Gen5 SSD",
+   "category": "SSD",
+   "brand": "Crucial",
+   "specs": {
+    "capacity": "1TB",
+    "interface": "PCIe Gen5 NVMe"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/cpc_ssd_6e82ef24-0fbd-4868-baa3-4e4c9a19a737.png?v=1762198933",
+   "cheapest_inr": 23990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.in/products/4tb-t705-gen-5-upto-14500-mb-s-nvme-m-2",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 23990,
+   "highest_recorded_inr": 23990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 23990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.in/products/4tb-t705-gen-5-upto-14500-mb-s-nvme-m-2",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Crucial T705 2TB NVMe Gen5 with Heatsink",
    "category": "SSD",
    "brand": "Crucial",
@@ -1598,6 +1703,33 @@
      "price_inr": 47860,
      "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/crucial-t710-1tb-pcie-gen5-nvme-2280-m-2-ssd-with-heatsink-ct1000t710ssd5/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Crucial T710 2TB NVMe Gen5 SSD",
+   "category": "SSD",
+   "brand": "Crucial",
+   "specs": {
+    "capacity": "2TB",
+    "interface": "PCIe Gen5 NVMe"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/cpc_ssd_5e976dcc-9a6d-4011-821f-60d7c5fd4f55.png?v=1762198930",
+   "cheapest_inr": 49990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.in/products/2tb-t705-gen-5-upto-14500-mb-s-nvme-m-2",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 49990,
+   "highest_recorded_inr": 49990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 49990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.in/products/2tb-t705-gen-5-upto-14500-mb-s-nvme-m-2",
      "stock": "in stock"
     }
    ]
@@ -1853,6 +1985,32 @@
      "price_inr": 5759,
      "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/gigabyte-4000e-250gb-nvme-m2-gen4-internal-ssd-blue",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte AORUS Gen4 7000E 1TB NVMe SSD",
+   "category": "SSD",
+   "brand": "Gigabyte",
+   "specs": {
+    "details": "1TB (1000GB), M.2 2280, PCIe 4.0x4 NVMe 1.4, up to 7100/6100 MB/s read/write, AG470E1TB"
+   },
+   "image": "https://img.modxcomputers.com/modx/1762935253554-Gigabyte-AORUS-7000E-Gen4-1TB-SSD-1.webp",
+   "cheapest_inr": 17630,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/gigabyte-aorus-gen4-7000e-ssd-1tb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 17630,
+   "highest_recorded_inr": 17630,
+   "records": 1,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 17630,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/gigabyte-aorus-gen4-7000e-ssd-1tb/",
      "stock": "in stock"
     }
    ]
@@ -2377,6 +2535,58 @@
      "price_inr": 34950,
      "day": "2026-12-29",
      "url": "https://sclgaming.in/product/kioxia-exceria-g3-2tb-nvme-ssd-lvc10z002tg8/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Kioxia Exceria Plus G4 1TB NVMe Gen5 SSD",
+   "category": "SSD",
+   "brand": "Kioxia",
+   "specs": {
+    "details": "1TB M.2 2280 PCIe Gen5x4 NVMe, up to 10000 MB/s read per store, LVD10Z001TG8"
+   },
+   "image": "https://img.modxcomputers.com/modx/1763718545840-61stZEpOW6L._SX679_.jpg",
+   "cheapest_inr": 18610,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/kioxia-former-toshiba-m2-1tb-nvme-memory/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 18610,
+   "highest_recorded_inr": 18610,
+   "records": 1,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 18610,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/kioxia-former-toshiba-m2-1tb-nvme-memory/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Kioxia Exceria Plus G4 2TB NVMe Gen5 SSD",
+   "category": "SSD",
+   "brand": "Kioxia",
+   "specs": {
+    "details": "2TB, M.2 2280, PCIe 5.0 NVMe, up to 10000 MB/s sequential read per store page"
+   },
+   "image": "https://td.phatdev.net/wp-content/uploads/2025/03/Kioxia-Exceria-Plus-G4-2TB.jpg",
+   "cheapest_inr": 34990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/2-tb-exceria-plus-g4-gen-5-0-upto-10-000-mb-s-nvme-m-2",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 34990,
+   "highest_recorded_inr": 34990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 34990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/2-tb-exceria-plus-g4-gen-5-0-upto-10-000-mb-s-nvme-m-2",
      "stock": "in stock"
     }
    ]
@@ -2927,6 +3137,32 @@
    ]
   },
   {
+   "part": "MSI Spatium M470 PRO 2TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "MSI",
+   "specs": {
+    "details": "2TB, M.2 2280, PCIe Gen4 NVMe, up to 6000 MB/s read per store page, SPATIUM-M470-PRO"
+   },
+   "image": "https://img.modxcomputers.com/modx/1761637674090-21745397128ssd-msi-spatium-m470-pro-2tb-box.webp",
+   "cheapest_inr": 26450,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/msi-spatium-m470-pro-pcie-40-nvme-m2-ssd-2tb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 26450,
+   "highest_recorded_inr": 26450,
+   "records": 1,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 26450,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/msi-spatium-m470-pro-pcie-40-nvme-m2-ssd-2tb/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Patriot 1TB P400 Lite NVMe PCIe 4.0 M.2 2280 Internal SSD",
    "category": "SSD",
    "brand": "Patriot",
@@ -3438,6 +3674,32 @@
      "price_inr": 10799,
      "day": "2026-12-29",
      "url": "https://gamesncomps.com/product/sandisk-optimus-5100-nvme-500gb-gen4-ssd-storage/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Seagate FireCuda 530R 1TB NVMe Gen4 SSD with Heatsink",
+   "category": "SSD",
+   "brand": "Seagate",
+   "specs": {
+    "details": "1TB, M.2 PCIe Gen4 x4 NVMe 1.4, up to 7400/7000 MB/s, 3D TLC, EKWB heatsink, 1100TBW, PS5 compatible, 5-year warranty, ZP1000GM3A073"
+   },
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/seagate-firecuda-530r-1tb-heatsink-ssd-1.jpg",
+   "cheapest_inr": 18299,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/seagate-firecuda-530r-1tb-pcie-gen4-nvme-m-2-internal-ssd-with-heatsink-zp1000gm3a073/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 18299,
+   "highest_recorded_inr": 18299,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 18299,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/seagate-firecuda-530r-1tb-pcie-gen4-nvme-m-2-internal-ssd-with-heatsink-zp1000gm3a073/",
      "stock": "in stock"
     }
    ]
@@ -4153,10 +4415,10 @@
    ]
   }
  ],
- "records": 10297,
+ "records": 10417,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 433,
+  "checked_today": 553,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "SSD"

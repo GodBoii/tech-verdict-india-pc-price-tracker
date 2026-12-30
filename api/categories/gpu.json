@@ -237,6 +237,32 @@
    ]
   },
   {
+   "part": "ASRock RX 9070 Steel Legend 16GB OC Graphics Card",
+   "category": "GPU",
+   "brand": "ASRock",
+   "specs": {
+    "details": "RX 9070 RDNA4, 16GB GDDR6, triple fan, Polychrome SYNC, metal backplate"
+   },
+   "image": "https://www.asrock.com/Graphics-Card/features/TripleFanDesign-Radeon%20RX%209070%20Steel%20Legend%2016GB%20OC.jpg",
+   "cheapest_inr": 79000,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/asrock-rx-9070-steel-legend-16gb-oc-graphics-card/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 79000,
+   "highest_recorded_inr": 79000,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 79000,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/asrock-rx-9070-steel-legend-16gb-oc-graphics-card/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
    "part": "ASRock RX 9070 XT Challenger 16GB GDDR6 Graphics Card",
    "category": "GPU",
    "brand": "ASRock",
@@ -280,6 +306,32 @@
      "price_inr": 107999,
      "day": "2026-12-30",
      "url": "https://computechstore.in/product/asrock-rx-9070-xt-steel-legend-dark-16gb/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASRock RX 9070 XT Steel Legend White 16GB GDDR6 Graphics Card",
+   "category": "GPU",
+   "brand": "ASRock",
+   "specs": {
+    "vram": "16GB GDDR6"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/RadeonRX9070XTSteelLegend16GB_L1.png?v=1765924212",
+   "cheapest_inr": 109990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.in/products/amd-radeon-rx-9070-xt-steel-legend-16gb-white-graphics-card-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 109990,
+   "highest_recorded_inr": 109990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 109990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.in/products/amd-radeon-rx-9070-xt-steel-legend-16gb-white-graphics-card-bitkart",
      "stock": "in stock"
     }
    ]
@@ -673,6 +725,32 @@
      "day": "2026-12-30",
      "url": "https://computechstore.in/product/asus-prime-rtx-5080-oc-16gb/",
      "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASUS Prime RTX 5060 Ti 16GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "ASUS",
+   "specs": {
+    "details": "RTX 5060 Ti, 16GB GDDR7 128-bit 28Gbps, 4608 CUDA, boost 2572 MHz, non-OC PRIME-RTX5060TI-16G (tracked OC O16G distinct)"
+   },
+   "image": "https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/r/prime-rtx5060ti-16g2.jpg",
+   "cheapest_inr": 119990,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/asus-prime-rtx-5060ti-16gb-gddr7-graphics-card",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 119990,
+   "highest_recorded_inr": 119990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 119990,
+     "day": "2026-12-30",
+     "url": "https://shop.clarioncomputers.in/product/asus-prime-rtx-5060ti-16gb-gddr7-graphics-card",
+     "stock": "out of stock"
     }
    ]
   },
@@ -1484,6 +1562,58 @@
    ]
   },
   {
+   "part": "Gigabyte AORUS GeForce RTX 5060 Ti ELITE 16G",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "specs": {
+    "details": "RTX 5060 Ti, 16GB GDDR7 128-bit, WINDFORCE Hawk fan, RGB Halo, dual BIOS, GV-N506TAORUS-E-16GD"
+   },
+   "image": "https://www.gigabyte.com/FileUpload/Global/KeyFeature/3975/innergigabyte/images/kv-img.png",
+   "cheapest_inr": 128449,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/gigabyte-aorus-geforce-rtx-5060-ti-elite-16g/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 128449,
+   "highest_recorded_inr": 128449,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 128449,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/gigabyte-aorus-geforce-rtx-5060-ti-elite-16g/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte AORUS GeForce RTX 5070 INFINITY 12GB Graphics Card",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "specs": {
+    "details": "RTX 5070, 12GB GDDR7 192-bit, WINDFORCE Hyperburst, RGB Halo, Stealth compatible"
+   },
+   "image": "https://static.gigabyte.com/StaticFile/Image/Global/ded98a811ff71259ef5986fddc40fa31/ProductRemoveBg/48555",
+   "cheapest_inr": 123499,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/gigabyte-aorus-geforce-rtx-5070-infinity-12gb-graphics-card/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 123499,
+   "highest_recorded_inr": 123499,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 123499,
+     "day": "2026-12-30",
+     "url": "https://computechstore.in/product/gigabyte-aorus-geforce-rtx-5070-infinity-12gb-graphics-card/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Gigabyte AORUS GeForce RTX 5080 XTREME WATERFORCE WB 16GB GDDR7 Graphics Card",
    "category": "GPU",
    "brand": "Gigabyte",
@@ -1560,6 +1690,32 @@
    ]
   },
   {
+   "part": "Gigabyte GeForce RTX 5070 AORUS MASTER 12G Graphics Card",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "specs": {
+    "details": "RTX 5070, 12GB GDDR7 192-bit, WINDFORCE Hawk fan, RGB Halo, dual BIOS, GV-N5070AORUS-M-12GD"
+   },
+   "image": "https://www.gigabyte.com/FileUpload/Global/KeyFeature/3876/innergigabyte/images/kv-img.png",
+   "cheapest_inr": 122499,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/gigabyte-rtx-5070-aorus-master-12g/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 122499,
+   "highest_recorded_inr": 122499,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 122499,
+     "day": "2026-12-30",
+     "url": "https://computechstore.in/product/gigabyte-rtx-5070-aorus-master-12g/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Gigabyte GeForce RTX 5070 Ti WINDFORCE SFF 16GB",
    "category": "GPU",
    "brand": "Gigabyte",
@@ -1603,6 +1759,58 @@
      "price_inr": 111111,
      "day": "2026-12-30",
      "url": "https://sclgaming.in/product/gigabyte-rtx-5070-windforce-sff-12gb-gddr7-graphics-card/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte GeForce RTX 5090 Gaming OC 32GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "specs": {
+    "vram": "32GB GDDR7"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/GeForceRTX_5090GAMINGOC32G_01.png?v=1779612584",
+   "cheapest_inr": 789900,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.in/products/gigabyte-rtx-5090-gaming-oc-32gb-gddr7-graphics-card-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 789900,
+   "highest_recorded_inr": 789900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 789900,
+     "day": "2026-12-30",
+     "url": "https://bitkart.in/products/gigabyte-rtx-5090-gaming-oc-32gb-gddr7-graphics-card-bitkart",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte GeForce RTX 5090 Windforce OC 32GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "specs": {
+    "vram": "32GB GDDR7"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/GeForceRTX_5090WINDFORCEOC32G_01.png?v=1779612471",
+   "cheapest_inr": 779900,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.in/products/gigabyte-rtx-5090-windforce-oc-32gb-gddr7-graphics-card-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 779900,
+   "highest_recorded_inr": 779900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 779900,
+     "day": "2026-12-30",
+     "url": "https://bitkart.in/products/gigabyte-rtx-5090-windforce-oc-32gb-gddr7-graphics-card-bitkart",
      "stock": "in stock"
     }
    ]
@@ -1772,6 +1980,32 @@
      "day": "2026-12-30",
      "url": "https://bitkart.com/products/gigabyte-rtx-5060-ti-eagle-oc-ice-16gb-gddr7-graphics-card-bitkart",
      "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte RTX 5060 Ti Windforce Max OC 16GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "specs": {
+    "details": "RTX 5060 Ti, 16GB GDDR7 128-bit 28Gbps, 4608 CUDA, core 2587 MHz, GV-N506TWF2MAX-OC-16GD (tracked 8GB distinct)"
+   },
+   "image": "https://p.jarcomputers.com/1000x1000/73/gigabyte-gv-n506twf2max-oc-vcrgigabytegvn506twf2maxoc16gd_3_1000x1000.webp",
+   "cheapest_inr": 109999,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/gigabyte-rtx-5060ti-windforce-max-oc-16gb-gddr7-graphics-card",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 109999,
+   "highest_recorded_inr": 109999,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 109999,
+     "day": "2026-12-30",
+     "url": "https://shop.clarioncomputers.in/product/gigabyte-rtx-5060ti-windforce-max-oc-16gb-gddr7-graphics-card",
+     "stock": "out of stock"
     }
    ]
   },
@@ -2201,6 +2435,32 @@
      "price_inr": 42990,
      "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/gigabyte-radeon-rx-7600-gaming-oc-8gb-gddr6-graphics-card",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte Radeon RX 9060 XT GAMING 16GB GDDR6 Graphics Card",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "specs": {
+    "details": "RX 9060 XT RDNA4, 16GB GDDR6 128-bit 20Gbps, boost 3230 MHz, 2048 SP, non-OC GV-R9060XTGAMING-16GD (tracked Gaming OC distinct)"
+   },
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/gigabyte-rx-9060-xt-gaming-16g-1.jpg",
+   "cheapest_inr": 72390,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/gigabyte-radeon-rx-9060-xt-gaming-16gb-gddr6-graphics-card/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 72390,
+   "highest_recorded_inr": 72390,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 72390,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/gigabyte-radeon-rx-9060-xt-gaming-16gb-gddr6-graphics-card/",
      "stock": "in stock"
     }
    ]
@@ -2766,6 +3026,32 @@
    ]
   },
   {
+   "part": "MSI RTX 5070 Inspire 3X OC 12GB GDDR7 Graphic Card",
+   "category": "GPU",
+   "brand": "MSI",
+   "specs": {
+    "details": "RTX 5070, 12GB GDDR7, boost 2542 MHz, triple Stormforce fan, SFF-ready"
+   },
+   "image": "https://storage-asset.msi.com/global/picture/image/feature/vga/NVIDIA/RTX-5070-12G-INSPIRE-3X-OC/bigVision__pd-1.jpg",
+   "cheapest_inr": 112839,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/msi-rtx-5070-inspire-3x-oc/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 112839,
+   "highest_recorded_inr": 112839,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 112839,
+     "day": "2026-12-30",
+     "url": "https://computechstore.in/product/msi-rtx-5070-inspire-3x-oc/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "MSI RTX 5070 Shadow 2X OC 12GB GDDR7 Graphics Card",
    "category": "GPU",
    "brand": "MSI",
@@ -3055,6 +3341,58 @@
      "price_inr": 52810,
      "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/pny-geforce-rtx-5060-8gb-gddr7-dual-fan-graphics-card/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "PNY NVIDIA GeForce RTX 5070 ARGB EPIC-X RGB OC Triple Fan Graphics Card",
+   "category": "GPU",
+   "brand": "PNY",
+   "specs": {
+    "details": "RTX 5070, 12GB GDDR7 192-bit, 6144 CUDA, triple fan, ARGB Epic-X RGB OC"
+   },
+   "image": "https://www.pny.com/productimages/D3266C6F-D466-41A0-B948-B25F00B01415/images/1-PNY-RTX-5070-ARGB-OC-EPIC-X-Triple-Fan-ra.png",
+   "cheapest_inr": 111949,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/pny-nvidia-geforce-rtx-5070-argb-epic-x-rgb-oc-triple-fan/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 111949,
+   "highest_recorded_inr": 111949,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 111949,
+     "day": "2026-12-30",
+     "url": "https://computechstore.in/product/pny-nvidia-geforce-rtx-5070-argb-epic-x-rgb-oc-triple-fan/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "PNY NVIDIA GeForce RTX 5070 OC Triple Fan Graphics Card",
+   "category": "GPU",
+   "brand": "PNY",
+   "specs": {
+    "details": "RTX 5070, 12GB GDDR7 192-bit, 6144 CUDA, triple fan OC, VCG507012TFXPB1-O"
+   },
+   "image": "https://www.pny.com/productimages/D3266C6F-D466-41A0-B948-B25F00B01415/images/11-PNY-RTX-5070-STD-OC-Triple-Fan-pk.png",
+   "cheapest_inr": 117999,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/pny-nvidia-geforce-rtx-5070-oc/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 117999,
+   "highest_recorded_inr": 117999,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 117999,
+     "day": "2026-12-30",
+     "url": "https://computechstore.in/product/pny-nvidia-geforce-rtx-5070-oc/",
      "stock": "in stock"
     }
    ]
@@ -3402,6 +3740,32 @@
      "day": "2026-12-29",
      "url": "https://computechstore.in/product/sapphire-rx-7900-xtx-vapor-x-oc-24gb/",
      "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Sapphire Nitro+ Radeon RX 9070 XT 16GB GDDR6 Graphics Card",
+   "category": "GPU",
+   "brand": "Sapphire",
+   "specs": {
+    "vram": "16GB GDDR6"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1_bd8abe16-a14e-4e84-96d7-e33959d17e3d.png?v=1765891441",
+   "cheapest_inr": 121990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.in/products/nitro-plus-rx-9070-xt-16gb-gddr6-triple-fan-graphics-card-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 121990,
+   "highest_recorded_inr": 121990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 121990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.in/products/nitro-plus-rx-9070-xt-16gb-gddr6-triple-fan-graphics-card-bitkart",
+     "stock": "in stock"
     }
    ]
   },
@@ -3952,10 +4316,10 @@
    ]
   }
  ],
- "records": 10297,
+ "records": 10417,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 433,
+  "checked_today": 553,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "GPU"

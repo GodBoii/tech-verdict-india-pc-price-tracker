@@ -317,6 +317,58 @@
    ]
   },
   {
+   "part": "AOC CU34G2XP 34-inch UWQHD 180Hz Curved Gaming Monitor",
+   "category": "Monitor",
+   "brand": "AOC",
+   "specs": {
+    "details": "34-inch 3440x1440 UWQHD curved, 180Hz, Adaptive Sync"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1_eebfeea5-edc5-4b50-b83a-de04db02dde7.png?v=1777589543",
+   "cheapest_inr": 29900,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/aoc-cu34g2xp-34-inch-uwqhd-180hz-curved-gaming-monitor-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 29900,
+   "highest_recorded_inr": 29900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 29900,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/aoc-cu34g2xp-34-inch-uwqhd-180hz-curved-gaming-monitor-bitkart",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AOC PD49 49-inch DQHD 240Hz QD-OLED Curved Gaming Monitor",
+   "category": "Monitor",
+   "brand": "AOC",
+   "specs": {
+    "details": "49-inch DQHD QD-OLED curved, 240Hz, super ultra-wide"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1_fefc6117-357c-4e59-838e-e05539597cf2.png?v=1775642650",
+   "cheapest_inr": 119900,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/aoc-pd49-49-inch-dqhd-240hz-qd-oled-curved-gaming-monitor-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 119900,
+   "highest_recorded_inr": 119900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 119900,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/aoc-pd49-49-inch-dqhd-240hz-qd-oled-curved-gaming-monitor-bitkart",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "AOC Q27G4F 27-inch QHD 180Hz",
    "category": "Monitor",
    "brand": "AOC",
@@ -1624,6 +1676,58 @@
    ]
   },
   {
+   "part": "BenQ PD2730S 27-inch 5K UHD IPS Black Designer Monitor",
+   "category": "Monitor",
+   "brand": "BenQ",
+   "specs": {
+    "details": "27-inch 5K UHD IPS Black, 2000:1 contrast, 100% sRGB, 98% P3, Thunderbolt 4, Auto KVM, Nano Matte panel"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/pd2730s-1.png?v=1757443569",
+   "cheapest_inr": 102900,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/benq-pd2730s-27-5k-uhd-designer-monitor-with-thunderbolt-4-auto-kvm",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 102900,
+   "highest_recorded_inr": 102900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 102900,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/benq-pd2730s-27-5k-uhd-designer-monitor-with-thunderbolt-4-auto-kvm",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "BenQ PD2732U 27-inch 4K UHD 60Hz IPS Professional Monitor",
+   "category": "Monitor",
+   "brand": "BenQ",
+   "specs": {
+    "details": "27-inch 3840x2160 IPS, 60Hz, 99% Adobe RGB, 99% DCI-P3, HDR10/HLG, Thunderbolt 4 90W PD"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/bitkart-benq-pd2732u-4k-monitor_ad5cca92-c865-444d-8ab1-127f3827611b.png?v=1788778251",
+   "cheapest_inr": 73299,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/benq-pd2732u-27-inch-4k-professional-monitor-99-adobe-rgb-thunderbolt-4",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 73299,
+   "highest_recorded_inr": 73299,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 73299,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/benq-pd2732u-27-inch-4k-professional-monitor-99-adobe-rgb-thunderbolt-4",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "BenQ PD3225U 31.5-inch 4K UHD 60Hz IPS Black Designer Monitor",
    "category": "Monitor",
    "brand": "BenQ",
@@ -2082,6 +2186,58 @@
    ]
   },
   {
+   "part": "Dell S2725QS 27-inch 4K UHD 120Hz IPS Monitor",
+   "category": "Monitor",
+   "brand": "Dell",
+   "specs": {
+    "details": "27-inch 4K UHD IPS, 120Hz, FreeSync Premium"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/7_4325fa31-a82b-4bde-b4d1-8a3daa4db1c5.png?v=1778027375",
+   "cheapest_inr": 29790,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/dell-s2725qs-27-inch-4k-120hz-ips-monitor-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 29790,
+   "highest_recorded_inr": 29790,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 29790,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/dell-s2725qs-27-inch-4k-120hz-ips-monitor-bitkart",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Dell S3225QS 32-inch 4K UHD 120Hz VA Monitor",
+   "category": "Monitor",
+   "brand": "Dell",
+   "specs": {
+    "details": "32-inch 4K UHD VA, 120Hz, dual 5W speakers"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/5.1.png?v=1778104066",
+   "cheapest_inr": 38900,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/dell-s3225qs-32-inch-4k-120hz-va-monitor-hdr10-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 38900,
+   "highest_recorded_inr": 38900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 38900,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/dell-s3225qs-32-inch-4k-120hz-va-monitor-hdr10-bitkart",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Dell SE2026H 19.5-inch HD+ 100Hz TN Monitor",
    "category": "Monitor",
    "brand": "Dell",
@@ -2304,6 +2460,32 @@
      "price_inr": 11450,
      "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/gigabyte-27-inch-gaming-monitor-gs27f16i",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte GS27Q X 27-inch QHD 240Hz IPS Gaming Monitor",
+   "category": "Monitor",
+   "brand": "Gigabyte",
+   "specs": {
+    "details": "27-inch QHD IPS, 240Hz"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1_2c2612ba-c206-4532-8769-d5215e3329fd.png?v=1775637600",
+   "cheapest_inr": 19999,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/gigabyte-gs27q-x-27-inch-qhd-240hz-ips-gaming-monitor-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 19999,
+   "highest_recorded_inr": 19999,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 19999,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/gigabyte-gs27q-x-27-inch-qhd-240hz-ips-gaming-monitor-bitkart",
      "stock": "in stock"
     }
    ]
@@ -2535,6 +2717,32 @@
      "price_inr": 32000,
      "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/lg-32-inch-white-ai-smart-monitor-32u721sb-w",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "LG UltraFine 32U720A-B 31.5-inch 4K UHD VA Monitor",
+   "category": "Monitor",
+   "brand": "LG",
+   "specs": {
+    "details": "31.5-inch 3840x2160 VA, HDR10, DCI-P3 90%, USB-C 90W PD, built-in speakers"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/bitkart-lg-ultrafine-4k-monitor_510cd7f0-1733-4870-8c39-87b7f217f361.webp?v=1785581707",
+   "cheapest_inr": 33499,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/lg-ultrafine-32u720a-b-31-5-inch-4k-uhd-va-monitor-with-usb-type-c",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 33499,
+   "highest_recorded_inr": 33499,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 33499,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/lg-ultrafine-32u720a-b-31-5-inch-4k-uhd-va-monitor-with-usb-type-c",
      "stock": "in stock"
     }
    ]
@@ -3732,6 +3940,34 @@
    ]
   },
   {
+   "part": "Samsung Odyssey G9 49-inch DQHD Curved Gaming Monitor",
+   "category": "Monitor",
+   "brand": "Samsung",
+   "specs": {
+    "size": "49-inch",
+    "resolution": "DQHD",
+    "panel": "VA curved"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1_53fb5b7b-ef86-4122-b554-a53d0646abc2.png?v=1757156469",
+   "cheapest_inr": 82990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.in/products/1-24-m-odyssey-oled-g9-gaming-monitor-with-0-03-ms-response-time-and-144-hz-refresh-rate",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 82990,
+   "highest_recorded_inr": 82990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 82990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.in/products/1-24-m-odyssey-oled-g9-gaming-monitor-with-0-03-ms-response-time-and-144-hz-refresh-rate",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Samsung Odyssey OLED G5 27-inch QHD 180Hz Gaming Monitor LS27FG502SWXXL",
    "category": "Monitor",
    "brand": "Samsung",
@@ -3751,6 +3987,34 @@
      "price_inr": 37199,
      "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/samsung-odyssey-oled-g5-27-inch-qhd-180hz-003ms-gaming-monitor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung Odyssey OLED G6 LS27DG600SWXXL 27-inch QHD OLED Gaming Monitor",
+   "category": "Monitor",
+   "brand": "Samsung",
+   "specs": {
+    "size": "27-inch",
+    "resolution": "QHD",
+    "panel": "QD-OLED"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1_652b6cb1-ce8a-46b4-ba75-cd01dffe33b5.png?v=1757147735",
+   "cheapest_inr": 79900,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.in/products/67-8-cm-27-odyssey-oled-g6-gaming-monitor-with-360-hz-refresh-rate-and-0-03-ms-gtg-response-time",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 79900,
+   "highest_recorded_inr": 79900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 79900,
+     "day": "2026-12-30",
+     "url": "https://bitkart.in/products/67-8-cm-27-odyssey-oled-g6-gaming-monitor-with-360-hz-refresh-rate-and-0-03-ms-gtg-response-time",
      "stock": "in stock"
     }
    ]
@@ -3852,6 +4116,58 @@
      "price_inr": 15490,
      "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/samsung-m5-ls27fm501ewxxl-27-inch-fhd-60hz-5ms-ips-panel-monitor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung Smart Monitor M7 LS43FM700UWXXL 43-inch 4K UHD Monitor (Black)",
+   "category": "Monitor",
+   "brand": "Samsung",
+   "specs": {
+    "details": "43-inch 4K UHD smart monitor, black, Smart TV apps, 20W speakers, 65W USB-C, LS43FM700UWXXL"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/in-smart-m7-32m70f-black-558792-ls43fm700uwxxl-547987787.png?v=1797506839",
+   "cheapest_inr": 32990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/samsung-m7-43-inch-4k-uhd-smart-monitor-black-ls43fm700uwxxl",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 32990,
+   "highest_recorded_inr": 32990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 32990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/samsung-m7-43-inch-4k-uhd-smart-monitor-black-ls43fm700uwxxl",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung Smart Monitor M9 LS32FM900SWXXL 32-inch 4K QD-OLED 165Hz Monitor",
+   "category": "Monitor",
+   "brand": "Samsung",
+   "specs": {
+    "details": "32-inch 4K QD-OLED, 165Hz, 0.03ms, DisplayHDR True Black 400, 4K camera, 90W USB-C, Smart TV apps, LS32FM900SWXXL"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/in-smart-m9-32m90sf-ls32fm900swxxl-547967362.png?v=1797506922",
+   "cheapest_inr": 109990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/samsung-m9-32-inch-4k-qd-oled-smart-monitor-165hz-ls32fm900swxxl",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 109990,
+   "highest_recorded_inr": 109990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 109990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/samsung-m9-32-inch-4k-qd-oled-smart-monitor-165hz-ls32fm900swxxl",
      "stock": "in stock"
     }
    ]
@@ -3959,10 +4275,10 @@
    ]
   }
  ],
- "records": 10297,
+ "records": 10417,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 433,
+  "checked_today": 553,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Monitor"

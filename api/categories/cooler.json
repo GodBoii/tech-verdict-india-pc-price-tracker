@@ -55,6 +55,32 @@
    ]
   },
   {
+   "part": "ASUS ProArt LC 420 CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "ASUS",
+   "specs": {
+    "details": "420mm AIO liquid, 3x140mm Noctua NF-A14 industrialPPC 2000 PWM fans, copper CPU plate, Aura Sync"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0864/6144/8507/files/w692_6b161bd7-b6ca-4d3c-8fb0-1b36c3de1f3f.png?v=1764076111",
+   "cheapest_inr": 26350,
+   "cheapest_store": "Vishal Peripherals",
+   "cheapest_url": "https://vishalperipherals.com/products/asus-proart-lc-420-140mm-all-in-one-cpu-liquid-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 26350,
+   "highest_recorded_inr": 26350,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Vishal Peripherals",
+     "price_inr": 26350,
+     "day": "2026-12-30",
+     "url": "https://vishalperipherals.com/products/asus-proart-lc-420-140mm-all-in-one-cpu-liquid-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "ASUS ROG Ryujin III 360 ARGB Extreme 360mm CPU Liquid Cooler",
    "category": "Cooler",
    "brand": "ASUS",
@@ -122,6 +148,32 @@
      "price_inr": 19550,
      "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/asus-rog-strix-lc-360-rgb-white-edition-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASUS TUF Gaming LC II 360 ARGB CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "ASUS",
+   "specs": {
+    "details": "360mm AIO liquid, 3x120mm ARGB PWM fans, Aura Sync, Intel LGA1851/1700/1200/115x, AMD AM5/AM4"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/w800.png?v=1796284585",
+   "cheapest_inr": 17990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/tuf-gaming-lc-ii-360-argb-all-in-one-liquid-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 17990,
+   "highest_recorded_inr": 17990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 17990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/tuf-gaming-lc-ii-360-argb-all-in-one-liquid-cooler",
      "stock": "in stock"
     }
    ]
@@ -441,6 +493,32 @@
      "price_inr": 3674,
      "day": "2026-12-29",
      "url": "https://theitgear.com/cooling-system/arctic-freezer-36-co-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Arctic Freezer 36 eSports DUO ARGB CPU Air Cooler (White)",
+   "category": "Cooler",
+   "brand": "Arctic",
+   "specs": {
+    "details": "Dual-fan push-pull CPU air cooler, ARGB, white"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1_bf066012-8021-445c-80c6-fa370c90614d.png?v=1769801306",
+   "cheapest_inr": 4990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/arctic-freezer-36-esports-duo-argb-white-cpu-air-cooler-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 4990,
+   "highest_recorded_inr": 4990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 4990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/arctic-freezer-36-esports-duo-argb-white-cpu-air-cooler-bitkart",
      "stock": "in stock"
     }
    ]
@@ -865,6 +943,32 @@
    ]
   },
   {
+   "part": "Cooler Master MasterLiquid Atmos II LCD 240mm CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Cooler Master",
+   "specs": {
+    "details": "240mm AIO liquid, 2.1-inch 480x480 LCD pump display, SickleFlow Edge ARGB dual-fan unit, Intel LGA1851/1700, AMD AM5/AM4"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/gallary-01_242e6b9a-d63b-4b22-a9c1-1bf0db5653a9.png?v=1796197988",
+   "cheapest_inr": 14990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/masterliquid-atmos-ii-lcd-240mm-liquid-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 14990,
+   "highest_recorded_inr": 14990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 14990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/masterliquid-atmos-ii-lcd-240mm-liquid-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Cooler Master MasterLiquid Core 360mm White ARGB CPU Liquid Cooler with 4-inch LCD Display",
    "category": "Cooler",
    "brand": "Cooler Master",
@@ -932,6 +1036,32 @@
      "price_inr": 6190,
      "day": "2026-12-29",
      "url": "https://www.modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master V8 ACE 3DHP Dual-Fan Single-Tower CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Cooler Master",
+   "specs": {
+    "details": "Single-tower air, 3DHP + 4x SCCHP heatpipes, 2x120x30mm push-pull fans, RAM clearance up to 45mm"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/mam-t6hp-225pk-rb-1-800x800.jpg?v=1791360169",
+   "cheapest_inr": 9990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/cooler-master-v8-ace-3dhp-dual-fan-single-tower-cpu-air-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 9990,
+   "highest_recorded_inr": 9990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 9990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/cooler-master-v8-ace-3dhp-dual-fan-single-tower-cpu-air-cooler",
      "stock": "in stock"
     }
    ]
@@ -2389,6 +2519,32 @@
    ]
   },
   {
+   "part": "Lian Li HydroShift II OLED Curved 360N CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Lian Li",
+   "specs": {
+    "details": "360mm AIO liquid, fanless (360N), 6.67-inch curved OLED 2288x1048 display, magnetic hot-swappable display module"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/bitkart-lian-li-hydroshift-oled-cpu-cooler.png?v=1788856994",
+   "cheapest_inr": 27990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/hydroshift-ii-oled-curved-360n-liquid-cpu-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 27990,
+   "highest_recorded_inr": 27990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 27990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/hydroshift-ii-oled-curved-360n-liquid-cpu-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Lian Li Hydroshift II LCD-C 360TL Flex CPU Liquid Cooler",
    "category": "Cooler",
    "brand": "Lian Li",
@@ -3170,6 +3326,33 @@
    ]
   },
   {
+   "part": "Noctua NH-U14S 140mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": {
+    "type": "Air",
+    "size": "140mm"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/products/33881_Noctua-500-2.jpg?v=1683972810",
+   "cheapest_inr": 8395,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/noctua-nh-u14s-cpu-air-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 8395,
+   "highest_recorded_inr": 8395,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 8395,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/noctua-nh-u14s-cpu-air-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Noctua NH-U14S DX-4189 140mm CPU Air Cooler",
    "category": "Cooler",
    "brand": "Noctua",
@@ -3189,6 +3372,33 @@
      "price_inr": 10850,
      "day": "2026-12-29",
      "url": "https://sclgaming.in/product/noctua-nh-u14s-dx-4189-140mm-cpu-air-cooler-for-intel-xeon-lga4189-brown-nh-u14s-dx-4189/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Noctua NH-U14S TR5-SP6 140mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": {
+    "type": "Air",
+    "size": "140mm"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0864/6144/8507/files/812icnyJvnL._SX679.jpg?v=1764076112",
+   "cheapest_inr": 12650,
+   "cheapest_store": "Vishal Peripherals",
+   "cheapest_url": "https://vishalperipherals.com/products/noctua-nh-u14s-tr5-sp6-140mm-cpu-air-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 12650,
+   "highest_recorded_inr": 12650,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Vishal Peripherals",
+     "price_inr": 12650,
+     "day": "2026-12-30",
+     "url": "https://vishalperipherals.com/products/noctua-nh-u14s-tr5-sp6-140mm-cpu-air-cooler",
      "stock": "in stock"
     }
    ]
@@ -3309,6 +3519,32 @@
      "price_inr": 27950,
      "day": "2026-12-30",
      "url": "https://mdcomputers.in/product/noctua-nl-lc1-36-360mm-cpu-liquid-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Noctua NL-LC1-42 420mm AIO CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": {
+    "details": "420mm AIO liquid, 3x NF-A14x25 G2 PWM fans, pump noise absorber, Asetek Emma V2 platform"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0864/6144/8507/files/01_nl_lc1_42.webp?v=1783539847",
+   "cheapest_inr": 30588,
+   "cheapest_store": "Vishal Peripherals",
+   "cheapest_url": "https://vishalperipherals.com/products/noctua-nl-lc1-42-420mm-all-in-one-liquid-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 30588,
+   "highest_recorded_inr": 30588,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Vishal Peripherals",
+     "price_inr": 30588,
+     "day": "2026-12-30",
+     "url": "https://vishalperipherals.com/products/noctua-nl-lc1-42-420mm-all-in-one-liquid-cooler",
      "stock": "in stock"
     }
    ]
@@ -3624,12 +3860,64 @@
      "stock": "out of stock"
     }
    ]
+  },
+  {
+   "part": "be quiet! Pure Rock Pro 3 Dual Tower CPU Air Cooler (Silver)",
+   "category": "Cooler",
+   "brand": "be quiet!",
+   "specs": {
+    "details": "Dual-tower air, silver, non-RGB, 250W cooling capacity, 6x6mm nickel-plated heat pipes, 2x Pure Wings 3 120mm PWM fans, BK041"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/01_Pure_Rock_Pro_3_Silver.jpg?v=1790760709",
+   "cheapest_inr": 5675,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/be-quiet-pure-rock-pro-3-non-rgb-120mm-dual-tower-air-cooler-silver",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 5675,
+   "highest_recorded_inr": 5675,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 5675,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/be-quiet-pure-rock-pro-3-non-rgb-120mm-dual-tower-air-cooler-silver",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "be quiet! Silent Loop 3 420mm CPU Liquid Cooler (Black)",
+   "category": "Cooler",
+   "brand": "be quiet!",
+   "specs": {
+    "details": "420mm AIO liquid, black, 3x Silent Wings 4 140mm PWM fans, 3-chamber pump, discreet ARGB lighting"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/71JplbvLt7L._SL1500_f89939a7-a762-4a0b-a100-6ab78b9eba63.jpg?v=1790772514",
+   "cheapest_inr": 27922,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/be-quiet-silent-loop-3-non-rgb-420mm-cpu-liquid-cooler-black",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 27922,
+   "highest_recorded_inr": 27922,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 27922,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/be-quiet-silent-loop-3-non-rgb-420mm-cpu-liquid-cooler-black",
+     "stock": "in stock"
+    }
+   ]
   }
  ],
- "records": 10297,
+ "records": 10417,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 433,
+  "checked_today": 553,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Cooler"

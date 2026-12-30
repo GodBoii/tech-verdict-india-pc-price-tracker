@@ -164,6 +164,37 @@
    ]
   },
   {
+   "part": "ADATA XPG Lancer Blade 16GB (1x16GB) DDR5-6000 CL36 Black",
+   "category": "RAM",
+   "brand": "ADATA",
+   "specs": {
+    "capacity": "16GB (1x16GB)",
+    "type": "DDR5 UDIMM",
+    "speed": "6000 MT/s",
+    "latency": "CL36",
+    "colour": "Black",
+    "profile": "Intel XMP 3.0, AMD EXPO"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/01_p_xpg_lancer_blade_2000x2000_bk_01.png?v=1746172113",
+   "cheapest_inr": 28515,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/adata-xpg-lancer-blade-16gb-16gb-x-1-6000mhz-ddr5-ram-black-cl36",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 28515,
+   "highest_recorded_inr": 28515,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 28515,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/adata-xpg-lancer-blade-16gb-16gb-x-1-6000mhz-ddr5-ram-black-cl36",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "ADATA XPG Lancer Blade 16GB DDR5-6000 CL30 White",
    "category": "RAM",
    "brand": "ADATA",
@@ -207,6 +238,38 @@
      "price_inr": 57390,
      "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/xpg-lancer-blade-32gb-32gb-x-1-5600mhz-cl46-ddr5-desktop-memory-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA XPG Lancer Blade 32GB (2x16GB) DDR5-6000 CL30 Black",
+   "category": "RAM",
+   "brand": "ADATA",
+   "specs": {
+    "capacity": "32GB (2x16GB)",
+    "type": "DDR5 UDIMM",
+    "speed": "6000 MT/s",
+    "latency": "CL30 (30-40-40)",
+    "colour": "Black",
+    "profile": "Intel XMP 3.0, AMD EXPO",
+    "model": "AX5U6000C3016G-DTLABBK"
+   },
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/10/Adata-XPG-Lancer-Blade-32GB-16GBx2-6000MHz-CL30-DDR5-RAM-AX5U6000C3016G-DTLABBK.jpg",
+   "cheapest_inr": 68062,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/adata-xpg-lancer-blade-32gb-16gbx2-6000mhz-cl30-ddr5-ram-ax5u6000c3016g-dtlabbk/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 68062,
+   "highest_recorded_inr": 68062,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 68062,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/adata-xpg-lancer-blade-32gb-16gbx2-6000mhz-cl30-ddr5-ram-ax5u6000c3016g-dtlabbk/",
      "stock": "in stock"
     }
    ]
@@ -261,6 +324,38 @@
      "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/adata-xpg-lancer-8gb-8gb-x-1-ddr5-5600-mhz-ram/",
      "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA XPG Lancer Blade RGB 16GB (1x16GB) DDR5-6000 CL36 White",
+   "category": "RAM",
+   "brand": "ADATA",
+   "specs": {
+    "capacity": "16GB (1x16GB)",
+    "type": "DDR5 UDIMM",
+    "speed": "6000 MT/s",
+    "latency": "CL36",
+    "colour": "White",
+    "lighting": "RGB",
+    "profile": "Intel XMP 3.0, AMD EXPO"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/05_p_lancer_blade_rgb_2000x2000_wh_03_7173b477-9d3a-4a8c-a632-6caddf798c12.png?v=1746180766",
+   "cheapest_inr": 28998,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/adata-xpg-lancer-blade-rgb-16gb-16gb-x-1-6000mhz-ddr5-ram-white-cl36",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 28998,
+   "highest_recorded_inr": 28998,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 28998,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/adata-xpg-lancer-blade-rgb-16gb-16gb-x-1-6000mhz-ddr5-ram-white-cl36",
+     "stock": "in stock"
     }
    ]
   },
@@ -1038,6 +1133,70 @@
    ]
   },
   {
+   "part": "Corsair Dominator Platinum RGB 32GB (2x16GB) DDR5-6200 CL36 White",
+   "category": "RAM",
+   "brand": "Corsair",
+   "specs": {
+    "capacity": "32GB (2x16GB)",
+    "type": "DDR5 UDIMM",
+    "speed": "6200 MT/s",
+    "latency": "CL36",
+    "colour": "White",
+    "lighting": "RGB, 12 CAPELLIX LEDs per module",
+    "model": "CMT32GX5M2X6200C36W"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/cmt32gx5m2x6200c36w-image-main-600x600_result.webp?v=1728646998",
+   "cheapest_inr": 80000,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/corsair-dominator-platinum-rgb-32gb-16gbx2-6200mhz-ddr5-ram-white",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 80000,
+   "highest_recorded_inr": 80000,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 80000,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/corsair-dominator-platinum-rgb-32gb-16gbx2-6200mhz-ddr5-ram-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair Dominator Titanium RGB 32GB (2x16GB) DDR5-6000 CL30 Grey",
+   "category": "RAM",
+   "brand": "Corsair",
+   "specs": {
+    "capacity": "32GB (2x16GB)",
+    "type": "DDR5 UDIMM",
+    "speed": "6000 MT/s",
+    "latency": "CL30",
+    "colour": "Grey",
+    "lighting": "RGB",
+    "model": "CMP32GX5M2B6000Z30"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/cmp32gx5m2b6000z30-image-main-600x600_result.webp?v=1728471561",
+   "cheapest_inr": 79000,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/corsair-dominator-titanium-rgb-32gb-16gbx2-6000mhz-ddr5-ram-grey",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 79000,
+   "highest_recorded_inr": 79000,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 79000,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/corsair-dominator-titanium-rgb-32gb-16gbx2-6000mhz-ddr5-ram-grey",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Corsair Dominator Titanium RGB Grey 64GB (2x32GB) DDR5-6000 CL30",
    "category": "RAM",
    "brand": "Corsair",
@@ -1354,6 +1513,38 @@
      "price_inr": 239999,
      "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/corsair-vengeance-rgb-128gb-2x64gb-ddr5-6400mt-s-cl42-desktop-memory-kit-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair Vengeance RGB 32GB (2x16GB) DDR5-6000 CL36",
+   "category": "RAM",
+   "brand": "Corsair",
+   "specs": {
+    "capacity": "32GB (2x16GB)",
+    "type": "DDR5 UDIMM",
+    "speed": "6000 MT/s",
+    "latency": "CL36",
+    "lighting": "RGB, 10 LEDs per module",
+    "profile": "AMD EXPO, Intel XMP",
+    "model": "CMH32GX5M2E6000Z36"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/cmh32gx5m2e6000z36-image-main-600x600_result.webp?v=1728478610",
+   "cheapest_inr": 67995,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/corsair-vengeance-rgb-32gb-16gbx2-6000mhz-ddr5-ram",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 67995,
+   "highest_recorded_inr": 67995,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 67995,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/corsair-vengeance-rgb-32gb-16gbx2-6000mhz-ddr5-ram",
      "stock": "in stock"
     }
    ]
@@ -2140,6 +2331,38 @@
    ]
   },
   {
+   "part": "G.Skill Trident Z5 RGB 16GB (1x16GB) DDR5-6000 CL36 Black",
+   "category": "RAM",
+   "brand": "G.Skill",
+   "specs": {
+    "capacity": "16GB (1x16GB)",
+    "type": "DDR5 UDIMM",
+    "speed": "6000 MT/s",
+    "latency": "CL36",
+    "colour": "Black",
+    "lighting": "RGB",
+    "model": "F5-6000J3636F16GX1-TZ5RK"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/f5-6000j3636f16gx1-tz5rk-image-001.jpg?v=1762508760",
+   "cheapest_inr": 27678,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/g-skill-trident-z5-rgb-16gb-16gb-x-1-ddr5-6000mhz-ram-black-cl36",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 27678,
+   "highest_recorded_inr": 27678,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 27678,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/g-skill-trident-z5-rgb-16gb-16gb-x-1-ddr5-6000mhz-ram-black-cl36",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "G.Skill Trident Z5 RGB 32GB (2x16GB) DDR5 6000MT/s CL36 RAM",
    "category": "RAM",
    "brand": "G.Skill",
@@ -2426,6 +2649,105 @@
      "price_inr": 13999,
      "day": "2026-12-30",
      "url": "https://computechstore.in/product/kingston-fury-beast-16gb-3200mhz/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Kingston FURY Beast 32GB (1x32GB) DDR5-6000 CL36 Black",
+   "category": "RAM",
+   "brand": "Kingston",
+   "specs": {
+    "capacity": "32GB (1x32GB)",
+    "type": "DDR5 UDIMM",
+    "speed": "6000 MT/s",
+    "latency": "CL36 (36-44-44)",
+    "voltage": "1.35V",
+    "colour": "Black",
+    "model": "KF560C36BBE2-32"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/kf560c36bbe2-32-image.jpg?v=1758550964",
+   "cheapest_inr": 58875,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/kingston-fury-beast-32gb-32gb-x-1-6000mhz-ddr5-ram-black-cl36",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 58875,
+   "highest_recorded_inr": 58875,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 58875,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/kingston-fury-beast-32gb-32gb-x-1-6000mhz-ddr5-ram-black-cl36",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Kingston FURY Beast EXPO 64GB (2x32GB) DDR5-6000 CL36 Black",
+   "category": "RAM",
+   "brand": "Kingston",
+   "specs": {
+    "capacity": "64GB (2x32GB)",
+    "type": "DDR5 UDIMM 288-pin",
+    "speed": "6000 MT/s",
+    "latency": "CL36",
+    "voltage": "1.35V",
+    "colour": "Black",
+    "profile": "AMD EXPO, Intel XMP 3.0",
+    "model": "KF560C36BBEK2-64"
+   },
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Kingston-Fury-Beast-EXPO-64GB-32GBx2-6000MHz-CL36-DDR5-RAM-KF560C36BBEK2-64.png",
+   "cheapest_inr": 138305,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/kingston-fury-beast-expo-64gb-32gbx2-6000mhz-cl36-ddr5-ram-kf560c36bbek2-64/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 138305,
+   "highest_recorded_inr": 138305,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 138305,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/kingston-fury-beast-expo-64gb-32gbx2-6000mhz-cl36-ddr5-ram-kf560c36bbek2-64/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Kingston FURY Beast RGB 16GB (1x16GB) DDR5-6000 CL30 Black",
+   "category": "RAM",
+   "brand": "Kingston",
+   "specs": {
+    "capacity": "16GB (1x16GB)",
+    "type": "DDR5 UDIMM",
+    "speed": "6000 MT/s",
+    "latency": "CL30 (30-36-36)",
+    "voltage": "1.4V",
+    "colour": "Black",
+    "lighting": "RGB",
+    "profile": "AMD EXPO, Intel XMP 3.0",
+    "model": "KF560C30BBEA-16"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/FURY_Beast_Black_RGB_EXPO_DDR5_1_angle-zm-lg.jpg?v=1746350267",
+   "cheapest_inr": 31997,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/kingston-fury-beast-rgb-16gb-16gb-x-1-6000mhz-ddr5-ram-black-cl30",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 31997,
+   "highest_recorded_inr": 31997,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 31997,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/kingston-fury-beast-rgb-16gb-16gb-x-1-6000mhz-ddr5-ram-black-cl30",
      "stock": "in stock"
     }
    ]
@@ -2818,6 +3140,39 @@
      "price_inr": 64990,
      "day": "2026-12-30",
      "url": "https://bitkart.com/products/32gb-16x2-ddr5-vesta-ii-rgb-7200-cl34-silver",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Patriot Viper Elite 5 RGB 32GB (2x16GB) DDR5-6000 CL30 White",
+   "category": "RAM",
+   "brand": "Patriot",
+   "specs": {
+    "capacity": "32GB (2x16GB)",
+    "type": "DDR5 UDIMM 288-pin",
+    "speed": "6000 MT/s",
+    "latency": "CL30",
+    "voltage": "1.35V",
+    "colour": "White",
+    "lighting": "RGB",
+    "model": "PVER532G60C30KW"
+   },
+   "image": "https://img.modxcomputers.com/modx/1757047353034-pver532g60c30kw-1-1100x1100.jpg",
+   "cheapest_inr": 58790,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/patriot-viper-elite-5-rgb-32gb-16gbx2-ddr5-cl30-6000mhz-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 58790,
+   "highest_recorded_inr": 58790,
+   "records": 1,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 58790,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/patriot-viper-elite-5-rgb-32gb-16gbx2-ddr5-cl30-6000mhz-white/",
      "stock": "in stock"
     }
    ]
@@ -3792,10 +4147,10 @@
    ]
   }
  ],
- "records": 10297,
+ "records": 10417,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 433,
+  "checked_today": 553,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "RAM"

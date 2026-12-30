@@ -686,6 +686,58 @@
    ]
   },
   {
+   "part": "Antec HCG1000 PRO Platinum 1000W ATX 3.1 Fully Modular PSU",
+   "category": "PSU",
+   "brand": "Antec",
+   "specs": {
+    "details": "1000W, 80 Plus Platinum, ATX 3.1/PCIe 5.1, fully modular, HCG1000-PRO-PLATINUM-ATX3-1"
+   },
+   "image": "https://img.modxcomputers.com/modx-images/1797327304647-1.avif",
+   "cheapest_inr": 13710,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/antec-hcg1000-pro-platinum-atx-31-power-supply-psu/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 13710,
+   "highest_recorded_inr": 13710,
+   "records": 1,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 13710,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/antec-hcg1000-pro-platinum-atx-31-power-supply-psu/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Antec HCG1200 PRO Platinum 1200W ATX 3.1 Fully Modular PSU",
+   "category": "PSU",
+   "brand": "Antec",
+   "specs": {
+    "details": "1200W, 80 Plus Platinum, ATX 3.1/PCIe 5.1, fully modular, 135mm FDB Zero RPM fan, Japanese capacitors, 10-year warranty"
+   },
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/10/Antec-HCG1200-PRO-Platinum-ATX-3.1-Fully-Modular-Smps.jpg",
+   "cheapest_inr": 21080,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/antec-hcg1200-pro-platinum-atx-3-1-fully-modular-smps/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 21080,
+   "highest_recorded_inr": 21080,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 21080,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/antec-hcg1200-pro-platinum-atx-3-1-fully-modular-smps/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Asus Prime 750W Bronze",
    "category": "PSU",
    "brand": "Asus",
@@ -866,6 +918,32 @@
    ]
   },
   {
+   "part": "Cooler Master MWE Gold 1050 V2 1050W Gold ATX 3.0 Fully Modular PSU",
+   "category": "PSU",
+   "brand": "Cooler Master",
+   "specs": {
+    "details": "1050W, 80 Plus Gold, ATX 3.0 with 12VHPWR connector, fully modular, MPE-A501-AFCAG-3IN"
+   },
+   "image": "https://m.media-amazon.com/images/I/71cp4HhBT4L.jpg",
+   "cheapest_inr": 16750,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Power_Supply%20(PSU)/cooler_master_mwe_gold_1050_v2_fully_modular_atx3.0__mpe-a501-afcag-3in",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 16750,
+   "highest_recorded_inr": 16750,
+   "records": 1,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 16750,
+     "day": "2026-12-30",
+     "url": "https://www.theitdepot.com/Power_Supply%20(PSU)/cooler_master_mwe_gold_1050_v2_fully_modular_atx3.0__mpe-a501-afcag-3in",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Cooler Master MWE Gold 750 V2 750W",
    "category": "PSU",
    "brand": "Cooler Master",
@@ -909,6 +987,32 @@
      "price_inr": 26000,
      "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/cooler-master-v-platinum-1300-v2-modular-smps-mpz-d002-afap-bin/smps",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master V SFX Gold 850W ATX 3.1 Fully Modular PSU",
+   "category": "PSU",
+   "brand": "Cooler Master",
+   "specs": {
+    "details": "850W SFX, 80 Plus Gold, ATX 3.1/SFX 12V 3.42, fully modular, 90-degree 12V-2x6 cable, 92mm FDB fan, Japanese capacitors, 10-year warranty, MPY-8501-SFHAGV-3EIN"
+   },
+   "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dwce57ab9c/Assets/v-sfx-gold-850-atx-3-1/large/18.png",
+   "cheapest_inr": 15100,
+   "cheapest_store": "Vedant Computers",
+   "cheapest_url": "https://www.vedantcomputers.com/cooler-master-mpy-8501-sfhagv-3ein",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 15100,
+   "highest_recorded_inr": 15100,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Vedant Computers",
+     "price_inr": 15100,
+     "day": "2026-12-30",
+     "url": "https://www.vedantcomputers.com/cooler-master-mpy-8501-sfhagv-3ein",
      "stock": "in stock"
     }
    ]
@@ -1139,6 +1243,32 @@
    ]
   },
   {
+   "part": "Corsair RM1200e 1200W Gold ATX 3.1 Fully Modular PSU",
+   "category": "PSU",
+   "brand": "Corsair",
+   "specs": {
+    "details": "1200W, 80 Plus Gold, ATX 3.1/PCIe 5.1, fully modular, native 12V-2x6 600W, single +12V 100A, Zero RPM, 140x150x86mm, CP-9020258-IN"
+   },
+   "image": "https://www.futura-it.hr/slike/velike/COR-CP-9020258-EU_1.jpg",
+   "cheapest_inr": 18990,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/corsair-rm1200e-1200-watt-80-plus-gold-atx-31-fully-modular-power-supply",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 18990,
+   "highest_recorded_inr": 18990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 18990,
+     "day": "2026-12-30",
+     "url": "https://shop.clarioncomputers.in/product/corsair-rm1200e-1200-watt-80-plus-gold-atx-31-fully-modular-power-supply",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Corsair RM650e 650W Gold",
    "category": "PSU",
    "brand": "Corsair",
@@ -1207,6 +1337,32 @@
      "day": "2026-12-29",
      "url": "https://sclgaming.in/product/corsair-rm750-white-750-watt-80-plus-gold-fully-modular-power-supply-cp-9020231-in/",
      "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair RM750x 750W Gold ATX 3.1 Fully Modular PSU",
+   "category": "PSU",
+   "brand": "Corsair",
+   "specs": {
+    "details": "750W, Cybenetics/80 Plus Gold, ATX 3.1/PCIe 5.1, fully modular, native 12V-2x6, single +12V 62.5A, 140mm FDB Zero RPM, 10-year warranty, CP-9020285-IN"
+   },
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/corsair-rm750x-750w-cp-9020285-in-1.jpg",
+   "cheapest_inr": 10890,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/corsair-rm750x-750w-80-plus-gold-fully-modular-atx-3-1-power-supply-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 10890,
+   "highest_recorded_inr": 10890,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 10890,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/corsair-rm750x-750w-80-plus-gold-fully-modular-atx-3-1-power-supply-black/",
+     "stock": "in stock"
     }
    ]
   },
@@ -1438,6 +1594,32 @@
      "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/deepcool-gamer-storm-gold-modular-smps-r-pn750m-fc0w-jgin",
      "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool Gamer Storm PN850D 850W Gold ATX 3.1 PSU",
+   "category": "PSU",
+   "brand": "DeepCool",
+   "specs": {
+    "details": "850W, 80 Plus Gold, ATX 3.1/PCIe 5.1, non-modular, native 12V-2x6 600W, +12V 70.5A, 120mm hydro-bearing fan, 10-year warranty, R-PN850D-FC0B-JGIN-V2"
+   },
+   "image": "https://cdn.multitronic.fi/images/prod/1/C/R-PN850D-FC0B-EU-5.webp",
+   "cheapest_inr": 8490,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/deepcool-gamer-storm-pn850d-850w-80-plus-gold-certified-non-modular-atx-31-power-supply",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 8490,
+   "highest_recorded_inr": 8490,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 8490,
+     "day": "2026-12-30",
+     "url": "https://shop.clarioncomputers.in/product/deepcool-gamer-storm-pn850d-850w-80-plus-gold-certified-non-modular-atx-31-power-supply",
+     "stock": "in stock"
     }
    ]
   },
@@ -2346,6 +2528,32 @@
    ]
   },
   {
+   "part": "MSI MAG A1250GL 1250W Gold ATX 3.1 Fully Modular PSU",
+   "category": "PSU",
+   "brand": "MSI",
+   "specs": {
+    "details": "1250W, 80 Plus Gold, ATX 3.1/PCIe 5.1, fully modular"
+   },
+   "image": "https://www.bhphotovideo.com/images/fb/msi_mag_a1250gl_pcie5_1250w_1810156.jpg",
+   "cheapest_inr": 19990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/msi-a1250gl-1250w-80-plus-gold-fully-modular-atx-3-1-psu-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 19990,
+   "highest_recorded_inr": 19990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 19990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/msi-a1250gl-1250w-80-plus-gold-fully-modular-atx-3-1-psu-bitkart",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "MSI MAG A500N-H 500W",
    "category": "PSU",
    "brand": "MSI",
@@ -2618,6 +2826,32 @@
      "price_inr": 10445,
      "day": "2026-12-29",
      "url": "https://www.theitdepot.com/cooler_master_mwe_gold_850_-_v2_850w_full_modular_power_supply_mpe-8501-afaag-in",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "NZXT C1000 1000W Gold ATX 3.1 Fully Modular PSU",
+   "category": "PSU",
+   "brand": "NZXT",
+   "specs": {
+    "details": "1000W, 80 Plus Gold, ATX 3.1, fully modular"
+   },
+   "image": "https://files.pccasegear.com/images/PA-0G2BB-AU-thumb.jpg",
+   "cheapest_inr": 18990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/c1000-1000w-80-plus-gold-fully-modular-atx-3-1-power-supply-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 18990,
+   "highest_recorded_inr": 18990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 18990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/c1000-1000w-80-plus-gold-fully-modular-atx-3-1-power-supply-bitkart",
      "stock": "in stock"
     }
    ]
@@ -4045,10 +4279,10 @@
    ]
   }
  ],
- "records": 10297,
+ "records": 10417,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 433,
+  "checked_today": 553,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "PSU"
