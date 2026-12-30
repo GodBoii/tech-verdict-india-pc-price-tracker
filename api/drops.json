@@ -13,15 +13,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/nzxt-kraken-core-240-240mm-rgb-cpu-liquid-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 5499,
    "highest_recorded_inr": 7599,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 5499,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/nzxt-kraken-core-240-240mm-rgb-cpu-liquid-cooler/",
      "stock": "in stock"
     }
@@ -43,15 +43,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/wd-green-500gb-sata-ssd/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 6850,
    "highest_recorded_inr": 8875,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 6850,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://comzone.in/product/wd-green-500gb-sata-ssd/",
      "stock": "in stock"
     }
@@ -67,15 +67,15 @@
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/collections/all/products/montech-metal-dt24-premium-120mm-argb-dual-tower-cpu-air-cooler-black",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 6000,
    "highest_recorded_inr": 7710,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "EliteHubs",
      "price_inr": 6000,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://elitehubs.com/collections/all/products/montech-metal-dt24-premium-120mm-argb-dual-tower-cpu-air-cooler-black",
      "stock": "in stock"
     }
@@ -412,15 +412,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/asus-prime-b760m-k-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 9819,
    "highest_recorded_inr": 11525,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 9819,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.ezpzsolutions.in/asus-prime-b760m-k-motherboard/",
      "stock": "in stock"
     }
@@ -563,15 +563,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/acer-predator-vesta-ii-rgb-32g-16x2-60-s/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 58599,
    "highest_recorded_inr": 67499,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 58599,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/acer-predator-vesta-ii-rgb-32g-16x2-60-s/",
      "stock": "in stock"
     }
@@ -702,15 +702,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/asus-prime-rtx-5070-ti-oc/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 168949,
    "highest_recorded_inr": 188350,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 168949,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/asus-prime-rtx-5070-ti-oc/",
      "stock": "in stock"
     }
@@ -732,23 +732,16 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/acer-nitro-vg240y-x1/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 8974,
    "highest_recorded_inr": 9999,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 8974,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/acer-nitro-vg240y-x1/",
-     "stock": "in stock"
-    },
-    {
-     "store": "Clarion Computers",
-     "price_inr": 9999,
-     "day": "2026-12-29",
-     "url": "https://shop.clarioncomputers.in/product/acer-nitro-vg240y-x1-24-inch-fhd-200hz-05ms-gaming-monitor-with-speakers",
      "stock": "in stock"
     }
    ]
@@ -842,15 +835,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/g-skill-ripjaws-s5-16gb-5200mhz-cl40-ddr5-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 24300,
    "highest_recorded_inr": 26990,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 24300,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://comzone.in/product/g-skill-ripjaws-s5-16gb-5200mhz-cl40-ddr5-ram/",
      "stock": "in stock"
     }
@@ -1246,6 +1239,74 @@
    ]
   },
   {
+   "part": "WD Black SN7100 2TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "WD",
+   "specs": {
+    "capacity": "2TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen4 NVMe",
+    "read_write": "7250/6900 MB/s",
+    "model": "WDS200T4X0E"
+   },
+   "image": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0206/users/18973a6a76fbb63d6d45a036aaa6e29fd502db8f/i-img1200x809-1780797877332pojngr.jpg",
+   "cheapest_inr": 34990,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/wd-black-sn7100-2tb-gen4-pcie-nvme-m2-internal-ssd",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 34990,
+   "highest_recorded_inr": 38000,
+   "records": 12,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 34990,
+     "day": "2026-12-30",
+     "url": "https://shop.clarioncomputers.in/product/wd-black-sn7100-2tb-gen4-pcie-nvme-m2-internal-ssd",
+     "stock": "in stock"
+    },
+    {
+     "store": "Easyshoppi",
+     "price_inr": 38000,
+     "day": "2026-12-30",
+     "url": "https://www.easyshoppi.com/product/wd-black-western-digital-sn7100-nvme-2tb-upto-7250mb-s-r-6900mb-s-w-5y-warranty",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASUS Dual GeForce RTX 5060 OC Edition 8GB GDDR7",
+   "category": "GPU",
+   "brand": "ASUS",
+   "specs": "RTX 5060, 8GB GDDR7 128-bit, 3840 CUDA cores, boost 2565 MHz OC, dual Axial-tech fans, 2.5-slot, 0dB technology, dual BIOS",
+   "image": "https://dlcdnwebimgs.asus.com/gain/63ebac10-0857-4538-8e5e-3d338d130503/w800",
+   "cheapest_inr": 54580,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/asus-dual-rtx-5060-8gb-oc-edition-gddr7-graphics-card/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 54580,
+   "highest_recorded_inr": 58999,
+   "records": 13,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 54580,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/asus-dual-rtx-5060-8gb-oc-edition-gddr7-graphics-card/",
+     "stock": "in stock"
+    },
+    {
+     "store": "Computech Store",
+     "price_inr": 56999,
+     "day": "2026-12-30",
+     "url": "https://computechstore.in/product/asus-dual-rtx-5060-8gb-oc/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "ASUS Prime Radeon RX 9070 XT OC 16GB",
    "category": "GPU",
    "brand": "ASUS",
@@ -1328,6 +1389,30 @@
    ]
   },
   {
+   "part": "Samsung 990 PRO 4TB NVMe Gen4",
+   "category": "SSD",
+   "brand": "Samsung",
+   "specs": "4TB M.2 2280 PCIe Gen4 x4 NVMe 2.0, up to 7450/6900 MB/s read/write, V-NAND TLC, 2400TBW, 5yr, MZ-V9P4T0BW",
+   "image": "https://ascii.jp/img/2023/09/05/3598169/xl/1e778d815695bace.jpg",
+   "cheapest_inr": 80000,
+   "cheapest_store": "PCStudio",
+   "cheapest_url": "https://www.pcstudio.in/product/samsung-990-pro-4tb-nvme-m-2-gen-4-0-internal-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 80000,
+   "highest_recorded_inr": 85799,
+   "records": 9,
+   "stores": [
+    {
+     "store": "PCStudio",
+     "price_inr": 80000,
+     "day": "2026-12-30",
+     "url": "https://www.pcstudio.in/product/samsung-990-pro-4tb-nvme-m-2-gen-4-0-internal-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "ASUS Prime GeForce RTX 5060 OC Edition 8GB",
    "category": "GPU",
    "brand": "ASUS",
@@ -1341,23 +1426,16 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/asus-prime-rtx-5060-oc-8gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 57949,
    "highest_recorded_inr": 61999,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 57949,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/asus-prime-rtx-5060-oc-8gb/",
-     "stock": "in stock"
-    },
-    {
-     "store": "Clarion Computers",
-     "price_inr": 61999,
-     "day": "2026-12-29",
-     "url": "https://shop.clarioncomputers.in/product/asus-prime-rtx-5060-oc-8gb-gddr7-graphic-card",
      "stock": "in stock"
     }
    ]
@@ -1427,15 +1505,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/teamgroup-t-force-delta-rgb-16gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 13099,
    "highest_recorded_inr": 13999,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 13099,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/teamgroup-t-force-delta-rgb-16gb/",
      "stock": "in stock"
     }
@@ -1451,15 +1529,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/gigabyte-geforce-rtx-5060-eagle-oc/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 54598,
    "highest_recorded_inr": 58343,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 54598,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/gigabyte-geforce-rtx-5060-eagle-oc/",
      "stock": "in stock"
     }
@@ -1676,23 +1754,16 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/zotac-rtx-5060-amp-8gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 54996,
    "highest_recorded_inr": 58273,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 54996,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/zotac-rtx-5060-amp-8gb/",
-     "stock": "in stock"
-    },
-    {
-     "store": "MDComputers",
-     "price_inr": 58273,
-     "day": "2026-12-29",
-     "url": "https://mdcomputers.in/product/zotac-rtx-5060-amp-graphics-card-zt-b50600f-10m",
      "stock": "in stock"
     }
    ]
@@ -1760,37 +1831,6 @@
    ]
   },
   {
-   "part": "Intel Core i5-14400",
-   "category": "CPU",
-   "brand": "Intel",
-   "specs": "10 cores (6P+4E), 16 threads, up to 4.7 GHz, UHD Graphics 730, LGA1700, DDR4/DDR5, 20MB cache, 65W",
-   "image": "https://www.ezpzsolutions.in/wp-content/uploads/2026/06/Intel-Core-i5-14400-1.jpg",
-   "cheapest_inr": 17469,
-   "cheapest_store": "Green Apple Compunet",
-   "cheapest_url": "https://greenapplecompunet.com/product/intel-core-i5-14400-processor/",
-   "stock": "in stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 17469,
-   "highest_recorded_inr": 18489,
-   "records": 11,
-   "stores": [
-    {
-     "store": "Green Apple Compunet",
-     "price_inr": 17469,
-     "day": "2026-12-29",
-     "url": "https://greenapplecompunet.com/product/intel-core-i5-14400-processor/",
-     "stock": "in stock"
-    },
-    {
-     "store": "Ezpz Solutions",
-     "price_inr": 18489,
-     "day": "2026-12-29",
-     "url": "https://www.ezpzsolutions.in/intel-core-i5-14400-processor/",
-     "stock": "in stock"
-    }
-   ]
-  },
-  {
    "part": "Intel Core i5-12400F",
    "category": "CPU",
    "brand": "Intel",
@@ -1810,44 +1850,6 @@
      "price_inr": 13700,
      "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/intel-i5-12400f-bx8071512400f-desktop-processor",
-     "stock": "in stock"
-    }
-   ]
-  },
-  {
-   "part": "Intel Core i5-13400F",
-   "category": "CPU",
-   "brand": "Intel",
-   "specs": {
-    "Cache": "20MB",
-    "Cores": "10",
-    "Integrated Graphics": "None",
-    "Max Turbo": "4.6 GHz",
-    "Socket": "LGA1700",
-    "Threads": "16"
-   },
-   "image": "https://comzone.in/wp-content/uploads/2026/12/bx8071513400f-image-main.jpg",
-   "cheapest_inr": 15700,
-   "cheapest_store": "MDComputers",
-   "cheapest_url": "https://mdcomputers.in/product/intel-i5-13400f-bx8071513400f-desktop-processor",
-   "stock": "in stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 15700,
-   "highest_recorded_inr": 16600,
-   "records": 11,
-   "stores": [
-    {
-     "store": "MDComputers",
-     "price_inr": 15700,
-     "day": "2026-12-29",
-     "url": "https://mdcomputers.in/product/intel-i5-13400f-bx8071513400f-desktop-processor",
-     "stock": "in stock"
-    },
-    {
-     "store": "Comzone",
-     "price_inr": 16600,
-     "day": "2026-12-29",
-     "url": "https://comzone.in/product/intel-core-i5-13400f-processor/",
      "stock": "in stock"
     }
    ]
@@ -1960,24 +1962,17 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/asus-dual-rtx-5060-ti-8gb-oc/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 60499,
    "highest_recorded_inr": 63799,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 60499,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/asus-dual-rtx-5060-ti-8gb-oc/",
      "stock": "in stock"
-    },
-    {
-     "store": "MDComputers",
-     "price_inr": 60680,
-     "day": "2026-12-29",
-     "url": "https://mdcomputers.in/product/asus-dual-graphics-card-rtx5060ti-o8g",
-     "stock": "out of stock"
     }
    ]
   },
@@ -2015,15 +2010,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/msi-rtx-5060-gaming-oc-8gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 56949,
    "highest_recorded_inr": 59999,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 56949,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/msi-rtx-5060-gaming-oc-8gb/",
      "stock": "in stock"
     }
@@ -2057,37 +2052,6 @@
      "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/crucial-bx500-1tb-ssd-ct1000bx500ssd1",
      "stock": "out of stock"
-    }
-   ]
-  },
-  {
-   "part": "Corsair Vengeance LPX 32GB (2x16GB) DDR4-3200 CL16 Black",
-   "category": "RAM",
-   "brand": "Corsair",
-   "specs": "CMK32GX4M2E3200C16, 2x16GB DDR4-3200 CL16 1.35V UDIMM, Intel XMP 2.0, aluminium heatspreader, limited lifetime warranty",
-   "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK32GX4M2E3200C16/Gallery/VENG_LPX_BLK_02.webp",
-   "cheapest_inr": 24999,
-   "cheapest_store": "MDComputers",
-   "cheapest_url": "https://mdcomputers.in/product/corsair-vengeance-lpx-32gb-ddr4-cmk32gx4m2e3200c16",
-   "stock": "in stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 24999,
-   "highest_recorded_inr": 26300,
-   "records": 12,
-   "stores": [
-    {
-     "store": "MDComputers",
-     "price_inr": 24999,
-     "day": "2026-12-29",
-     "url": "https://mdcomputers.in/product/corsair-vengeance-lpx-32gb-ddr4-cmk32gx4m2e3200c16",
-     "stock": "in stock"
-    },
-    {
-     "store": "Comzone",
-     "price_inr": 26300,
-     "day": "2026-12-29",
-     "url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
-     "stock": "in stock"
     }
    ]
   },
@@ -2207,6 +2171,30 @@
    ]
   },
   {
+   "part": "Lian Li Hydroshift II LCD-S 360 TL RGB Black CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Lian Li",
+   "specs": "AIO liquid, 360mm radiator, RGB, LCD, black",
+   "image": "https://sklep.hard-pc.pl/galerie/c/chlodzenie-wodne-aio-lian-li_80798_p.webp",
+   "cheapest_inr": 19999,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/lian-li-hydroshift-ii-lcd-s-360-tl-rgb-black-cpu-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 19999,
+   "highest_recorded_inr": 20999,
+   "records": 12,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 19999,
+     "day": "2026-12-30",
+     "url": "https://computechstore.in/product/lian-li-hydroshift-ii-lcd-s-360-tl-rgb-black-cpu-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "EVM 16GB DDR4-3200 CL19",
    "category": "RAM",
    "brand": "EVM",
@@ -2295,15 +2283,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/gigabyte-geforce-rtx-5070-gaming-oc-12g/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 114499,
    "highest_recorded_inr": 119990,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 114499,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/gigabyte-geforce-rtx-5070-gaming-oc-12g/",
      "stock": "in stock"
     }
@@ -2430,30 +2418,6 @@
    ]
   },
   {
-   "part": "Intel Core Ultra 5 225F",
-   "category": "CPU",
-   "brand": "Intel",
-   "specs": "10 cores (6P+4E), 10 threads, up to 4.9 GHz, no integrated graphics, LGA1851, DDR5-6400, 20MB cache, 65W",
-   "image": "https://www.ezpzsolutions.in/wp-content/uploads/2026/05/Intel-Core-Ultra-5-225F-1.jpg",
-   "cheapest_inr": 12959,
-   "cheapest_store": "Ezpz Solutions",
-   "cheapest_url": "https://www.ezpzsolutions.in/intel-core-ultra-5-225f/",
-   "stock": "in stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 12959,
-   "highest_recorded_inr": 13549,
-   "records": 10,
-   "stores": [
-    {
-     "store": "Ezpz Solutions",
-     "price_inr": 12959,
-     "day": "2026-12-29",
-     "url": "https://www.ezpzsolutions.in/intel-core-ultra-5-225f/",
-     "stock": "in stock"
-    }
-   ]
-  },
-  {
    "part": "AMD Ryzen 7 8700G",
    "category": "CPU",
    "brand": "AMD",
@@ -2494,15 +2458,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/gigabyte-ud750gm-750w-power-supply/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 7849,
    "highest_recorded_inr": 8200,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 7849,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://www.ezpzsolutions.in/gigabyte-ud750gm-750w-power-supply/",
      "stock": "in stock"
     }
@@ -2655,25 +2619,25 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/msi-pro-a520m-s-m-atx-ddr4-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 4900,
    "highest_recorded_inr": 5100,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 4900,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://comzone.in/product/msi-pro-a520m-s-m-atx-ddr4-motherboard/",
      "stock": "in stock"
     }
    ]
   }
  ],
- "records": 10146,
+ "records": 10297,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 284,
+  "checked_today": 433,
   "oldest_last_checked": "2026-12-19"
  }
 }

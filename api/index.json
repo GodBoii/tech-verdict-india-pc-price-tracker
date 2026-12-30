@@ -3,10 +3,10 @@
  "license": "MIT",
  "generated": "2026-12-30",
  "parts": 1380,
- "records": 10146,
+ "records": 10297,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 284,
+  "checked_today": 433,
   "oldest_last_checked": "2026-12-19"
  },
  "endpoints": [
