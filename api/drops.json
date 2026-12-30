@@ -4,126 +4,6 @@
  "generated": "2026-12-30",
  "parts": [
   {
-   "part": "ASUS TUF Gaming GeForce RTX 5070 Ti OC 16GB",
-   "category": "GPU",
-   "brand": "ASUS",
-   "specs": "GeForce RTX 5070 Ti OC, 16GB GDDR7, TUF Gaming triple-fan",
-   "image": "https://www.huge.co.za/wp-content/uploads/2025/08/ASUS_TUF-RTX5070TI-O16G-GAMING_wr_04a.jpg",
-   "cheapest_inr": 116950,
-   "cheapest_store": "ITGadgetsOnline",
-   "cheapest_url": "https://itgadgetsonline.com/product/asus-tuf-gaming-geforce-rtx-5070-ti-16gb-oc-edition/",
-   "stock": "out of stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 116950,
-   "highest_recorded_inr": 219299,
-   "records": 7,
-   "stores": [
-    {
-     "store": "ITGadgetsOnline",
-     "price_inr": 116950,
-     "day": "2026-12-29",
-     "url": "https://itgadgetsonline.com/product/asus-tuf-gaming-geforce-rtx-5070-ti-16gb-oc-edition/",
-     "stock": "out of stock"
-    }
-   ]
-  },
-  {
-   "part": "GALAX GeForce RTX 5070 1-Click OC 12GB GDDR7",
-   "category": "GPU",
-   "brand": "GALAX",
-   "specs": "GeForce RTX 5070 1-Click OC, 12GB GDDR7",
-   "image": "https://cdn.mwave.com.au/images/400/galax_geforce_rtx_5070_1click_oc_12gb_gddr7_video_card_ac83246_50325.jpg",
-   "cheapest_inr": 69949,
-   "cheapest_store": "PrimeABGB",
-   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/galax-geforce-rtx-5070-1-click-oc-12gb-gddr7-rgb-gaming-graphics-card-57non7mdbroc/",
-   "stock": "out of stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 69949,
-   "highest_recorded_inr": 117988,
-   "records": 8,
-   "stores": [
-    {
-     "store": "PrimeABGB",
-     "price_inr": 69949,
-     "day": "2026-12-29",
-     "url": "https://www.primeabgb.com/online-price-reviews-india/galax-geforce-rtx-5070-1-click-oc-12gb-gddr7-rgb-gaming-graphics-card-57non7mdbroc/",
-     "stock": "out of stock"
-    }
-   ]
-  },
-  {
-   "part": "Zotac RTX 5070 Twin Edge OC 12GB GDDR7 Graphics Card (White)",
-   "category": "GPU",
-   "brand": "Zotac",
-   "specs": "RTX 5070, 12GB GDDR7, white",
-   "image": "https://images.foleja.al/media/30/ee/19/1762632568/rtx-5070-12gb-zotac-twin-edge-oc-gddr7-white-kst-200063643-3.webp",
-   "cheapest_inr": 77900,
-   "cheapest_store": "Green Apple Compunet",
-   "cheapest_url": "https://greenapplecompunet.com/product/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12gb-gddr7-graphics-card-white/",
-   "stock": "out of stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 77900,
-   "highest_recorded_inr": 115990,
-   "records": 6,
-   "stores": [
-    {
-     "store": "Green Apple Compunet",
-     "price_inr": 77900,
-     "day": "2026-12-29",
-     "url": "https://greenapplecompunet.com/product/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12gb-gddr7-graphics-card-white/",
-     "stock": "out of stock"
-    }
-   ]
-  },
-  {
-   "part": "Gigabyte GeForce RTX 5070 Ti WINDFORCE SFF 16GB",
-   "category": "GPU",
-   "brand": "Gigabyte",
-   "specs": "GeForce RTX 5070 Ti, 16GB GDDR7, WINDFORCE SFF cooling",
-   "image": "https://api2.frog.rs/storage/images/products/gigabyte-nvidia-geforce-rtx-5070-ti-windforce-sff16gb-256bit-gv-n507twf3-16gd-rev-10-graficka-karta-small--57c06aba515b8ab5160884dd75ed01ac.webp",
-   "cheapest_inr": 112185,
-   "cheapest_store": "TheITDepot",
-   "cheapest_url": "https://www.theitdepot.com/Graphic_Card/Nvidia?product_id=7607",
-   "stock": "out of stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 112185,
-   "highest_recorded_inr": 166999,
-   "records": 8,
-   "stores": [
-    {
-     "store": "TheITDepot",
-     "price_inr": 112185,
-     "day": "2026-12-29",
-     "url": "https://www.theitdepot.com/Graphic_Card/Nvidia?product_id=7607",
-     "stock": "out of stock"
-    }
-   ]
-  },
-  {
-   "part": "Gigabyte RTX 5070 Eagle OC ICE SFF 12GB GDDR7 Graphics Card (White)",
-   "category": "GPU",
-   "brand": "Gigabyte",
-   "specs": "RTX 5070, 12GB GDDR7, SFF, white",
-   "image": "https://komputerowy24.pl/images/wy144/716000-717000/Gigabyte-Karta-VGA-Gigabyte-GeForce-RT-5070-EAGLE-OC-ICE-SFF-12G-12GB-GDDR7-192bit-HDMI-3-DP-PCIe5-0_%5B716180%5D_1200.jpg",
-   "cheapest_inr": 85450,
-   "cheapest_store": "SCL Gaming",
-   "cheapest_url": "https://sclgaming.in/product/gigabyte-rtx-5070-eagle-oc-ice-sff-12gb-gddr7-graphics-card/",
-   "stock": "out of stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 85450,
-   "highest_recorded_inr": 119990,
-   "records": 6,
-   "stores": [
-    {
-     "store": "SCL Gaming",
-     "price_inr": 85450,
-     "day": "2026-12-29",
-     "url": "https://sclgaming.in/product/gigabyte-rtx-5070-eagle-oc-ice-sff-12gb-gddr7-graphics-card/",
-     "stock": "out of stock"
-    }
-   ]
-  },
-  {
    "part": "NZXT Kraken Core 240 RGB 240mm Liquid Cooler",
    "category": "Cooler",
    "brand": "NZXT",
@@ -143,72 +23,6 @@
      "price_inr": 5499,
      "day": "2026-12-29",
      "url": "https://computechstore.in/product/nzxt-kraken-core-240-240mm-rgb-cpu-liquid-cooler/",
-     "stock": "in stock"
-    }
-   ]
-  },
-  {
-   "part": "Samsung 990 PRO 2TB NVMe Gen4",
-   "category": "SSD",
-   "brand": "Samsung",
-   "specs": {
-    "Capacity": "2TB",
-    "Form factor": "M.2",
-    "Interface": "PCIe Gen4 NVMe"
-   },
-   "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2022/08/SamsungSSD990PRO_main1.jpg",
-   "cheapest_inr": 37300,
-   "cheapest_store": "Vedant Computers",
-   "cheapest_url": "https://www.vedantcomputers.com/samsung-990-pro-2tb-mz-v9p2t0bw",
-   "stock": "out of stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 37300,
-   "highest_recorded_inr": 49940,
-   "records": 9,
-   "stores": [
-    {
-     "store": "Vedant Computers",
-     "price_inr": 37300,
-     "day": "2026-12-29",
-     "url": "https://www.vedantcomputers.com/samsung-990-pro-2tb-mz-v9p2t0bw",
-     "stock": "out of stock"
-    },
-    {
-     "store": "MDComputers",
-     "price_inr": 49940,
-     "day": "2026-12-29",
-     "url": "https://mdcomputers.in/product/samsung-990-pro-2tb-nvme-ssd-mz-v9p2t0bw",
-     "stock": "out of stock"
-    }
-   ]
-  },
-  {
-   "part": "Lexar NM790 1TB NVMe Gen4 SSD",
-   "category": "SSD",
-   "brand": "Lexar",
-   "specs": "1TB M.2 2280 PCIe Gen4 x4 NVMe, up to 7400MB/s read 6500MB/s write, LNM790X001T-RNNNG, 5yr warranty",
-   "image": "https://www-oss.lexar.com/lexar/import/news/file/2023/05/NM790_PR_1500x1000.jpg",
-   "cheapest_inr": 16885,
-   "cheapest_store": "PrimeABGB",
-   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/lexar-nm790-1tb-pcie-gen4x4-nvme-m-2-2280-ssd-lnm790x001t-rnnng/",
-   "stock": "out of stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 16885,
-   "highest_recorded_inr": 21999,
-   "records": 11,
-   "stores": [
-    {
-     "store": "PrimeABGB",
-     "price_inr": 16885,
-     "day": "2026-12-29",
-     "url": "https://www.primeabgb.com/online-price-reviews-india/lexar-nm790-1tb-pcie-gen4x4-nvme-m-2-2280-ssd-lnm790x001t-rnnng/",
-     "stock": "out of stock"
-    },
-    {
-     "store": "FGTech Store",
-     "price_inr": 21999,
-     "day": "2026-12-29",
-     "url": "https://fgtechstore.com/product/lexar-nm790-1tb-pcie-gen4x4-nvme/",
      "stock": "in stock"
     }
    ]
@@ -288,30 +102,6 @@
      "day": "2026-12-28",
      "url": "https://avikaretails.in/product/ant-esports-vs600l-non-modular-gaming-psu/",
      "stock": "in stock"
-    }
-   ]
-  },
-  {
-   "part": "Zotac RTX 5070 AMP White Edition 12GB GDDR7 Graphics Card",
-   "category": "GPU",
-   "brand": "Zotac",
-   "specs": "RTX 5070, 12GB GDDR7, white",
-   "image": "https://admin.hpctech.vn/upload/tinymce_editor/mceclip0-1761902064212.png",
-   "cheapest_inr": 94900,
-   "cheapest_store": "Green Apple Compunet",
-   "cheapest_url": "https://greenapplecompunet.com/product/zotac-rtx-5070-amp-white-edition-12gb-gddr7-graphics-card/",
-   "stock": "out of stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 94900,
-   "highest_recorded_inr": 119990,
-   "records": 6,
-   "stores": [
-    {
-     "store": "Green Apple Compunet",
-     "price_inr": 94900,
-     "day": "2026-12-29",
-     "url": "https://greenapplecompunet.com/product/zotac-rtx-5070-amp-white-edition-12gb-gddr7-graphics-card/",
-     "stock": "out of stock"
     }
    ]
   },
@@ -425,15 +215,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/amd-ryzen-7-5800x-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 21499,
    "highest_recorded_inr": 26499,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 21499,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/amd-ryzen-7-5800x-processor/",
      "stock": "in stock"
     }
@@ -479,15 +269,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/adata-ultimate-su650-256gb-25-sata-internal-ssd",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 3690,
    "highest_recorded_inr": 4490,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 3690,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/adata-ultimate-su650-256gb-25-sata-internal-ssd",
      "stock": "in stock"
     }
@@ -677,7 +467,7 @@
    "last_checked": "2026-12-29",
    "lowest_recorded_inr": 15900,
    "highest_recorded_inr": 18600,
-   "records": 12,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
@@ -812,33 +602,6 @@
    ]
   },
   {
-   "part": "MSI MAG 275QF 27in QHD 180Hz",
-   "category": "Monitor",
-   "brand": "MSI",
-   "specs": {
-    "Panel": "IPS",
-    "Resolution": "2560 x 1440 (QHD)"
-   },
-   "image": "https://storage-asset.msi.com/tr/picture/image/landingpage/mag275qf-01.jpg",
-   "cheapest_inr": 13500,
-   "cheapest_store": "EliteHubs",
-   "cheapest_url": "https://elitehubs.com/products/msi-275qf-27inch-180hz-gaming-monitor",
-   "stock": "out of stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 13500,
-   "highest_recorded_inr": 15290,
-   "records": 5,
-   "stores": [
-    {
-     "store": "EliteHubs",
-     "price_inr": 13500,
-     "day": "2026-12-29",
-     "url": "https://elitehubs.com/products/msi-275qf-27inch-180hz-gaming-monitor",
-     "stock": "out of stock"
-    }
-   ]
-  },
-  {
    "part": "Corsair Vengeance LPX 16GB DDR4-3200",
    "category": "RAM",
    "brand": "Corsair",
@@ -896,30 +659,6 @@
      "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/corsair-vengeance-rgb-8gb-8gb-x-1-5200mhz-cl40-ddr5-ram/",
      "stock": "in stock"
-    }
-   ]
-  },
-  {
-   "part": "Corsair Vengeance 48GB (2x24GB) DDR5-5200 CL38 Black",
-   "category": "RAM",
-   "brand": "Corsair",
-   "specs": "48GB (2x24GB) DDR5, 5200MHz, CL38, non-RGB, black, SKU CMK48GX5M2B5200C38",
-   "image": "https://img.modxcomputers.com/modx/1784208212610-VENGEANCE_DDR5_BLK_01_2up-Photoroom.png",
-   "cheapest_inr": 54870,
-   "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product/corsair-vengeance-48gb-2x24gb-ddr5-dram-4800mhz-cl38-memory-kit-black/",
-   "stock": "out of stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 54870,
-   "highest_recorded_inr": 61370,
-   "records": 9,
-   "stores": [
-    {
-     "store": "ModxComputers",
-     "price_inr": 54870,
-     "day": "2026-12-29",
-     "url": "https://modxcomputers.com/product/corsair-vengeance-48gb-2x24gb-ddr5-dram-4800mhz-cl38-memory-kit-black/",
-     "stock": "out of stock"
     }
    ]
   },
@@ -1131,15 +870,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/thermaltake-toughpower-gf-a3-1050-white-1050-watt-80-plus-gold-atx-31-power-supply",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 14290,
    "highest_recorded_inr": 15850,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 14290,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/thermaltake-toughpower-gf-a3-1050-white-1050-watt-80-plus-gold-atx-31-power-supply",
      "stock": "in stock"
     }
@@ -1170,30 +909,6 @@
    ]
   },
   {
-   "part": "MSI RTX 5070 Ti Gaming Trio OC 16GB GDDR7 Graphics Card",
-   "category": "GPU",
-   "brand": "MSI",
-   "specs": "RTX 5070 Ti, 16GB GDDR7 256-bit, boost 2572 MHz, 8960 CUDA cores, triple fan, G507T-16GTC",
-   "image": "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/VGA/2025/5070TI16GGTOC/5070TI16GGTOC-4-1024x1024.png",
-   "cheapest_inr": 181040,
-   "cheapest_store": "MDComputers",
-   "cheapest_url": "https://mdcomputers.in/product/graphics-card/nvidia/rtx-graphics-card/msi-rtx-5070-ti-gaming-trio-oc-graphics-card-g507t-16gtc",
-   "stock": "out of stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 181040,
-   "highest_recorded_inr": 199999,
-   "records": 5,
-   "stores": [
-    {
-     "store": "MDComputers",
-     "price_inr": 181040,
-     "day": "2026-12-29",
-     "url": "https://mdcomputers.in/product/graphics-card/nvidia/rtx-graphics-card/msi-rtx-5070-ti-gaming-trio-oc-graphics-card-g507t-16gtc",
-     "stock": "out of stock"
-    }
-   ]
-  },
-  {
    "part": "Colorful RTX 3050 6GB V4-V Graphics Card",
    "category": "GPU",
    "brand": "Colorful",
@@ -1213,37 +928,6 @@
      "price_inr": 28990,
      "day": "2026-12-29",
      "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr6",
-     "stock": "in stock"
-    }
-   ]
-  },
-  {
-   "part": "ASUS TUF Gaming VG249Q3A 23.8in FHD 180Hz",
-   "category": "Monitor",
-   "brand": "ASUS",
-   "specs": "23.8-inch Fast IPS, 1920x1080, 180Hz, 1ms GTG, 99% sRGB, FreeSync Premium, 2x HDMI, DP, speakers",
-   "image": "https://dlcdnwebimgs.asus.com/gain/1292674f-ed78-43e1-b6f2-573192db5f6b/w1000",
-   "cheapest_inr": 10749,
-   "cheapest_store": "Vedant Computers",
-   "cheapest_url": "https://www.vedantcomputers.com/asus-tuf-gaming-vg249q3a",
-   "stock": "out of stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 10749,
-   "highest_recorded_inr": 11850,
-   "records": 9,
-   "stores": [
-    {
-     "store": "Vedant Computers",
-     "price_inr": 10749,
-     "day": "2026-12-29",
-     "url": "https://www.vedantcomputers.com/asus-tuf-gaming-vg249q3a",
-     "stock": "out of stock"
-    },
-    {
-     "store": "SCL Gaming",
-     "price_inr": 11850,
-     "day": "2026-12-29",
-     "url": "https://sclgaming.in/product/asus-tuf-gaming-vg249q3a-24-inch-gaming-monitor-tuf-gaming-vg249q3a/",
      "stock": "in stock"
     }
    ]
@@ -1629,15 +1313,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/hyte-y50-argb-mid-tower-gaming-cabinet-pitch-black",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 13499,
    "highest_recorded_inr": 14490,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 13499,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/hyte-y50-argb-mid-tower-gaming-cabinet-pitch-black",
      "stock": "in stock"
     }
@@ -1719,15 +1403,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/kingston-nv3-2tb-gen40-nvme-m2-internal-ssd",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 28990,
    "highest_recorded_inr": 30990,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 28990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/kingston-nv3-2tb-gen40-nvme-m2-internal-ssd",
      "stock": "in stock"
     }
@@ -1782,42 +1466,6 @@
    ]
   },
   {
-   "part": "AMD Ryzen 5 7500F",
-   "category": "CPU",
-   "brand": "AMD",
-   "specs": {
-    "cores": 6,
-    "threads": 12,
-    "socket": "AM5",
-    "igpu": "None"
-   },
-   "image": "https://www.pcmasters.de/system/photos/19808/full/AMD-Ryzen-5-7500F-Verpackung.jpg",
-   "cheapest_inr": 14989,
-   "cheapest_store": "Vedant Computers",
-   "cheapest_url": "https://www.vedantcomputers.com/amd-ryzen-5-7500f-100-000000597box",
-   "stock": "in stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 14989,
-   "highest_recorded_inr": 15990,
-   "records": 12,
-   "stores": [
-    {
-     "store": "Vedant Computers",
-     "price_inr": 14989,
-     "day": "2026-12-29",
-     "url": "https://www.vedantcomputers.com/amd-ryzen-5-7500f-100-000000597box",
-     "stock": "in stock"
-    },
-    {
-     "store": "Bitkart",
-     "price_inr": 15990,
-     "day": "2026-12-29",
-     "url": "https://bitkart.com/products/amd-ryzen-5-7500f-6core-50ghz-processor-bitkart",
-     "stock": "in stock"
-    }
-   ]
-  },
-  {
    "part": "Nextron NForce RX 7600S 8GB GDDR6 Graphics Card",
    "category": "GPU",
    "brand": "Nextron",
@@ -1827,15 +1475,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/nextron-nforce-rx-7600s-8gb-gddr6-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 29990,
    "highest_recorded_inr": 31990,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 29990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/nextron-nforce-rx-7600s-8gb-gddr6-graphics-card",
      "stock": "in stock"
     }
@@ -1875,15 +1523,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/thermaltake-toughpower-gf-a3-750-watt-80-plus-gold-certified-full-modular-power-supply",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 7990,
    "highest_recorded_inr": 8490,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 7990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/thermaltake-toughpower-gf-a3-750-watt-80-plus-gold-certified-full-modular-power-supply",
      "stock": "in stock"
     }
@@ -1929,9 +1577,9 @@
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/kingston-nv3-1tb-gen4x4-m-2-internal-ssd-snv3s-1000g/",
    "stock": "in stock",
    "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 13999,
+   "lowest_recorded_inr": 15190,
    "highest_recorded_inr": 16120,
-   "records": 12,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
@@ -2238,15 +1886,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/intel-core-ultra-7-265k-20-core-20-threads-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 28890,
    "highest_recorded_inr": 30499,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 28890,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/intel-core-ultra-7-265k-20-core-20-threads-desktop-processor",
      "stock": "in stock"
     }
@@ -2262,15 +1910,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/gigabyte-rtx-5070ti-windforce-oc-sff-16gb-gddr7-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 161990,
    "highest_recorded_inr": 170990,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 161990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/gigabyte-rtx-5070ti-windforce-oc-sff-16gb-gddr7-graphics-card",
      "stock": "in stock"
     }
@@ -2334,35 +1982,6 @@
    ]
   },
   {
-   "part": "G.Skill Trident Z RGB 16GB (2x8GB) DDR4-3600 CL18",
-   "category": "RAM",
-   "brand": "G.Skill",
-   "specs": {
-    "capacity": "16GB (2x8GB)",
-    "type": "DDR4",
-    "speed": "3600MHz",
-    "rgb": "Yes"
-   },
-   "image": "http://www.shoppingexpress.com.au/assets/full/F4-3600C18D-16GTZR.jpg?20210318063554",
-   "cheapest_inr": 16599,
-   "cheapest_store": "Flipkart",
-   "cheapest_url": "https://www.flipkart.com/g-skill-trident-z-rgb-3600mhz-ddr4-16-gb-dual-channel-pc-gaming-ram-2x8gb/p/itm9b18bbbcf3b2d?pid=RAMHSYVXNQUGGRXV",
-   "stock": "out of stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 16599,
-   "highest_recorded_inr": 17504,
-   "records": 3,
-   "stores": [
-    {
-     "store": "Flipkart",
-     "price_inr": 16599,
-     "day": "2026-12-29",
-     "url": "https://www.flipkart.com/g-skill-trident-z-rgb-3600mhz-ddr4-16-gb-dual-channel-pc-gaming-ram-2x8gb/p/itm9b18bbbcf3b2d?pid=RAMHSYVXNQUGGRXV",
-     "stock": "out of stock"
-    }
-   ]
-  },
-  {
    "part": "Gigabyte RTX 5070 Ti Gaming OC 16GB GDDR7 Graphics Card",
    "category": "GPU",
    "brand": "Gigabyte",
@@ -2372,47 +1991,17 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/gigabyte-rtx-5070ti-gaming-oc-16gb-gddr7-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 165990,
    "highest_recorded_inr": 174990,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 165990,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/gigabyte-rtx-5070ti-gaming-oc-16gb-gddr7-graphics-card",
      "stock": "in stock"
-    }
-   ]
-  },
-  {
-   "part": "Gigabyte B550M DS3H AC Wi-Fi",
-   "category": "Motherboard",
-   "brand": "Gigabyte",
-   "specs": {
-    "Chipset": "AMD B550",
-    "Form factor": "Micro ATX",
-    "Memory type": "DDR4",
-    "Socket": "AM4",
-    "Wi-Fi": "802.11ac"
-   },
-   "image": "https://www.pcstudio.in/wp-content/uploads/2025/01/Gigabyte-B550M-DS3H-AC-Motherboard-1-1.webp",
-   "cheapest_inr": 9999,
-   "cheapest_store": "The IT Gear",
-   "cheapest_url": "https://theitgear.com/motherboard/gigabyte-b550m-ds3h-ac-m-atx-motherboard",
-   "stock": "out of stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 9999,
-   "highest_recorded_inr": 10540,
-   "records": 6,
-   "stores": [
-    {
-     "store": "The IT Gear",
-     "price_inr": 9999,
-     "day": "2026-12-29",
-     "url": "https://theitgear.com/motherboard/gigabyte-b550m-ds3h-ac-m-atx-motherboard",
-     "stock": "out of stock"
     }
    ]
   },
@@ -2695,12 +2284,396 @@
      "stock": "in stock"
     }
    ]
+  },
+  {
+   "part": "Gigabyte RTX 5070 Gaming OC 12GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "specs": "RTX 5070, 12GB GDDR7",
+   "image": "https://img.terabyteshop.com.br/produto/g/placa-de-video-gigabyte-nvidia-geforce-rtx-5070-gaming-oc-12gb-gddr7-dlss-ray-tracing-gv-n5070gaming-oc-12gd_231299.jpg",
+   "cheapest_inr": 114499,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/gigabyte-geforce-rtx-5070-gaming-oc-12g/",
+   "stock": "in stock",
+   "last_checked": "2026-12-29",
+   "lowest_recorded_inr": 114499,
+   "highest_recorded_inr": 119990,
+   "records": 11,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 114499,
+     "day": "2026-12-29",
+     "url": "https://computechstore.in/product/gigabyte-geforce-rtx-5070-gaming-oc-12g/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "LG UltraGear 24GS60F-B 24-inch FHD 180Hz IPS Gaming Monitor",
+   "category": "Monitor",
+   "brand": "LG",
+   "specs": "23.8-inch IPS, 1920x1080, 180Hz, 1ms GtG (Faster), HDR10, 99% sRGB, AMD FreeSync, NVIDIA G-SYNC Compatible, 1x HDMI, 1x DP 1.4, tilt stand, 100x100 VESA",
+   "image": "https://www.lg.com/content/dam/channel/wcms/dk/mnt/resized-images/24GS60-F.jpg/jcr:content/renditions/thum-1600x1062.jpeg?w=1600",
+   "cheapest_inr": 10790,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/lg-ultragear-24gs60f-b-24-inch-fhd-180hz-1ms-ips-gaming-monitor",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 10790,
+   "highest_recorded_inr": 11300,
+   "records": 12,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 10790,
+     "day": "2026-12-30",
+     "url": "https://shop.clarioncomputers.in/product/lg-ultragear-24gs60f-b-24-inch-fhd-180hz-1ms-ips-gaming-monitor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AK620 CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Dual tower, 6x6mm heat pipes, 2x120mm FDB PWM fans, 260W, 160mm height, model R-AK620-BKNNMT-G",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPUAirCoolers/AK620/Gallery/800X800/01.jpg?auto=format,compress&q=90",
+   "cheapest_inr": 5300,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/deepcool-ak-series-cpu-air-cooler-r-ak620-bknnmt-g",
+   "stock": "in stock",
+   "last_checked": "2026-12-29",
+   "lowest_recorded_inr": 5300,
+   "highest_recorded_inr": 5550,
+   "records": 6,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 5300,
+     "day": "2026-12-29",
+     "url": "https://mdcomputers.in/product/deepcool-ak-series-cpu-air-cooler-r-ak620-bknnmt-g",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte RTX 5070 Eagle OC SFF 12GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "specs": "RTX 5070, 12GB GDDR7, SFF",
+   "image": "https://bizweb.dktcdn.net/thumb/1024x1024/100/329/122/products/vga-gigabyte-geforce-rtx-5070-eagle-oc-sff-12gb-gddr7-07.jpg?v=1741265027070",
+   "cheapest_inr": 113639,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/gigabyte-geforce-rtx-5070-eagle-oc-sff-12g-graphics-card/",
+   "stock": "in stock",
+   "last_checked": "2026-12-29",
+   "lowest_recorded_inr": 113639,
+   "highest_recorded_inr": 118990,
+   "records": 11,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 113639,
+     "day": "2026-12-29",
+     "url": "https://greenapplecompunet.com/product/gigabyte-geforce-rtx-5070-eagle-oc-sff-12g-graphics-card/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 5600",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores/12 threads, Zen 3, AM4, up to 4.4GHz boost, 32MB L3, 65W, DDR4, no integrated graphics",
+   "image": "https://img.modxcomputers.com/modx/1753704411432-AMD-Ryzen-5-5600.webp",
+   "cheapest_inr": 13079,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-5-5600-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-29",
+   "lowest_recorded_inr": 12772,
+   "highest_recorded_inr": 13690,
+   "records": 9,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 13079,
+     "day": "2026-12-29",
+     "url": "https://mdcomputers.in/product/amd-ryzen-5-5600-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Deepcool PL750D 750W Bronze",
+   "category": "PSU",
+   "brand": "Deepcool",
+   "specs": "750W, 80 Plus Bronze, non-modular, ATX 3.1",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/PowerSupplyUnits/PL750D/Gallery/800X800/01.jpg",
+   "cheapest_inr": 5450,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/deepcool-pl750d-750-watt-atx-3-0-80-plus-bronze-power-supply-r-pl750d-fc0b-in-v2/",
+   "stock": "in stock",
+   "last_checked": "2026-12-29",
+   "lowest_recorded_inr": 5394,
+   "highest_recorded_inr": 5703,
+   "records": 10,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 5450,
+     "day": "2026-12-29",
+     "url": "https://sclgaming.in/product/deepcool-pl750d-750-watt-atx-3-0-80-plus-bronze-power-supply-r-pl750d-fc0b-in-v2/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core Ultra 5 225F",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "10 cores (6P+4E), 10 threads, up to 4.9 GHz, no integrated graphics, LGA1851, DDR5-6400, 20MB cache, 65W",
+   "image": "https://www.ezpzsolutions.in/wp-content/uploads/2026/05/Intel-Core-Ultra-5-225F-1.jpg",
+   "cheapest_inr": 12959,
+   "cheapest_store": "Ezpz Solutions",
+   "cheapest_url": "https://www.ezpzsolutions.in/intel-core-ultra-5-225f/",
+   "stock": "in stock",
+   "last_checked": "2026-12-29",
+   "lowest_recorded_inr": 12959,
+   "highest_recorded_inr": 13549,
+   "records": 10,
+   "stores": [
+    {
+     "store": "Ezpz Solutions",
+     "price_inr": 12959,
+     "day": "2026-12-29",
+     "url": "https://www.ezpzsolutions.in/intel-core-ultra-5-225f/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 7 8700G",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "8 cores / 16 threads, 4.2 GHz base, Socket AM5, Radeon 780M integrated graphics, NPU",
+   "image": "https://img.icdn.hu/_/w480/plain/product/2024-04/980951/3215512_amd-ryzen-7-8700g-420ghz-am5-oem-100-000001236.webp@webp",
+   "cheapest_inr": 28800,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-7-8700g-100-100001236box-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-29",
+   "lowest_recorded_inr": 28800,
+   "highest_recorded_inr": 30090,
+   "records": 11,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 28800,
+     "day": "2026-12-29",
+     "url": "https://mdcomputers.in/product/amd-ryzen-7-8700g-100-100001236box-desktop-processor",
+     "stock": "in stock"
+    },
+    {
+     "store": "TheITDepot",
+     "price_inr": 30090,
+     "day": "2026-12-29",
+     "url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_7_8700g_4.2ghz_processor?limit=75",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte UD750GM 750W Gold",
+   "category": "PSU",
+   "brand": "Gigabyte",
+   "specs": "750W, 80 Plus Gold, fully modular, ATX",
+   "image": "https://static.gigabyte.com/StaticFile/Image/Global/4e24c0661a263ad318b7cead9569daec/Product/30324/png/1024",
+   "cheapest_inr": 7849,
+   "cheapest_store": "Ezpz Solutions",
+   "cheapest_url": "https://www.ezpzsolutions.in/gigabyte-ud750gm-750w-power-supply/",
+   "stock": "in stock",
+   "last_checked": "2026-12-29",
+   "lowest_recorded_inr": 7849,
+   "highest_recorded_inr": 8200,
+   "records": 12,
+   "stores": [
+    {
+     "store": "Ezpz Solutions",
+     "price_inr": 7849,
+     "day": "2026-12-29",
+     "url": "https://www.ezpzsolutions.in/gigabyte-ud750gm-750w-power-supply/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li Vector V150 INF ARGB M-ATX Mini Tower Case",
+   "category": "Cabinet",
+   "brand": "Lian Li",
+   "specs": {
+    "form_factor": "M-ATX Mini Tower",
+    "fans": "ARGB"
+   },
+   "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw48cbe390/images/data/product/GELI/GELI-994/GELI-994_979d71095195d36e9dd2a326ee42b9cfd41b2687.jpg?sw=672",
+   "cheapest_inr": 7950,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/lian-li-vector-v150-inf-mini-tower-cabinet-g99-v150infx-in",
+   "stock": "in stock",
+   "last_checked": "2026-12-29",
+   "lowest_recorded_inr": 7950,
+   "highest_recorded_inr": 8300,
+   "records": 9,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 7950,
+     "day": "2026-12-29",
+     "url": "https://mdcomputers.in/product/lian-li-vector-v150-inf-mini-tower-cabinet-g99-v150infx-in",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "RTX 5060 8GB (lowest tracked)",
+   "category": "GPU",
+   "brand": "NVIDIA",
+   "specs": "RTX 5060, 8GB GDDR7, 128-bit",
+   "image": "https://storage-asset.msi.com/global/picture/image/feature/vga/NVIDIA/new-gen/gb206-250-shadow-2x-oc/kv-pc.jpg",
+   "cheapest_inr": 54499,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/msi-geforce-rtx-5060-8g-shadow-2x-oc/",
+   "stock": "in stock",
+   "last_checked": "2026-12-29",
+   "lowest_recorded_inr": 54499,
+   "highest_recorded_inr": 56894,
+   "records": 8,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 54499,
+     "day": "2026-12-29",
+     "url": "https://computechstore.in/product/msi-geforce-rtx-5060-8g-shadow-2x-oc/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung 990 PRO 1TB NVMe",
+   "category": "SSD",
+   "brand": "Samsung",
+   "specs": "1TB, M.2 2280, PCIe Gen4 x4 NVMe, up to 7450/6900 MB/s, 600 TBW",
+   "image": "https://storagehub.in/wp-content/uploads/2026/05/990-PRO-1-TB-MZ-V9P1T0BW.png",
+   "cheapest_inr": 24980,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/samsung-990-pro-1tb-nvme-ssd-mz-v9p1t0bw",
+   "stock": "in stock",
+   "last_checked": "2026-12-29",
+   "lowest_recorded_inr": 24499,
+   "highest_recorded_inr": 26040,
+   "records": 11,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 24980,
+     "day": "2026-12-29",
+     "url": "https://mdcomputers.in/product/samsung-990-pro-1tb-nvme-ssd-mz-v9p1t0bw",
+     "stock": "in stock"
+    },
+    {
+     "store": "PrimeABGB",
+     "price_inr": 26040,
+     "day": "2026-12-29",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/samsung-990-pro-1tb-pci-express-4-0-x4-gen-4-nvme-ssd-mz-v9p1t0bw/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "NVIDIA RTX Pro 4500 Blackwell 32GB GDDR7",
+   "category": "GPU",
+   "brand": "NVIDIA",
+   "specs": "RTX Pro 4500 Blackwell workstation GPU, 32GB GDDR7",
+   "image": "https://www.scan.co.uk/images/products/xlarge/3695361-xl-a.jpg",
+   "cheapest_inr": 548999,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/nvidia-workstation-gpu-rtx-pro-4500-blackwell-900-5g147-2550-000",
+   "stock": "in stock",
+   "last_checked": "2026-12-29",
+   "lowest_recorded_inr": 548999,
+   "highest_recorded_inr": 572210,
+   "records": 9,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 548999,
+     "day": "2026-12-29",
+     "url": "https://mdcomputers.in/product/nvidia-workstation-gpu-rtx-pro-4500-blackwell-900-5g147-2550-000",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 5600G",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores, 12 threads, Zen 3, 3.9 GHz base, up to 4.4 GHz boost, AM4, Radeon graphics (7 CU), 19MB cache, DDR4, 65W",
+   "image": "https://tpucdn.com/cpu-specs/images/chips/2471-package.jpg",
+   "cheapest_inr": 19649,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-5-5600g-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-29",
+   "lowest_recorded_inr": 19220,
+   "highest_recorded_inr": 20460,
+   "records": 11,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 19649,
+     "day": "2026-12-29",
+     "url": "https://greenapplecompunet.com/product/amd-ryzen-5-5600g-processor/",
+     "stock": "in stock"
+    },
+    {
+     "store": "PrimeABGB",
+     "price_inr": 20460,
+     "day": "2026-12-29",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-5600g-desktop-processor-integrated-radeon-graphics-100-100000252box/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI PRO A520M-S",
+   "category": "Motherboard",
+   "brand": "MSI",
+   "specs": "AM4 \u00b7 A520 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 \u00b7 1GbE",
+   "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/A520M/pro-a520m-s/images/identify-base.png",
+   "cheapest_inr": 4900,
+   "cheapest_store": "Comzone",
+   "cheapest_url": "https://comzone.in/product/msi-pro-a520m-s-m-atx-ddr4-motherboard/",
+   "stock": "in stock",
+   "last_checked": "2026-12-29",
+   "lowest_recorded_inr": 4900,
+   "highest_recorded_inr": 5100,
+   "records": 11,
+   "stores": [
+    {
+     "store": "Comzone",
+     "price_inr": 4900,
+     "day": "2026-12-29",
+     "url": "https://comzone.in/product/msi-pro-a520m-s-m-atx-ddr4-motherboard/",
+     "stock": "in stock"
+    }
+   ]
   }
  ],
- "records": 9970,
+ "records": 10146,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 94,
+  "checked_today": 284,
   "oldest_last_checked": "2026-12-19"
  }
 }

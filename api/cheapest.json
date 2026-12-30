@@ -30,7 +30,7 @@
    "cheapest_inr": 7699,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/cabinets/products/ant-esports-690-air-e-atx-mid-tower-argb-gaming-cabinet-white",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -320,7 +320,7 @@
    "cheapest_inr": 3690,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/adata-ultimate-su650-256gb-25-sata-internal-ssd",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -330,7 +330,7 @@
    "cheapest_inr": 7390,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/adata-ultimate-su650-512gb-25-sata-internal-ssd",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -410,7 +410,7 @@
    "cheapest_inr": 35999,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/adata-xpg-gammix-s70-blade-2tb/",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -440,7 +440,7 @@
    "cheapest_inr": 57390,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/xpg-lancer-blade-32gb-32gb-x-1-5600mhz-cl46-ddr5-desktop-memory-white",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -450,7 +450,7 @@
    "cheapest_inr": 64990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/xpg-lancer-blade-32gb-16gb-x-2-6000mhz-ddr5-desktop-memory-kit-white",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -510,7 +510,7 @@
    "cheapest_inr": 19999,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/adata-xpg-levante-ii-240-liquid-cpu-cooler-blk/",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -520,7 +520,7 @@
    "cheapest_inr": 30990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/xpg-novakey-16gb-16gb-x-1-6000mhz-cl48-ddr5-desktop-memory-black",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -530,7 +530,7 @@
    "cheapest_inr": 69490,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/xpg-novakey-rgb-32gb-32gb-x-1-6000mhz-cl30-ddr5-desktop-memory-black",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -540,7 +540,7 @@
    "cheapest_inr": 68690,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/xpg-novakey-32gb-32gb-x-1-6400mhz-cl32-ddr5-desktop-memory",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -550,7 +550,7 @@
    "cheapest_inr": 137790,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/xpg-novakey-64gb-32gb-x-2-6400mhz-ddr4-dual-chanel-desktop-memory",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -777,10 +777,10 @@
    "part": "AMD Ryzen 5 7500F",
    "category": "CPU",
    "brand": "AMD",
-   "cheapest_inr": 14989,
-   "cheapest_store": "Vedant Computers",
-   "cheapest_url": "https://www.vedantcomputers.com/amd-ryzen-5-7500f-100-000000597box",
-   "last_checked": "2026-12-29",
+   "cheapest_inr": 15990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/amd-ryzen-5-7500f-6core-50ghz-processor-bitkart",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -870,7 +870,7 @@
    "cheapest_inr": 19990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/amd-ryzen-5-9600x-6-core-12-threads-9000-series-desktop-processor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -910,7 +910,7 @@
    "cheapest_inr": 22490,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/amd-ryzen-7-5700g-desktop-processor-with-radeon-graphics",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -930,7 +930,7 @@
    "cheapest_inr": 21499,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/amd-ryzen-7-5800x-processor/",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -950,7 +950,7 @@
    "cheapest_inr": 20990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/processor/products/amd-ryzen-7-7700-8core-53ghz-processor-bitkart",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -1040,7 +1040,7 @@
    "cheapest_inr": 52990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/processor/products/amd-ryzen-7-9850x3d-with-radeon-graphics-8-core-16-thread-am5-desktop-processor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -1050,7 +1050,7 @@
    "cheapest_inr": 35998,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/amd-ryzen-9-5950x-processorc/",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -1120,18 +1120,18 @@
    "cheapest_inr": 58990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/amd-ryzen-9-9900x3d-12core-57ghz-processor-bitkart",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
    "part": "AMD Ryzen 9 9950X",
    "category": "CPU",
    "brand": "AMD",
-   "cheapest_inr": 57690,
-   "cheapest_store": "Vedant Computers",
-   "cheapest_url": "https://www.vedantcomputers.com/amd-ryzen-9-9950x-100-100001277wof",
-   "last_checked": "2026-12-29",
-   "stock": "out of stock"
+   "cheapest_inr": 59990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/amd-ryzen-9-9950x-16core-57ghz-processor-bitkart",
+   "last_checked": "2026-12-30",
+   "stock": "in stock"
   },
   {
    "part": "AMD Ryzen 9 9950X Tray Processor",
@@ -1150,7 +1150,7 @@
    "cheapest_inr": 72990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/amd-ryzen-9-9950x3d-16-cores-32-threads-desktop-cpu-with-140mb-3d-v-cache",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -1210,7 +1210,7 @@
    "cheapest_inr": 549389,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/amd-ryzen-threadripper-9980x-processor/",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -1260,7 +1260,7 @@
    "cheapest_inr": 422884,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/amd-ryzen-threadripper-pro-9975wx-tray/",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -1280,7 +1280,7 @@
    "cheapest_inr": 192884,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/amd-ryzen-threadripper-pro-5965wx/",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -1290,7 +1290,7 @@
    "cheapest_inr": 164959,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/amd-ryzen-threadripper-pro-5975wx/",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -1300,7 +1300,7 @@
    "cheapest_inr": 399999,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/amd-ryzen-threadripper-pro-5995wx/",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -1310,7 +1310,7 @@
    "cheapest_inr": 1225990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/amd-threadripper-pro-9995wx-96-core-192-threads-oem-desktop-processor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -1360,7 +1360,7 @@
    "cheapest_inr": 11299,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/aoc-27g11ze2-27-inch-gaming-monitor/",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -1490,7 +1490,7 @@
    "cheapest_inr": 15990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/motherboard/products/b850m-pro-rs-wifi",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -1537,11 +1537,11 @@
    "part": "ASRock Intel Arc B580 Challenger OC 12GB",
    "category": "GPU",
    "brand": "ASRock",
-   "cheapest_inr": 42990,
-   "cheapest_store": "Clarion Computers",
-   "cheapest_url": "https://shop.clarioncomputers.in/product/asrock-challenger-arc-b580-oc-12gb-gddr6-graphics-card",
+   "cheapest_inr": 43110,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/intel-arc-b580-challenger-12gb-oc/",
    "last_checked": "2026-12-29",
-   "stock": "out of stock"
+   "stock": "in stock"
   },
   {
    "part": "ASRock Intel Arc B580 Steel Legend 12GB OC GDDR6",
@@ -1600,7 +1600,7 @@
    "cheapest_inr": 107999,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/asrock-rx-9070-xt-steel-legend-dark-16gb/",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -1650,7 +1650,7 @@
    "cheapest_inr": 22990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/asrock-x870-pro-rs-wifi-amd-am5-atx-motherboard",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -1690,7 +1690,7 @@
    "cheapest_inr": 44990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/x870e-taichi-lite-wifi",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -1730,7 +1730,7 @@
    "cheapest_inr": 13990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/motherboard/products/b850m-ayw-gaming-wifi6-m-atx-motherboard",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -1790,7 +1790,7 @@
    "cheapest_inr": 73890,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/asus-dual-rx-9060xt-16gb-gddr6-graphics-card",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -2210,7 +2210,7 @@
    "cheapest_inr": 31990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/rog-ryujin-iii-360-extreme-with-argb-fans",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -2537,11 +2537,11 @@
    "part": "ASUS TUF Gaming VG249Q3A 23.8in FHD 180Hz",
    "category": "Monitor",
    "brand": "ASUS",
-   "cheapest_inr": 10749,
-   "cheapest_store": "Vedant Computers",
-   "cheapest_url": "https://www.vedantcomputers.com/asus-tuf-gaming-vg249q3a",
+   "cheapest_inr": 11850,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/asus-tuf-gaming-vg249q3a-24-inch-gaming-monitor-tuf-gaming-vg249q3a/",
    "last_checked": "2026-12-29",
-   "stock": "out of stock"
+   "stock": "in stock"
   },
   {
    "part": "ASUS TUF Gaming VG259Q3A 24.5-inch FHD 180Hz Fast IPS Gaming Monitor",
@@ -2640,7 +2640,7 @@
    "cheapest_inr": 7990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/axp-90-x47-full-copper-low-profile-cpu-air-cooler",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -2670,7 +2670,7 @@
    "cheapest_inr": 7899,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/acer-ek251q-p6-25-inch-full-hd-144hz-1ms-ips-panel-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -2690,7 +2690,7 @@
    "cheapest_inr": 23390,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/acer-ed340cur-x0-34-inch-uwqhd-200hz-1ms-va-panel-gaming-monitor-with-stereo-speakers",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -2700,7 +2700,7 @@
    "cheapest_inr": 21990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/acer-ed343cur-j0-34-inch-uwqhd-120hz-1ms-va-panel-monitor-with-stereo-speakers",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -2720,7 +2720,7 @@
    "cheapest_inr": 11390,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/acer-nitro-vg270-x1-27-inch-fhd-200hz-05ms-gaming-monitor-with-speakers",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -2750,7 +2750,7 @@
    "cheapest_inr": 20390,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/acer-nitro-xv272u-f3-27-inch-wqhd-300hz-05ms-ips-panel-gaming-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3700,7 +3700,7 @@
    "cheapest_inr": 11990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/arctic-liquid-freezer-iii-360-pro-argb-black-cpu-cooler-bitkart",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3710,7 +3710,7 @@
    "cheapest_inr": 15390,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/arctic-liquid-freezer-iii-pro-420-multi-compatible-all-in-one-cpu-liquid-cooler-black",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3750,7 +3750,7 @@
    "cheapest_inr": 18990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/msi-b850-gaming-pro-wifi6e-amd-b850-am5-atx-motherboard-bitkart",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3760,7 +3760,7 @@
    "cheapest_inr": 18990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/gigabyte-b850-gaming-x-wifi6e-am5-motherboard-bitkart",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3770,7 +3770,7 @@
    "cheapest_inr": 18990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/motherboard/products/b850-pro-rs-wifi",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3780,7 +3780,7 @@
    "cheapest_inr": 17990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/b850-pro-a-wifi-6e-atx",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3810,7 +3810,7 @@
    "cheapest_inr": 7020,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-gw2291-22-inch-100hz-5ms-fhd-ips-panel-monitor-black",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3820,7 +3820,7 @@
    "cheapest_inr": 8990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-gw2490-24-inch-fhd-100hz-5ms-ips-panel-home-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3830,7 +3830,7 @@
    "cheapest_inr": 11549,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-gw2490t-24-inch-fhd-professional-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3840,7 +3840,7 @@
    "cheapest_inr": 12699,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-gw2490tc-24-inch-fhd-144hz-5ms-ips-panel-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3850,7 +3850,7 @@
    "cheapest_inr": 8190,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-gw2491-24-inch-fhd-100hz-5ms-ips-panel-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3860,7 +3860,7 @@
    "cheapest_inr": 10990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-gw2790-27-inch-fhd-100hz-5ms-ips-panel-home-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3870,7 +3870,7 @@
    "cheapest_inr": 11599,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-gw2790c-27-inch-144hz-fhd-5ms-ips-panel-monitor-black-with-type-c",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3890,7 +3890,7 @@
    "cheapest_inr": 14090,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-gw2790tc-27inch-fhd-144hz-5ms-ips-panel-monitor-with-usb-c-white",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3900,7 +3900,7 @@
    "cheapest_inr": 9999,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-gw2791-27inch-fhd-100hz-5ms-ips-panel-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3920,7 +3920,7 @@
    "cheapest_inr": 12999,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-mobiuz-ex251-25-inch-fhd1920x1080-220hz-1ms-ips-panel-gaming-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3930,7 +3930,7 @@
    "cheapest_inr": 24090,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-mobiuz-ex271q-27-inch-qhd2560x1440-180hz-1ms-ips-panel-gaming-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3950,7 +3950,7 @@
    "cheapest_inr": 49990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-mobiuz-ex271u-27-inch-uhd3840x2160-165hz-1ms-ips-panel-gaming-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3980,7 +3980,7 @@
    "cheapest_inr": 89600,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-pd3225u-32-inch-4k-60hz-ips-panel-pro-designer-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -3990,7 +3990,7 @@
    "cheapest_inr": 50690,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-rd280u-28-inch-4k-uhd-60hz-5ms-ips-panel-monitor-with-type-c-backlight",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -4000,7 +4000,7 @@
    "cheapest_inr": 54590,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-rd280ua-28-inch-4k-60hz-5ms-ips-panel-monitor-with-type-c-and-backlight",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -4010,7 +4010,7 @@
    "cheapest_inr": 67990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-rd320ua-32-inch-4k3840x2160-60hz-5ms-ips-panel-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -4020,7 +4020,7 @@
    "cheapest_inr": 61999,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/benq-sw272q-27-inch-qhd-60hz-ips-100-srgb-designer-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -4100,7 +4100,7 @@
    "cheapest_inr": 8490,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/c-3-white-with-4-argb-fans",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -4110,7 +4110,7 @@
    "cheapest_inr": 4799,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/deepcool-cg330-3f-micro-atx-dual-chamber-gaming-cabinet-black-with-3-argb-fans",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -4130,7 +4130,7 @@
    "cheapest_inr": 7935,
    "cheapest_store": "Antec India",
    "cheapest_url": "https://antecindia.in/products/antec-csk-pro-atx3-1-850w-power-supply-psu",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -4330,7 +4330,7 @@
    "cheapest_inr": 3290,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/hyper-212-3dhp-black",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -4720,7 +4720,7 @@
    "cheapest_inr": 24950,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/hx1000i-1000-watt-fully-modular-80-plus-platinum-atx3-1",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -4780,7 +4780,7 @@
    "cheapest_inr": 8990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/corsair-nautilus-360-rs-argb-black-cpu-liquid-cooler-bitkart",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -4940,7 +4940,7 @@
    "cheapest_inr": 54990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/32-gb16x2-vengeance-6000-mhz-ddr5",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -5030,7 +5030,7 @@
    "cheapest_inr": 108990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/corsair-vengeance-rgb-64gb-32gbx2-5600mhz-cl40-ddr5-desktop-memory-white",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -5120,7 +5120,7 @@
    "cheapest_inr": 19990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/icue-link-titan-360-rx-lcd-aio-cpu-cooler-white",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -5200,7 +5200,7 @@
    "cheapest_inr": 32490,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/crucial-bx500-2tb-3d-nand-sata-ssd",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -5230,7 +5230,7 @@
    "cheapest_inr": 14890,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/crucial-e100-1tb-nvme-m2-gen4-pcie-internal-solid-state-drive",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -5240,7 +5240,7 @@
    "cheapest_inr": 27799,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/crucial-e100-2tb-nvme-m2-gen4-pcie-internal-solid-state-drive",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -5250,7 +5250,7 @@
    "cheapest_inr": 8790,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/crucial-e100-480gb-nvme-m2-gen4-pcie-internal-solid-state-drive",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -5287,10 +5287,10 @@
    "part": "Crucial P310 1TB NVMe Gen4 SSD with Heatsink",
    "category": "SSD",
    "brand": "Crucial",
-   "cheapest_inr": 15900,
-   "cheapest_store": "Green Apple Compunet",
-   "cheapest_url": "https://greenapplecompunet.com/product/crucial-p310-1tb-pcie-gen4-nvme-m-2-2280-ssd-with-heatsink/",
-   "last_checked": "2026-12-29",
+   "cheapest_inr": 16599,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/crucial-p310-1tb-nvme-m2-gen4-ssd-with-heatsink",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -5310,7 +5310,7 @@
    "cheapest_inr": 21499,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/crucial-p510-1tb-gen5-pcie-nvme-m2-internal-ssd",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -5430,7 +5430,7 @@
    "cheapest_inr": 3990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/ag400-digital-bk-argb-120mm",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -5740,7 +5740,7 @@
    "cheapest_inr": 8990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/cg580-4f-argb-atx-mid-tower-cabinet-white",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -5760,7 +5760,7 @@
    "cheapest_inr": 7749,
    "cheapest_store": "Aashirwad Computers",
    "cheapest_url": "https://aashirwadcomputers.in/product/deepcool-cg590-mesh-2f-cabinet/",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -6060,7 +6060,7 @@
    "cheapest_inr": 6249,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/dell-pro-e2026h-20-inch-hd-100hz-5ms-tn-panel-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -6110,7 +6110,7 @@
    "cheapest_inr": 8849,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/dell-se2426h-24-inch-fhd-144hz-4ms-ips-panel-gaming-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -6120,7 +6120,7 @@
    "cheapest_inr": 14149,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/dell-se2726hgs-27-inch-fhd-240hz-05ms-ips-gaming-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -6230,7 +6230,7 @@
    "cheapest_inr": 13900,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/cooler-master-elite-gold-1000w-80-plus-gold-certified-1000-watt-atx-31-fully-modular-power-supply",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -6270,7 +6270,7 @@
    "cheapest_inr": 19990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/cabinets/products/fractal-design-north-chalk-white-tg-clear",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -6290,7 +6290,7 @@
    "cheapest_inr": 24890,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/fractal-design-north-xl-chalk-white-tg-clear-cabinet-white",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -6300,7 +6300,7 @@
    "cheapest_inr": 13990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/fractal-design-pop-2-vision-with-4-argb-fans-white",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -6310,7 +6310,7 @@
    "cheapest_inr": 139990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/rams/products/64-gb-32x2-fury-beast-6000-mhz-cl30-ddr5-black",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -6320,7 +6320,7 @@
    "cheapest_inr": 29990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/kingston-fury-renegade-g5-1tb-pcie-5-0-nvme-m-2-internal-ssd-up-to-14-200mb-s-read-sfyr2s-1t0",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -6740,7 +6740,7 @@
    "cheapest_inr": 5759,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/gigabyte-4000e-250gb-nvme-m2-gen4-internal-ssd-blue",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -6850,7 +6850,7 @@
    "cheapest_inr": 22990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/b650-aorus-elite-ax-ice-wifi-white",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -6880,7 +6880,7 @@
    "cheapest_inr": 16990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/gigabyte-b650-gaming-x-ax-v2-am5-motherboard-bitkart",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7030,7 +7030,7 @@
    "cheapest_inr": 23990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/b860-aorus-elite-ice-wifi-7",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7080,7 +7080,7 @@
    "cheapest_inr": 10699,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/gigabyte-gs25f2a-24-5-inch-fhd-240hz-superspeed-ips-gaming-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7100,7 +7100,7 @@
    "cheapest_inr": 14990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/gigabyte-gs27qa-27-inch-180hz-1ms-ss-ips-panel-gaming-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7120,7 +7120,7 @@
    "cheapest_inr": 58990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/gigabyte-geforce-rtx-4060ti-eagle-8gb-gddr6x-graphics-card",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7260,7 +7260,7 @@
    "cheapest_inr": 109990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/gigabyte-rtx-5060-ti-eagle-oc-ice-16gb-gddr7-graphics-card-bitkart",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7270,7 +7270,7 @@
    "cheapest_inr": 63990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/components/products/gigabyte-rtx-5060-ti-windforce-max-oc-8gb-gddr7-graphics-card-bitkart",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7370,7 +7370,7 @@
    "cheapest_inr": 165990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/gigabyte-rtx-5070ti-gaming-oc-16gb-gddr7-graphics-card",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7380,7 +7380,7 @@
    "cheapest_inr": 161990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/gigabyte-rtx-5070ti-windforce-oc-sff-16gb-gddr7-graphics-card",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7407,10 +7407,10 @@
    "part": "Gigabyte RX 9060 XT Gaming OC 16GB GDDR6 Graphics Card",
    "category": "GPU",
    "brand": "Gigabyte",
-   "cheapest_inr": 72480,
-   "cheapest_store": "Green Apple Compunet",
-   "cheapest_url": "https://greenapplecompunet.com/product/gigabyte-rx-9060-xt-gaming-oc-16gb-gddr6-graphics-card/",
-   "last_checked": "2026-12-29",
+   "cheapest_inr": 73790,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/gigabyte-rx-9060xt-gaming-oc-16gb-gddr6-graphics-card",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7427,10 +7427,10 @@
    "part": "Gigabyte Radeon RX 7600 Gaming OC 8GB",
    "category": "GPU",
    "brand": "Gigabyte",
-   "cheapest_inr": 41900,
-   "cheapest_store": "Vedant Computers",
-   "cheapest_url": "https://www.vedantcomputers.com/gigabyte-radeon-rx-7600-gaming-oc-8gb-gddr6-gv-r76gaming-oc-8gd",
-   "last_checked": "2026-12-29",
+   "cheapest_inr": 42990,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/gigabyte-radeon-rx-7600-gaming-oc-8gb-gddr6-graphics-card",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7590,7 +7590,7 @@
    "cheapest_inr": 27990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/z890-eagle-wifi-7",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7600,7 +7600,7 @@
    "cheapest_inr": 26990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/z890-gaming-x-wifi-7",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7610,7 +7610,7 @@
    "cheapest_inr": 25990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/z890-ud-wifi-6e",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7680,7 +7680,7 @@
    "cheapest_inr": 13499,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/hyte-y50-argb-mid-tower-gaming-cabinet-pitch-black",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7690,7 +7690,7 @@
    "cheapest_inr": 14990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/cabinets/products/hyte-y50-e-atx-mid-tower-cabinet-white-with-4-argb-fans",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7720,7 +7720,7 @@
    "cheapest_inr": 6990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/hikvision-e3000-512gb-gen3-pcie-nvme-m2-internal-ssd",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7730,7 +7730,7 @@
    "cheapest_inr": 18999,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/hikvision-t300s-2tb-portable-ssd",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7740,7 +7740,7 @@
    "cheapest_inr": 5999,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/ant-esports-ice-4000-rgb-mid-tower-atx-gaming-cabinet-black",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -7970,7 +7970,7 @@
    "cheapest_inr": 28890,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/intel-core-ultra-7-265k-20-core-20-threads-desktop-processor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -8790,7 +8790,7 @@
    "cheapest_inr": 53990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/components/products/kingston-fury-renegade-g5-1tb-pcie-5-0-nvme-m-2-internal-ssd-up-to-14-200mb-s-read-sfyr2s-1t0-copy",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -8820,7 +8820,7 @@
    "cheapest_inr": 7990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/rams/products/8gb-fury-beast-3200-mhz-cl16-ddr4-black",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -8860,7 +8860,7 @@
    "cheapest_inr": 15990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/components/products/512-gb-kc3000-gen-4-upto-7000mb-s-nmve-m-2",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -8890,7 +8890,7 @@
    "cheapest_inr": 30849,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/kingston-nv3-2tb-m2-2230-pcie-gen4-nvme-ssd",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -8900,7 +8900,7 @@
    "cheapest_inr": 28990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/kingston-nv3-2tb-gen40-nvme-m2-internal-ssd",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -8910,7 +8910,7 @@
    "cheapest_inr": 10990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/kingston-nv3-500gb-pcie-4-0-nvme-m-2-internal-ssd-up-to-5-000mb-s-read-snv3s-500g",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -8940,7 +8940,7 @@
    "cheapest_inr": 7990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/la240-s-argb-sync-aio-liquid-cooler-with-lcd",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -8980,7 +8980,7 @@
    "cheapest_inr": 9599,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/monitors/products/lg-27u411a-b-27-inch-full-hd-ips-120hz-monitor-with-hdr10",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -8990,7 +8990,7 @@
    "cheapest_inr": 15490,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/lg-27u631a-b-27-inch-100hz-ips-qhd-monitor-with-usb-c-black",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -9000,7 +9000,7 @@
    "cheapest_inr": 19390,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/lg-32u631a-b-32-inch-qhd-100hz-ips-monitor-with-usb-c-black",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -9030,7 +9030,7 @@
    "cheapest_inr": 7990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/lg-ultragear-24g411-b-24-inch-fhd-144hz-1ms-ips-panel-monitor-black",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -9040,7 +9040,7 @@
    "cheapest_inr": 10790,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/lg-ultragear-24gs60f-b-24-inch-fhd-180hz-1ms-ips-gaming-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -9050,7 +9050,7 @@
    "cheapest_inr": 11690,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/lg-ultragear-24gs65f-b-24-inch-fhd-180hz-1ms-ips-gaming-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -9070,7 +9070,7 @@
    "cheapest_inr": 9990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/lg-ultragear-27g411a-b-27-inch-fhd-144hz-1ms-ips-panel-gaming-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -9160,7 +9160,7 @@
    "cheapest_inr": 14990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/lt360-vision-argb-with-4-5-lcd-white",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -9170,7 +9170,7 @@
    "cheapest_inr": 59990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/xpg-lancer-blade-32gb-16gb-x-2-6000mhz-cl48-ddr5-desktop-memory-kit-black",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -9387,11 +9387,11 @@
    "part": "Lexar NM790 1TB NVMe Gen4 SSD",
    "category": "SSD",
    "brand": "Lexar",
-   "cheapest_inr": 16885,
-   "cheapest_store": "PrimeABGB",
-   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/lexar-nm790-1tb-pcie-gen4x4-nvme-m-2-2280-ssd-lnm790x001t-rnnng/",
+   "cheapest_inr": 21999,
+   "cheapest_store": "FGTech Store",
+   "cheapest_url": "https://fgtechstore.com/product/lexar-nm790-1tb-pcie-gen4x4-nvme/",
    "last_checked": "2026-12-29",
-   "stock": "out of stock"
+   "stock": "in stock"
   },
   {
    "part": "Lexar NM990 1TB NVMe Gen5 SSD",
@@ -9720,7 +9720,7 @@
    "cheapest_inr": 9199,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/arctic-liquid-freezer-iii-pro-280-aio-liquid-cpu-cooler-black",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -9740,7 +9740,7 @@
    "cheapest_inr": 10990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/msi-mag-a850gl-white-pcie5-850-watt-atx-31-80-plus-gold-certified-power-supply",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -9760,7 +9760,7 @@
    "cheapest_inr": 2200,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/msi-mag-corefrozr-aa13-white-120mm-cpu-air-cooler",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -9770,7 +9770,7 @@
    "cheapest_inr": 6490,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/mag-coreliquid-a13-240-argb-cpu-liquid-cooler-white",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -9780,7 +9780,7 @@
    "cheapest_inr": 9990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/mag-coreliquid-a15-360-argb-cpu-liquid-cooler-black",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -9830,7 +9830,7 @@
    "cheapest_inr": 9990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/msi-b650m-bomber-wifi-amd-b650-am5-micro-atx-motherboard-bitkart",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -9840,7 +9840,7 @@
    "cheapest_inr": 15990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/motherboard/products/b650m-gaming-plus-wifi-ddr5",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -9850,7 +9850,7 @@
    "cheapest_inr": 11990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/msi-b650m-gaming-wifi-amd-b650-am5-micro-atx-motherboard-bitkart",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -9890,7 +9890,7 @@
    "cheapest_inr": 17990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/components/products/b760m-gaming-plus-wifi-ddr4",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -9960,7 +9960,7 @@
    "cheapest_inr": 17999,
    "cheapest_store": "Aashirwad Computers",
    "cheapest_url": "https://aashirwadcomputers.in/product/msi-b860m-gaming-plus-wifi6e-lga1851-micro-atx-motherboard/",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -9990,7 +9990,7 @@
    "cheapest_inr": 56390,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/msi-rtx-5060-shadow-2x-oc-8gb-gddr7-graphics-card",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10070,7 +10070,7 @@
    "cheapest_inr": 25900,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/msi-mag-275qpf-x30-27-inch-qhd-300hz-gaming-monitor-bitkart",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10150,7 +10150,7 @@
    "cheapest_inr": 4049,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/msi-mag-a550bn-550watt-80-plus-bronze-desktop-power-supply",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10210,7 +10210,7 @@
    "cheapest_inr": 19999,
    "cheapest_store": "Aashirwad Computers",
    "cheapest_url": "https://aashirwadcomputers.in/product/msi-mag-b550-tomahawk-wifi-am4-atx-motherboard/",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10280,7 +10280,7 @@
    "cheapest_inr": 25500,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/msi-mag-b850-tomahawk-max-wifi-amd-am5-atx-motherboard",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10420,7 +10420,7 @@
    "cheapest_inr": 36990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/msi-x870-tomahawk-wifi-amd-x870-am5-atx-motherboard-bitkart",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10460,7 +10460,7 @@
    "cheapest_inr": 30900,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/smps/products/msi-meg-ai1300p-1300w-80-plus-platinum-fully-modular-pcie5-psu-bitkart",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10470,7 +10470,7 @@
    "cheapest_inr": 75990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/motherboard/products/meg-z890-ace",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10510,7 +10510,7 @@
    "cheapest_inr": 44900,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/mpg-z890-edge-ti-wifi",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10630,7 +10630,7 @@
    "cheapest_inr": 18990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/pro-b760-p-wifi-ddr5",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10640,7 +10640,7 @@
    "cheapest_inr": 15990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/pro-b760m-a-wifi-ddr5",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10780,7 +10780,7 @@
    "cheapest_inr": 7599,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/msi-pro-mp253-25-inch-fhd-100hz-4ms-ips-panel-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10790,7 +10790,7 @@
    "cheapest_inr": 9790,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/msi-pro-mp273-e14a-27-inch-fhd-144hz-1ms-ips-panel-productivity-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10800,7 +10800,7 @@
    "cheapest_inr": 13599,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/msi-pro-mp273qw-e2-27-inch-qhd-100hz-1ms-ips-panel-business-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10810,7 +10810,7 @@
    "cheapest_inr": 18149,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/msi-pro-mp273up-e6-27-inch-4k-uhd-60hz-4ms-business-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10820,7 +10820,7 @@
    "cheapest_inr": 9990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/msi-pro-mp273w-e14a-27-inch-fhd-144hz-1ms-ips-panel-productivity-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10830,7 +10830,7 @@
    "cheapest_inr": 28990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/pro-z890-a-wifi-7",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10840,7 +10840,7 @@
    "cheapest_inr": 25990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/pro-z890-p-wifi-7",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10850,7 +10850,7 @@
    "cheapest_inr": 24990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/pro-z890-s-white-wifi",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10960,7 +10960,7 @@
    "cheapest_inr": 14999,
    "cheapest_store": "ADS Store",
    "cheapest_url": "https://adsstore.in/product/msi-spatium-m450-1tb-pcie-4-0-nvme-m-2-v1-ssd/",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10980,7 +10980,7 @@
    "cheapest_inr": 26990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/z890-gaming-plus-wifi-7",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -10990,7 +10990,7 @@
    "cheapest_inr": 19890,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/cooler-master-mwe-gold-1250-v2-atx-31-1250-watt-80-plus-gold-certified-power-supply",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -11010,7 +11010,7 @@
    "cheapest_inr": 9390,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/montech-air-903-max-e-atx-mid-tower-gaming-cabinet",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -11060,7 +11060,7 @@
    "cheapest_inr": 9990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/nextron-amd-radeon-rx550-4gb-ddr5-graphics-card",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -11290,7 +11290,7 @@
    "cheapest_inr": 29990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/nextron-nforce-rx-7600s-8gb-gddr6-graphics-card",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -11570,7 +11570,7 @@
    "cheapest_inr": 64990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/32gb-16x2-ddr5-vesta-ii-rgb-7200-cl34-silver",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -11720,7 +11720,7 @@
    "cheapest_inr": 80790,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/powercolor-reaper-radeon-rx-9060xt-16gb-gddr6-graphics-card",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -11831,16 +11831,6 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/msi-geforce-rtx-5060-8g-shadow-2x-oc/",
    "last_checked": "2026-12-29",
-   "stock": "in stock"
-  },
-  {
-   "part": "RX 7600 8GB (lowest tracked)",
-   "category": "GPU",
-   "brand": "AMD",
-   "cheapest_inr": 39899,
-   "cheapest_store": "PickPCParts lowest tracked",
-   "cheapest_url": "https://pickpcparts.in/graphics_cards/",
-   "last_checked": "2026-12-22",
    "stock": "in stock"
   },
   {
@@ -12080,7 +12070,7 @@
    "cheapest_inr": 7349,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/samsung-ls24d300gawxxl-24-inch-fhd-100hz-5ms-ips-panel-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -12110,7 +12100,7 @@
    "cheapest_inr": 13990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/samsung-odyssey-g4-25-inch-300hz-1ms-fast-ips-gaming-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -12140,7 +12130,7 @@
    "cheapest_inr": 16790,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/samsung-odyssey-g5-ls27fg530ewxxl-27-inch-qhd-200hz-ips-panel-gaming-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -12220,7 +12210,7 @@
    "cheapest_inr": 15490,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/samsung-m5-ls27fm501ewxxl-27-inch-fhd-60hz-5ms-ips-panel-monitor",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -12270,7 +12260,7 @@
    "cheapest_inr": 19990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/components/products/nitro-plus-b850a-wifi-7-motherboard",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -12280,7 +12270,7 @@
    "cheapest_inr": 16990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/components/products/nitro-plus-b850m-wifi-motherboard",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -12330,7 +12320,7 @@
    "cheapest_inr": 26990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/pure-x870a-wifi-7-white-motherboard",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -12360,7 +12350,7 @@
    "cheapest_inr": 70990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/sapphire-pulse-rx-9060xt-16gb-gddr6-graphics-card",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -12390,7 +12380,7 @@
    "cheapest_inr": 110990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/sapphire-pure-radeon-rx-9070xt-16gb-ddr6-graphics-card-powered-by-amd-rdna-4",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -12410,7 +12400,7 @@
    "cheapest_inr": 7899,
    "cheapest_store": "ADS Store",
    "cheapest_url": "https://adsstore.in/product/silverstone-da750-gold-80-plus-gold-750w-fully-modular-atx-power-supply/",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -12420,7 +12410,7 @@
    "cheapest_inr": 5490,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/smart-bx3-650w-80-plus-bronze-atx-3-1-power-supply",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -12920,7 +12910,7 @@
    "cheapest_inr": 5190,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/thermaltake-la240-argb-240mm-aio-liquid-cpu-cooler",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -12980,7 +12970,7 @@
    "cheapest_inr": 5690,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/thermaltake-smart-bx1-750-watt-80-plus-bronze-certified-power-supply",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -13100,7 +13090,7 @@
    "cheapest_inr": 16290,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/thermaltake-view-51-tg-argb-full-tower-gaming-cabinet-black",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -13150,7 +13140,7 @@
    "cheapest_inr": 14290,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/thermaltake-toughpower-gf-a3-1050-white-1050-watt-80-plus-gold-atx-31-power-supply",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -13170,7 +13160,7 @@
    "cheapest_inr": 7990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/thermaltake-toughpower-gf-a3-750-watt-80-plus-gold-certified-full-modular-power-supply",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -13180,7 +13170,7 @@
    "cheapest_inr": 10990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/thermaltake-toughpower-gfa3-850w-white-80-plus-gold-fully-modular-atx-3-1-psu-bitkart",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -13270,7 +13260,7 @@
    "cheapest_inr": 28990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/rams/products/16-gb-vengeance-rgb-6000-mhz-ddr5-cl36",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -13280,7 +13270,7 @@
    "cheapest_inr": 9659,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/verbatim-vi5000-512gb-pcie-gen4-nvme-m2-2280-ssd",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -13320,7 +13310,7 @@
    "cheapest_inr": 17999,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/verbatim-vi7000g-1tb-pcie-gen4-nvme-m2-internal-ssdwith-heatsink",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -13370,7 +13360,7 @@
    "cheapest_inr": 55990,
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/rams/products/viper-venom-rgb-ddr5-32gb-16x2-6000mhz-cl30-ram-amd-expo",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -13380,7 +13370,7 @@
    "cheapest_inr": 18290,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/wd-black-sn7100-1tb-gen4-pcie-nvme-m2-internal-ssd",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -13390,7 +13380,7 @@
    "cheapest_inr": 34990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/wd-black-sn7100-2tb-gen4-pcie-nvme-m2-internal-ssd",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -13700,7 +13690,7 @@
    "cheapest_inr": 8490,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/zion-512gb-pcie-gen4-nvme-ssd",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "stock": "in stock"
   },
   {
@@ -13814,10 +13804,10 @@
    "stock": "out of stock"
   }
  ],
- "records": 9970,
+ "records": 10146,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 94,
+  "checked_today": 284,
   "oldest_last_checked": "2026-12-19"
  }
 }
