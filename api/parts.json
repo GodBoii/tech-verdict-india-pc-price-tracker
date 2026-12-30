@@ -18637,7 +18637,7 @@
    "last_checked": "2026-12-29",
    "lowest_recorded_inr": 55999,
    "highest_recorded_inr": 58599,
-   "records": 12,
+   "records": 11,
    "stores": [
     {
      "store": "Gamesncomps",
@@ -35256,7 +35256,7 @@
    ]
   }
  ],
- "records": 9971,
+ "records": 9970,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
   "checked_today": 94,
