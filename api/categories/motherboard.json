@@ -690,15 +690,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-prime-b850-plus-wifi-csm-motherboard",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 18200,
    "highest_recorded_inr": 18200,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 18200,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://mdcomputers.in/product/asus-prime-b850-plus-wifi-csm-motherboard",
      "stock": "in stock"
     }
@@ -791,15 +791,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-prime-h610m-cs-d4-motherboard",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 6400,
    "highest_recorded_inr": 7405,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 6400,
-     "day": "2026-12-29",
+     "day": "2026-12-30",
      "url": "https://mdcomputers.in/product/asus-prime-h610m-cs-d4-motherboard",
      "stock": "in stock"
     }
@@ -1751,19 +1751,19 @@
    "brand": "Colorful",
    "specs": "AM4, AMD B450, DDR4, Micro-ATX, M.2 PCIe 3.0 x4, Gigabit LAN, HDMI/VGA",
    "image": "https://www.colorfulgroup.com/en/content/upload/form/84/202503/4bbfd445-b39e-48fc-97e9-26f7367a1d06.jpg",
-   "cheapest_inr": 5086,
+   "cheapest_inr": 5112,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/battleax-b450mt-m2-v14/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 5086,
    "highest_recorded_inr": 5190,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 5086,
-     "day": "2026-12-29",
+     "price_inr": 5112,
+     "day": "2026-12-30",
      "url": "https://modxcomputers.com/product/battleax-b450mt-m2-v14/",
      "stock": "in stock"
     }
@@ -2571,19 +2571,19 @@
    "brand": "Gigabyte",
    "specs": "LGA1700 / Z790 / DDR5 / ATX",
    "image": "https://img.modxcomputers.com/modx/1753701772440-z790-eagle-ax-image-main.jpg",
-   "cheapest_inr": 20570,
+   "cheapest_inr": 20675,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/gigabyte-z790-eagle-ax/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 20570,
    "highest_recorded_inr": 20990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 20570,
-     "day": "2026-12-29",
+     "price_inr": 20675,
+     "day": "2026-12-30",
      "url": "https://modxcomputers.com/product/gigabyte-z790-eagle-ax/",
      "stock": "in stock"
     }
@@ -3150,15 +3150,15 @@
    "cheapest_store": "Aadinath Peripherals",
    "cheapest_url": "https://aadinathperipheral.com/product/msi-b760m-gaming-plus-wifi-ddr5/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 16950,
    "highest_recorded_inr": 17199,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Aadinath Peripherals",
      "price_inr": 17199,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://aadinathperipheral.com/product/msi-b760m-gaming-plus-wifi-ddr5/",
      "stock": "in stock"
     }
@@ -4695,10 +4695,10 @@
    ]
   }
  ],
- "records": 10756,
+ "records": 10946,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 892,
+  "checked_today": 1082,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Motherboard"
