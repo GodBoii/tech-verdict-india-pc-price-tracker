@@ -1,5 +1,5 @@
 part,category,brand,cheapest_inr,cheapest_store,last_checked,lowest_recorded_inr,highest_recorded_inr,records
-205 Mini Air ARGB White,Cabinet,Ant Esports,3667,EliteHubs,2026-12-29,3667,3667,9
+205 Mini Air ARGB White,Cabinet,Ant Esports,3667,EliteHubs,2026-12-30,3667,3667,10
 3200D RS ARGB,Cabinet,Corsair,6350,MDComputers,2026-12-29,6350,7899,9
 690 Air ARGB White,Cabinet,Ant Esports,7699,Bitkart,2026-12-30,7699,7699,11
 980 1TB,SSD,Samsung,18550,MDComputers,2026-12-29,18550,18550,4
@@ -40,7 +40,7 @@ ADATA XPG Core Reactor 750W Gold,PSU,ADATA,7440,SCL Gaming,2026-12-29,7440,7440,
 ADATA XPG Gammix S60 1TB NVMe,SSD,ADATA,15670,ModxComputers,2026-12-29,15670,15830,10
 ADATA XPG Gammix S60 2TB M.2 NVMe Gen4 SSD,SSD,ADATA,25750,Green Apple Compunet,2026-12-29,25750,25750,11
 ADATA XPG Gammix S70 Blade 2TB NVMe Gen4 SSD,SSD,ADATA,35999,Computech Store,2026-12-30,35999,35999,9
-ADATA XPG Lancer Blade 16GB (1x16GB) DDR5-5600 CL46 Black,RAM,ADATA,24500,Comzone,2026-12-29,24500,24500,10
+ADATA XPG Lancer Blade 16GB (1x16GB) DDR5-5600 CL46 Black,RAM,ADATA,24500,Comzone,2026-12-30,24500,24500,11
 ADATA XPG Lancer Blade 16GB DDR5-6000 CL30 White,RAM,ADATA,33930,Uniq InfoTech,2026-12-29,33930,33930,11
 ADATA XPG Lancer Blade 32GB (1x32GB) DDR5-5600 CL46 White (AX5U5600C4632G-SLABWH),RAM,ADATA,57390,Clarion Computers,2026-12-30,57390,57390,3
 ADATA XPG Lancer Blade 32GB (2x16GB) DDR5-6000 CL34 White,RAM,ADATA,64990,Clarion Computers,2026-12-30,64990,64990,11
@@ -80,7 +80,7 @@ AMD Ryzen 5 7500F,CPU,AMD,15990,Bitkart,2026-12-30,14989,15990,13
 AMD Ryzen 5 7500F Tray Processor,CPU,AMD,13870,Green Apple Compunet,2026-12-30,13870,13870,1
 AMD Ryzen 5 7500X3D Open Box OEM Processor,CPU,AMD,24899,MDComputers,2026-12-29,24899,24899,6
 AMD Ryzen 5 7600,CPU,AMD,19199,Vedant Computers,2026-12-29,19199,19390,5
-AMD Ryzen 5 7600X,CPU,AMD,16700,Comzone,2026-12-29,16700,17236,11
+AMD Ryzen 5 7600X,CPU,AMD,16700,Comzone,2026-12-30,16700,17236,12
 AMD Ryzen 5 8400F Tray Processor,CPU,AMD,11392,Green Apple Compunet,2026-12-29,11392,11392,7
 AMD Ryzen 5 8500G,CPU,AMD,14600,Vedant Computers,2026-12-29,14216,14600,6
 AMD Ryzen 5 8500G Tray Processor,CPU,AMD,14460,Green Apple Compunet,2026-12-30,14460,14460,1
@@ -146,7 +146,7 @@ AOC Q27G4F 27-inch QHD 180Hz,Monitor,AOC,14800,Green Apple Compunet,2026-12-29,1
 ARCTIC Liquid Freezer III Pro 280 A-RGB AIO CPU Liquid Cooler (White),Cooler,Arctic,9504,Green Apple Compunet,2026-12-29,9504,9504,1
 ASRock B650M Pro RS WiFi Motherboard,Motherboard,ASRock,15750,MDComputers,2026-12-29,15750,15750,4
 ASRock B760M Pro-A WiFi DDR5,Motherboard,ASRock,13400,TheITDepot,2026-12-29,13400,13400,11
-ASRock B760M Steel Legend WiFi,Motherboard,ASRock,15999,Ezpz Solutions,2026-12-29,15999,15999,11
+ASRock B760M Steel Legend WiFi,Motherboard,ASRock,15999,Ezpz Solutions,2026-12-30,15999,15999,12
 ASRock B850M Pro RS WiFi,Motherboard,ASRock,15990,Bitkart,2026-12-30,15990,15990,7
 ASRock B850M Pro-A WiFi Motherboard,Motherboard,ASRock,14990,Bitkart,2026-12-30,14990,14990,1
 ASRock B850M-X WiFi R2.0,Motherboard,ASRock,12025,TheITDepot,2026-12-29,12025,12025,10
@@ -159,8 +159,8 @@ ASRock RX 9060 XT Challenger OC 16GB GDDR6 Graphics Card,GPU,ASRock,69990,ModxCo
 ASRock RX 9060 XT Steel Legend OC 16GB GDDR6 Graphics Card,GPU,ASRock,49680,MDComputers,2026-12-29,49680,49680,4
 ASRock RX 9070 XT Challenger 16GB GDDR6 Graphics Card,GPU,ASRock,107500,Vedant Computers,2026-12-29,107500,107500,7
 ASRock RX 9070 XT Steel Legend Dark 16GB GDDR6 Graphics Card,GPU,ASRock,107999,Computech Store,2026-12-30,107999,110990,8
-ASRock Radeon RX 7900 GRE Steel Legend OC 16GB GDDR6,GPU,ASRock,78739,EliteHubs,2026-12-29,78739,78739,11
-ASRock Radeon RX 9070 Challenger 16GB,GPU,ASRock,90699,Ezpz Solutions,2026-12-29,90699,90699,11
+ASRock Radeon RX 7900 GRE Steel Legend OC 16GB GDDR6,GPU,ASRock,78739,EliteHubs,2026-12-30,78739,78739,12
+ASRock Radeon RX 9070 Challenger 16GB,GPU,ASRock,90699,Ezpz Solutions,2026-12-30,90699,90699,12
 ASRock Radeon RX 9070 GRE Steel Legend Dark OC 12GB,GPU,ASRock,70249,Green Apple Compunet,2026-12-29,70249,70249,11
 ASRock Radeon RX 9070 XT Taichi White 16GB OC Graphics Card,GPU,ASRock,119999,Green Apple Compunet,2026-12-29,119999,119999,1
 ASRock X870 Pro RS WIFI AMD AM5 ATX Motherboard,Motherboard,ASRock,22990,Clarion Computers,2026-12-30,22990,22990,4
@@ -170,39 +170,39 @@ ASRock X870 Taichi Creator WiFi7 Motherboard,Motherboard,ASRock,47990,Bitkart,20
 ASRock X870E Taichi Lite WiFi,Motherboard,ASRock,44990,Bitkart,2026-12-30,44990,44990,12
 ASRock Z790M-ITX WiFi,Motherboard,ASRock,21065,TheITDepot,2026-12-29,21065,21065,9
 ASRock Z890 Pro RS WiFi,Motherboard,ASRock,26262,PrimeABGB,2026-12-29,26262,26262,11
-ASUS B760M-AYW WiFi,Motherboard,ASUS,10627,Computech Store,2026-12-29,10627,10629,11
+ASUS B760M-AYW WiFi,Motherboard,ASUS,10627,Computech Store,2026-12-30,10627,10629,12
 ASUS B850M-AYW GAMING WIFI,Motherboard,ASUS,13990,Bitkart,2026-12-30,13990,13990,7
-ASUS Dual GeForce RTX 5060 OC Edition 8GB GDDR7,GPU,ASUS,56999,Computech Store,2026-12-29,56999,58999,11
-ASUS Dual GeForce RTX 5060 Ti OC Edition 8GB GDDR7,GPU,ASUS,60499,Computech Store,2026-12-29,60499,63799,12
+ASUS Dual GeForce RTX 5060 OC Edition 8GB GDDR7,GPU,ASUS,54580,Green Apple Compunet,2026-12-30,54580,58999,13
+ASUS Dual GeForce RTX 5060 Ti OC Edition 8GB GDDR7,GPU,ASUS,60499,Computech Store,2026-12-30,60499,63799,13
 ASUS Dual RTX 3050 OC Edition 6GB,GPU,ASUS,29490,ModxComputers,2026-12-29,29146,29990,7
 ASUS Dual RTX 5060 Ti 16GB GDDR7 Graphics Card,GPU,ASUS,98009,TheITDepot,2026-12-29,95585,98009,8
 ASUS Dual RTX 5070 OC 12GB GDDR7 Graphics Card,GPU,ASUS,118990,Green Apple Compunet,2026-12-29,108824,118990,11
 ASUS Dual RX 9060 XT 16GB GDDR6,GPU,ASUS,73890,Clarion Computers,2026-12-30,73890,73920,11
 ASUS Dual Radeon RX 6700 XT Standard Edition 12GB GDDR6 Graphics Card,GPU,ASUS,32799,Computech Store,2026-12-29,32799,32799,4
 ASUS EX-B760M-V5,Motherboard,ASUS,11770,TheITDepot,2026-12-29,11770,11770,9
-ASUS PRIME GeForce RTX 5070 Ti 16GB GDDR7 OC Edition,GPU,ASUS,168949,Computech Store,2026-12-29,168949,188350,11
-ASUS Prime AMD Radeon RX 9070 OC Edition 16GB GDDR6,GPU,ASUS,118499,Computech Store,2026-12-29,118499,118499,11
+ASUS PRIME GeForce RTX 5070 Ti 16GB GDDR7 OC Edition,GPU,ASUS,168949,Computech Store,2026-12-30,168949,188350,12
+ASUS Prime AMD Radeon RX 9070 OC Edition 16GB GDDR6,GPU,ASUS,118499,Computech Store,2026-12-30,118499,118499,12
 ASUS Prime AP201 MicroATX Black Cabinet,Cabinet,ASUS,6076,PrimeABGB,2026-12-29,6076,6076,10
-ASUS Prime AP202 ARGB MATX Mid Tower Cabinet (Black),Cabinet,ASUS,10895,EliteHubs,2026-12-29,6000,10895,4
+ASUS Prime AP202 ARGB MATX Mid Tower Cabinet (Black),Cabinet,ASUS,10895,EliteHubs,2026-12-30,6000,10895,5
 ASUS Prime B550M-A WiFi II,Motherboard,ASUS,13320,TheITDepot,2026-12-29,13320,13320,9
 ASUS Prime B650EM-A WiFi-CSM,Motherboard,ASUS,15650,SCL Gaming,2026-12-29,15650,15800,8
-ASUS Prime B650M-A DDR5,Motherboard,ASUS,15989,Computech Store,2026-12-29,15989,15989,10
+ASUS Prime B650M-A DDR5,Motherboard,ASUS,15989,Computech Store,2026-12-30,15989,15989,11
 ASUS Prime B650M-A WiFi II,Motherboard,ASUS,15550,SCL Gaming,2026-12-29,15550,17099,8
 ASUS Prime B650M-R,Motherboard,ASUS,9950,TheITDepot,2026-12-29,9950,9950,6
 ASUS Prime B760M-A DDR5,Motherboard,ASUS,13770,Green Apple Compunet,2026-12-29,13200,13770,11
-ASUS Prime B760M-F WIFI,Motherboard,ASUS,11479,Ezpz Solutions,2026-12-29,11479,11675,11
-ASUS Prime B760M-K DDR5,Motherboard,ASUS,9819,Ezpz Solutions,2026-12-29,9819,11525,11
+ASUS Prime B760M-F WIFI,Motherboard,ASUS,11479,Ezpz Solutions,2026-12-30,11479,11675,12
+ASUS Prime B760M-K DDR5,Motherboard,ASUS,9819,Ezpz Solutions,2026-12-30,9819,11525,12
 ASUS Prime B850-Plus WiFi-CSM DDR5 Motherboard,Motherboard,ASUS,18200,MDComputers,2026-12-29,18200,18200,6
 ASUS Prime B860M-A WIFI-CSM,Motherboard,ASUS,19000,ITGadgetsOnline,2026-12-29,17608,19000,10
-ASUS Prime GeForce RTX 5060 OC Edition 8GB,GPU,ASUS,57949,Computech Store,2026-12-29,57949,61999,12
-ASUS Prime GeForce RTX 5080 OC Edition 16GB,GPU,ASUS,255999,Computech Store,2026-12-29,255999,255999,11
+ASUS Prime GeForce RTX 5060 OC Edition 8GB,GPU,ASUS,57949,Computech Store,2026-12-30,57949,61999,13
+ASUS Prime GeForce RTX 5080 OC Edition 16GB,GPU,ASUS,255999,Computech Store,2026-12-30,255999,255999,12
 ASUS Prime H610M-CS DDR5,Motherboard,ASUS,6325,The Value Store,2026-12-29,6325,7930,9
 ASUS Prime H610M-CS-CSM,Motherboard,ASUS,7879,Green Apple Compunet,2026-12-29,6049,7879,11
 ASUS Prime H610M-CS-D4,Motherboard,ASUS,6400,MDComputers,2026-12-29,6400,7405,9
 ASUS Prime H610M-E D4-CSM,Motherboard,ASUS,7579,Green Apple Compunet,2026-12-29,7579,7745,11
 ASUS Prime H610M-E DDR5,Motherboard,ASUS,8815,TheITDepot,2026-12-29,8815,8815,6
 ASUS Prime H610M-R D4,Motherboard,ASUS,7375,TheITDepot,2026-12-29,7375,7375,6
-ASUS Prime H810M-E DDR5,Motherboard,ASUS,7700,Comzone,2026-12-29,7700,7700,11
+ASUS Prime H810M-E DDR5,Motherboard,ASUS,7700,Comzone,2026-12-30,7700,7700,12
 ASUS Prime RTX 5060 Ti OC 16GB GDDR7 Graphics Card,GPU,ASUS,113638,MDComputers,2026-12-29,113638,113638,9
 ASUS Prime RTX 5060 Ti OC 8GB GDDR7 Graphics Card,GPU,ASUS,58080,MDComputers,2026-12-29,58080,58080,4
 ASUS Prime RTX 5070 OC 12GB GDDR7,GPU,ASUS,126399,The IT Gear,2026-12-29,114842,126399,11
@@ -223,7 +223,7 @@ ASUS ROG Ryujin III 360 ARGB Extreme 360mm CPU Liquid Cooler,Cooler,ASUS,31990,B
 ASUS ROG Ryujin III 360 ARGB Extreme White CPU Liquid Cooler,Cooler,ASUS,34390,PrimeABGB,2026-12-29,34390,34390,11
 ASUS ROG Strix 1000G,PSU,ASUS,15900,Green Apple Compunet,2026-12-29,15900,15900,11
 ASUS ROG Strix 850W White Edition Gold,PSU,ASUS,16100,SCL Gaming,2026-12-29,16100,16100,4
-ASUS ROG Strix B850-A Gaming WiFi ATX Motherboard (White),Motherboard,ASUS,29034,Computech Store,2026-12-29,29034,29034,8
+ASUS ROG Strix B850-A Gaming WiFi ATX Motherboard (White),Motherboard,ASUS,29034,Computech Store,2026-12-30,29034,29034,9
 ASUS ROG Strix LC 360 RGB White Edition Liquid Cooler,Cooler,ASUS,19550,Green Apple Compunet,2026-12-29,19550,19550,11
 ASUS ROG Strix X670E-A Gaming WiFi,Motherboard,ASUS,40765,TheITDepot,2026-12-29,40765,40765,11
 ASUS ROG Strix X870-I GAMING WiFi,Motherboard,ASUS,55180,PrimeABGB,2026-12-29,55180,55180,11
@@ -255,23 +255,23 @@ ASUS TUF Gaming RTX 5060 OC Edition 8GB GDDR7 Graphics Card,GPU,ASUS,59890,Green
 ASUS TUF Gaming VG249Q3A 23.8in FHD 180Hz,Monitor,ASUS,11850,SCL Gaming,2026-12-29,10749,11850,9
 ASUS TUF Gaming VG259Q3A 24.5-inch FHD 180Hz Fast IPS Gaming Monitor,Monitor,ASUS,15160,Green Apple Compunet,2026-12-30,15160,15160,1
 ASUS TUF Gaming VG279QM 27-inch FHD 280Hz IPS Gaming Monitor,Monitor,ASUS,30500,PCStudio,2026-12-29,30500,30500,8
-ASUS TUF Gaming VG279QR 27in FHD 165Hz,Monitor,ASUS,19999,Computech Store,2026-12-29,19999,19999,11
-ASUS TUF Gaming VG28UQL1A 28-inch 4K UHD 144Hz Fast IPS Gaming Monitor,Monitor,ASUS,75299,Computech Store,2026-12-29,75299,75299,11
+ASUS TUF Gaming VG279QR 27in FHD 165Hz,Monitor,ASUS,19999,Computech Store,2026-12-30,19999,19999,12
+ASUS TUF Gaming VG28UQL1A 28-inch 4K UHD 144Hz Fast IPS Gaming Monitor,Monitor,ASUS,75299,Computech Store,2026-12-30,75299,75299,12
 ASUS TUF Gaming X670E-Plus,Motherboard,ASUS,31585,TheITDepot,2026-12-29,31585,31585,6
 ASUS TUF Gaming X670E-Plus WiFi,Motherboard,ASUS,32950,TheITDepot,2026-12-29,32950,32950,6
 ASUS TUF Gaming X870-Plus WiFi Motherboard,Motherboard,ASUS,36990,Bitkart,2026-12-30,36990,36990,1
 ASUS VA24DQ 23.8-inch FHD 75Hz IPS Eye Care Monitor,Monitor,ASUS,11520,MDComputers,2026-12-29,11520,11520,8
 ASUS ZenScreen MB16FC 16-inch WUXGA 75Hz IPS Portable Monitor,Monitor,ASUS,15021,PrimeABGB,2026-12-29,15021,15021,11
 AXP-90 X47 Full Copper,Cooler,Thermalright,7990,Bitkart,2026-12-30,7990,7990,12
-Acer EK220Q 21.5-inch Full HD VA Panel LCD Monitor,Monitor,Acer,5599,Computech Store,2026-12-29,5599,5599,4
+Acer EK220Q 21.5-inch Full HD VA Panel LCD Monitor,Monitor,Acer,5599,Computech Store,2026-12-30,5599,5599,5
 Acer EK240Y P6,Monitor,Acer,7500,GBS Systems,2026-12-29,7500,7500,11
 Acer EK251Q P6 24.5-inch FHD 144Hz IPS Monitor,Monitor,Acer,7899,Clarion Computers,2026-12-30,7899,7899,11
 Acer Nitro ED340CUR J0 34 Inch UWQHD Curved VA Gaming Monitor 120Hz,Monitor,Acer,21650,Green Apple Compunet,2026-12-29,21650,21650,1
 Acer Nitro ED340CUR X0 34-inch UWQHD 200Hz VA Curved Gaming Monitor,Monitor,Acer,23390,Clarion Computers,2026-12-30,23390,23390,12
 Acer Nitro ED343CUR J0 34-inch UWQHD 120Hz VA Curved Gaming Monitor,Monitor,Acer,21990,Clarion Computers,2026-12-30,21990,21990,12
-Acer Nitro VG240Y X1 23.8in FHD 200Hz,Monitor,Acer,8974,Computech Store,2026-12-29,8974,9999,12
+Acer Nitro VG240Y X1 23.8in FHD 200Hz,Monitor,Acer,8974,Computech Store,2026-12-30,8974,9999,13
 Acer Nitro VG270 X1 27-inch FHD 200Hz IPS Gaming Monitor,Monitor,Acer,11390,Clarion Computers,2026-12-30,11390,11390,10
-Acer Nitro VG270U X1 27in QHD 200Hz,Monitor,Acer,15499,Computech Store,2026-12-29,15499,15499,10
+Acer Nitro VG270U X1 27in QHD 200Hz,Monitor,Acer,15499,Computech Store,2026-12-30,15499,15499,11
 Acer Nitro XV272K V5 27in 4K IPS 160Hz,Monitor,Acer,29949,Uniq InfoTech,2026-12-29,29949,29949,9
 Acer Nitro XV272U F3 27-inch WQHD 300Hz IPS Gaming Monitor,Monitor,Acer,20390,Clarion Computers,2026-12-30,20390,20390,11
 Acer Nitro XV272U X1 27-inch WQHD 200Hz IPS Gaming Monitor,Monitor,Acer,15399,Green Apple Compunet,2026-12-29,15399,15399,11
@@ -286,8 +286,8 @@ Acer Predator Pallas II 32GB (2x16GB) DDR5-6000 CL36 Silver,RAM,Acer,61869,Green
 Acer Predator Pallas II 64GB (2x32GB) DDR5-6000 CL30,RAM,Acer,80720,MDComputers,2026-12-29,80720,80720,4
 Acer Predator Vesta II RGB 32GB (2x16GB) DDR5-7200 CL34,RAM,Acer,65499,Green Apple Compunet,2026-12-29,65499,65499,11
 Acer Predator Vesta II RGB 64GB (2x32GB) DDR5-6000 CL30 (BL.9BWWR.334),RAM,Acer,134697,PrimeABGB,2026-12-29,134697,134697,2
-Acer Predator Vesta II RGB Black 64GB (2x32GB) DDR5-6000 CL30,RAM,Acer,134495,Computech Store,2026-12-29,134495,134499,11
-Acer Predator Vesta II RGB Silver 32GB (2x16GB) DDR5-6000 CL30,RAM,Acer,58599,Computech Store,2026-12-29,58599,67499,11
+Acer Predator Vesta II RGB Black 64GB (2x32GB) DDR5-6000 CL30,RAM,Acer,134495,Computech Store,2026-12-30,134495,134499,12
+Acer Predator Vesta II RGB Silver 32GB (2x16GB) DDR5-6000 CL30,RAM,Acer,58599,Computech Store,2026-12-30,58599,67499,12
 Acer Predator Vesta II RGB Silver 32GB (2x16GB) DDR5-6000 CL32,RAM,Acer,65660,MDComputers,2026-12-29,65660,65660,4
 Acer Predator Vesta II RGB Silver 64GB (2x32GB) DDR5-6000 CL30,RAM,Acer,124450,SCL Gaming,2026-12-29,124450,124450,4
 Acer Predator Vesta RGB 32GB (2x16GB) DDR4-3200 CL16,RAM,Acer,27899,MDComputers,2026-12-29,27899,27899,4
@@ -298,7 +298,7 @@ Ant Esports 250 Air ARGB (ATX) Mid Tower Cabinet (White),Cabinet,Ant Esports,365
 "Ant Esports 400 Air Mini ARGB, 3 ARGB Fans, M-ATX Mini Tower Cabinet (Black)",Cabinet,Ant Esports,2490,ModxComputers,2026-12-29,2490,2490,7
 "Ant Esports 411 Air 4F, 4 ARGB Fans, ATX Mid Tower Cabinet (Black)",Cabinet,Ant Esports,5590,ModxComputers,2026-12-28,5590,5590,6
 Ant Esports 411 Air ARGB (Black) Cabinet,Cabinet,Ant Esports,4694,ModxComputers,2026-12-29,4694,4742,10
-Ant Esports 511 Air 5F ARGB E-ATX Mid Tower Case,Cabinet,Ant Esports,4588,EliteHubs,2026-12-29,4588,4636,10
+Ant Esports 511 Air 5F ARGB E-ATX Mid Tower Case,Cabinet,Ant Esports,4588,EliteHubs,2026-12-30,4588,4636,11
 Ant Esports 611 Air ARGB ATX Mid Tower Cabinet (White),Cabinet,Ant Esports,4649,Green Apple Compunet,2026-12-29,4649,4649,9
 "Ant Esports AQUA 360 4F, 4 ARGB Fans, E-ATX Mid-Tower Cabinet (Black)",Cabinet,Ant Esports,4890,ModxComputers,2026-12-29,4890,4990,6
 "Ant Esports Box C Air V2, 1 ARGB Fan, M-ATX Mini Tower Portable Cabinet (Black)",Cabinet,Ant Esports,3910,ModxComputers,2026-12-29,3910,3990,6
@@ -307,7 +307,7 @@ Ant Esports Crystal ARC ARGB (Black) Cabinet,Cabinet,Ant Esports,7490,ModxComput
 Ant Esports Crystal X6 Mini Cabinet,Cabinet,Ant Esports,4100,MDComputers,2026-12-29,4100,4192,5
 Ant Esports Crystal X7 ARGB (Black),Cabinet,Ant Esports,5200,KRG Kart,2026-12-29,5200,5200,6
 Ant Esports Cypher G5 ARGB ATX Mid Tower Case (White),Cabinet,Ant Esports,9600,Green Apple Compunet,2026-12-29,9600,9700,11
-Ant Esports Cypher K9 ARGB ATX Mid Tower Cabinet (Black),Cabinet,Ant Esports,11835,EliteHubs,2026-12-29,11835,11835,11
+Ant Esports Cypher K9 ARGB ATX Mid Tower Cabinet (Black),Cabinet,Ant Esports,11835,EliteHubs,2026-12-30,11835,11835,12
 Ant Esports Dynamic GT ARGB Cabinet,Cabinet,Ant Esports,5380,ModxComputers,2026-12-29,5380,5435,10
 Ant Esports Elite 1000 PS M-ATX Mini Tower Cabinet,Cabinet,Ant Esports,2850,Green Apple Compunet,2026-12-29,2850,2850,10
 Ant Esports Elite 1100 Mid Tower Cabinet,Cabinet,Ant Esports,2850,MDComputers,2026-12-29,2578,2850,9
@@ -328,7 +328,7 @@ Ant Esports ICE-410TG ARGB White E-ATX Mid Tower Case,Cabinet,Ant Esports,4602,M
 Ant Esports ICE-C400 CPU Air Cooler,Cooler,Ant Esports,1264,ModxComputers,2026-12-29,1199,1277,7
 Ant Esports ICE-C612 Digital CPU Air Cooler,Cooler,Ant Esports,2146,ModxComputers,2026-12-29,2146,2499,7
 Ant Esports ICE-C612 V2 ARGB 120mm CPU Air Cooler,Cooler,Ant Esports,1699,Green Apple Compunet,2026-12-29,1699,1699,11
-Ant Esports ICE-C621 ARGB 120mm Dual Tower CPU Air Cooler Black,Cooler,Ant Esports,2600,Comzone,2026-12-29,2600,2600,11
+Ant Esports ICE-C621 ARGB 120mm Dual Tower CPU Air Cooler Black,Cooler,Ant Esports,2600,Comzone,2026-12-30,2600,2600,12
 Ant Esports ICE-Glow 240 ARGB CPU Liquid Cooler (White),Cooler,Ant Esports,6600,MDComputers,2026-12-29,6600,6600,6
 Ant Esports ICE-Glow 360 ARGB CPU Liquid Cooler (White),Cooler,Ant Esports,8270,MDComputers,2026-12-29,8270,8270,9
 Ant Esports ICEStorm-240 ARGB CPU Liquid Cooler with Temperature Display,Cooler,Ant Esports,4400,MDComputers,2026-12-29,4400,4400,6
@@ -370,8 +370,8 @@ Arctic Liquid Freezer III 360 ARGB CPU Cooler (White),Cooler,Arctic,11699,MDComp
 Arctic Liquid Freezer III 360 ARGB CPU Liquid Cooler (Black),Cooler,Arctic,11199,MDComputers,2026-12-29,11199,11199,4
 Arctic Liquid Freezer III Pro 360 ARGB Black,Cooler,Arctic,11990,Bitkart,2026-12-30,11990,11990,12
 Arctic Liquid Freezer III Pro 420 Multi Compatible All-in-One CPU Liquid Cooler (Black),Cooler,Arctic,15390,Clarion Computers,2026-12-30,15390,15390,4
-Asus A21 (M-ATX) Mid Tower Cabinet (White),Cabinet,ASUS,4988,Computech Store,2026-12-29,4988,4988,4
-Asus GT730 2GB GDDR5 Graphic Card with 4 HDMI,GPU,ASUS,11399,Computech Store,2026-12-29,11399,11399,4
+Asus A21 (M-ATX) Mid Tower Cabinet (White),Cabinet,ASUS,4988,Computech Store,2026-12-30,4988,4988,5
+Asus GT730 2GB GDDR5 Graphic Card with 4 HDMI,GPU,ASUS,11399,Computech Store,2026-12-30,11399,11399,5
 Asus Prime 750W Bronze,PSU,Asus,6138,PrimeABGB,2026-12-29,6138,6138,11
 B850 Gaming Pro WIFI6E,Motherboard,MSI,18990,Bitkart,2026-12-30,18990,18990,11
 B850 Gaming X WIFI6E,Motherboard,Gigabyte,18990,Bitkart,2026-12-30,18990,18990,12
@@ -392,7 +392,7 @@ BenQ GW2791 27-inch FHD 100Hz IPS Monitor,Monitor,BenQ,9999,Clarion Computers,20
 BenQ MA320UP 32-inch 4K UHD Nano Gloss Monitor,Monitor,BenQ,56145,MDComputers,2026-12-29,56145,56145,9
 BenQ MOBIUZ EX251 24.5-inch FHD 220Hz IPS Gaming Monitor,Monitor,BenQ,12999,Clarion Computers,2026-12-30,12999,12999,11
 BenQ MOBIUZ EX271Q 27-inch QHD 180Hz IPS Gaming Monitor,Monitor,BenQ,24090,Clarion Computers,2026-12-30,24090,24090,12
-BenQ MOBIUZ EX271QZ 27-inch QHD 500Hz QD-OLED Gaming Monitor,Monitor,BenQ,78459,Computech Store,2026-12-29,78459,78464,11
+BenQ MOBIUZ EX271QZ 27-inch QHD 500Hz QD-OLED Gaming Monitor,Monitor,BenQ,78459,Computech Store,2026-12-30,78459,78464,12
 BenQ MOBIUZ EX271U 27-inch 4K UHD 165Hz IPS Gaming Monitor,Monitor,BenQ,49990,Clarion Computers,2026-12-30,49990,49990,12
 BenQ MOBIUZ EX271UZ 27-inch 4K 240Hz QD-OLED Gaming Monitor,Monitor,BenQ,87000,MDComputers,2026-12-29,87000,87000,9
 BenQ MOBIUZ EX321UZ 31.5-inch 4K UHD 240Hz QD-OLED Gaming Monitor,Monitor,BenQ,114800,Vishal Peripherals,2026-12-29,112800,114800,10
@@ -402,7 +402,7 @@ BenQ RD280UA 28.2-inch 3840x2560 60Hz IPS Programming Monitor,Monitor,BenQ,54590
 BenQ RD320UA 31.5-inch 4K UHD 60Hz IPS Programming Monitor,Monitor,BenQ,67990,Clarion Computers,2026-12-30,67990,67990,11
 BenQ SW272Q 27-inch QHD 60Hz IPS Photo Monitor,Monitor,BenQ,61999,Clarion Computers,2026-12-30,61999,61999,10
 BenQ Zowie XL2566X Plus 24.5in Fast TN 400Hz,Monitor,BenQ,59600,PCStudio,2026-12-28,59600,59600,6
-BenQ Zowie XL2586X+ FHD 600Hz Fast TN Esports Gaming Monitor,Monitor,BenQ,95898,Computech Store,2026-12-29,95898,95898,10
+BenQ Zowie XL2586X+ FHD 600Hz Fast TN Esports Gaming Monitor,Monitor,BenQ,95898,Computech Store,2026-12-30,95898,95898,11
 Biostar Radeon RX 580 8GB GDDR5 Graphics Card (VA5815RF82),GPU,Biostar,15250,Green Apple Compunet,2026-12-29,15250,15250,1
 Biwin DW100 RGB 16GB (1x16GB) DDR5-6000 CL28 Black,RAM,Biwin,24990,Green Apple Compunet,2026-12-29,24990,24990,11
 Biwin DW100 RGB 16GB (1x16GB) DDR5-6000 CL28 White,RAM,Biwin,24990,Green Apple Compunet,2026-12-29,24990,24990,10
@@ -412,7 +412,7 @@ C3 ARGB White,Cabinet,Antec,8490,Bitkart,2026-12-30,8490,8490,11
 CG330 3F Black,Cabinet,DeepCool,4799,Bitkart,2026-12-30,4799,4799,11
 CH370 WH White,Cabinet,DeepCool,4699,Bitkart,2026-12-28,4699,4699,10
 CSK850 PRO Bronze ATX 3.1,PSU,Antec,7935,Antec India,2026-12-30,7935,7935,12
-Coco Sports Freeze 240 White ARGB 240mm CPU Liquid Cooler,Cooler,Coconut,3249,Comzone,2026-12-29,3249,3249,11
+Coco Sports Freeze 240 White ARGB 240mm CPU Liquid Cooler,Cooler,Coconut,3249,Comzone,2026-12-30,3249,3249,12
 Colorful Battle AX 16GB DDR5-6000,RAM,Colorful,25470,ModxComputers,2026-12-29,25470,26890,5
 Colorful Battle AX GeForce RTX 5070 NB EX 12GB-V,GPU,Colorful,109900,Green Apple Compunet,2026-12-29,97598,109900,11
 Colorful Battle-AX B450M-T,Motherboard,Colorful,5086,ModxComputers,2026-12-29,5086,5190,9
@@ -434,7 +434,7 @@ Cooler Master HAF II 500 E-ATX Full Tower Workstation Case,Cabinet,Cooler Master
 Cooler Master Hyper 212 3DHP,Cooler,Cooler Master,3290,Bitkart,2026-12-30,2725,3290,12
 Cooler Master Hyper 212 Black,Cooler,Cooler Master,3500,Green Apple Compunet,2026-12-29,3500,3500,10
 Cooler Master Hyper 212 Flow ARGB (Black),Cooler,Cooler Master,1790,Green Apple Compunet,2026-12-29,1790,1990,11
-Cooler Master Hyper 212 Halo ARGB CPU Air Cooler (Black),Cooler,Cooler Master,3199,Computech Store,2026-12-29,3199,3199,8
+Cooler Master Hyper 212 Halo ARGB CPU Air Cooler (Black),Cooler,Cooler Master,3199,Computech Store,2026-12-30,3199,3199,9
 Cooler Master Hyper 212 Halo ARGB CPU Air Cooler White,Cooler,Cooler Master,3398,EliteHubs,2026-12-29,3398,3398,4
 Cooler Master Hyper 212 Spectrum V3 Black Air Cooler,Cooler,Cooler Master,1899,The IT Gear,2026-12-29,1899,1899,11
 Cooler Master MWE 450 V2 450W Bronze,PSU,Cooler Master,3910,ModxComputers,2026-12-29,3910,3950,9
@@ -461,7 +461,7 @@ Corsair 5000D Airflow ATX Mid-Tower Case White (CC-9011211-WW),Cabinet,Corsair,1
 Corsair 7000D Airflow ATX Full Tower Case,Cabinet,Corsair,24500,MDComputers,2026-12-29,24500,24500,4
 Corsair A115 Twin Tower 140mm CPU Air Cooler Black,Cooler,Corsair,7595,EliteHubs,2026-12-29,7595,7595,4
 Corsair AX1600i 1600W Titanium,PSU,Corsair,47495,EliteHubs,2026-12-28,47495,47495,3
-Corsair CX550 550W Bronze,PSU,Corsair,3999,Computech Store,2026-12-29,3999,3999,11
+Corsair CX550 550W Bronze,PSU,Corsair,3999,Computech Store,2026-12-30,3999,3999,12
 Corsair CX650 650W Bronze,PSU,Corsair,5282,ModxComputers,2026-12-29,5282,5456,11
 Corsair CX750 750W Bronze,PSU,Corsair,6049,Aadinath Peripherals,2026-12-28,6014,6049,12
 Corsair Carbide Series Spec-01 LED Mid-Tower Gaming Case (Red),Cabinet,Corsair,2965,Vedant Computers,2026-12-29,2965,2965,4
@@ -498,14 +498,14 @@ Corsair Vengeance 64GB (2x32GB) DDR5-5200 CL40,RAM,Corsair,80000,MDComputers,202
 Corsair Vengeance 8GB DDR5-5200 CL40,RAM,Corsair,13318,ModxComputers,2026-12-29,12799,13454,10
 Corsair Vengeance 96GB (2x48GB) DDR5-5600 CL40 Black,RAM,Corsair,135450,SCL Gaming,2026-12-29,135450,135450,8
 Corsair Vengeance LPX 16GB DDR4-3200,RAM,Corsair,11100,Vedant Computers,2026-12-29,10850,12517,7
-Corsair Vengeance LPX 32GB (2x16GB) DDR4-3200 CL16 Black,RAM,Corsair,24999,MDComputers,2026-12-29,24999,26300,12
+Corsair Vengeance LPX 32GB (2x16GB) DDR4-3200 CL16 Black,RAM,Corsair,26300,Comzone,2026-12-30,24999,26300,13
 Corsair Vengeance LPX 8GB (1x8GB) DDR4-3200 CL16 Black,RAM,Corsair,6930,Vedant Computers,2026-12-29,6930,6930,4
 Corsair Vengeance RGB 128GB (2x64GB) DDR5-6400 CL42 Black,RAM,Corsair,239999,Green Apple Compunet,2026-12-29,239999,239999,11
 Corsair Vengeance RGB 64GB (2x32GB) DDR5-5600 CL40 White (CMH64GX5M2B5600C40W),RAM,Corsair,108990,Clarion Computers,2026-12-30,108990,108990,3
 Corsair Vengeance RGB 8GB DDR5-5200 CL40,RAM,Corsair,12750,Green Apple Compunet,2026-12-29,12750,14345,10
 Corsair Vengeance RGB Grey 16GB (1x16GB) DDR5-6000 CL38,RAM,Corsair,28750,SCL Gaming,2026-12-29,28750,28750,7
 Corsair iCUE H100i Elite Capellix CPU Liquid Cooler,Cooler,Corsair,11199,MDComputers,2026-12-29,11199,11199,4
-Corsair iCUE H100i Elite Capellix CPU Liquid Cooler (White),Cooler,Corsair,11499,Computech Store,2026-12-29,11499,11499,8
+Corsair iCUE H100i Elite Capellix CPU Liquid Cooler (White),Cooler,Corsair,11499,Computech Store,2026-12-30,11499,11499,9
 Corsair iCUE H150i Elite Capellix CPU Liquid Cooler (White) - non-XT,Cooler,Corsair,15499,Green Apple Compunet,2026-12-30,15499,15499,1
 Corsair iCUE H150i Elite Capellix XT 360mm RGB CPU Liquid Cooler White,Cooler,Corsair,17499,MDComputers,2026-12-29,17499,17499,4
 Corsair iCUE H170i Elite Capellix XT RGB 420mm CPU Liquid Cooler,Cooler,Corsair,19894,EliteHubs,2026-12-28,19894,19894,3
@@ -531,7 +531,7 @@ Crucial P310 1TB NVMe Gen4 SSD with Heatsink,SSD,Crucial,16599,Clarion Computers
 Crucial P310 2TB NVMe Gen4 SSD,SSD,Crucial,29640,MDComputers,2026-12-29,29640,29999,6
 Crucial P510 1TB NVMe Gen5 SSD,SSD,Crucial,21499,Clarion Computers,2026-12-30,21499,21499,12
 Crucial P510 2TB NVMe Gen5 SSD,SSD,Crucial,37899,MDComputers,2026-12-29,37299,37899,4
-Crucial Pro 16GB (1x16GB) DDR4-3200 Desktop RAM,RAM,Crucial,12449,Computech Store,2026-12-29,12449,12449,5
+Crucial Pro 16GB (1x16GB) DDR4-3200 Desktop RAM,RAM,Crucial,12449,Computech Store,2026-12-30,12449,12449,6
 Crucial Pro 16GB DDR5-5600,RAM,Crucial,25990,ModxComputers,2026-12-29,25490,25990,5
 Crucial Pro 32GB (2x16GB) DDR5-5600 CL46,RAM,Crucial,41000,SCL Gaming,2026-12-29,41000,41000,7
 Crucial Pro OC 16GB (1x16GB) DDR5-6400 CL38 Black,RAM,Crucial,28559,DigiBuggy,2026-12-29,28559,28559,3
@@ -587,7 +587,7 @@ DeepCool LD240 ARGB with Display Liquid Cooler (Black),Cooler,DeepCool,5870,Modx
 DeepCool LD240 WH ARGB 240mm CPU Liquid Cooler (White),Cooler,DeepCool,5999,MDComputers,2026-12-29,5999,5999,9
 DeepCool LD360 ARGB 360mm CPU Liquid Cooler Black,Cooler,DeepCool,7990,Green Apple Compunet,2026-12-29,7990,7990,11
 DeepCool LD360 WH ARGB 360mm CPU Liquid Cooler White,Cooler,DeepCool,8209,Green Apple Compunet,2026-12-29,8209,8209,11
-DeepCool LE240 V2 240mm Liquid Cooler,Cooler,DeepCool,5450,Comzone,2026-12-29,5208,5450,11
+DeepCool LE240 V2 240mm Liquid Cooler,Cooler,DeepCool,5450,Comzone,2026-12-30,5208,5450,12
 DeepCool LE240 WH V2 ARGB Liquid Cooler (White),Cooler,DeepCool,5790,ModxComputers,2026-12-29,5790,5790,7
 DeepCool LE360 V2 ARGB Liquid Cooler (Black),Cooler,DeepCool,6890,ModxComputers,2026-12-29,6890,6890,7
 DeepCool LE360 WH V2 ARGB Liquid Cooler (White),Cooler,DeepCool,7090,ModxComputers,2026-12-29,7090,7090,7
@@ -597,13 +597,13 @@ DeepCool Spartacus 420 CPU Liquid Cooler With LCD Display,Cooler,DeepCool,19600,
 Deepcool PL650D 650W Bronze,PSU,Deepcool,4890,ModxComputers,2026-12-29,4650,4940,11
 Deepcool PL750D 750W Bronze,PSU,Deepcool,5450,SCL Gaming,2026-12-29,5394,5703,10
 Dell Alienware AW2525HM 24.5in FHD IPS 320Hz,Monitor,Dell,19300,PCStudio,2026-12-28,19300,19300,5
-Dell Alienware AW2725D 27-inch QHD QD-OLED 280Hz Gaming Monitor,Monitor,Dell,56199,Computech Store,2026-12-29,56199,56199,10
+Dell Alienware AW2725D 27-inch QHD QD-OLED 280Hz Gaming Monitor,Monitor,Dell,56199,Computech Store,2026-12-30,56199,56199,11
 Dell Alienware AW2725DF 27-inch QHD 360Hz QD-OLED Gaming Monitor,Monitor,Dell,72912,PrimeABGB,2026-12-29,72912,72912,9
 Dell Alienware AW2725Q 27-inch 4K 240Hz QD-OLED Gaming Monitor,Monitor,Dell,87131,PrimeABGB,2026-12-29,87131,87131,9
 Dell Alienware AW3225QF 32-inch 4K UHD 240Hz QD-OLED Curved Gaming Monitor,Monitor,Dell,92654,PrimeABGB,2026-12-29,84320,92654,4
 Dell Alienware AW3425DW 34-inch WQHD 240Hz QD-OLED Curved Gaming Monitor,Monitor,Dell,78541,PrimeABGB,2026-12-29,78541,78541,10
 Dell Alienware AW3926QW 39-inch 5K 165Hz OLED Curved Gaming Monitor,Monitor,Dell,129999,PCStudio,2026-12-29,129999,129999,8
-Dell P2725DE 27-inch WQHD 100Hz USB-C Hub Monitor,Monitor,Dell,28499,Computech Store,2026-12-29,28499,28499,11
+Dell P2725DE 27-inch WQHD 100Hz USB-C Hub Monitor,Monitor,Dell,28499,Computech Store,2026-12-30,28499,28499,12
 Dell Pro E2026H 19.5-inch HD 100Hz TN Monitor,Monitor,Dell,6249,Clarion Computers,2026-12-30,6249,6249,12
 Dell S2722DC 27in QHD 75Hz USB-C,Monitor,Dell,23399,Green Apple Compunet,2026-12-29,23399,23399,11
 Dell SE2026H 19.5-inch HD+ 100Hz TN Monitor,Monitor,Dell,6410,KRG Kart,2026-12-29,6410,6410,8
@@ -632,18 +632,18 @@ Fractal Design Pop 2 Vision White RGB,Cabinet,Fractal,13990,Bitkart,2026-12-30,1
 Fury Beast RGB 64GB (2x32GB) DDR5-6000 CL30 Black,RAM,Kingston,139990,Bitkart,2026-12-30,139990,139990,11
 Fury Renegade G5 1TB,SSD,Kingston,29990,Bitkart,2026-12-30,29990,29990,12
 G.Skill Aegis 16GB DDR4-3200,RAM,G.Skill,12028,PrimeABGB,2026-12-29,12028,12028,10
-G.Skill Aegis 8GB DDR4-3200 CL16,RAM,G.Skill,5750,Comzone,2026-12-29,5750,5750,9
+G.Skill Aegis 8GB DDR4-3200 CL16,RAM,G.Skill,5750,Comzone,2026-12-30,5750,5750,10
 G.Skill Flare X5 16GB DDR5-6000 CL36,RAM,G.Skill,26450,ModxComputers,2026-12-29,26450,28851,8
-G.Skill Flare X5 32GB (1x32GB) DDR5-6000 CL38 Matte Black,RAM,G.Skill,53899,Ezpz Solutions,2026-12-29,53899,53899,10
+G.Skill Flare X5 32GB (1x32GB) DDR5-6000 CL38 Matte Black,RAM,G.Skill,53899,Ezpz Solutions,2026-12-30,53899,53899,11
 G.Skill Ripjaws 16GB (1x16GB) DDR5-6000 CL48,RAM,G.Skill,24490,Green Apple Compunet,2026-12-29,24490,24490,7
-G.Skill Ripjaws S5 16GB DDR5-5200,RAM,G.Skill,24300,Comzone,2026-12-29,24300,26990,12
+G.Skill Ripjaws S5 16GB DDR5-5200,RAM,G.Skill,24300,Comzone,2026-12-30,24300,26990,13
 G.Skill Ripjaws S5 16GB DDR5-6000 CL36,RAM,G.Skill,25990,Green Apple Compunet,2026-12-29,25990,27790,8
 G.Skill Ripjaws S5 32GB (1x32GB) DDR5-5200 CL40 Black,RAM,G.Skill,47400,SCL Gaming,2026-12-29,47400,47400,7
 G.Skill Ripjaws S5 32GB (1x32GB) DDR5-5600 (F5-5600J3636D32GX1-RS5K),RAM,G.Skill,51999,TheITDepot,2026-12-29,51999,51999,2
 G.Skill Ripjaws S5 32GB (1x32GB) DDR5-6000 CL36 Matte Black,RAM,G.Skill,55999,Gamesncomps,2026-12-29,55999,55999,10
 G.Skill Ripjaws S5 64GB (2x32GB) DDR5-5200,RAM,G.Skill,81990,Green Apple Compunet,2026-12-29,81990,81990,10
 G.Skill Ripjaws S5 64GB (2x32GB) DDR5-6000 CL36,RAM,G.Skill,110950,SCL Gaming,2026-12-29,110950,110950,7
-G.Skill Ripjaws V 16GB DDR4-3200 CL16,RAM,G.Skill,12050,Comzone,2026-12-29,12050,12199,11
+G.Skill Ripjaws V 16GB DDR4-3200 CL16,RAM,G.Skill,12050,Comzone,2026-12-30,12050,12199,12
 G.Skill Ripjaws V 32GB (2x16GB) DDR4-4400 CL19 Black,RAM,G.Skill,29000,Green Apple Compunet,2026-12-29,29000,29000,7
 G.Skill Ripjaws V 8GB DDR4-3200 CL16,RAM,G.Skill,6699,MDComputers,2026-12-29,6699,6920,8
 G.Skill Trident Z RGB 16GB (2x8GB) DDR4-3600 CL18,RAM,G.Skill,16599,Flipkart,2026-12-29,16599,17504,3
@@ -653,18 +653,18 @@ G.Skill Trident Z5 RGB 32GB (2x16GB) DDR5 6000MT/s CL36 RAM,RAM,G.Skill,55999,TL
 G.Skill Trident Z5 RGB 64GB (2x32GB) DDR5-6000 CL36 Matte Black,RAM,G.Skill,92500,SCL Gaming,2026-12-29,92500,92500,4
 GALAX GeForce RTX 4070 EX Gamer 12GB GDDR6X,GPU,GALAX,55900,Green Apple Compunet,2026-12-29,55900,55900,4
 GALAX GeForce RTX 5050 (1-Click OC) V2 8GB,GPU,GALAX,46150,SCL Gaming,2026-12-29,46150,46150,8
-GALAX GeForce RTX 5060 1-Click OC V2 8GB GDDR7,GPU,GALAX,58994,Easyshoppi,2026-12-29,58994,58994,11
+GALAX GeForce RTX 5060 1-Click OC V2 8GB GDDR7,GPU,GALAX,58994,Easyshoppi,2026-12-30,58994,58994,12
 GALAX GeForce RTX 5070 1-Click OC 12GB GDDR7,GPU,GALAX,69949,PrimeABGB,2026-12-29,69949,117988,8
 GALAX GeForce RTX 5070 EX Gamer 1-Click OC 12GB GDDR7 Graphics Card,GPU,GALAX,114845,MDComputers,2026-12-30,114845,114845,1
 GALAX GeForce RTX 5070 Ti EX Gamer 1-Click OC 16GB GDDR7 Graphics Card,GPU,GALAX,159990,Bitkart,2026-12-30,159990,159990,1
-GALAX GeForce RTX 5080 HOF Gaming Black Edition 16GB GDDR7,GPU,GALAX,310000,Easyshoppi,2026-12-29,310000,310000,11
-GIGABYTE C200 Glass ATX Gaming Cabinet,Cabinet,Gigabyte,3394,Computech Store,2026-12-29,3394,3394,4
+GALAX GeForce RTX 5080 HOF Gaming Black Edition 16GB GDDR7,GPU,GALAX,310000,Easyshoppi,2026-12-30,310000,310000,12
+GIGABYTE C200 Glass ATX Gaming Cabinet,Cabinet,Gigabyte,3394,Computech Store,2026-12-30,3394,3394,5
 Gamdias Boreas M2-51D ARGB Black CPU Air Cooler,Cooler,Gamdias,3699,The IT Gear,2026-12-29,3699,3699,11
-Gamdias Chione M3 240 Lite ARGB Liquid Cooler White,Cooler,Gamdias,5195,EliteHubs,2026-12-29,5195,5195,9
+Gamdias Chione M3 240 Lite ARGB Liquid Cooler White,Cooler,Gamdias,5195,EliteHubs,2026-12-30,5195,5195,10
 Gamdias Chione P3-240U ARGB 240mm CPU Liquid Cooler,Cooler,Gamdias,10435,SCL Gaming,2026-12-29,10435,10435,8
 Gamdias Chione P3-360U ARGB 360mm CPU Liquid Cooler,Cooler,Gamdias,12600,SCL Gaming,2026-12-29,12600,12600,8
 Gamdias Helios P2-850G 850W Gold ATX 3.0 Non-Modular,PSU,Gamdias,8550,MDComputers,2026-12-30,8550,8550,1
-Gamdias Talos E3 Mesh ARGB ATX Mid Tower Cabinet (White),Cabinet,Gamdias,3300,EliteHubs,2026-12-29,3300,3300,11
+Gamdias Talos E3 Mesh ARGB ATX Mid Tower Cabinet (White),Cabinet,Gamdias,3300,EliteHubs,2026-12-30,3300,3300,12
 Gamdias Talos E3 Mesh Elite ARGB E-ATX Mid Tower Cabinet (White),Cabinet,Gamdias,5399,Green Apple Compunet,2026-12-30,5399,5399,1
 Gamer Storm PN1200M,PSU,DeepCool,15500,MDComputers,2026-12-29,15500,15500,9
 Gamer Storm PN1200M White,PSU,DeepCool,16000,MDComputers,2026-12-29,16000,16000,9
@@ -673,12 +673,12 @@ Gamer Storm PN750M Gold Black,PSU,DeepCool,7500,SCL Gaming,2026-12-29,7500,7500,
 Gamer Storm PN850M White,PSU,DeepCool,10910,MDComputers,2026-12-29,10910,10910,9
 GeIL ORION V RGB 16GB (1x16GB) DDR5-5600 CL38 Grey,RAM,GeIL,26999,Green Apple Compunet,2026-12-29,26999,26999,7
 Gigabyte 4000E 250GB NVMe M.2 Gen4 Internal SSD (Blue),SSD,Gigabyte,5759,Clarion Computers,2026-12-30,5759,5759,4
-Gigabyte A520M K V2,Motherboard,Gigabyte,4800,Comzone,2026-12-29,4800,4800,11
-Gigabyte AORUS GeForce RTX 5080 XTREME WATERFORCE WB 16GB GDDR7 Graphics Card,GPU,Gigabyte,289999,Computech Store,2026-12-29,289999,289999,11
-Gigabyte AORUS Gen4 7000E 2TB NVMe SSD,SSD,Gigabyte,25999,Computech Store,2026-12-29,25999,25999,10
+Gigabyte A520M K V2,Motherboard,Gigabyte,4800,Comzone,2026-12-30,4800,4800,12
+Gigabyte AORUS GeForce RTX 5080 XTREME WATERFORCE WB 16GB GDDR7 Graphics Card,GPU,Gigabyte,289999,Computech Store,2026-12-30,289999,289999,12
+Gigabyte AORUS Gen4 7000E 2TB NVMe SSD,SSD,Gigabyte,25999,Computech Store,2026-12-30,25999,25999,11
 Gigabyte Aorus Elite P1000W 80 Plus Platinum Fully Modular PCIe 5.0 (GP-AE1000PM PG5),PSU,Gigabyte,18312,PrimeABGB,2026-12-29,18312,18312,2
 Gigabyte Aorus Elite P850W 80 Plus Platinum Fully Modular PCIe 5.0 (GP-AE850PM-PG5),PSU,Gigabyte,13312,PrimeABGB,2026-12-29,13312,13312,2
-Gigabyte Aorus Gen4 7300 1TB NVMe SSD,SSD,Gigabyte,18499,Computech Store,2026-12-29,18499,18499,8
+Gigabyte Aorus Gen4 7300 1TB NVMe SSD,SSD,Gigabyte,18499,Computech Store,2026-12-30,18499,18499,9
 Gigabyte Aorus Gen5 12000 1TB M.2 NVMe Gen5 SSD,SSD,Gigabyte,36101,SCL Gaming,2026-12-29,36101,36101,8
 Gigabyte Aorus Waterforce X II 360 ICE ARGB White CPU Liquid Cooler,Cooler,Gigabyte,21858,SCL Gaming,2026-12-29,21858,21858,8
 Gigabyte B550M Aorus Elite AX,Motherboard,Gigabyte,12299,TheITDepot,2026-12-29,12299,12299,8
@@ -711,7 +711,7 @@ Gigabyte GS27F16I 27in FHD 165Hz,Monitor,Gigabyte,11450,MDComputers,2026-12-29,1
 Gigabyte GS27QA 27-inch QHD 180Hz SS IPS Gaming Monitor,Monitor,Gigabyte,14990,Clarion Computers,2026-12-30,14990,14990,10
 Gigabyte Gaming 360 ARGB Liquid Cooler (Black),Cooler,Gigabyte,7090,ModxComputers,2026-12-29,7090,7090,7
 Gigabyte GeForce RTX 4060 Ti Eagle 8GB,GPU,Gigabyte,58990,Clarion Computers,2026-12-30,58990,58990,12
-Gigabyte GeForce RTX 5060 Ti Gaming OC 8GB GDDR7 Graphics Card,GPU,Gigabyte,66500,Comzone,2026-12-29,66500,66990,11
+Gigabyte GeForce RTX 5060 Ti Gaming OC 8GB GDDR7 Graphics Card,GPU,Gigabyte,66500,Comzone,2026-12-30,66500,66990,12
 Gigabyte GeForce RTX 5070 Ti WINDFORCE SFF 16GB,GPU,Gigabyte,112185,TheITDepot,2026-12-29,112185,166999,8
 Gigabyte GeForce RTX 5070 Windforce SFF 12GB GDDR7 Graphics Card,GPU,Gigabyte,111111,SCL Gaming,2026-12-30,111111,111111,1
 Gigabyte H610M K DDR4,Motherboard,Gigabyte,6133,PrimeABGB,2026-12-29,6133,6133,7
@@ -720,10 +720,10 @@ Gigabyte P650SS ICE 650W Silver White,PSU,Gigabyte,4750,PrimeABGB,2026-12-29,475
 Gigabyte P750GM 750W Gold,PSU,Gigabyte,7316,PrimeABGB,2026-12-29,7316,7316,11
 Gigabyte RTX 3050 Windforce OC V2 6GB Graphics Card,GPU,Gigabyte,29490,ModxComputers,2026-12-29,29490,29790,7
 Gigabyte RTX 3060 Windforce OC 12GB GDDR6 Graphics Card,GPU,Gigabyte,52910,ModxComputers,2026-12-29,52910,53990,9
-Gigabyte RTX 5050 Windforce OC V2 8GB GDDR6,GPU,Gigabyte,46100,Comzone,2026-12-29,46100,46100,11
-Gigabyte RTX 5060 Eagle OC 8GB,GPU,Gigabyte,54598,Computech Store,2026-12-29,54598,58343,8
-Gigabyte RTX 5060 Eagle OC ICE 8GB GDDR7 Graphics Card,GPU,Gigabyte,57999,Computech Store,2026-12-29,57999,57999,8
-Gigabyte RTX 5060 Gaming OC 8GB GDDR7 Graphics Card,GPU,Gigabyte,58598,Computech Store,2026-12-29,58598,58598,8
+Gigabyte RTX 5050 Windforce OC V2 8GB GDDR6,GPU,Gigabyte,46100,Comzone,2026-12-30,46100,46100,12
+Gigabyte RTX 5060 Eagle OC 8GB,GPU,Gigabyte,54598,Computech Store,2026-12-30,54598,58343,9
+Gigabyte RTX 5060 Eagle OC ICE 8GB GDDR7 Graphics Card,GPU,Gigabyte,57999,Computech Store,2026-12-30,57999,57999,9
+Gigabyte RTX 5060 Gaming OC 8GB GDDR7 Graphics Card,GPU,Gigabyte,58598,Computech Store,2026-12-30,58598,58598,9
 Gigabyte RTX 5060 Ti Eagle OC ICE 16GB GDDR7 Graphics Card,GPU,Gigabyte,109990,Bitkart,2026-12-30,109990,109990,12
 Gigabyte RTX 5060 Ti Windforce Max OC 8GB GDDR7 Graphics Card,GPU,Gigabyte,63990,Bitkart,2026-12-30,63990,63990,12
 Gigabyte RTX 5060 Ti Windforce OC 8GB,GPU,Gigabyte,62129,Green Apple Compunet,2026-12-29,62129,64480,10
@@ -732,7 +732,7 @@ Gigabyte RTX 5060 Windforce OC 8GB,GPU,Gigabyte,56499,Gamesncomps,2026-12-29,559
 Gigabyte RTX 5070 Aero OC 12GB GDDR7 Graphics Card (White),GPU,Gigabyte,117590,ModxComputers,2026-12-29,117590,119990,5
 Gigabyte RTX 5070 Eagle OC ICE SFF 12GB GDDR7 Graphics Card (White),GPU,Gigabyte,85450,SCL Gaming,2026-12-29,85450,119990,6
 Gigabyte RTX 5070 Eagle OC SFF 12GB GDDR7 Graphics Card,GPU,Gigabyte,113639,Green Apple Compunet,2026-12-29,113639,118990,11
-Gigabyte RTX 5070 Gaming OC 12GB GDDR7 Graphics Card,GPU,Gigabyte,114499,Computech Store,2026-12-29,114499,119990,11
+Gigabyte RTX 5070 Gaming OC 12GB GDDR7 Graphics Card,GPU,Gigabyte,114499,Computech Store,2026-12-30,114499,119990,12
 Gigabyte RTX 5070 Ti Aero OC 16GB GDDR7 Graphics Card (White),GPU,Gigabyte,173450,ModxComputers,2026-12-29,173450,176990,5
 Gigabyte RTX 5070 Ti Eagle OC ICE SFF 16GB GDDR7 Graphics Card (White),GPU,Gigabyte,170510,ModxComputers,2026-12-29,170510,173990,5
 Gigabyte RTX 5070 Ti Gaming OC 16GB GDDR7 Graphics Card,GPU,Gigabyte,165990,Clarion Computers,2026-12-30,165990,174990,12
@@ -745,7 +745,7 @@ Gigabyte Radeon RX 7600 Gaming OC 8GB,GPU,Gigabyte,42990,Clarion Computers,2026-
 Gigabyte Radeon RX 9070 XT Gaming OC 16GB GDDR6 Graphics Card,GPU,Gigabyte,114840,EliteHubs,2026-12-30,114840,114840,1
 Gigabyte UD1000GM PG5,PSU,Gigabyte,12999,Gamesncomps,2026-12-29,12999,12999,11
 Gigabyte UD1000GM PG5 V2 1000W Gold ATX 3.1 Fully Modular,PSU,Gigabyte,12950,MDComputers,2026-12-30,12950,12950,1
-Gigabyte UD750GM 750W Gold,PSU,Gigabyte,7849,Ezpz Solutions,2026-12-29,7849,8200,12
+Gigabyte UD750GM 750W Gold,PSU,Gigabyte,7849,Ezpz Solutions,2026-12-30,7849,8200,13
 Gigabyte UD750GM PG5 750W Gold ATX 3.0,PSU,Gigabyte,8630,SCL Gaming,2026-12-29,8630,8630,8
 Gigabyte UD750GM PG5 V2 750W Gold ATX 3.1 Fully Modular,PSU,Gigabyte,7900,MDComputers,2026-12-30,7900,7900,1
 Gigabyte UD850GM,PSU,Gigabyte,8200,SCL Gaming,2026-12-29,8200,8200,8
@@ -753,16 +753,16 @@ Gigabyte UD850GM PG5 850W Gold ATX 3.0,PSU,Gigabyte,8790,SCL Gaming,2026-12-29,8
 Gigabyte X870 Aorus Stealth ICE WiFi7 Motherboard,Motherboard,Gigabyte,38990,Bitkart,2026-12-30,38990,38990,1
 Gigabyte X870 Aorus Tachyon ICE,Motherboard,Gigabyte,47496,PrimeABGB,2026-12-29,47496,47496,10
 Gigabyte X870E AERO X3D Dark Wood,Motherboard,Gigabyte,46900,PCStudio,2026-12-28,46900,46900,2
-Gigabyte Z790 AORUS ELITE AX DDR5,Motherboard,Gigabyte,27999,Computech Store,2026-12-29,27999,28599,10
+Gigabyte Z790 AORUS ELITE AX DDR5,Motherboard,Gigabyte,27999,Computech Store,2026-12-30,27999,28599,11
 Gigabyte Z790 Eagle AX WiFi,Motherboard,Gigabyte,20570,ModxComputers,2026-12-29,20570,20990,4
 Gigabyte Z790M Aorus Elite AX,Motherboard,Gigabyte,22699,TheITDepot,2026-12-29,22699,22699,4
 Gigabyte Z890 Aorus Elite WiFi7 Ice,Motherboard,Gigabyte,33709,PrimeABGB,2026-12-29,33709,33709,10
 Gigabyte Z890 EAGLE WIFI7 PLUS,Motherboard,Gigabyte,27990,Bitkart,2026-12-30,27990,27990,7
 Gigabyte Z890 Gaming X WIFI7,Motherboard,Gigabyte,26990,Bitkart,2026-12-30,26990,26990,11
 Gigabyte Z890 UD WIFI6E,Motherboard,Gigabyte,25990,Bitkart,2026-12-30,25990,25990,7
-H7 Flow RGB (2024) Black,Cabinet,NZXT,14740,Computech Store,2026-12-29,14740,14740,11
+H7 Flow RGB (2024) Black,Cabinet,NZXT,14740,Computech Store,2026-12-30,14740,14740,12
 HP Series 5 527sf 27-inch FHD 100Hz IPS Monitor,Monitor,HP,13500,Green Apple Compunet,2026-12-29,13500,13500,10
-HP Series 5 527sh 27-inch FHD 100Hz VA Monitor,Monitor,HP,14199,Computech Store,2026-12-29,14199,14199,10
+HP Series 5 527sh 27-inch FHD 100Hz VA Monitor,Monitor,HP,14199,Computech Store,2026-12-30,14199,14199,11
 HP V10 RGB 16GB (2x8GB) DDR4-3200 CL14 Black,RAM,HP,13710,ModxComputers,2026-12-29,13710,13850,4
 HX1200i Platinum ATX 3.1,PSU,Corsair,25420,PrimeABGB,2026-12-29,25420,25420,11
 HYTE Y40 ATX White Cabinet,Cabinet,HYTE,12999,PrimeABGB,2026-12-29,12999,12999,11
@@ -777,7 +777,7 @@ INNO3D GeForce RTX 5060 Ti Twin X2 OC 16GB GDDR7 Graphics Card,GPU,Inno3D,67496,
 INNO3D RTX 5060 Twin X2 OC White SFF 8GB GDDR7,GPU,INNO3D,55866,MDComputers,2026-12-29,55866,55866,9
 Inno3D GeForce RTX 4060 Ti Twin X2 16GB GDDR6,GPU,Inno3D,42995,EliteHubs,2026-12-29,42995,42995,4
 Inno3D GeForce RTX 5060 Twin X2 V2 8GB GDDR7 Graphics Card,GPU,Inno3D,55850,SCL Gaming,2026-12-30,55850,55850,1
-Inno3D GeForce RTX 5080 X3 16GB GDDR7,GPU,Inno3D,218600,Green Apple Compunet,2026-12-29,218600,224999,12
+Inno3D GeForce RTX 5080 X3 16GB GDDR7,GPU,Inno3D,224999,Computech Store,2026-12-30,218600,224999,13
 Inno3D RTX 5060 Twin X2 OC V2 8GB GDDR7 SFF Graphics Card,GPU,Inno3D,57069,MDComputers,2026-12-29,57069,57069,4
 Inno3D RTX 5070 Twin X2 12GB GDDR7,GPU,Inno3D,106980,ITGadgetsOnline,2026-12-29,106370,113530,11
 "Intel 10th Gen Comet Lake Core i5-10500 Processor 12M Cache, up to 4.50 GHz",CPU,Intel,14649,PrimeABGB,2026-12-30,14649,14649,1
@@ -790,10 +790,10 @@ Intel Arc B580 12GB (lowest tracked),GPU,Intel,42990,Clarion Computers,2026-12-2
 Intel Celeron G6900 12th Generation Processor - LGA1700 Socket (Dual Core/ 3.40 GHz/ 4MB Cache/ Intel UHD Graphics 710),CPU,Intel,4900,The Value Store,2026-12-30,4900,4900,1
 Intel Core I5-11400 6 Cores Desktop Processor,CPU,Intel,16990,SCL Gaming,2026-12-30,16990,16990,1
 Intel Core Ultra 5 225 Processor,CPU,Intel,18800,MDComputers,2026-12-29,18800,18900,6
-Intel Core Ultra 5 225F,CPU,Intel,12959,Ezpz Solutions,2026-12-29,12959,13549,10
+Intel Core Ultra 5 225F,CPU,Intel,13549,Ezpz Solutions,2026-12-30,12959,13549,11
 Intel Core Ultra 5 245K Processor,CPU,Intel,21800,MDComputers,2026-12-29,21800,21900,7
-Intel Core Ultra 5 245KF,CPU,Intel,20000,Comzone,2026-12-29,20000,20000,10
-Intel Core Ultra 5 250K Plus,CPU,Intel,22400,Comzone,2026-12-29,22400,22400,10
+Intel Core Ultra 5 245KF,CPU,Intel,20000,Comzone,2026-12-30,20000,20000,11
+Intel Core Ultra 5 250K Plus,CPU,Intel,22400,Comzone,2026-12-30,22400,22400,11
 Intel Core Ultra 5 250KF Plus Processor,CPU,Intel,21750,MDComputers,2026-12-29,21750,21900,6
 Intel Core Ultra 7 265K,CPU,Intel,28890,Clarion Computers,2026-12-30,28890,30499,10
 Intel Core Ultra 7 265K LGA1851 Desktop OEM Processor (Tray),CPU,Intel,26850,Green Apple Compunet,2026-12-30,26850,26850,1
@@ -808,7 +808,7 @@ Intel Core i3-12100,CPU,Intel,13399,TheITDepot,2026-12-29,13399,14750,10
 Intel Core i3-12100F,CPU,Intel,10520,SCL Gaming,2026-12-29,10520,11190,6
 Intel Core i3-13100 3.4 GHz Quad-Core LGA 1700 Processor BX8071513100,CPU,Intel,12550,PrimeABGB,2026-12-30,12550,12550,1
 Intel Core i3-13100F Processor,CPU,Intel,10500,Green Apple Compunet,2026-12-29,10500,10500,1
-Intel Core i3-14100,CPU,Intel,13800,Comzone,2026-12-29,13800,14000,11
+Intel Core i3-14100,CPU,Intel,13800,Comzone,2026-12-30,13800,14000,12
 Intel Core i3-14100F,CPU,Intel,10595,TheITDepot,2026-12-29,10595,10790,6
 Intel Core i5-10400,CPU,Intel,14790,TheITDepot,2026-12-29,14790,14790,9
 Intel Core i5-10400F Processor,CPU,Intel,13240,MDComputers,2026-12-29,13240,13250,6
@@ -820,12 +820,12 @@ Intel Core i5-12400F,CPU,Intel,13700,MDComputers,2026-12-29,13700,14490,8
 Intel Core i5-12600 Desktop Processor,CPU,Intel,21849,MDComputers,2026-12-30,21849,21849,1
 Intel Core i5-12600K,CPU,Intel,17079,PrimeABGB,2026-12-29,17079,17079,4
 Intel Core i5-13400 Processor,CPU,Intel,19700,MDComputers,2026-12-29,19700,19700,7
-Intel Core i5-13400F,CPU,Intel,15700,MDComputers,2026-12-29,15700,16600,11
+Intel Core i5-13400F,CPU,Intel,16600,Comzone,2026-12-30,15700,16600,12
 Intel Core i5-13500,CPU,Intel,22495,MDComputers,2026-12-29,22495,22495,4
 Intel Core i5-13600K,CPU,Intel,23950,MDComputers,2026-12-29,23950,23950,4
 Intel Core i5-13600K 3.5 GHz 14-Core LGA 1700 Processor OEM Pack,CPU,Intel,23650,PrimeABGB,2026-12-30,23650,23650,1
 Intel Core i5-13600KF,CPU,Intel,27700,TheITDepot,2026-12-29,27700,27700,10
-Intel Core i5-14400,CPU,Intel,17469,Green Apple Compunet,2026-12-29,17469,18489,11
+Intel Core i5-14400,CPU,Intel,18489,Ezpz Solutions,2026-12-30,17469,18489,12
 Intel Core i5-14400F,CPU,Intel,15410,TheITDepot,2026-12-29,15410,15686,5
 Intel Core i5-14400F LGA1700 Desktop OEM Processor (Tray),CPU,Intel,12277,Green Apple Compunet,2026-12-30,12277,12277,1
 Intel Core i5-14500 Processor,CPU,Intel,24100,MDComputers,2026-12-29,24100,24100,6
@@ -845,20 +845,20 @@ Intel Core i7-14700,CPU,Intel,50999,TheITDepot,2026-12-29,50999,50999,9
 Intel Core i7-14700F,CPU,Intel,32025,The Value Store,2026-12-29,32025,32025,8
 Intel Core i7-14700K,CPU,Intel,45150,TheITDepot,2026-12-29,45150,45150,8
 Intel Core i7-14700KF Processor,CPU,Intel,38500,MDComputers,2026-12-29,38500,38900,7
-Intel Core i9-10940X LGA2066 Desktop Processor (4.60 GHz / 14 Cores / 28 Threads),CPU,Intel,52494,Computech Store,2026-12-29,52494,52494,3
+Intel Core i9-10940X LGA2066 Desktop Processor (4.60 GHz / 14 Cores / 28 Threads),CPU,Intel,52494,Computech Store,2026-12-30,52494,52494,4
 Intel Core i9-10980XE Extreme Edition,CPU,Intel,74150,TheITDepot,2026-12-29,74150,74150,9
 Intel Core i9-11900F 11th Generation Rocket Lake Processor OEM Pack no Stock Cooler,CPU,Intel,19249,PrimeABGB,2026-12-30,19249,19249,1
-Intel Core i9-12900 LGA1700 Desktop Processor (5.10 GHz / 16 Cores / 24 Threads),CPU,Intel,40499,Computech Store,2026-12-29,40499,40499,3
-Intel Core i9-12900F LGA1700 Desktop Processor (5.10 GHz / 16 Cores / 24 Threads),CPU,Intel,33636,Computech Store,2026-12-29,33636,33636,3
+Intel Core i9-12900 LGA1700 Desktop Processor (5.10 GHz / 16 Cores / 24 Threads),CPU,Intel,40499,Computech Store,2026-12-30,40499,40499,4
+Intel Core i9-12900F LGA1700 Desktop Processor (5.10 GHz / 16 Cores / 24 Threads),CPU,Intel,33636,Computech Store,2026-12-30,33636,33636,4
 Intel Core i9-12900K,CPU,Intel,44195,Computech Store,2026-12-29,44195,44195,4
 Intel Core i9-12900KS Processor,CPU,Intel,33949,Green Apple Compunet,2026-12-29,33949,33949,7
-Intel Core i9-13900 LGA1700 Desktop Processor (5.60 GHz / 24 Cores / 32 Threads),CPU,Intel,53159,Computech Store,2026-12-29,53159,53159,3
-Intel Core i9-13900F LGA1700 Desktop Processor (5.60 GHz / 24 Cores / 32 Threads),CPU,Intel,50598,Computech Store,2026-12-29,50598,50598,3
+Intel Core i9-13900 LGA1700 Desktop Processor (5.60 GHz / 24 Cores / 32 Threads),CPU,Intel,53159,Computech Store,2026-12-30,53159,53159,4
+Intel Core i9-13900F LGA1700 Desktop Processor (5.60 GHz / 24 Cores / 32 Threads),CPU,Intel,50598,Computech Store,2026-12-30,50598,50598,4
 Intel Core i9-13900K,CPU,Intel,43600,MDComputers,2026-12-29,43600,43600,4
 Intel Core i9-13900KF,CPU,Intel,41900,MDComputers,2026-12-29,41900,41900,4
 Intel Core i9-13900KS,CPU,Intel,51860,MDComputers,2026-12-29,51860,51860,4
-Intel Core i9-14900 Processor,CPU,Intel,56374,Computech Store,2026-12-29,56374,56374,4
-Intel Core i9-14900F,CPU,Intel,46594,Computech Store,2026-12-29,46594,46609,10
+Intel Core i9-14900 Processor,CPU,Intel,56374,Computech Store,2026-12-30,56374,56374,5
+Intel Core i9-14900F,CPU,Intel,46594,Computech Store,2026-12-30,46594,46609,11
 Intel Core i9-14900K,CPU,Intel,46100,MDComputers,2026-12-29,46100,46128,11
 Intel Core i9-14900KF,CPU,Intel,44800,MDComputers,2026-12-29,44800,45100,8
 Intel Core i9-14900KF Processor,CPU,Intel,44800,MDComputers,2026-12-29,44800,44800,3
@@ -872,18 +872,18 @@ KLEVV CRAS V RGB 64GB (2x32GB) DDR5-6000 CL30,RAM,KLEVV,114170,Green Apple Compu
 KLEVV FIT V 16GB DDR5-5600 CL30 Black,RAM,KLEVV,24825,MDComputers,2026-12-30,24825,24825,1
 KLEVV FIT V 32GB (2x16GB) DDR5-6000 CL28 Black,RAM,KLEVV,57320,MDComputers,2026-12-30,57320,57320,1
 KLEVV Urbane V RGB 32GB (2x16GB) DDR5-6000 CL30 Black,RAM,KLEVV,56120,MDComputers,2026-12-30,56120,56120,1
-Kingston A400 240GB Internal SSD,SSD,Kingston,5849,Computech Store,2026-12-29,5849,5849,4
+Kingston A400 240GB Internal SSD,SSD,Kingston,5849,Computech Store,2026-12-30,5849,5849,5
 Kingston A400 480GB SATA SSD,SSD,Kingston,8713,PrimeABGB,2026-12-29,8713,8713,5
 Kingston A400 960GB SATA SSD,SSD,Kingston,14632,PrimeABGB,2026-12-29,14632,14632,5
-Kingston FURY Beast 16GB 3200MHz DDR4 Black Desktop Memory,RAM,Kingston,13999,Computech Store,2026-12-29,13999,13999,4
+Kingston FURY Beast 16GB 3200MHz DDR4 Black Desktop Memory,RAM,Kingston,13999,Computech Store,2026-12-30,13999,13999,5
 Kingston FURY Renegade 2TB NVMe Gen4 SSD,SSD,Kingston,59925,SCL Gaming,2026-12-29,59925,59925,8
 Kingston FURY Renegade G5 2TB NVMe Gen5,SSD,Kingston,53990,Bitkart,2026-12-30,53990,53990,12
 Kingston FURY Renegade RGB 32GB (2x16GB) DDR5-7200 CL38 Black/Silver,RAM,Kingston,71390,Green Apple Compunet,2026-12-29,71390,71390,7
 Kingston Fury Beast 16GB DDR5-5200,RAM,Kingston,24980,ModxComputers,2026-12-29,24980,26899,9
 Kingston Fury Beast 8GB DDR4-3200,RAM,Kingston,7990,Bitkart,2026-12-30,7990,7990,12
-Kingston Fury Beast RGB 32GB (2x16GB) DDR5-6000 CL30 Black,RAM,Kingston,65749,Computech Store,2026-12-29,65749,65749,5
-Kingston KC3000 1TB NVMe Gen4 SSD,SSD,Kingston,21748,Computech Store,2026-12-29,21748,21748,8
-Kingston KC3000 2TB NVMe Gen4 SSD,SSD,Kingston,47999,Computech Store,2026-12-29,47999,47999,8
+Kingston Fury Beast RGB 32GB (2x16GB) DDR5-6000 CL30 Black,RAM,Kingston,65749,Computech Store,2026-12-30,65749,65749,6
+Kingston KC3000 1TB NVMe Gen4 SSD,SSD,Kingston,21748,Computech Store,2026-12-30,21748,21748,9
+Kingston KC3000 2TB NVMe Gen4 SSD,SSD,Kingston,47999,Computech Store,2026-12-30,47999,47999,9
 Kingston KC3000 512GB NVMe Gen4 SSD,SSD,Kingston,15990,Bitkart,2026-12-30,15990,15990,7
 Kingston NV3 1TB M.2 2230 NVMe Gen4 SSD,SSD,Kingston,22699,KRG Kart,2026-12-29,22699,23399,8
 Kingston NV3 1TB NVMe,SSD,Kingston,15190,PrimeABGB,2026-12-29,15190,16120,11
@@ -894,7 +894,7 @@ Kioxia Exceria G3 1TB M.2 NVMe Gen5 SSD,SSD,Kioxia,19999,SCL Gaming,2026-12-29,1
 Kioxia Exceria G3 2TB M.2 NVMe Gen5 SSD,SSD,Kioxia,34950,SCL Gaming,2026-12-29,34950,34950,7
 LA240-S ARGB Sync LCD Black,Cooler,Thermaltake,7990,Bitkart,2026-12-30,7990,7990,12
 LB360 Ultra ARGB Black LCD,Cooler,Thermaltake,10500,EliteHubs,2026-12-29,8750,10500,4
-LG 22MR410-B 22-inch 100Hz 5ms FHD Computer Monitor,Monitor,LG,5791,Computech Store,2026-12-29,5791,5791,4
+LG 22MR410-B 22-inch 100Hz 5ms FHD Computer Monitor,Monitor,LG,5791,Computech Store,2026-12-30,5791,5791,5
 LG 27QN880-B 27-inch QHD Ergo 75Hz IPS Monitor,Monitor,LG,23560,PrimeABGB,2026-12-29,23560,23560,10
 LG 27U411A-B 27in FHD 120Hz,Monitor,LG,9599,Bitkart,2026-12-30,9599,9599,12
 LG 27U631A-B 27-inch QHD 100Hz IPS Monitor,Monitor,LG,15490,Clarion Computers,2026-12-30,15490,15490,11
@@ -924,21 +924,21 @@ Lenovo D32-40 31.5-inch FHD 75Hz VA Monitor,Monitor,Lenovo,12299,Green Apple Com
 Lenovo L24-4C,Monitor,Lenovo,9990,Croma,2026-12-29,9990,9990,3
 Lenovo Legion 27Q-10 67E1GAC1IN 26.5 Inch QHD 240Hz QD-OLED Gaming Monitor (Black),Monitor,Lenovo,38800,Green Apple Compunet,2026-12-29,38800,38800,1
 Lenovo Legion R27fc-30 27in FHD VA 240Hz Curved,Monitor,Lenovo,17050,Uniq InfoTech,2026-12-29,17050,17050,9
-Lexar 16GB (1x16GB) DDR5-5600 CL46 UDIMM,RAM,Lexar,31499,FGTech Store,2026-12-29,31499,31499,6
-Lexar 16GB DDR4-3200 CL22 UDIMM,RAM,Lexar,11999,FGTech Store,2026-12-29,11999,11999,10
-Lexar 8GB DDR4-3200 CL22 UDIMM Desktop RAM,RAM,Lexar,5999,FGTech Store,2026-12-29,5999,5999,6
-Lexar 8GB DDR5-5600 CL46 SODIMM Laptop RAM,RAM,Lexar,14499,FGTech Store,2026-12-29,14499,14499,6
-Lexar NF100 250GB SATA SSD,SSD,Lexar,4999,FGTech Store,2026-12-29,4999,4999,10
+Lexar 16GB (1x16GB) DDR5-5600 CL46 UDIMM,RAM,Lexar,31499,FGTech Store,2026-12-30,31499,31499,7
+Lexar 16GB DDR4-3200 CL22 UDIMM,RAM,Lexar,11999,FGTech Store,2026-12-30,11999,11999,11
+Lexar 8GB DDR4-3200 CL22 UDIMM Desktop RAM,RAM,Lexar,5999,FGTech Store,2026-12-30,5999,5999,7
+Lexar 8GB DDR5-5600 CL46 SODIMM Laptop RAM,RAM,Lexar,14499,FGTech Store,2026-12-30,14499,14499,7
+Lexar NF100 250GB SATA SSD,SSD,Lexar,4999,FGTech Store,2026-12-30,4999,4999,11
 Lexar NF100 500GB SATA III SSD,SSD,Lexar,6556,ModxComputers,2026-12-29,6390,6623,10
-Lexar NM1090 2TB NVMe Gen5 SSD,SSD,Lexar,43499,FGTech Store,2026-12-29,43499,43499,10
-Lexar NM610 Pro 1TB M.2 NVMe Gen3 SSD,SSD,Lexar,16999,FGTech Store,2026-12-29,16999,16999,10
-Lexar NM610 Pro 2TB M.2 NVMe Gen3 SSD,SSD,Lexar,27999,FGTech Store,2026-12-29,27999,27999,10
+Lexar NM1090 2TB NVMe Gen5 SSD,SSD,Lexar,43499,FGTech Store,2026-12-30,43499,43499,11
+Lexar NM610 Pro 1TB M.2 NVMe Gen3 SSD,SSD,Lexar,16999,FGTech Store,2026-12-30,16999,16999,11
+Lexar NM610 Pro 2TB M.2 NVMe Gen3 SSD,SSD,Lexar,27999,FGTech Store,2026-12-30,27999,27999,11
 Lexar NM610PRO 500GB NVMe Gen3 SSD,SSD,Lexar,9280,MDComputers,2026-12-29,9280,9280,4
-Lexar NM620 256GB NVMe Gen3 SSD,SSD,Lexar,6999,FGTech Store,2026-12-29,6999,6999,6
-Lexar NM620 2TB NVMe Gen3 SSD,SSD,Lexar,28999,FGTech Store,2026-12-29,28999,28999,10
-Lexar NM620 512GB NVMe Gen3 SSD,SSD,Lexar,9499,FGTech Store,2026-12-29,9499,9499,10
-Lexar NM790 1TB NVMe Gen4 SSD,SSD,Lexar,21999,FGTech Store,2026-12-29,16885,21999,11
-Lexar NM990 1TB NVMe Gen5 SSD,SSD,Lexar,24999,FGTech Store,2026-12-29,24999,24999,11
+Lexar NM620 256GB NVMe Gen3 SSD,SSD,Lexar,6999,FGTech Store,2026-12-30,6999,6999,7
+Lexar NM620 2TB NVMe Gen3 SSD,SSD,Lexar,28999,FGTech Store,2026-12-30,28999,28999,11
+Lexar NM620 512GB NVMe Gen3 SSD,SSD,Lexar,9499,FGTech Store,2026-12-30,9499,9499,11
+Lexar NM790 1TB NVMe Gen4 SSD,SSD,Lexar,21999,FGTech Store,2026-12-30,16885,21999,12
+Lexar NM990 1TB NVMe Gen5 SSD,SSD,Lexar,24999,FGTech Store,2026-12-30,24999,24999,12
 Lexar NQ100 256GB SATA SSD,SSD,Lexar,4750,PrimeABGB,2026-12-29,4750,4750,9
 Lexar NQ100 512GB SATA SSD,SSD,Lexar,8999,FGTech Store,2026-12-29,8999,8999,11
 Lexar NQ780 1TB NVMe Gen4 SSD,SSD,Lexar,19499,FGTech Store,2026-12-29,19499,19499,11
@@ -946,21 +946,21 @@ Lexar NS100 1TB 2.5-inch SATA SSD,SSD,Lexar,17699,FGTech Store,2026-12-29,17699,
 Lexar NS100 256GB SATA SSD,SSD,Lexar,5299,FGTech Store,2026-12-29,5299,5299,11
 Lexar Professional NM1090 PRO 1TB NVMe Gen5 SSD,SSD,Lexar,33530,MDComputers,2026-12-29,33530,33530,4
 Lexar THOR 2nd Gen 32GB (2x16GB) DDR5-6000 CL38 Black,RAM,Lexar,52060,MDComputers,2026-12-30,52060,52060,1
-Lexar THOR 2nd Gen DDR5-6000 CL38 16GB (2x8GB) Black,RAM,Lexar,29199,Easyshoppi,2026-12-29,29199,29199,10
+Lexar THOR 2nd Gen DDR5-6000 CL38 16GB (2x8GB) Black,RAM,Lexar,29199,Easyshoppi,2026-12-30,29199,29199,11
 Lexar THOR RGB 2nd Gen 32GB (2x16GB) DDR5-6000 CL38 Black,RAM,Lexar,54340,MDComputers,2026-12-30,54340,54340,1
-Lexar Thor 16GB (2x8GB) DDR4-3200 CL16 Black,RAM,Lexar,18199,Easyshoppi,2026-12-29,18199,18199,10
-Lexar Thor G2 OC 8GB DDR5-6000 CL38,RAM,Lexar,16199,Easyshoppi,2026-12-29,16199,16199,11
-Lian Li A3-mATX White Mini Tower Case (G99-A3W-IN),Cabinet,Lian Li,7049,Computech Store,2026-12-29,7049,7049,4
+Lexar Thor 16GB (2x8GB) DDR4-3200 CL16 Black,RAM,Lexar,18199,Easyshoppi,2026-12-30,18199,18199,11
+Lexar Thor G2 OC 8GB DDR5-6000 CL38,RAM,Lexar,16199,Easyshoppi,2026-12-30,16199,16199,12
+Lian Li A3-mATX White Mini Tower Case (G99-A3W-IN),Cabinet,Lian Li,7049,Computech Store,2026-12-30,7049,7049,5
 Lian Li GA II Lite RGB 240mm CPU Liquid Cooler,Cooler,Lian Li,7089,Green Apple Compunet,2026-12-29,7089,7089,11
 Lian Li Galahad 240 ARGB CPU Liquid Cooler UNI FAN SL Edition (Black) G89-GA240SLB-IN,Cooler,Lian Li,10800,Green Apple Compunet,2026-12-30,10800,10800,1
-Lian Li Galahad II LCD ARGB 280mm CPU Liquid Cooler White,Cooler,Lian Li,19735,EliteHubs,2026-12-29,19735,19735,11
+Lian Li Galahad II LCD ARGB 280mm CPU Liquid Cooler White,Cooler,Lian Li,19735,EliteHubs,2026-12-30,19735,19735,12
 Lian Li Galahad II Trinity ARGB 360 White,Cooler,Lian Li,14799,Green Apple Compunet,2026-12-29,14799,14799,11
 Lian Li Galahad II Trinity Performance 360mm CPU Liquid Cooler White,Cooler,Lian Li,12638,EliteHubs,2026-12-29,12638,12638,4
 Lian Li Hydroshift II LCD-C 360TL Flex CPU Liquid Cooler,Cooler,Lian Li,19910,MDComputers,2026-12-29,19910,20210,9
 Lian Li Hydroshift II LCD-C 360TL White CPU Liquid Cooler,Cooler,Lian Li,19200,MDComputers,2026-12-29,19200,19200,4
 Lian Li Hydroshift II LCD-S 360 CL RGB CPU Liquid Cooler,Cooler,Lian Li,16450,MDComputers,2026-12-29,16450,16700,9
 Lian Li Hydroshift II LCD-S 360 TL Flex CPU Liquid Cooler,Cooler,Lian Li,20330,MDComputers,2026-12-29,20330,20630,9
-Lian Li Hydroshift II LCD-S 360 TL RGB Black CPU Liquid Cooler,Cooler,Lian Li,20999,Computech Store,2026-12-29,20999,20999,11
+Lian Li Hydroshift II LCD-S 360 TL RGB Black CPU Liquid Cooler,Cooler,Lian Li,19999,Computech Store,2026-12-30,19999,20999,12
 Lian Li Lancool 207 Cabinet - White,Cabinet,Lian Li,8630,Vedant Computers,2026-12-29,8630,8630,6
 Lian Li Lancool 216 RGB E-ATX Black,Cabinet,Lian Li,9700,SCL Gaming,2026-12-29,9700,9700,8
 Lian Li Lancool 217 INF ARGB E-ATX Mid Tower Cabinet,Cabinet,Lian Li,13020,PrimeABGB,2026-12-29,13020,13020,11
@@ -986,7 +986,7 @@ MSI B650M Gaming Plus WiFi,Motherboard,MSI,15990,Bitkart,2026-12-30,15990,15990,
 MSI B650M Gaming WiFi,Motherboard,MSI,11990,Bitkart,2026-12-30,11290,11990,13
 MSI B650M Project Zero,Motherboard,MSI,24804,TheITDepot,2026-12-29,24804,24804,6
 MSI B760 GAMING PLUS WIFI DDR5,Motherboard,MSI,17440,SCL Gaming,2026-12-29,17440,17440,8
-MSI B760M Bomber WiFi DDR4,Motherboard,MSI,11600,Comzone,2026-12-29,11600,11600,11
+MSI B760M Bomber WiFi DDR4,Motherboard,MSI,11600,Comzone,2026-12-30,11600,11600,12
 MSI B760M GAMING PLUS WIFI DDR4,Motherboard,MSI,17990,Bitkart,2026-12-30,17990,17990,7
 MSI B760M Gaming Plus WiFi DDR5,Motherboard,MSI,17199,Aadinath Peripherals,2026-12-28,16950,17199,10
 MSI B760M Project Zero,Motherboard,MSI,22270,TheITDepot,2026-12-29,22270,22270,6
@@ -999,7 +999,7 @@ MSI B860M Gaming WiFi,Motherboard,MSI,14990,ModxComputers,2026-12-29,14990,14990
 MSI GeForce GT 1030 AERO ITX 4GD4 OC 4GB DDR4 Graphics Card,GPU,MSI,13490,Green Apple Compunet,2026-12-29,13490,13490,1
 MSI GeForce RTX 5060 Shadow 2X OC 8GB GDDR7,GPU,MSI,56390,Clarion Computers,2026-12-30,54499,56390,12
 MSI GeForce RTX 5060 Ti 16G Ventus 2X OC Plus Graphics Card,GPU,MSI,98900,Green Apple Compunet,2026-12-29,98900,107899,11
-MSI GeForce RTX 5070 Ti Shadow 3X OC 16GB GDDR7,GPU,MSI,167495,Computech Store,2026-12-29,167495,169999,12
+MSI GeForce RTX 5070 Ti Shadow 3X OC 16GB GDDR7,GPU,MSI,167495,Computech Store,2026-12-30,167495,169999,13
 MSI GeForce RTX 5070 Ventus 2X OC 12GB GDDR7 Graphics Card,GPU,MSI,110026,EliteHubs,2026-12-30,110026,110026,1
 MSI GeForce RTX 5070 Ventus 2X OC White 12GB,GPU,MSI,102899,Green Apple Compunet,2026-12-29,102899,124999,11
 MSI GeForce RTX 5080 Inspire 3X OC 16GB GDDR7 Graphics Card,GPU,MSI,251998,EliteHubs,2026-12-30,251998,251998,1
@@ -1014,7 +1014,7 @@ MSI MAG A1000GL PCIE5,PSU,MSI,14925,SCL Gaming,2026-12-29,14925,14925,8
 MSI MAG A500N-H 500W,PSU,MSI,3188,Aadinath Peripherals,2026-12-29,3188,3188,11
 MSI MAG A520M VECTOR WIFI,Motherboard,MSI,8305,ITGadgetsOnline,2026-12-29,8305,8305,10
 MSI MAG A550BN 550W Bronze,PSU,MSI,4049,Clarion Computers,2026-12-30,3627,4049,12
-MSI MAG A650BN 650W Bronze,PSU,MSI,4800,Comzone,2026-12-29,4800,4800,11
+MSI MAG A650BN 650W Bronze,PSU,MSI,4800,Comzone,2026-12-30,4800,4800,12
 MSI MAG A750BN PCIE5 750W Bronze,PSU,MSI,6249,Avika Retails,2026-12-28,6249,6249,5
 MSI MAG A750GL 750W Gold,PSU,MSI,8810,ModxComputers,2026-12-29,8810,8900,9
 MSI MAG A750GN PCIE5 750W Gold,PSU,MSI,7438,Aadinath Peripherals,2026-12-28,7438,7438,10
@@ -1029,9 +1029,9 @@ MSI MAG B850 Gaming Plus Max WiFi7,Motherboard,MSI,25450,SCL Gaming,2026-12-29,2
 MSI MAG B850 Tomahawk Max WiFi,Motherboard,MSI,25500,Clarion Computers,2026-12-30,24999,25500,10
 MSI MAG B860M Mortar WiFi,Motherboard,MSI,22990,ModxComputers,2026-12-29,22990,22990,7
 MSI MAG CoreLiquid E240 ARGB Liquid Cooler (White),Cooler,MSI,6990,ModxComputers,2026-12-29,6990,6990,7
-MSI MAG Coreliquid 240R V2 ARGB Liquid Cooler White,Cooler,MSI,7780,Computech Store,2026-12-29,7780,7780,11
+MSI MAG Coreliquid 240R V2 ARGB Liquid Cooler White,Cooler,MSI,7780,Computech Store,2026-12-30,7780,7780,12
 MSI MAG Coreliquid A13 360mm ARGB CPU Liquid Cooler,Cooler,MSI,7100,MDComputers,2026-12-29,7100,7100,9
-MSI MAG Coreliquid A13 ARGB 240mm CPU Liquid Cooler Black,Cooler,MSI,5595,EliteHubs,2026-12-29,5595,5595,11
+MSI MAG Coreliquid A13 ARGB 240mm CPU Liquid Cooler Black,Cooler,MSI,5595,EliteHubs,2026-12-30,5595,5595,12
 "MSI MAG FORGE 340R Airflow, 4 ARGB Fans, ATX Mid Tower Cabinet (Black)",Cabinet,MSI,5490,ModxComputers,2026-12-29,5490,5490,6
 MSI MAG Forge 120A Airflow Cabinet (Black),Cabinet,MSI,4290,ModxComputers,2026-12-29,4290,4290,6
 MSI MAG Forge 130A Airflow (Black),Cabinet,MSI,3990,ModxComputers,2026-12-29,3990,3990,6
@@ -1051,10 +1051,10 @@ MSI MPG B650 Edge WiFi,Motherboard,MSI,24915,TheITDepot,2026-12-29,24915,24915,6
 MSI MPG B650I Edge WiFi,Motherboard,MSI,25167,TheITDepot,2026-12-29,25167,25167,6
 MSI MPG Z890 EDGE TI WIFI,Motherboard,MSI,44900,Bitkart,2026-12-30,44900,44900,7
 MSI Modern MD272QXPW 27-inch QHD 100Hz IPS Business Monitor White,Monitor,MSI,19350,SCL Gaming,2026-12-29,19350,19350,7
-MSI Optix MAG271CR 27-inch FHD 144Hz VA Curved Gaming Monitor,Monitor,MSI,29000,Computech Store,2026-12-29,29000,29000,11
+MSI Optix MAG271CR 27-inch FHD 144Hz VA Curved Gaming Monitor,Monitor,MSI,29000,Computech Store,2026-12-30,29000,29000,12
 MSI PAG PANO M110A (Black) Cabinet,Cabinet,MSI,3490,ModxComputers,2026-12-29,3490,3490,6
 "MSI PAG SHIELD M500A, 4 Auto RGB Fans, M-ATX Mini-Tower Cabinet (Black)",Cabinet,MSI,3590,ModxComputers,2026-12-29,3590,3590,6
-MSI PRO A520M-S,Motherboard,MSI,4900,Comzone,2026-12-29,4900,5100,11
+MSI PRO A520M-S,Motherboard,MSI,4900,Comzone,2026-12-30,4900,5100,12
 MSI PRO A650BN 650W Bronze,PSU,MSI,4900,MDComputers,2026-12-29,4900,4900,9
 MSI PRO B550M-P WiFi6E,Motherboard,MSI,10094,ITGadgetsOnline,2026-12-29,9699,10390,13
 MSI PRO B650-P WiFi,Motherboard,MSI,16250,TheITDepot,2026-12-29,16250,16250,6
@@ -1075,7 +1075,7 @@ MSI PRO B860M-P WiFi6E,Motherboard,MSI,18490,ModxComputers,2026-12-29,18490,1849
 MSI PRO H610M-E DDR4,Motherboard,MSI,6060,Uniq InfoTech,2026-12-29,6060,6060,10
 MSI PRO H610M-G WIFI DDR5,Motherboard,MSI,7950,SCL Gaming,2026-12-29,7950,7999,8
 MSI PRO H610M-S DDR4,Motherboard,MSI,6100,Uniq InfoTech,2026-12-29,6100,6100,10
-MSI PRO MP251 E14L 24.5Inch IPS FHD 144Hz Professional Monitor,Monitor,MSI,7089,Computech Store,2026-12-29,7089,7089,4
+MSI PRO MP251 E14L 24.5Inch IPS FHD 144Hz Professional Monitor,Monitor,MSI,7089,Computech Store,2026-12-30,7089,7089,5
 MSI PRO MP253 24.5-inch FHD 100Hz IPS Monitor,Monitor,MSI,7599,Clarion Computers,2026-12-30,7599,7599,12
 MSI PRO MP273 E14A 27-inch FHD 144Hz IPS Monitor,Monitor,MSI,9790,Clarion Computers,2026-12-30,9790,9790,12
 MSI PRO MP273QW E2 27-inch QHD 100Hz IPS Monitor,Monitor,MSI,13599,Clarion Computers,2026-12-30,13599,13599,11
@@ -1085,15 +1085,15 @@ MSI PRO Z890-A WIFI,Motherboard,MSI,28990,Bitkart,2026-12-30,28990,28990,7
 MSI PRO Z890-P WIFI,Motherboard,MSI,25990,Bitkart,2026-12-30,25990,25990,7
 MSI PRO Z890-S WIFI WHITE,Motherboard,MSI,24990,Bitkart,2026-12-30,24990,24990,7
 MSI Pro B860M-E DDR5,Motherboard,MSI,9150,Green Apple Compunet,2026-12-29,9150,9700,11
-MSI RTX 5060 Gaming OC 8GB GDDR7 Graphics Card,GPU,MSI,56949,Computech Store,2026-12-29,56949,59999,8
-MSI RTX 5060 Ti Shadow 2X OC Plus 16GB GDDR7 Graphics Card,GPU,MSI,107899,Ezpz Solutions,2026-12-29,102990,107899,8
+MSI RTX 5060 Gaming OC 8GB GDDR7 Graphics Card,GPU,MSI,56949,Computech Store,2026-12-30,56949,59999,9
+MSI RTX 5060 Ti Shadow 2X OC Plus 16GB GDDR7 Graphics Card,GPU,MSI,107899,Ezpz Solutions,2026-12-30,102990,107899,9
 MSI RTX 5060 Ti Shadow 2X OC Plus 8GB GDDR7 Graphics Card,GPU,MSI,60750,ModxComputers,2026-12-29,60750,61990,5
 MSI RTX 5060 Ti Ventus 2X Plus 8GB GDDR7 Graphics Card,GPU,MSI,62949,Green Apple Compunet,2026-12-29,62949,64990,11
 MSI RTX 5060 Ventus 2X OC 8GB GDDR7 Graphics Card,GPU,MSI,57950,SCL Gaming,2026-12-29,57950,57950,3
 MSI RTX 5070 Shadow 2X OC 12GB GDDR7 Graphics Card,GPU,MSI,113670,ModxComputers,2026-12-29,113670,115990,5
 MSI RTX 5070 Ti Gaming Trio OC 16GB GDDR7 Graphics Card,GPU,MSI,181040,MDComputers,2026-12-29,181040,199999,5
 MSI RTX 5070 Ti Ventus 3X OC 16GB GDDR7 Graphics Card,GPU,MSI,184760,PrimeABGB,2026-12-29,184760,184760,8
-MSI RTX 5080 Gaming Trio OC 16GB GDDR7 Graphics Card,GPU,MSI,289355,EliteHubs,2026-12-29,289355,289355,8
+MSI RTX 5080 Gaming Trio OC 16GB GDDR7 Graphics Card,GPU,MSI,289355,EliteHubs,2026-12-30,289355,289355,9
 MSI Spatium M450 1TB PCIe Gen4 NVMe SSD,SSD,MSI,14999,ADS Store,2026-12-30,14999,14999,6
 MSI X870 Gaming Plus WiFi,Motherboard,MSI,23449,Green Apple Compunet,2026-12-29,23449,23449,10
 MSI Z890 Gaming Plus WiFi,Motherboard,MSI,26990,Bitkart,2026-12-30,26950,26990,11
@@ -1101,11 +1101,11 @@ MWE Gold 1250 V2 ATX 3.1,PSU,Cooler Master,19890,Clarion Computers,2026-12-30,19
 MWE Gold 850 V2,PSU,Cooler Master,10445,TheITDepot,2026-12-29,10445,10445,10
 Montech Air 903 Max E-ATX Mid Tower Gaming Cabinet,Cabinet,Montech,9390,Clarion Computers,2026-12-30,9390,9390,5
 Montech King 95 Pro ARGB White ATX Mid Tower Case,Cabinet,Montech,20200,MDComputers,2026-12-29,20200,20200,4
-Montech Metal DT24 Premium Dual Tower 120mm ARGB CPU Air Cooler,Cooler,Montech,6000,EliteHubs,2026-12-29,6000,7710,11
+Montech Metal DT24 Premium Dual Tower 120mm ARGB CPU Air Cooler,Cooler,Montech,6000,EliteHubs,2026-12-30,6000,7710,12
 Montech Sky Two ARGB White ATX Mid Tower Case,Cabinet,Montech,10000,MDComputers,2026-12-29,10000,10000,4
-Montech XR Mid-Tower ATX Cabinet (Black),Cabinet,Montech,6588,Computech Store,2026-12-29,6588,6588,4
+Montech XR Mid-Tower ATX Cabinet (Black),Cabinet,Montech,6588,Computech Store,2026-12-30,6588,6588,5
 NEXTRON AMD Radeon RX550 4GB DDR5 Graphics Card,GPU,Nextron,9990,Clarion Computers,2026-12-30,9990,9990,4
-NVIDIA Quadro RTX Pro 4000 24GB GDDR7,GPU,NVIDIA,292499,Computech Store,2026-12-29,292499,294999,11
+NVIDIA Quadro RTX Pro 4000 24GB GDDR7,GPU,NVIDIA,292499,Computech Store,2026-12-30,292499,294999,12
 NVIDIA RTX PRO 4000 Blackwell 24GB GDDR7 Workstation Graphics Card,GPU,NVIDIA,292990,Green Apple Compunet,2026-12-29,292990,292990,1
 NVIDIA RTX Pro 4500 Blackwell 32GB GDDR7,GPU,NVIDIA,548999,MDComputers,2026-12-29,548999,572210,9
 NZXT C1200 Gold Fully Modular ATX 3.1 (PA-2G2BB-UK),PSU,NZXT,19700,MDComputers,2026-12-29,19700,19700,2
@@ -1116,12 +1116,12 @@ NZXT H5 Flow 2024 Edition (White) Cabinet,Cabinet,NZXT,7990,ModxComputers,2026-1
 NZXT H5 Flow RGB 2024 Edition Cabinet (Black),Cabinet,NZXT,9490,ModxComputers,2026-12-29,9490,9490,6
 NZXT H5 Flow RGB White Cabinet,Cabinet,NZXT,10200,Green Apple Compunet,2026-12-29,10200,10200,10
 NZXT H6 Flow Compact Dual-Chamber White Cabinet,Cabinet,NZXT,10540,PrimeABGB,2026-12-29,10540,10540,6
-NZXT H7 Flow RGB (2024) ATX Mid Tower Airflow Cabinet (White),Cabinet,NZXT,12999,Computech Store,2026-12-29,12999,12999,11
+NZXT H7 Flow RGB (2024) ATX Mid Tower Airflow Cabinet (White),Cabinet,NZXT,12999,Computech Store,2026-12-30,12999,12999,12
 NZXT H9 Flow (2025 Edition) (White),Cabinet,NZXT,14790,ModxComputers,2026-12-29,14790,14790,6
 NZXT Kraken 240 RGB 240mm AIO Liquid Cooler Matte Black RL-KR240-B1,Cooler,NZXT,12999,PrimeABGB,2026-12-29,12999,12999,4
 NZXT Kraken 240mm AIO Liquid Cooler With LCD Display RL-KN240-B1,Cooler,NZXT,12299,PrimeABGB,2026-12-29,12299,12299,4
 NZXT Kraken 360 Matte Black,Cooler,NZXT,13300,PCStudio,2026-12-28,13300,13300,6
-NZXT Kraken Core 240 RGB 240mm Liquid Cooler,Cooler,NZXT,5499,Computech Store,2026-12-29,5499,7599,11
+NZXT Kraken Core 240 RGB 240mm Liquid Cooler,Cooler,NZXT,5499,Computech Store,2026-12-30,5499,7599,12
 NZXT Kraken Elite 420 RGB with IPS LCD Display Liquid Cooler (Black),Cooler,NZXT,29390,ModxComputers,2026-12-29,29390,29690,10
 NZXT S5 RGB Deluxe Mid-Tower ATX Cabinet (Black) CC-S51FB-D1,Cabinet,NZXT,6599,Green Apple Compunet,2026-12-30,6599,6599,1
 NeoECO NE1000G M Gold,PSU,Antec,14850,SCL Gaming,2026-12-29,14850,14850,8
@@ -1139,20 +1139,20 @@ Noctua NH-L9a-AM5 92mm CPU Air Cooler,Cooler,Noctua,5100,MDComputers,2026-12-29,
 Noctua NH-L9i-17xx 92mm CPU Air Cooler,Cooler,Noctua,5050,SCL Gaming,2026-12-29,5050,5050,8
 Noctua NH-L9x65 SE-AM4 Low-Profile CPU Air Cooler,Cooler,Noctua,3499,PrimeABGB,2026-12-29,3499,3499,4
 Noctua NH-P1 CPU Cooler,Cooler,Noctua,8790,Vedant Computers,2026-12-29,8790,8790,4
-Noctua NH-U12A,Cooler,Noctua,10799,Computech Store,2026-12-29,10799,10799,11
+Noctua NH-U12A,Cooler,Noctua,10799,Computech Store,2026-12-30,10799,10799,12
 Noctua NH-U12S 120mm CPU Air Cooler,Cooler,Noctua,6640,SCL Gaming,2026-12-29,6640,6640,8
 Noctua NH-U12S TR4-SP3 120mm CPU Air Cooler,Cooler,Noctua,6372,PrimeABGB,2026-12-29,6372,6372,4
 Noctua NH-U14S DX-4189 140mm CPU Air Cooler,Cooler,Noctua,10850,SCL Gaming,2026-12-29,10850,10850,8
 Noctua NH-U9 TR4-SP3 92mm CPU Air Cooler,Cooler,Noctua,8100,MDComputers,2026-12-29,8100,8100,4
 Noctua NH-U9DX-i4 92mm CPU Air Cooler,Cooler,Noctua,5400,MDComputers,2026-12-29,5400,5400,4
-Noctua NH-U9S 92mm CPU Air Cooler Black,Cooler,Noctua,7348,EliteHubs,2026-12-29,7348,7495,11
+Noctua NH-U9S 92mm CPU Air Cooler Black,Cooler,Noctua,7348,EliteHubs,2026-12-30,7348,7495,12
 Noctua NH-U9S Chromax Black CPU Air Cooler,Cooler,Noctua,7350,MDComputers,2026-12-29,7350,7350,9
 Noctua NL-LC1-36 360mm AIO CPU Liquid Cooler,Cooler,Noctua,27950,MDComputers,2026-12-30,27950,27950,1
 P1000G Gold ATX 3.1,PSU,Dawg,10699,MDComputers,2026-12-28,10680,10699,8
 P850GM Gold,PSU,Gigabyte,8450,SCL Gaming,2026-12-29,8450,8450,8
 PNY GeForce RTX 3060 12GB GDDR6 OC Dual Fan Graphics Card,GPU,PNY,47999,Green Apple Compunet,2026-12-29,47999,47999,1
 PNY GeForce RTX 5060 8GB GDDR7 Dual Fan Graphics Card,GPU,PNY,52810,Green Apple Compunet,2026-12-29,52810,52810,1
-PNY RTX 5060 OC 8GB GDDR7 Graphics Card,GPU,PNY,55499,Computech Store,2026-12-29,55499,55499,8
+PNY RTX 5060 OC 8GB GDDR7 Graphics Card,GPU,PNY,55499,Computech Store,2026-12-30,55499,55499,9
 PNY RTX 5060 Ti OC RGB 8GB GDDR7 Triple Fan Graphics Card,GPU,PNY,60750,ModxComputers,2026-12-29,60750,61990,4
 PX850G Gold ATX 3.0,PSU,DeepCool,11250,SCL Gaming,2026-12-29,11250,11250,4
 Pallas II 32GB (2x16GB) DDR5-6000 CL30 Silver,RAM,Acer Predator,64990,Bitkart,2026-12-30,64990,64990,11
@@ -1160,14 +1160,14 @@ Patriot 1TB P400 Lite NVMe PCIe 4.0 M.2 2280 Internal SSD,SSD,Patriot,16062,Modx
 Patriot Viper Elite 5 Ultra 16GB DDR5-6000 CL36 Black,RAM,Patriot,24999,MDComputers,2026-12-30,24999,24999,1
 Patriot Viper Elite 5 Ultra 32GB (2x16GB) DDR5-6000 CL36 Black,RAM,Patriot,49780,MDComputers,2026-12-30,49780,49780,1
 Patriot Viper Venom 32GB (2x16GB) DDR5-6000 CL30 Black RAM,RAM,Patriot,52750,PCStudio,2026-12-29,52750,52750,8
-Patriot Viper Venom RGB 16GB DDR5-6000 CL30,RAM,Patriot,27499,Ezpz Solutions,2026-12-29,27499,27499,11
+Patriot Viper Venom RGB 16GB DDR5-6000 CL30,RAM,Patriot,27499,Ezpz Solutions,2026-12-30,27499,27499,12
 Patriot Viper Venom RGB 64GB (2x32GB) DDR5-6000 CL30,RAM,Patriot,129750,SCL Gaming,2026-12-29,129750,129750,8
 Phanteks Evolv Shift XT ITX Mini Tower Cabinet (Satin Black),Cabinet,Phanteks,16349,EliteHubs,2026-12-28,16349,16349,3
 Phanteks NV7 D-RGB (E-ATX) Full Tower Cabinet (Matte White),Cabinet,Phanteks,14899,Computech Store,2026-12-29,14899,14899,4
 Phanteks XT View D-RGB E-ATX White Cabinet,Cabinet,Phanteks,8900,PCStudio,2026-12-28,8900,8900,6
 PowerColor Fighter RX 7600 V2 8GB,GPU,PowerColor,44950,Vedant Computers,2026-12-29,44950,44950,5
 PowerColor Hellhound RX 7800 XT OC 16GB GDDR6,GPU,PowerColor,63984,MDComputers,2026-12-29,63984,63984,4
-PowerColor Hellhound Radeon RX 9070 XT 16GB GDDR6 Graphics Card,GPU,PowerColor,111999,Computech Store,2026-12-29,111999,111999,11
+PowerColor Hellhound Radeon RX 9070 XT 16GB GDDR6 Graphics Card,GPU,PowerColor,111999,Computech Store,2026-12-30,111999,111999,12
 PowerColor Hellhound Sakura RX 7800 XT OC 16GB GDDR6 Graphics Card,GPU,PowerColor,56499,Computech Store,2026-12-29,56499,56499,4
 PowerColor Hellhound Spectral White Radeon RX 9070 XT 16GB GDDR6 Graphics Card,GPU,PowerColor,114999,Green Apple Compunet,2026-12-29,114999,114999,1
 PowerColor Reaper RX 9060 XT 16GB,GPU,PowerColor,80790,Clarion Computers,2026-12-30,76850,80790,12
@@ -1192,22 +1192,22 @@ Samsung 870 EVO 1TB SATA SSD,SSD,Samsung,31760,MDComputers,2026-12-29,31599,3534
 Samsung 870 EVO 250GB SATA SSD,SSD,Samsung,14770,MDComputers,2026-12-29,14770,14770,9
 Samsung 870 EVO 500GB SATA SSD,SSD,Samsung,19880,MDComputers,2026-12-29,19780,19880,9
 Samsung 9100 PRO 2TB NVMe Gen5 SSD,SSD,Samsung,51900,SCL Gaming,2026-12-29,51900,51900,8
-Samsung 9100 PRO 4TB NVMe Gen5 SSD,SSD,Samsung,99499,Computech Store,2026-12-29,99499,99499,8
+Samsung 9100 PRO 4TB NVMe Gen5 SSD,SSD,Samsung,99499,Computech Store,2026-12-30,99499,99499,9
 Samsung 9100 PRO 8TB NVMe Gen5 SSD,SSD,Samsung,241800,PrimeABGB,2026-12-29,241800,241800,5
 Samsung 9100 Pro 1TB M.2 NVMe Gen5 SSD,SSD,Samsung,28250,SCL Gaming,2026-12-29,28250,28250,8
 Samsung 990 EVO 2TB NVMe SSD,SSD,Samsung,37950,SCL Gaming,2026-12-29,37950,37950,8
 Samsung 990 EVO Plus 1TB NVMe,SSD,Samsung,22340,MDComputers,2026-12-29,22100,23560,10
 Samsung 990 EVO Plus 2TB NVMe SSD,SSD,Samsung,39884,PrimeABGB,2026-12-29,39884,39884,4
-Samsung 990 EVO Plus 4TB NVMe SSD,SSD,Samsung,80999,Computech Store,2026-12-29,80999,80999,8
+Samsung 990 EVO Plus 4TB NVMe SSD,SSD,Samsung,80999,Computech Store,2026-12-30,80999,80999,9
 Samsung 990 PRO 1TB NVMe,SSD,Samsung,24980,MDComputers,2026-12-29,24499,26040,11
 Samsung 990 PRO 2TB NVMe Gen4,SSD,Samsung,37300,Vedant Computers,2026-12-29,37300,49940,9
-Samsung 990 PRO 4TB NVMe Gen4,SSD,Samsung,85799,MDComputers,2026-12-29,85799,85799,8
+Samsung 990 PRO 4TB NVMe Gen4,SSD,Samsung,80000,PCStudio,2026-12-30,80000,85799,9
 Samsung Essential G3 G32H LS24HG320EWXXL 24-inch FHD 144Hz IPS Monitor,Monitor,Samsung,12250,Green Apple Compunet,2026-12-29,12250,12250,11
 Samsung Essential G3 G35H LS32HG350EWXXL 32-inch FHD 144Hz Curved Gaming Monitor,Monitor,Samsung,15790,Green Apple Compunet,2026-12-29,15790,15790,11
 Samsung Essential Monitor G3 G35H 27-inch FHD 1800R Curved 144Hz Gaming Monitor LS27HG350EWXXL,Monitor,Samsung,11300,Green Apple Compunet,2026-12-30,11300,11300,1
 Samsung Essential S3 LS24D300GAWXXL,Monitor,Samsung,7349,Clarion Computers,2026-12-30,7349,7349,12
 Samsung G3 G31H LS24HG310EWXXL 24in FHD 144Hz,Monitor,Samsung,8000,MDComputers,2026-12-29,8000,8000,9
-Samsung Odyssey G3 LS27AG320NWXXL 27 Inch Gaming Monitor,Monitor,Samsung,13899,Computech Store,2026-12-29,13899,13899,4
+Samsung Odyssey G3 LS27AG320NWXXL 27 Inch Gaming Monitor,Monitor,Samsung,13899,Computech Store,2026-12-30,13899,13899,5
 Samsung Odyssey G4 G40H LS25HG400EWXXL 25-inch FHD 300Hz Fast IPS Gaming Monitor,Monitor,Samsung,13990,Clarion Computers,2026-12-30,13990,13990,11
 Samsung Odyssey G4 LS25BG402EWXXL 25-inch FHD 240Hz IPS Gaming Monitor,Monitor,Samsung,18850,SCL Gaming,2026-12-29,18850,18850,7
 Samsung Odyssey G5 27in QHD 165Hz,Monitor,Samsung,16650,MDComputers,2026-12-29,16650,17499,10
@@ -1260,22 +1260,22 @@ TUF Gaming EVO Bronze 750W ATX 3.1,PSU,ASUS,9399,MDComputers,2026-12-29,9399,955
 TUF Gaming EVO Gold 750W,PSU,ASUS,13210,MDComputers,2026-12-29,13210,13210,9
 TeamGroup MP33 Pro 1TB NVMe SSD,SSD,TeamGroup,18231,PrimeABGB,2026-12-29,18231,18231,8
 TeamGroup T-Create Classic 32GB (1x32GB) DDR5-6000 CL48 Black,RAM,TeamGroup,50950,SCL Gaming,2026-12-29,50950,50950,7
-TeamGroup T-Create Classic 32GB (2x16GB) DDR5-6400 CL52,RAM,TeamGroup,58499,Ezpz Solutions,2026-12-29,58499,58499,11
+TeamGroup T-Create Classic 32GB (2x16GB) DDR5-6400 CL52,RAM,TeamGroup,58499,Ezpz Solutions,2026-12-30,58499,58499,12
 TeamGroup T-Create Classic 32GB DDR5-5600 CL46 SODIMM Laptop RAM,RAM,TeamGroup,44680,MDComputers,2026-12-29,44680,44680,9
-TeamGroup T-Create Expert 32GB (2x16GB) DDR5-6400 CL32,RAM,TeamGroup,63399,Ezpz Solutions,2026-12-29,63399,63399,11
+TeamGroup T-Create Expert 32GB (2x16GB) DDR5-6400 CL32,RAM,TeamGroup,63399,Ezpz Solutions,2026-12-30,63399,63399,12
 TeamGroup T-Create Expert 64GB (2x32GB) DDR5-6400 CL34,RAM,TeamGroup,134879,Green Apple Compunet,2026-12-29,134879,134879,10
 TeamGroup T-Create Expert 96GB (2x48GB) DDR5-6400 CL32,RAM,TeamGroup,173499,MDComputers,2026-12-29,173499,176499,9
 TeamGroup T-Create Expert Black 32GB (2x16GB) DDR5-6000 CL30,RAM,TeamGroup,63201,PrimeABGB,2026-12-29,63201,63201,10
 TeamGroup T-Create Expert Black 32GB (2x16GB) DDR5-6000 CL38,RAM,TeamGroup,53260,MDComputers,2026-12-29,53260,53260,4
 TeamGroup T-Create Expert White 32GB (2x16GB) DDR5-6000 CL38,RAM,TeamGroup,53650,SCL Gaming,2026-12-29,53650,53650,8
 TeamGroup T-Create Expert White 32GB DDR5-6000 CL30 Kit,RAM,TeamGroup,60799,MDComputers,2026-12-29,60799,61299,9
-TeamGroup T-Force Delta RGB 16GB (1x16GB) DDR4-3200 CL16 Black,RAM,TeamGroup,13099,Computech Store,2026-12-29,13099,13999,10
+TeamGroup T-Force Delta RGB 16GB (1x16GB) DDR4-3200 CL16 Black,RAM,TeamGroup,13099,Computech Store,2026-12-30,13099,13999,11
 TeamGroup T-Force Delta RGB 16GB DDR4-3600 Black,RAM,TeamGroup,15169,Green Apple Compunet,2026-12-29,15169,15169,9
-TeamGroup T-Force Delta RGB 16GB DDR5-6000 CL38 White,RAM,TeamGroup,28497,Computech Store,2026-12-29,28497,28849,10
+TeamGroup T-Force Delta RGB 16GB DDR5-6000 CL38 White,RAM,TeamGroup,28497,Computech Store,2026-12-30,28497,28849,11
 TeamGroup T-Force Delta RGB 32GB (1x32GB) DDR5-6000 CL38 White RAM,RAM,TeamGroup,58790,ModxComputers,2026-12-29,58790,59390,9
 TeamGroup T-Force Delta RGB 32GB (2x16GB) DDR4-3200 CL16 Black,RAM,TeamGroup,28599,MDComputers,2026-12-29,28599,28599,4
 TeamGroup T-Force Delta RGB 64GB (2x32GB) DDR5-5600 CL36 Black,RAM,TeamGroup,80740,MDComputers,2026-12-29,80740,80740,4
-TeamGroup T-Force Delta RGB 64GB (2x32GB) DDR5-6000 CL30,RAM,TeamGroup,140599,Ezpz Solutions,2026-12-29,140599,140599,10
+TeamGroup T-Force Delta RGB 64GB (2x32GB) DDR5-6000 CL30,RAM,TeamGroup,140599,Ezpz Solutions,2026-12-30,140599,140599,11
 TeamGroup T-Force Delta RGB 8GB DDR4-3600 Black,RAM,TeamGroup,7859,Green Apple Compunet,2026-12-29,7859,7859,10
 TeamGroup T-Force Delta RGB Black 32GB (2x16GB) DDR5-6000 CL30,RAM,TeamGroup,63450,SCL Gaming,2026-12-29,63450,63450,7
 TeamGroup T-Force Delta RGB Black 32GB (2x16GB) DDR5-6000 CL38,RAM,TeamGroup,55950,SCL Gaming,2026-12-29,55950,55950,8
@@ -1284,8 +1284,8 @@ TeamGroup T-Force Elite 16GB (1x16GB) DDR4-3200 CL22,RAM,TeamGroup,10209,PrimeAB
 TeamGroup T-Force Vulcan 16GB DDR5-6000,RAM,TeamGroup,27880,MDComputers,2026-12-29,27880,28839,9
 TeamGroup T-Force Vulcan 32GB (1x32GB) DDR5-5200 CL40 Black,RAM,TeamGroup,48616,PrimeABGB,2026-12-29,48616,51542,10
 TeamGroup T-Force Vulcan 32GB (1x32GB) DDR5-6000 CL38 Black,RAM,TeamGroup,54450,SCL Gaming,2026-12-29,54450,54450,8
-TeamGroup T-Force Vulcan Red 32GB DDR5-6000 CL38,RAM,TeamGroup,50899,Ezpz Solutions,2026-12-29,50899,50899,11
-TeamGroup T-Force Vulcan Z 16GB DDR4 3200MHz Grey Desktop RAM,RAM,TeamGroup,12399,Computech Store,2026-12-29,12399,12399,4
+TeamGroup T-Force Vulcan Red 32GB DDR5-6000 CL38,RAM,TeamGroup,50899,Ezpz Solutions,2026-12-30,50899,50899,12
+TeamGroup T-Force Vulcan Z 16GB DDR4 3200MHz Grey Desktop RAM,RAM,TeamGroup,12399,Computech Store,2026-12-30,12399,12399,5
 TeamGroup T-Force Xtreem ARGB DDR4-3200 CL14 16GB Dual Kit White,RAM,TeamGroup,15450,SCL Gaming,2026-12-29,15450,15450,8
 Thermalright Peerless Assassin 120 SE White ARGB Air Cooler,Cooler,Thermalright,4480,SCL Gaming,2026-12-29,4480,4480,8
 Thermaltake CTE E600 MX Snow E-ATX Mid Tower Cabinet (White),Cabinet,Thermaltake,16195,EliteHubs,2026-12-28,16195,16195,3
@@ -1293,8 +1293,8 @@ Thermaltake LA240 ARGB 240mm CPU Liquid Cooler,Cooler,Thermaltake,5190,Clarion C
 Thermaltake LA360 ARGB Sync CPU Liquid Cooler,Cooler,Thermaltake,6750,SCL Gaming,2026-12-29,6750,6750,8
 Thermaltake LB360-S ARGB 360mm White CPU Liquid Cooler with LCD Display,Cooler,Thermaltake,8450,SCL Gaming,2026-12-29,8450,8450,8
 Thermaltake MAGFloe 360 Ultra ARGB Sync Snow Edition CPU Liquid Cooler CL-W433-PL12SW-A,Cooler,Thermaltake,17589,Green Apple Compunet,2026-12-30,17589,17589,1
-Thermaltake ST360 Ultra ARGB 7-inch LCD 360mm CPU Liquid Cooler Black,Cooler,Thermaltake,16999,Computech Store,2026-12-29,16999,16999,11
-Thermaltake ST360 Ultra ARGB 7-inch LCD 360mm CPU Liquid Cooler White,Cooler,Thermaltake,17499,Computech Store,2026-12-29,17499,17499,11
+Thermaltake ST360 Ultra ARGB 7-inch LCD 360mm CPU Liquid Cooler Black,Cooler,Thermaltake,16999,Computech Store,2026-12-30,16999,16999,12
+Thermaltake ST360 Ultra ARGB 7-inch LCD 360mm CPU Liquid Cooler White,Cooler,Thermaltake,17499,Computech Store,2026-12-30,17499,17499,12
 Thermaltake Smart BX1 750W Bronze,PSU,Thermaltake,5690,Clarion Computers,2026-12-30,5690,5690,12
 Thermaltake Smart BX3 550W Bronze,PSU,Thermaltake,3870,MDComputers,2026-12-29,3870,3870,9
 Thermaltake TH240 V2 ARGB Sync Snow Edition CPU Liquid Cooler,Cooler,Thermaltake,5990,SCL Gaming,2026-12-29,5990,5990,8
@@ -1302,9 +1302,9 @@ Thermaltake TH360 V2 Ultra EX ARGB Sync Snow White CPU Liquid Cooler,Cooler,Ther
 Thermaltake TH360 V3 ARGB Sync 360mm AIO Liquid CPU Cooler (Black),Cooler,Thermaltake,7919,Green Apple Compunet,2026-12-30,7919,7919,1
 Thermaltake TOUGHRAM RGB White 16GB (2x8GB) DDR4-3600 CL18,RAM,Thermaltake,11550,SCL Gaming,2026-12-29,11550,11550,4
 Thermaltake TOUGHRAM RGB White 32GB (2x16GB) DDR4-3600 CL18,RAM,Thermaltake,24463,MDComputers,2026-12-29,24463,24463,4
-Thermaltake The Tower 250 MITX Mini Tower Cabinet (Black),Cabinet,Thermaltake,10678,EliteHubs,2026-12-29,10678,10678,11
-Thermaltake The Tower 500 (E-ATX) Mid Tower Cabinet (Black),Cabinet,Thermaltake,16398,Computech Store,2026-12-29,16398,16398,11
-Thermaltake The Tower 600 ATX Mid Tower Cabinet (Black),Cabinet,Thermaltake,11500,EliteHubs,2026-12-29,11500,11500,11
+Thermaltake The Tower 250 MITX Mini Tower Cabinet (Black),Cabinet,Thermaltake,10678,EliteHubs,2026-12-30,10678,10678,12
+Thermaltake The Tower 500 (E-ATX) Mid Tower Cabinet (Black),Cabinet,Thermaltake,16398,Computech Store,2026-12-30,16398,16398,12
+Thermaltake The Tower 600 ATX Mid Tower Cabinet (Black),Cabinet,Thermaltake,11500,EliteHubs,2026-12-30,11500,11500,12
 Thermaltake Toughpower GT 850W Gold ATX 3.1 Fully Modular,PSU,Thermaltake,9050,MDComputers,2026-12-29,9050,9050,2
 Thermaltake Toughpower Grand RGB 850W Gold,PSU,Thermaltake,13000,SCL Gaming,2026-12-29,13000,13000,4
 Thermaltake VIEW 51 TG ARGB Full-Tower Gaming Cabinet (Black),Cabinet,Thermaltake,16290,Clarion Computers,2026-12-30,16290,16290,4
@@ -1330,36 +1330,36 @@ Verbatim Vi550 S3 1TB SATA SSD,SSD,Verbatim,13500,PrimeABGB,2026-12-29,13500,135
 Verbatim Vi550 S3 256GB SATA SSD,SSD,Verbatim,5800,PrimeABGB,2026-12-29,5800,5800,10
 Verbatim Vi7000 1TB NVMe Gen4 SSD,SSD,Verbatim,18650,PrimeABGB,2026-12-29,18650,18650,8
 Verbatim Vi7000G 1TB PCIe Gen4 NVMe M.2 SSD with Heatsink,SSD,Verbatim,17999,Clarion Computers,2026-12-30,17999,17999,4
-Vesta II RGB 32GB (2x16GB) DDR5-6000 CL32 Black,RAM,Acer Predator,62998,Computech Store,2026-12-29,62998,62998,11
+Vesta II RGB 32GB (2x16GB) DDR5-6000 CL32 Black,RAM,Acer Predator,62998,Computech Store,2026-12-30,62998,62998,12
 ViewSonic VA2432-H 24-inch Full-HD 100Hz IPS Panel Monitor,Monitor,ViewSonic,6850,ModxComputers,2026-12-29,6850,8399,4
 ViewSonic VX2479A-HD-PRO 24in FHD 240Hz,Monitor,ViewSonic,10400,MDComputers,2026-12-29,10400,10400,9
 ViewSonic XG2431 24in FHD 240Hz,Monitor,ViewSonic,18820,Mehta Brothers,2026-12-29,18820,18820,11
 Viper Venom RGB 32GB (2x16GB) DDR5-6000 CL30,RAM,Patriot,55990,Bitkart,2026-12-30,55990,55990,12
 WD Black SN7100 1TB NVMe,SSD,WD,18290,Clarion Computers,2026-12-30,17608,18290,10
-WD Black SN7100 2TB NVMe Gen4 SSD,SSD,WD,34990,Clarion Computers,2026-12-30,34990,34990,11
+WD Black SN7100 2TB NVMe Gen4 SSD,SSD,WD,34990,Clarion Computers,2026-12-30,34990,38000,12
 WD Black SN7100 500GB NVMe Gen4 SSD,SSD,WD,11790,Clarion Computers,2026-12-29,11790,11790,5
 WD Black SN8100 1TB NVMe Gen5 SSD,SSD,WD,27300,TheITDepot,2026-12-29,27300,27300,8
 WD Black SN8100 2TB NVMe Gen5 SSD,SSD,WD,51900,SCL Gaming,2026-12-29,51900,51900,8
 WD Black SN850X 1TB NVMe SSD,SSD,WD,24990,Green Apple Compunet,2026-12-29,24990,26287,12
 WD Black SN850X 2TB NVMe PCIe Gen4 SSD,SSD,Western Digital,40920,PrimeABGB,2026-12-29,36190,40920,5
-WD Black SN850X 4TB NVMe Gen4 with Heatsink,SSD,WD,78499,Computech Store,2026-12-29,75580,78499,11
+WD Black SN850X 4TB NVMe Gen4 with Heatsink,SSD,WD,78499,Computech Store,2026-12-30,75580,78499,12
 WD Black SN850X 8TB NVMe Gen4 SSD,SSD,WD,168000,PCStudio,2026-12-29,168000,168000,5
 WD Blue SA510 1TB 2.5-inch SATA SSD,SSD,WD,17999,Clarion Computers,2026-12-28,17999,17999,10
 WD Blue SN5100 1TB NVMe Gen4 SSD,SSD,WD,16999,The IT Gear,2026-12-29,16800,16999,11
 WD Blue SN5100 500GB NVMe Gen4 SSD,SSD,WD,10699,Clarion Computers,2026-12-28,10699,10799,4
 WD Green 1TB SATA SSD,SSD,WD,15990,Clarion Computers,2026-12-29,15990,16590,7
-WD Green 500GB SATA SSD,SSD,WD,6850,Comzone,2026-12-29,6850,8875,11
+WD Green 500GB SATA SSD,SSD,WD,6850,Comzone,2026-12-30,6850,8875,12
 WD Green SN3000 1TB NVMe Gen4 SSD,SSD,WD,15299,The IT Gear,2026-12-29,15299,15390,11
-WD Green SN3000 500GB NVMe Gen4 SSD,SSD,WD,10700,Comzone,2026-12-29,8799,10700,11
+WD Green SN3000 500GB NVMe Gen4 SSD,SSD,WD,10700,Comzone,2026-12-30,8799,10700,12
 XPG Gammix S70 Blade 1TB NVMe Gen4,SSD,ADATA XPG,20499,TLG Gaming,2026-12-29,20499,20499,11
 XPower XP-1000P Platinum ATX 3.1,PSU,ProLab Design,10450,SCL Gaming,2026-12-29,10450,10450,7
 XPower XP-2000P Platinum,PSU,ProLab Design,29450,SCL Gaming,2026-12-29,29450,37000,8
 XPower XP-850,PSU,ProLab Design,8200,MDComputers,2026-12-29,8200,8200,8
 ZOTAC GAMING ALLOY mATX Mini Tower Cabinet (Black) ZC-MAB3F-01,Cabinet,Zotac,4499,Green Apple Compunet,2026-12-29,4499,4499,1
 ZOTAC Gaming GeForce RTX 5050 Twin Edge OC 8GB GDDR6 Graphics Card,GPU,ZOTAC,43997,EliteHubs,2026-12-30,43997,43997,1
-ZOTAC Gaming GeForce RTX 5060 AMP 8GB GDDR7,GPU,Zotac,54996,Computech Store,2026-12-29,54996,58273,12
+ZOTAC Gaming GeForce RTX 5060 AMP 8GB GDDR7,GPU,Zotac,54996,Computech Store,2026-12-30,54996,58273,13
 ZOTAC Gaming GeForce RTX 5080 AMP Extreme Infinity 16GB GDDR7 Graphics Card,GPU,ZOTAC,252199,Computech Store,2026-12-30,252199,252199,1
-ZOTAC Gaming GeForce RTX 5090 SOLID OC 32GB GDDR7,GPU,ZOTAC,769999,Computech Store,2026-12-29,769999,769999,11
+ZOTAC Gaming GeForce RTX 5090 SOLID OC 32GB GDDR7,GPU,ZOTAC,769999,Computech Store,2026-12-30,769999,769999,12
 Zebronics Apex Pro Premium Gaming Cabinet White,Cabinet,Zebronics,3489,Green Apple Compunet,2026-12-29,3489,3489,10
 Zebronics Cube Cabinet,Cabinet,Zebronics,3699,Amazon India (GamingNation checked),2026-12-19,3699,3699,1
 Zebronics Mercury Premium Gaming Cabinet (White),Cabinet,Zebronics,3469,Green Apple Compunet,2026-12-30,3469,3469,1
@@ -1368,11 +1368,11 @@ Zebronics ZEB-AIO360VW ARGB Liquid CPU Cooler - White,Cooler,Zebronics,6499,KRG 
 Zebronics ZEB-EA124 24-inch FHD VA Monitor,Monitor,Zebronics,6499,Flipkart,2026-12-29,6499,6499,6
 Zebronics Zeb-Cronus Premium Gaming Cabinet,Cabinet,Zebronics,3349,Green Apple Compunet,2026-12-29,3349,3349,10
 Zion 512GB PCIe Gen4 NVMe SSD,SSD,Zion,8490,Clarion Computers,2026-12-30,8490,8790,4
-Zotac Gaming RTX 5070 Solid OC 12GB GDDR7 Graphics Card,GPU,Zotac,106249,Computech Store,2026-12-29,106249,106249,4
+Zotac Gaming RTX 5070 Solid OC 12GB GDDR7 Graphics Card,GPU,Zotac,106249,Computech Store,2026-12-30,106249,106249,5
 Zotac GeForce RTX 5050 Twin Edge 8GB,GPU,Zotac,49750,KRG Kart,2026-12-29,49750,49750,8
 Zotac GeForce RTX 5070 Ti Solid Core OC White Edition 16GB GDDR7,GPU,Zotac,161960,Green Apple Compunet,2026-12-29,161960,180949,11
 Zotac RTX 5060 Ti Twin Edge 16GB GDDR7 Graphics Card,GPU,Zotac,103990,ModxComputers,2026-12-29,103990,103990,6
-Zotac RTX 5060 Twin Edge OC 8GB GDDR7 Graphics Card,GPU,Zotac,55996,Computech Store,2026-12-29,55996,57490,11
+Zotac RTX 5060 Twin Edge OC 8GB GDDR7 Graphics Card,GPU,Zotac,55996,Computech Store,2026-12-30,55996,57490,12
 Zotac RTX 5070 AMP White Edition 12GB GDDR7 Graphics Card,GPU,Zotac,94900,Green Apple Compunet,2026-12-29,94900,119990,6
 Zotac RTX 5070 Twin Edge OC 12GB GDDR7 Graphics Card (White),GPU,Zotac,77900,Green Apple Compunet,2026-12-29,77900,115990,6
 Zotac RTX 5080 Solid Core OC 16GB GDDR7 Graphics Card,GPU,Zotac,246990,ModxComputers,2026-12-29,246990,257990,6
