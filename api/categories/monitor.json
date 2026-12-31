@@ -1,7 +1,7 @@
 {
  "name": "Tech Verdict India Open PC Price API",
  "license": "MIT",
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "parts": [
   {
    "part": "AOC 22P2T 22-inch FHD Touchscreen Monitor",
@@ -4275,10 +4275,10 @@
    ]
   }
  ],
- "records": 10946,
+ "records": 11273,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1082,
+  "checked_today": 326,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Monitor"

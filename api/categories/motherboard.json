@@ -1,7 +1,7 @@
 {
  "name": "Tech Verdict India Open PC Price API",
  "license": "MIT",
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "parts": [
   {
    "part": "ASRock B650M Pro RS WiFi Motherboard",
@@ -4272,15 +4272,15 @@
    "cheapest_store": "Aadinath Peripherals",
    "cheapest_url": "http://aadinathperipheral.com/product/msi-pro-b760m-e-ddr4-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 7989,
    "highest_recorded_inr": 8269,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Aadinath Peripherals",
      "price_inr": 8269,
-     "day": "2026-12-28",
+     "day": "2026-12-31",
      "url": "http://aadinathperipheral.com/product/msi-pro-b760m-e-ddr4-motherboard/",
      "stock": "in stock"
     }
@@ -4695,10 +4695,10 @@
    ]
   }
  ],
- "records": 10946,
+ "records": 11273,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1082,
+  "checked_today": 326,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Motherboard"

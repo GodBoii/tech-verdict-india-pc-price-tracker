@@ -1,7 +1,7 @@
 {
  "name": "Tech Verdict India Open PC Price API",
  "license": "MIT",
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "parts": [
   {
    "part": "ADATA XPG Levante II 240 ARGB AIO Liquid CPU Cooler (Black)",
@@ -998,19 +998,19 @@
    "brand": "Cooler Master",
    "specs": "AIO liquid, 360mm radiator, ARGB, white",
    "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dwa63e390c/Assets/masterliquid-core-nex-series/large/01-gallary-02.png",
-   "cheapest_inr": 7250,
+   "cheapest_inr": 7900,
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/cooler-master-masterliquid-core-nex-360mm-argb-white-cpu-liquid-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 7250,
    "highest_recorded_inr": 7900,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "SCL Gaming",
-     "price_inr": 7250,
-     "day": "2026-12-28",
+     "price_inr": 7900,
+     "day": "2026-12-31",
      "url": "https://sclgaming.in/product/cooler-master-masterliquid-core-nex-360mm-argb-white-cpu-liquid-cooler/",
      "stock": "in stock"
     }
@@ -1340,15 +1340,15 @@
    "cheapest_store": "PCStudio",
    "cheapest_url": "https://www.pcstudio.in/product/deepcool-ag400-g2-plus-cpu-air-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 2790,
    "highest_recorded_inr": 2790,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "PCStudio",
      "price_inr": 2790,
-     "day": "2026-12-28",
+     "day": "2026-12-31",
      "url": "https://www.pcstudio.in/product/deepcool-ag400-g2-plus-cpu-air-cooler/",
      "stock": "in stock"
     }
@@ -3914,10 +3914,10 @@
    ]
   }
  ],
- "records": 10946,
+ "records": 11273,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1082,
+  "checked_today": 326,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Cooler"
