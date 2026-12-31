@@ -181,15 +181,15 @@
    "cheapest_store": "Connecting Point",
    "cheapest_url": "https://connectingpoint.in/product/amd-ryzen-5-4600g-desktop-processor-6-cores-12-threads-am4-radeon-graphics/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 16550,
    "highest_recorded_inr": 16550,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "Connecting Point",
      "price_inr": 16550,
-     "day": "2026-12-29",
+     "day": "2026-12-31",
      "url": "https://connectingpoint.in/product/amd-ryzen-5-4600g-desktop-processor-6-cores-12-threads-am4-radeon-graphics/",
      "stock": "in stock"
     }
@@ -428,19 +428,19 @@
     "details": "6 cores/12 threads, Zen 3, up to 4.6 GHz, 32MB L3, AM4, no iGPU, OEM tray"
    },
    "image": "https://pub-r2.assets.gearvn.com/website/2026/12/01a2abeb-2ae9-785a-a29f-e8d249c04710-sp-cpu-amd-ryz-5-5600x-1.webp",
-   "cheapest_inr": 11652,
+   "cheapest_inr": 11712,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/amd-ryzen-5-5600x-oem-processor-6-cores-12-threads-max-boost-clock-up-to-46ghz-am4-socket-and-35mb-cache/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 11652,
-   "highest_recorded_inr": 11652,
-   "records": 1,
+   "highest_recorded_inr": 11712,
+   "records": 2,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 11652,
-     "day": "2026-12-30",
+     "price_inr": 11712,
+     "day": "2026-12-31",
      "url": "https://modxcomputers.com/product/amd-ryzen-5-5600x-oem-processor-6-cores-12-threads-max-boost-clock-up-to-46ghz-am4-socket-and-35mb-cache/",
      "stock": "in stock"
     }
@@ -619,15 +619,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/pc-components/processor/amd-ryzen-5-8500g-processor-100-100000931box",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 14216,
    "highest_recorded_inr": 14600,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 14600,
-     "day": "2026-12-29",
+     "day": "2026-12-31",
      "url": "https://www.vedantcomputers.com/pc-components/processor/amd-ryzen-5-8500g-processor-100-100000931box",
      "stock": "in stock"
     }
@@ -1162,19 +1162,19 @@
     "details": "8 cores/16 threads, Zen 5, up to 5.5 GHz, 32MB L3, AM5, iGPU, OEM tray 100-100001404WOF-OEM"
    },
    "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2024/08/amd-ryzen-7-9700x-box.jpg",
-   "cheapest_inr": 24490,
+   "cheapest_inr": 24615,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/amd-ryzen-7-9700x-gaming-processor-oem-pack-no-stock-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 24490,
-   "highest_recorded_inr": 24490,
-   "records": 1,
+   "highest_recorded_inr": 24615,
+   "records": 2,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 24490,
-     "day": "2026-12-30",
+     "price_inr": 24615,
+     "day": "2026-12-31",
      "url": "https://modxcomputers.com/product/amd-ryzen-7-9700x-gaming-processor-oem-pack-no-stock-cooler/",
      "stock": "in stock"
     }
@@ -1568,19 +1568,19 @@
     "details": "16 cores/32 threads, Zen 5 3D V-Cache, up to 5.7 GHz, 128MB L3, AM5, iGPU, OEM tray 100-100000719WOF-OEM (boxed tracked distinct)"
    },
    "image": "https://mbpc.gg/cdn/shop/files/amd-ryzen-9-9950x3d-socket-am5-gaming-desktop-processor-cpu-1.jpg?v=1786474409&width=1946",
-   "cheapest_inr": 63690,
+   "cheapest_inr": 64015,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/amd-ryzen-9-9950x3d-am5-oem-fresh-unit-desktop-processor-57-ghz-16-cores-32-threads/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 63690,
-   "highest_recorded_inr": 63690,
-   "records": 1,
+   "highest_recorded_inr": 64015,
+   "records": 2,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 63690,
-     "day": "2026-12-30",
+     "price_inr": 64015,
+     "day": "2026-12-31",
      "url": "https://modxcomputers.com/product/amd-ryzen-9-9950x3d-am5-oem-fresh-unit-desktop-processor-57-ghz-16-cores-32-threads/",
      "stock": "in stock"
     }
@@ -2561,15 +2561,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/intel-core-i3-12100f-desktop-processor-12m-cache-up-to-4-30ghz-bx8071512100f/",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 10520,
    "highest_recorded_inr": 11190,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 10520,
-     "day": "2026-12-29",
+     "day": "2026-12-31",
      "url": "https://sclgaming.in/product/intel-core-i3-12100f-desktop-processor-12m-cache-up-to-4-30ghz-bx8071512100f/",
      "stock": "in stock"
     }
@@ -3109,19 +3109,19 @@
     "details": "10 cores (6P+4E)/16 threads, up to 4.7 GHz, 20MB cache, LGA1700, UHD 730, OEM tray (14400F tray tracked distinct)"
    },
    "image": "https://www.custompc.gr/wp-content/uploads/2026/02/BX8071514400-1200x1200.webp",
-   "cheapest_inr": 16160,
+   "cheapest_inr": 16243,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/intel-core-i514400-lga1700-desktop-oem-processor-47-ghz-10-cores-16-threads/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 16160,
-   "highest_recorded_inr": 16160,
-   "records": 1,
+   "highest_recorded_inr": 16243,
+   "records": 2,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 16160,
-     "day": "2026-12-30",
+     "price_inr": 16243,
+     "day": "2026-12-31",
      "url": "https://modxcomputers.com/product/intel-core-i514400-lga1700-desktop-oem-processor-47-ghz-10-cores-16-threads/",
      "stock": "in stock"
     }
@@ -3554,15 +3554,15 @@
    "cheapest_store": "The Value Store",
    "cheapest_url": "https://thevaluestore.in/products/intel-core-i7-14700f-14th-gen-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 32025,
    "highest_recorded_inr": 32025,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "The Value Store",
      "price_inr": 32025,
-     "day": "2026-12-29",
+     "day": "2026-12-31",
      "url": "https://thevaluestore.in/products/intel-core-i7-14700f-14th-gen-processor",
      "stock": "in stock"
     }
@@ -4155,10 +4155,10 @@
    ]
   }
  ],
- "records": 11273,
+ "records": 11761,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 326,
+  "checked_today": 814,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "CPU"

@@ -109,15 +109,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/asus-rog-strix-1000g-80-gold-fully-modular-smps/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 15900,
    "highest_recorded_inr": 15900,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 15900,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://greenapplecompunet.com/product/asus-rog-strix-1000g-80-gold-fully-modular-smps/",
      "stock": "in stock"
     }
@@ -229,15 +229,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/asus-tuf-gaming-1000g-1000w-80-plus-gold-atx-3-0-smps/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 16439,
    "highest_recorded_inr": 16439,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 16439,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://greenapplecompunet.com/product/asus-tuf-gaming-1000g-1000w-80-plus-gold-atx-3-0-smps/",
      "stock": "in stock"
     }
@@ -333,15 +333,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/ant-esports-fg550-v2-550w-80gold-full-modular-black-power-supply/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 4400,
    "highest_recorded_inr": 4445,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 4423,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://modxcomputers.com/product/ant-esports-fg550-v2-550w-80gold-full-modular-black-power-supply/",
      "stock": "in stock"
     }
@@ -357,15 +357,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/ant-esports-fg650-force-gold-gaming-power-supply/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 4299,
    "highest_recorded_inr": 4299,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 4299,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://greenapplecompunet.com/product/ant-esports-fg650-force-gold-gaming-power-supply/",
      "stock": "in stock"
     }
@@ -412,15 +412,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/ant_esports_fg_750_80_plus_750w_gold_psu",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 5525,
    "highest_recorded_inr": 5525,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 5525,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://www.theitdepot.com/Hardware/ant_esports_fg_750_80_plus_750w_gold_psu",
      "stock": "in stock"
     }
@@ -588,15 +588,15 @@
    "cheapest_store": "Aadinath Peripherals",
    "cheapest_url": "https://aadinathperipheral.com/product/antec-atom-b650-650w-80-plus-bronze/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 4158,
    "highest_recorded_inr": 4158,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Aadinath Peripherals",
      "price_inr": 4158,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://aadinathperipheral.com/product/antec-atom-b650-650w-80-plus-bronze/",
      "stock": "in stock"
     }
@@ -615,15 +615,15 @@
    "cheapest_store": "Aadinath Peripherals",
    "cheapest_url": "https://aadinathperipheral.com/product/antec-g650-650w-gold-semi-modular/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 5292,
    "highest_recorded_inr": 5799,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Aadinath Peripherals",
      "price_inr": 5292,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://aadinathperipheral.com/product/antec-g650-650w-gold-semi-modular/",
      "stock": "in stock"
     }
@@ -693,19 +693,19 @@
     "details": "1000W, 80 Plus Platinum, ATX 3.1/PCIe 5.1, fully modular, HCG1000-PRO-PLATINUM-ATX3-1"
    },
    "image": "https://img.modxcomputers.com/modx-images/1797327304647-1.avif",
-   "cheapest_inr": 13710,
+   "cheapest_inr": 13780,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/antec-hcg1000-pro-platinum-atx-31-power-supply-psu/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 13710,
-   "highest_recorded_inr": 13710,
-   "records": 1,
+   "highest_recorded_inr": 13780,
+   "records": 2,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 13710,
-     "day": "2026-12-30",
+     "price_inr": 13780,
+     "day": "2026-12-31",
      "url": "https://modxcomputers.com/product/antec-hcg1000-pro-platinum-atx-31-power-supply-psu/",
      "stock": "in stock"
     }
@@ -803,15 +803,15 @@
    "cheapest_store": "Antec India",
    "cheapest_url": "https://antecindia.in/products/antec-csk-pro-atx3-1-850w-power-supply-psu",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 7935,
    "highest_recorded_inr": 7935,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Antec India",
      "price_inr": 7935,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://antecindia.in/products/antec-csk-pro-atx3-1-850w-power-supply-psu",
      "stock": "in stock"
     }
@@ -851,15 +851,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/cooler-master-mwe-450-v2-80-plus-bronze/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 3910,
    "highest_recorded_inr": 3950,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 3930,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://modxcomputers.com/product/cooler-master-mwe-450-v2-80-plus-bronze/",
      "stock": "in stock"
     }
@@ -879,15 +879,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/cooler-master-mwe-550-v3-atx-3-1-80-plus-bronze/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 4498,
    "highest_recorded_inr": 4544,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 4521,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://modxcomputers.com/product/cooler-master-mwe-550-v3-atx-3-1-80-plus-bronze/",
      "stock": "in stock"
     }
@@ -903,15 +903,15 @@
    "cheapest_store": "The IT Gear",
    "cheapest_url": "https://theitgear.com/power-supply/cooler-master-mwe-650-80-plus-bronze-v3-power-supply",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 5211,
    "highest_recorded_inr": 5499,
-   "records": 14,
+   "records": 15,
    "stores": [
     {
      "store": "The IT Gear",
      "price_inr": 5499,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://theitgear.com/power-supply/cooler-master-mwe-650-80-plus-bronze-v3-power-supply",
      "stock": "in stock"
     }
@@ -929,15 +929,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Power_Supply%20(PSU)/cooler_master_mwe_gold_1050_v2_fully_modular_atx3.0__mpe-a501-afcag-3in",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 16750,
    "highest_recorded_inr": 16750,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 16750,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://www.theitdepot.com/Power_Supply%20(PSU)/cooler_master_mwe_gold_1050_v2_fully_modular_atx3.0__mpe-a501-afcag-3in",
      "stock": "in stock"
     }
@@ -953,15 +953,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/cooler-master-mwe-750-v2-750-watt-80-plus-gold-smps/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 8999,
    "highest_recorded_inr": 8999,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 8999,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://greenapplecompunet.com/product/cooler-master-mwe-750-v2-750-watt-80-plus-gold-smps/",
      "stock": "in stock"
     }
@@ -1051,15 +1051,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/corsair-cx550-80-plus-bronze-smps/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 3999,
    "highest_recorded_inr": 3999,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 3999,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://computechstore.in/product/corsair-cx550-80-plus-bronze-smps/",
      "stock": "in stock"
     }
@@ -1075,15 +1075,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/corsair-cx650-650-watt-80-plus-bronze/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 5282,
    "highest_recorded_inr": 5456,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 5309,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://modxcomputers.com/product/corsair-cx650-650-watt-80-plus-bronze/",
      "stock": "in stock"
     }
@@ -1099,15 +1099,15 @@
    "cheapest_store": "Aadinath Peripherals",
    "cheapest_url": "https://aadinathperipheral.com/product/corsair-cx750-750w-80-plus-bronze/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 6014,
    "highest_recorded_inr": 6049,
-   "records": 13,
+   "records": 14,
    "stores": [
     {
      "store": "Aadinath Peripherals",
      "price_inr": 6049,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://aadinathperipheral.com/product/corsair-cx750-750w-80-plus-bronze/",
      "stock": "in stock"
     }
@@ -1123,15 +1123,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/hx1000i-1000-watt-fully-modular-80-plus-platinum-atx3-1",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 24950,
    "highest_recorded_inr": 24950,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 24950,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://bitkart.com/products/hx1000i-1000-watt-fully-modular-80-plus-platinum-atx3-1",
      "stock": "in stock"
     }
@@ -1195,15 +1195,15 @@
    "cheapest_store": "Aadinath Peripherals",
    "cheapest_url": "https://aadinathperipheral.com/product/corsair-rm1000e-1000w-gold-fully/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 15120,
    "highest_recorded_inr": 15120,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Aadinath Peripherals",
      "price_inr": 15120,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://aadinathperipheral.com/product/corsair-rm1000e-1000w-gold-fully/",
      "stock": "in stock"
     }
@@ -1254,15 +1254,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/corsair-rm1200e-1200-watt-80-plus-gold-atx-31-fully-modular-power-supply",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 18990,
    "highest_recorded_inr": 18990,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 18990,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://shop.clarioncomputers.in/product/corsair-rm1200e-1200-watt-80-plus-gold-atx-31-fully-modular-power-supply",
      "stock": "in stock"
     }
@@ -1278,15 +1278,15 @@
    "cheapest_store": "Aadinath Peripherals",
    "cheapest_url": "https://aadinathperipheral.com/product/corsair-rm650e-650w-gold-fully/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 8799,
    "highest_recorded_inr": 8859,
-   "records": 13,
+   "records": 14,
    "stores": [
     {
      "store": "Aadinath Peripherals",
      "price_inr": 8859,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://aadinathperipheral.com/product/corsair-rm650e-650w-gold-fully/",
      "stock": "in stock"
     }
@@ -1352,15 +1352,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/corsair-rm750x-750w-80-plus-gold-fully-modular-atx-3-1-power-supply-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 10890,
    "highest_recorded_inr": 10890,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 10890,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://greenapplecompunet.com/product/corsair-rm750x-750w-80-plus-gold-fully-modular-atx-3-1-power-supply-black/",
      "stock": "in stock"
     }
@@ -1559,15 +1559,15 @@
    "cheapest_store": "Gamesncomps",
    "cheapest_url": "https://gamesncomps.com/product/deepcool-gamer-storm-pn1000m-gold-atx-3-1-fully-modular-smps/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 12999,
    "highest_recorded_inr": 12999,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Gamesncomps",
      "price_inr": 12999,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://gamesncomps.com/product/deepcool-gamer-storm-pn1000m-gold-atx-3-1-fully-modular-smps/",
      "stock": "in stock"
     }
@@ -1609,15 +1609,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/deepcool-gamer-storm-pn850d-850w-80-plus-gold-certified-non-modular-atx-31-power-supply",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 8490,
    "highest_recorded_inr": 8490,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 8490,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://shop.clarioncomputers.in/product/deepcool-gamer-storm-pn850d-850w-80-plus-gold-certified-non-modular-atx-31-power-supply",
      "stock": "in stock"
     }
@@ -1666,15 +1666,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/deepcool-pl550d-atx-3-0-550-watt-80-plus-bronze/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 4106,
    "highest_recorded_inr": 4148,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 4127,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://modxcomputers.com/product/deepcool-pl550d-atx-3-0-550-watt-80-plus-bronze/",
      "stock": "in stock"
     }
@@ -1690,15 +1690,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/deepcool-pl650d-atx-3-0-650-watt-80-plus-bronze/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 4650,
    "highest_recorded_inr": 4940,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 4915,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://modxcomputers.com/product/deepcool-pl650d-atx-3-0-650-watt-80-plus-bronze/",
      "stock": "in stock"
     }
@@ -1766,15 +1766,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/cooler-master-elite-gold-1000w-80-plus-gold-certified-1000-watt-atx-31-fully-modular-power-supply",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 13900,
    "highest_recorded_inr": 13900,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 13900,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://shop.clarioncomputers.in/product/cooler-master-elite-gold-1000w-80-plus-gold-certified-1000-watt-atx-31-fully-modular-power-supply",
      "stock": "in stock"
     }
@@ -1935,15 +1935,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/deepcool-gamer-storm-pn750d-80-plus-gold-750-watt-atx-3-1-non-modular/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 6850,
    "highest_recorded_inr": 6920,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 6885,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://modxcomputers.com/product/deepcool-gamer-storm-pn750d-80-plus-gold-750-watt-atx-3-1-non-modular/",
      "stock": "in stock"
     }
@@ -2063,15 +2063,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/gigabyte-p550ss-ice-atx-3-0-550-watt-80-plus-silver/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 3910,
    "highest_recorded_inr": 3950,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 3930,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://modxcomputers.com/product/gigabyte-p550ss-ice-atx-3-0-550-watt-80-plus-silver/",
      "stock": "in stock"
     }
@@ -2139,15 +2139,15 @@
    "cheapest_store": "Gamesncomps",
    "cheapest_url": "https://gamesncomps.com/product/gigabyte-1000-watts-ud1000gm-pg5-80-plus-gold-power-supply/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 12999,
    "highest_recorded_inr": 12999,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Gamesncomps",
      "price_inr": 12999,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://gamesncomps.com/product/gigabyte-1000-watts-ud1000gm-pg5-80-plus-gold-power-supply/",
      "stock": "in stock"
     }
@@ -2196,15 +2196,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/gigabyte-ud750gm-750w-power-supply/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 7849,
    "highest_recorded_inr": 8200,
-   "records": 13,
+   "records": 14,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 7849,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://www.ezpzsolutions.in/gigabyte-ud750gm-750w-power-supply/",
      "stock": "in stock"
     }
@@ -2437,15 +2437,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/msi-mag-a1000gls-pcie5-80-plus-gold-full-modular-/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 14690,
    "highest_recorded_inr": 14840,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 14765,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://modxcomputers.com/product/msi-mag-a1000gls-pcie5-80-plus-gold-full-modular-/",
      "stock": "in stock"
     }
@@ -2461,15 +2461,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/msi-mag-a850gl-white-pcie5-850-watt-atx-31-80-plus-gold-certified-power-supply",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 10990,
    "highest_recorded_inr": 11318,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 10990,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://shop.clarioncomputers.in/product/msi-mag-a850gl-white-pcie5-850-watt-atx-31-80-plus-gold-certified-power-supply",
      "stock": "in stock"
     }
@@ -2489,15 +2489,15 @@
    "cheapest_store": "Aadinath Peripherals",
    "cheapest_url": "https://aadinathperipheral.com/product/msi-mag-a850gn-pcie5-850w-power/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 8688,
    "highest_recorded_inr": 8688,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Aadinath Peripherals",
      "price_inr": 8688,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://aadinathperipheral.com/product/msi-mag-a850gn-pcie5-850w-power/",
      "stock": "in stock"
     }
@@ -2539,15 +2539,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/msi-a1250gl-1250w-80-plus-gold-fully-modular-atx-3-1-psu-bitkart",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 19990,
    "highest_recorded_inr": 19990,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 19990,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://bitkart.com/products/msi-a1250gl-1250w-80-plus-gold-fully-modular-atx-3-1-psu-bitkart",
      "stock": "in stock"
     }
@@ -2563,15 +2563,15 @@
    "cheapest_store": "Aadinath Peripherals",
    "cheapest_url": "https://aadinathperipheral.com/product/msi-mag-a500n-h-500w-power-supply/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 3188,
    "highest_recorded_inr": 3188,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Aadinath Peripherals",
      "price_inr": 3188,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://aadinathperipheral.com/product/msi-mag-a500n-h-500w-power-supply/",
      "stock": "in stock"
     }
@@ -2587,15 +2587,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/msi-mag-a550bn-550watt-80-plus-bronze-desktop-power-supply",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 3627,
    "highest_recorded_inr": 4049,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 4049,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://shop.clarioncomputers.in/product/msi-mag-a550bn-550watt-80-plus-bronze-desktop-power-supply",
      "stock": "in stock"
     }
@@ -2611,15 +2611,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/msi-mag-a650bn-650-watt-80-plus-bronze-smps/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 4800,
    "highest_recorded_inr": 4800,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 4800,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://comzone.in/product/msi-mag-a650bn-650-watt-80-plus-bronze-smps/",
      "stock": "in stock"
     }
@@ -2635,15 +2635,15 @@
    "cheapest_store": "Avika Retails",
    "cheapest_url": "https://avikaretails.in/product/msi-mag-a750bn-750w-80-plus-bronze-psu/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 6249,
    "highest_recorded_inr": 6249,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "Avika Retails",
      "price_inr": 6249,
-     "day": "2026-12-28",
+     "day": "2026-12-31",
      "url": "https://avikaretails.in/product/msi-mag-a750bn-750w-80-plus-bronze-psu/",
      "stock": "in stock"
     }
@@ -2664,15 +2664,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/msi-mag-a750gl-pcie-5-1-atx-3-1-750-watt-80-plus-gold-fully-modular/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 8810,
    "highest_recorded_inr": 8900,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 8855,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://modxcomputers.com/product/msi-mag-a750gl-pcie-5-1-atx-3-1-750-watt-80-plus-gold-fully-modular/",
      "stock": "in stock"
     }
@@ -2688,15 +2688,15 @@
    "cheapest_store": "Aadinath Peripherals",
    "cheapest_url": "https://aadinathperipheral.com/product/msi-mag-a750gn-pcie5-750w-power/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 7438,
    "highest_recorded_inr": 7438,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Aadinath Peripherals",
      "price_inr": 7438,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://aadinathperipheral.com/product/msi-mag-a750gn-pcie5-750w-power/",
      "stock": "in stock"
     }
@@ -2712,15 +2712,15 @@
    "cheapest_store": "Aadinath Peripherals",
    "cheapest_url": "https://aadinathperipheral.com/product/msi-mag-a850gl-pcie5-850w-power/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 9875,
    "highest_recorded_inr": 9875,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Aadinath Peripherals",
      "price_inr": 9875,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://aadinathperipheral.com/product/msi-mag-a850gl-pcie5-850w-power/",
      "stock": "in stock"
     }
@@ -2736,15 +2736,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/smps/products/msi-meg-ai1300p-1300w-80-plus-platinum-fully-modular-pcie5-psu-bitkart",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 30900,
    "highest_recorded_inr": 30900,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 30900,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://bitkart.com/collections/smps/products/msi-meg-ai1300p-1300w-80-plus-platinum-fully-modular-pcie5-psu-bitkart",
      "stock": "in stock"
     }
@@ -2792,15 +2792,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/cooler-master-mwe-gold-1250-v2-atx-31-1250-watt-80-plus-gold-certified-power-supply",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 19890,
    "highest_recorded_inr": 19890,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 19890,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://shop.clarioncomputers.in/product/cooler-master-mwe-gold-1250-v2-atx-31-1250-watt-80-plus-gold-certified-power-supply",
      "stock": "in stock"
     }
@@ -2842,15 +2842,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/c1000-1000w-80-plus-gold-fully-modular-atx-3-1-power-supply-bitkart",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 18990,
    "highest_recorded_inr": 18990,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 18990,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://bitkart.com/products/c1000-1000w-80-plus-gold-fully-modular-atx-3-1-power-supply-bitkart",
      "stock": "in stock"
     }
@@ -3187,15 +3187,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/corsair-rm750e-atx-31-gold-fully-modular-smps/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 9790,
    "highest_recorded_inr": 9890,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 9840,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://modxcomputers.com/product/corsair-rm750e-atx-31-gold-fully-modular-smps/",
      "stock": "in stock"
     }
@@ -3487,15 +3487,15 @@
    "cheapest_store": "ADS Store",
    "cheapest_url": "https://adsstore.in/product/silverstone-da750-gold-80-plus-gold-750w-fully-modular-atx-power-supply/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 7899,
    "highest_recorded_inr": 7899,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "ADS Store",
      "price_inr": 7899,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://adsstore.in/product/silverstone-da750-gold-80-plus-gold-750w-fully-modular-atx-power-supply/",
      "stock": "in stock"
     }
@@ -3515,15 +3515,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/smart-bx3-650w-80-plus-bronze-atx-3-1-power-supply",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 5400,
    "highest_recorded_inr": 5490,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 5490,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://bitkart.com/products/smart-bx3-650w-80-plus-bronze-atx-3-1-power-supply",
      "stock": "in stock"
     }
@@ -3615,15 +3615,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/asus-tuf-gaming-1200g-1200-watt-80-plus-gold-smps/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 19890,
    "highest_recorded_inr": 20600,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 19890,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://greenapplecompunet.com/product/asus-tuf-gaming-1200g-1200-watt-80-plus-gold-smps/",
      "stock": "in stock"
     }
@@ -3747,15 +3747,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/thermaltake-smart-bx1-750-watt-80-plus-bronze-certified-power-supply",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 5690,
    "highest_recorded_inr": 5690,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 5690,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://shop.clarioncomputers.in/product/thermaltake-smart-bx1-750-watt-80-plus-bronze-certified-power-supply",
      "stock": "in stock"
     }
@@ -3880,15 +3880,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/thermaltake-toughpower-gf-a3-1050-white-1050-watt-80-plus-gold-atx-31-power-supply",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 14290,
    "highest_recorded_inr": 15850,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 14290,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://shop.clarioncomputers.in/product/thermaltake-toughpower-gf-a3-1050-white-1050-watt-80-plus-gold-atx-31-power-supply",
      "stock": "in stock"
     }
@@ -3908,15 +3908,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/thermaltake-toughpower-gf3-a3-1200-watt-80-plus-gold-atx-3-0-smps/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 13800,
    "highest_recorded_inr": 14659,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 14659,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://greenapplecompunet.com/product/thermaltake-toughpower-gf3-a3-1200-watt-80-plus-gold-atx-3-0-smps/",
      "stock": "in stock"
     }
@@ -3932,15 +3932,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/thermaltake-toughpower-gf-a3-750-watt-80-plus-gold-certified-full-modular-power-supply",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 7990,
    "highest_recorded_inr": 8490,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 7990,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://shop.clarioncomputers.in/product/thermaltake-toughpower-gf-a3-750-watt-80-plus-gold-certified-full-modular-power-supply",
      "stock": "in stock"
     }
@@ -3956,15 +3956,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/thermaltake-toughpower-gfa3-850w-white-80-plus-gold-fully-modular-atx-3-1-psu-bitkart",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 10990,
    "highest_recorded_inr": 10990,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 10990,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://bitkart.com/products/thermaltake-toughpower-gfa3-850w-white-80-plus-gold-fully-modular-atx-3-1-psu-bitkart",
      "stock": "in stock"
     }
@@ -4279,10 +4279,10 @@
    ]
   }
  ],
- "records": 11273,
+ "records": 11761,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 326,
+  "checked_today": 814,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "PSU"
