@@ -1,10 +1,10 @@
 {
  "summary": {
-  "date": "2026-12-30",
-  "attempted": 609,
-  "verified": 190,
-  "skipped": 203,
-  "failed": 216,
+  "date": "2026-12-31",
+  "attempted": 687,
+  "verified": 176,
+  "skipped": 224,
+  "failed": 287,
   "dry_run": false,
   "by_store": {
    "Amazon India (GamingNation checked)": {
@@ -19,65 +19,47 @@
     "skipped": 1,
     "failed": 0
    },
-   "Aadinath Peripherals": {
-    "attempted": 11,
-    "verified": 10,
-    "skipped": 0,
-    "failed": 1
-   },
    "Avika Retails": {
-    "attempted": 9,
+    "attempted": 8,
     "verified": 0,
     "skipped": 0,
-    "failed": 9
+    "failed": 8
    },
    "Bitkart": {
-    "attempted": 2,
+    "attempted": 5,
     "verified": 0,
-    "skipped": 2,
+    "skipped": 5,
     "failed": 0
    },
    "Clarion Computers": {
-    "attempted": 11,
+    "attempted": 12,
     "verified": 0,
-    "skipped": 9,
+    "skipped": 10,
     "failed": 2
    },
    "EliteHubs": {
-    "attempted": 15,
+    "attempted": 17,
     "verified": 0,
-    "skipped": 15,
-    "failed": 0
-   },
-   "MDComputers": {
-    "attempted": 191,
-    "verified": 126,
-    "skipped": 65,
+    "skipped": 17,
     "failed": 0
    },
    "ModxComputers": {
-    "attempted": 126,
-    "verified": 53,
-    "skipped": 73,
+    "attempted": 74,
+    "verified": 0,
+    "skipped": 74,
     "failed": 0
    },
    "PCStudio": {
-    "attempted": 27,
+    "attempted": 20,
     "verified": 0,
     "skipped": 0,
-    "failed": 27
-   },
-   "PrimeABGB": {
-    "attempted": 24,
-    "verified": 0,
-    "skipped": 4,
     "failed": 20
    },
-   "SCL Gaming": {
-    "attempted": 112,
+   "PrimeABGB": {
+    "attempted": 142,
     "verified": 0,
-    "skipped": 0,
-    "failed": 112
+    "skipped": 4,
+    "failed": 138
    },
    "SMC International": {
     "attempted": 3,
@@ -90,12 +72,6 @@
     "verified": 0,
     "skipped": 9,
     "failed": 0
-   },
-   "Connecting Point": {
-    "attempted": 1,
-    "verified": 0,
-    "skipped": 0,
-    "failed": 1
    },
    "Croma": {
     "attempted": 1,
@@ -122,28 +98,40 @@
     "failed": 0
    },
    "Green Apple Compunet": {
-    "attempted": 7,
+    "attempted": 13,
     "verified": 0,
-    "skipped": 5,
+    "skipped": 11,
     "failed": 2
    },
    "ITGadgetsOnline": {
-    "attempted": 1,
-    "verified": 0,
-    "skipped": 1,
-    "failed": 0
-   },
-   "KRG Kart": {
-    "attempted": 18,
-    "verified": 0,
-    "skipped": 0,
-    "failed": 18
-   },
-   "Mehta Brothers": {
     "attempted": 3,
     "verified": 0,
     "skipped": 3,
     "failed": 0
+   },
+   "KRG Kart": {
+    "attempted": 10,
+    "verified": 0,
+    "skipped": 0,
+    "failed": 10
+   },
+   "MDComputers": {
+    "attempted": 207,
+    "verified": 141,
+    "skipped": 66,
+    "failed": 0
+   },
+   "Mehta Brothers": {
+    "attempted": 2,
+    "verified": 0,
+    "skipped": 2,
+    "failed": 0
+   },
+   "SCL Gaming": {
+    "attempted": 96,
+    "verified": 0,
+    "skipped": 0,
+    "failed": 96
    },
    "The IT Gear": {
     "attempted": 1,
@@ -158,20 +146,32 @@
     "failed": 3
    },
    "TheITDepot": {
-    "attempted": 11,
-    "verified": 0,
+    "attempted": 19,
+    "verified": 8,
     "skipped": 6,
     "failed": 5
    },
    "Vedant Computers": {
-    "attempted": 13,
+    "attempted": 14,
+    "verified": 9,
+    "skipped": 5,
+    "failed": 0
+   },
+   "Easyshoppi": {
+    "attempted": 1,
     "verified": 0,
+    "skipped": 1,
+    "failed": 0
+   },
+   "Uniq InfoTech": {
+    "attempted": 12,
+    "verified": 12,
     "skipped": 0,
-    "failed": 13
+    "failed": 0
    },
    "Vishal Peripherals": {
-    "attempted": 1,
-    "verified": 1,
+    "attempted": 6,
+    "verified": 6,
     "skipped": 0,
     "failed": 0
    }
@@ -179,15 +179,15 @@
   "reasons": {
    "no_product_url": 66,
    "blocked_source": 1,
-   "verified": 190,
-   "fetch_error:ValueError": 3,
-   "http_403": 21,
-   "domain_circuit_open": 175,
-   "out_of_stock": 121,
+   "http_403": 16,
+   "domain_circuit_open": 252,
+   "out_of_stock": 135,
    "http_404": 8,
    "bot_wall": 3,
-   "title_mismatch": 11,
+   "title_mismatch": 18,
    "manual_only_marketplace": 4,
+   "fetch_error:ValueError": 2,
+   "verified": 176,
    "no_structured_price": 6
   }
  },
@@ -215,77 +215,6 @@
    "last_price": 39899,
    "status": "skipped",
    "reason": "blocked_source"
-  },
-  {
-   "part": "Antec Atom B650 650W 80 Plus Bronze",
-   "source": "Aadinath Peripherals",
-   "last_day": "2026-12-28",
-   "last_price": 4158,
-   "status": "verified",
-   "price": 4158,
-   "method": "json_ld"
-  },
-  {
-   "part": "Corsair CX750 750W Bronze",
-   "source": "Aadinath Peripherals",
-   "last_day": "2026-12-28",
-   "last_price": 6049,
-   "status": "verified",
-   "price": 6049,
-   "method": "json_ld"
-  },
-  {
-   "part": "Corsair RM1000e",
-   "source": "Aadinath Peripherals",
-   "last_day": "2026-12-28",
-   "last_price": 15120,
-   "status": "verified",
-   "price": 15120,
-   "method": "json_ld"
-  },
-  {
-   "part": "MAG A850GN PCIE5 Gold ATX 3.1",
-   "source": "Aadinath Peripherals",
-   "last_day": "2026-12-28",
-   "last_price": 8688,
-   "status": "verified",
-   "price": 8688,
-   "method": "json_ld"
-  },
-  {
-   "part": "MSI B760M Gaming Plus WiFi DDR5",
-   "source": "Aadinath Peripherals",
-   "last_day": "2026-12-28",
-   "last_price": 17199,
-   "status": "verified",
-   "price": 17199,
-   "method": "json_ld"
-  },
-  {
-   "part": "MSI MAG A750GN PCIE5 750W Gold",
-   "source": "Aadinath Peripherals",
-   "last_day": "2026-12-28",
-   "last_price": 7438,
-   "status": "verified",
-   "price": 7438,
-   "method": "json_ld"
-  },
-  {
-   "part": "MSI MAG A850GL PCIE5",
-   "source": "Aadinath Peripherals",
-   "last_day": "2026-12-28",
-   "last_price": 9875,
-   "status": "verified",
-   "price": 9875,
-   "method": "json_ld"
-  },
-  {
-   "part": "MSI PRO B760M-E DDR4",
-   "source": "Aadinath Peripherals",
-   "last_day": "2026-12-28",
-   "last_price": 8269,
-   "status": "failed",
-   "reason": "fetch_error:ValueError"
   },
   {
    "part": "Ant Esports RB650 650W Bronze",
@@ -340,14 +269,6 @@
    "source": "Avika Retails",
    "last_day": "2026-12-28",
    "last_price": 7384,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
-   "part": "MSI MAG A750BN PCIE5 750W Bronze",
-   "source": "Avika Retails",
-   "last_day": "2026-12-28",
-   "last_price": 6249,
    "status": "failed",
    "reason": "domain_circuit_open"
   },
@@ -439,15 +360,6 @@
    "method": "shopify_json"
   },
   {
-   "part": "P1000G Gold ATX 3.1",
-   "source": "MDComputers",
-   "last_day": "2026-12-28",
-   "last_price": 10699,
-   "status": "verified",
-   "price": 11999,
-   "method": "json_ld"
-  },
-  {
    "part": "Ant Esports 411 Air 4F, 4 ARGB Fans, ATX Mid Tower Cabinet (Black)",
    "source": "ModxComputers",
    "last_day": "2026-12-28",
@@ -472,14 +384,6 @@
    "reason": "http_403"
   },
   {
-   "part": "BenQ GW2283 21.5-inch FHD 60Hz IPS Monitor",
-   "source": "PCStudio",
-   "last_day": "2026-12-28",
-   "last_price": 7500,
-   "status": "failed",
-   "reason": "http_403"
-  },
-  {
    "part": "BenQ Zowie XL2566X Plus 24.5in Fast TN 400Hz",
    "source": "PCStudio",
    "last_day": "2026-12-28",
@@ -493,45 +397,13 @@
    "last_day": "2026-12-28",
    "last_price": 11600,
    "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
-   "part": "Corsair Vengeance 128GB (2x64GB) DDR5-6000 CL40",
-   "source": "PCStudio",
-   "last_day": "2026-12-28",
-   "last_price": 237500,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
-   "part": "DeepCool AG400 G2 Plus",
-   "source": "PCStudio",
-   "last_day": "2026-12-28",
-   "last_price": 2790,
-   "status": "failed",
-   "reason": "domain_circuit_open"
+   "reason": "http_403"
   },
   {
    "part": "Dell Alienware AW2525HM 24.5in FHD IPS 320Hz",
    "source": "PCStudio",
    "last_day": "2026-12-28",
    "last_price": 19300,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
-   "part": "Gigabyte X870E AERO X3D Dark Wood",
-   "source": "PCStudio",
-   "last_day": "2026-12-28",
-   "last_price": 46900,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
-   "part": "MSI MAG 321UP QD-OLED X24 31.5-inch 4K UHD 240Hz QD-OLED Gaming Monitor",
-   "source": "PCStudio",
-   "last_day": "2026-12-28",
-   "last_price": 92900,
    "status": "failed",
    "reason": "domain_circuit_open"
   },
@@ -552,14 +424,6 @@
    "reason": "domain_circuit_open"
   },
   {
-   "part": "Phanteks XT View D-RGB E-ATX White Cabinet",
-   "source": "PCStudio",
-   "last_day": "2026-12-28",
-   "last_price": 8900,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
    "part": "Dahua C800A 960GB SATA SSD",
    "source": "PrimeABGB",
    "last_day": "2026-12-28",
@@ -568,47 +432,12 @@
    "reason": "http_404"
   },
   {
-   "part": "Cooler Master MasterLiquid Core NEX 360mm ARGB White CPU Liquid Cooler",
-   "source": "SCL Gaming",
-   "last_day": "2026-12-28",
-   "last_price": 7250,
-   "status": "failed",
-   "reason": "http_403"
-  },
-  {
    "part": "MSI MAG 32C6X 31.5-inch FHD 250Hz VA Curved Gaming Monitor",
    "source": "SMC International",
    "last_day": "2026-12-28",
    "last_price": 18999,
    "status": "failed",
    "reason": "bot_wall"
-  },
-  {
-   "part": "Antec G650 650W Gold",
-   "source": "Aadinath Peripherals",
-   "last_day": "2026-12-29",
-   "last_price": 5292,
-   "status": "verified",
-   "price": 5292,
-   "method": "json_ld"
-  },
-  {
-   "part": "Corsair RM650e 650W Gold",
-   "source": "Aadinath Peripherals",
-   "last_day": "2026-12-29",
-   "last_price": 8859,
-   "status": "verified",
-   "price": 8859,
-   "method": "json_ld"
-  },
-  {
-   "part": "MSI MAG A500N-H 500W",
-   "source": "Aadinath Peripherals",
-   "last_day": "2026-12-29",
-   "last_price": 3188,
-   "status": "verified",
-   "price": 3188,
-   "method": "json_ld"
   },
   {
    "part": "Samsung Odyssey G5 27in QHD 165Hz",
@@ -643,16 +472,6 @@
    "seen_price": 19390
   },
   {
-   "part": "ASRock Intel Arc B580 Challenger OC 12GB",
-   "source": "Clarion Computers",
-   "last_day": "2026-12-29",
-   "last_price": 42990,
-   "status": "skipped",
-   "reason": "out_of_stock",
-   "method": "json_ld",
-   "seen_price": 42990
-  },
-  {
    "part": "Dell SE2425HG 23.8-inch FHD 200Hz IPS Gaming Monitor",
    "source": "Clarion Computers",
    "last_day": "2026-12-29",
@@ -680,7 +499,7 @@
    "status": "skipped",
    "reason": "out_of_stock",
    "method": "json_ld",
-   "seen_price": 29990
+   "seen_price": 27990
   },
   {
    "part": "TUF Gaming 850G",
@@ -785,17 +604,6 @@
    "seen_price": 56499
   },
   {
-   "part": "RTX 5060 8GB (lowest tracked)",
-   "source": "Computech Store",
-   "last_day": "2026-12-29",
-   "last_price": 54499,
-   "status": "skipped",
-   "reason": "title_mismatch",
-   "method": "json_ld",
-   "seen_price": 54499,
-   "page_title": "MSI GeForce RTX 5060 8G SHADOW 2X OC Graphics Card"
-  },
-  {
    "part": "Sapphire Nitro+ Radeon RX 7900 XTX Vapor-X OC 24GB",
    "source": "Computech Store",
    "last_day": "2026-12-29",
@@ -804,14 +612,6 @@
    "reason": "out_of_stock",
    "method": "json_ld",
    "seen_price": 104499
-  },
-  {
-   "part": "AMD Ryzen 5 4600G",
-   "source": "Connecting Point",
-   "last_day": "2026-12-29",
-   "last_price": 16550,
-   "status": "failed",
-   "reason": "http_403"
   },
   {
    "part": "Lenovo L24-4C",
@@ -1036,68 +836,12 @@
    "seen_price": 116950
   },
   {
-   "part": "AARVEX AX950 Pro 128GB M.2 NVMe SSD",
-   "source": "KRG Kart",
-   "last_day": "2026-12-29",
-   "last_price": 2599,
-   "status": "failed",
-   "reason": "http_403"
-  },
-  {
-   "part": "AARVEX AX950 Pro 1TB M.2 NVMe SSD",
-   "source": "KRG Kart",
-   "last_day": "2026-12-29",
-   "last_price": 14279,
-   "status": "failed",
-   "reason": "http_403"
-  },
-  {
-   "part": "AARVEX AX950 Pro 256GB M.2 NVMe SSD",
-   "source": "KRG Kart",
-   "last_day": "2026-12-29",
-   "last_price": 4229,
-   "status": "failed",
-   "reason": "http_403"
-  },
-  {
-   "part": "AARVEX AX950 Pro 2TB M.2 NVMe SSD",
-   "source": "KRG Kart",
-   "last_day": "2026-12-29",
-   "last_price": 23549,
-   "status": "failed",
-   "reason": "http_403"
-  },
-  {
-   "part": "AARVEX AX950 Pro 512GB M.2 NVMe SSD",
-   "source": "KRG Kart",
-   "last_day": "2026-12-29",
-   "last_price": 7449,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
-   "part": "AARVEX AX950 Pro 512GB SATA SSD",
-   "source": "KRG Kart",
-   "last_day": "2026-12-29",
-   "last_price": 4549,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
-   "part": "AARVEX Radeon RX 550 4GB GDDR5",
-   "source": "KRG Kart",
-   "last_day": "2026-12-29",
-   "last_price": 11919,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
    "part": "AARVEX Standard 16GB (1x16GB) DDR4-2666 Desktop RAM",
    "source": "KRG Kart",
    "last_day": "2026-12-29",
    "last_price": 7905,
    "status": "failed",
-   "reason": "domain_circuit_open"
+   "reason": "http_403"
   },
   {
    "part": "AARVEX X-Savvy 16GB (1x16GB) DDR4-3200 Desktop RAM",
@@ -1105,7 +849,7 @@
    "last_day": "2026-12-29",
    "last_price": 8450,
    "status": "failed",
-   "reason": "domain_circuit_open"
+   "reason": "http_403"
   },
   {
    "part": "AARVEX X-Savvy 8GB DDR4-3200 Desktop RAM",
@@ -1113,7 +857,7 @@
    "last_day": "2026-12-29",
    "last_price": 4399,
    "status": "failed",
-   "reason": "domain_circuit_open"
+   "reason": "http_403"
   },
   {
    "part": "AMD Ryzen 5 5500GT Desktop Processor with CPU Cooler",
@@ -1121,7 +865,7 @@
    "last_day": "2026-12-29",
    "last_price": 14650,
    "status": "failed",
-   "reason": "domain_circuit_open"
+   "reason": "http_403"
   },
   {
    "part": "AOC 24B36X 23.8-inch FHD 144Hz IPS Gaming Monitor",
@@ -1172,23 +916,6 @@
    "reason": "domain_circuit_open"
   },
   {
-   "part": "Zotac GeForce RTX 5050 Twin Edge 8GB",
-   "source": "KRG Kart",
-   "last_day": "2026-12-29",
-   "last_price": 49750,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
-   "part": "3200D RS ARGB",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 6350,
-   "status": "verified",
-   "price": 6350,
-   "method": "json_ld"
-  },
-  {
    "part": "980 1TB",
    "source": "MDComputers",
    "last_day": "2026-12-29",
@@ -1207,42 +934,6 @@
    "reason": "out_of_stock",
    "method": "json_ld",
    "seen_price": 19460
-  },
-  {
-   "part": "ADATA Legend 800 2TB NVMe Gen4 SSD",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 28640,
-   "status": "verified",
-   "price": 28640,
-   "method": "json_ld"
-  },
-  {
-   "part": "ADATA Legend 960 2TB NVMe Gen4",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 36140,
-   "status": "verified",
-   "price": 36140,
-   "method": "json_ld"
-  },
-  {
-   "part": "ADATA Legend 960 Max 1TB NVMe Gen4 SSD",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 21740,
-   "status": "verified",
-   "price": 21980,
-   "method": "json_ld"
-  },
-  {
-   "part": "ADATA Ultimate SU800 512GB SATA SSD",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 9380,
-   "status": "verified",
-   "price": 9380,
-   "method": "json_ld"
   },
   {
    "part": "ADATA XPG Lancer Blade RGB 32GB (2x16GB) DDR5-6400 CL32 Black",
@@ -1265,114 +956,6 @@
    "seen_price": 73280
   },
   {
-   "part": "ADATA XPG Spectrix S65G 1000GB NVMe Gen4 SSD",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 19899,
-   "status": "verified",
-   "price": 19890,
-   "method": "json_ld"
-  },
-  {
-   "part": "ADATA XPG Spectrix S65G 500GB NVMe Gen4 SSD",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 11199,
-   "status": "verified",
-   "price": 11190,
-   "method": "json_ld"
-  },
-  {
-   "part": "AMD Ryzen 5 3400G Processor with Radeon RX Vega 11 Graphics",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 8849,
-   "status": "verified",
-   "price": 8849,
-   "method": "json_ld"
-  },
-  {
-   "part": "AMD Ryzen 5 5500F Processor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 10000,
-   "status": "verified",
-   "price": 10000,
-   "method": "json_ld"
-  },
-  {
-   "part": "AMD Ryzen 5 5600",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 13079,
-   "status": "verified",
-   "price": 13079,
-   "method": "json_ld"
-  },
-  {
-   "part": "AMD Ryzen 5 5600GT Processor with Radeon Graphics",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 20800,
-   "status": "verified",
-   "price": 21350,
-   "method": "json_ld"
-  },
-  {
-   "part": "AMD Ryzen 5 7500X3D Open Box OEM Processor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 24899,
-   "status": "verified",
-   "price": 24899,
-   "method": "json_ld"
-  },
-  {
-   "part": "AMD Ryzen 7 7700X3D Processor with Radeon Graphics",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 35600,
-   "status": "verified",
-   "price": 35600,
-   "method": "json_ld"
-  },
-  {
-   "part": "AMD Ryzen 7 7800X3D",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 38600,
-   "status": "verified",
-   "price": 38600,
-   "method": "json_ld"
-  },
-  {
-   "part": "AMD Ryzen 7 9800X3D",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 45600,
-   "status": "verified",
-   "price": 45600,
-   "method": "json_ld"
-  },
-  {
-   "part": "AMD Ryzen 9 9950X3D2 Processor with Radeon Graphics",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 97600,
-   "status": "verified",
-   "price": 97600,
-   "method": "json_ld"
-  },
-  {
-   "part": "AOC 22P2T 22-inch FHD Touchscreen Monitor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 18300,
-   "status": "verified",
-   "price": 18300,
-   "method": "json_ld"
-  },
-  {
    "part": "AOC 25G42E 24.5-inch FHD 200Hz IPS Gaming Monitor",
    "source": "MDComputers",
    "last_day": "2026-12-29",
@@ -1382,24 +965,6 @@
    "method": "json_ld",
    "seen_price": 10249,
    "page_title": "AOC 25G42E 25 Inch Gaming Monitor"
-  },
-  {
-   "part": "AOC 27G50Z 27-inch FHD Gaming Monitor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 12400,
-   "status": "verified",
-   "price": 12400,
-   "method": "json_ld"
-  },
-  {
-   "part": "AOC Agon AG493UCX2 49-inch DQHD 165Hz VA Curved Gaming Monitor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 72300,
-   "status": "verified",
-   "price": 72300,
-   "method": "json_ld"
   },
   {
    "part": "ASRock B650M Pro RS WiFi Motherboard",
@@ -1422,33 +987,6 @@
    "seen_price": 49680
   },
   {
-   "part": "ASUS Prime B850-Plus WiFi-CSM DDR5 Motherboard",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 18200,
-   "status": "verified",
-   "price": 18200,
-   "method": "json_ld"
-  },
-  {
-   "part": "ASUS Prime H610M-CS-D4",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 6400,
-   "status": "verified",
-   "price": 6400,
-   "method": "json_ld"
-  },
-  {
-   "part": "ASUS Prime RTX 5060 Ti OC 16GB GDDR7 Graphics Card",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 113638,
-   "status": "verified",
-   "price": 113638,
-   "method": "json_ld"
-  },
-  {
    "part": "ASUS Prime RTX 5060 Ti OC 8GB GDDR7 Graphics Card",
    "source": "MDComputers",
    "last_day": "2026-12-29",
@@ -1457,51 +995,6 @@
    "reason": "out_of_stock",
    "method": "json_ld",
    "seen_price": 58080
-  },
-  {
-   "part": "ASUS Prime RTX 5080 EVO OC 16GB GDDR7 Graphics Card",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 249999,
-   "status": "verified",
-   "price": 249999,
-   "method": "json_ld"
-  },
-  {
-   "part": "ASUS Prime RX 9060 XT OC Edition 16GB GDDR6",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 76327,
-   "status": "verified",
-   "price": 76327,
-   "method": "json_ld"
-  },
-  {
-   "part": "ASUS ROG Astral RTX 5090 OC Edition 20 32GB GDDR7",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 774786,
-   "status": "verified",
-   "price": 774786,
-   "method": "json_ld"
-  },
-  {
-   "part": "ASUS ROG Strix XG27ACMES 27-inch QHD 255Hz Fast IPS Gaming Monitor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 24499,
-   "status": "verified",
-   "price": 24499,
-   "method": "json_ld"
-  },
-  {
-   "part": "ASUS ROG Thor 1200W Platinum III ATX 3.1 Fully Modular",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 40000,
-   "status": "verified",
-   "price": 40000,
-   "method": "json_ld"
   },
   {
    "part": "ASUS VA24DQ 23.8-inch FHD 75Hz IPS Eye Care Monitor",
@@ -1544,24 +1037,6 @@
    "seen_price": 27899
   },
   {
-   "part": "Ant Esports Crystal X6 Mini Cabinet",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 4100,
-   "status": "verified",
-   "price": 4100,
-   "method": "json_ld"
-  },
-  {
-   "part": "Ant Esports Elite 1100 Mid Tower Cabinet",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 2850,
-   "status": "verified",
-   "price": 2850,
-   "method": "json_ld"
-  },
-  {
    "part": "Ant Esports ICE-150TG Mesh ATX Mid Tower Case",
    "source": "MDComputers",
    "last_day": "2026-12-29",
@@ -1582,33 +1057,6 @@
    "seen_price": 4602
   },
   {
-   "part": "Ant Esports ICE-Glow 240 ARGB CPU Liquid Cooler (White)",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 6600,
-   "status": "verified",
-   "price": 6600,
-   "method": "json_ld"
-  },
-  {
-   "part": "Ant Esports ICE-Glow 360 ARGB CPU Liquid Cooler (White)",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 8270,
-   "status": "verified",
-   "price": 8270,
-   "method": "json_ld"
-  },
-  {
-   "part": "Ant Esports ICEStorm-240 ARGB CPU Liquid Cooler with Temperature Display",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 4400,
-   "status": "verified",
-   "price": 4400,
-   "method": "json_ld"
-  },
-  {
    "part": "Ant Esports Si25 ATX Mid Tower Case",
    "source": "MDComputers",
    "last_day": "2026-12-29",
@@ -1617,15 +1065,6 @@
    "reason": "out_of_stock",
    "method": "json_ld",
    "seen_price": 2150
-  },
-  {
-   "part": "Arctic Liquid Freezer III 280mm ARGB White CPU Liquid Cooler",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 9324,
-   "status": "verified",
-   "price": 9324,
-   "method": "json_ld"
   },
   {
    "part": "Arctic Liquid Freezer III 360 ARGB CPU Cooler (White)",
@@ -1646,78 +1085,6 @@
    "reason": "out_of_stock",
    "method": "json_ld",
    "seen_price": 11199
-  },
-  {
-   "part": "BenQ EW270Q 27in QHD 200Hz",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 18285,
-   "status": "verified",
-   "price": 18285,
-   "method": "json_ld"
-  },
-  {
-   "part": "BenQ MA320UP 32-inch 4K UHD Nano Gloss Monitor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 56145,
-   "status": "verified",
-   "price": 56145,
-   "method": "json_ld"
-  },
-  {
-   "part": "BenQ MOBIUZ EX271UZ 27-inch 4K 240Hz QD-OLED Gaming Monitor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 87000,
-   "status": "verified",
-   "price": 87000,
-   "method": "json_ld"
-  },
-  {
-   "part": "C1200 Gold ATX 3.1",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 19700,
-   "status": "verified",
-   "price": 19700,
-   "method": "json_ld"
-  },
-  {
-   "part": "Cooler Master HAF 500 White E-ATX Mid Tower Case",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 10900,
-   "status": "verified",
-   "price": 10900,
-   "method": "json_ld"
-  },
-  {
-   "part": "Cooler Master HAF II 500 E-ATX Full Tower Workstation Case",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 17620,
-   "status": "verified",
-   "price": 17500,
-   "method": "json_ld"
-  },
-  {
-   "part": "Cooler Master MasterLiquid 360L Core ARGB White 360mm CPU Liquid Cooler",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 6240,
-   "status": "verified",
-   "price": 6240,
-   "method": "json_ld"
-  },
-  {
-   "part": "Cooler Master V Platinum 1300W V2 ATX 3.1 Fully Modular",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 26000,
-   "status": "verified",
-   "price": 26000,
-   "method": "json_ld"
   },
   {
    "part": "Corsair 4000D Airflow ATX Mid Tower Case (Black)",
@@ -1748,15 +1115,6 @@
    "reason": "out_of_stock",
    "method": "json_ld",
    "seen_price": 77250
-  },
-  {
-   "part": "Corsair Vengeance 16GB DDR5-6000",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 27999,
-   "status": "verified",
-   "price": 27999,
-   "method": "json_ld"
   },
   {
    "part": "Corsair Vengeance 64GB (2x32GB) DDR5-5200 CL40",
@@ -1799,24 +1157,6 @@
    "seen_price": 17400
   },
   {
-   "part": "Cougar OmnyX ARGB ATX Mid Tower Case",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 13299,
-   "status": "verified",
-   "price": 13299,
-   "method": "json_ld"
-  },
-  {
-   "part": "Cougar OmnyX ARGB White ATX Mid Tower Case",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 13860,
-   "status": "verified",
-   "price": 13860,
-   "method": "json_ld"
-  },
-  {
    "part": "Crucial 16GB DDR5-5600 CL46",
    "source": "MDComputers",
    "last_day": "2026-12-29",
@@ -1837,33 +1177,6 @@
    "seen_price": 15080
   },
   {
-   "part": "Crucial P310 2TB NVMe Gen4 SSD",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 29640,
-   "status": "verified",
-   "price": 29640,
-   "method": "json_ld"
-  },
-  {
-   "part": "Crucial P510 2TB NVMe Gen5 SSD",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 37899,
-   "status": "verified",
-   "price": 37899,
-   "method": "json_ld"
-  },
-  {
-   "part": "Dawg P1000G Gold ATX 3.1 Fully Modular",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 11999,
-   "status": "verified",
-   "price": 11999,
-   "method": "json_ld"
-  },
-  {
    "part": "DeepCool AK500 120mm CPU Air Cooler",
    "source": "MDComputers",
    "last_day": "2026-12-29",
@@ -1872,15 +1185,6 @@
    "reason": "out_of_stock",
    "method": "json_ld",
    "seen_price": 4071
-  },
-  {
-   "part": "DeepCool AK620 CPU Air Cooler",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 5300,
-   "status": "verified",
-   "price": 5300,
-   "method": "json_ld"
   },
   {
    "part": "DeepCool AK620 CPU Air Cooler (White)",
@@ -1913,24 +1217,6 @@
    "seen_price": 9520
   },
   {
-   "part": "DeepCool CG530 4F White ARGB ATX Mid Tower Case",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 6000,
-   "status": "verified",
-   "price": 6000,
-   "method": "json_ld"
-  },
-  {
-   "part": "DeepCool CH160 Plus White M-ATX Mini Tower Case",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 5625,
-   "status": "verified",
-   "price": 5625,
-   "method": "json_ld"
-  },
-  {
    "part": "DeepCool CH560 Digital Mesh ARGB (E-ATX) Mid Tower Cabinet (Black)",
    "source": "MDComputers",
    "last_day": "2026-12-29",
@@ -1949,51 +1235,6 @@
    "reason": "out_of_stock",
    "method": "json_ld",
    "seen_price": 8350
-  },
-  {
-   "part": "DeepCool LD240 WH ARGB 240mm CPU Liquid Cooler (White)",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 5999,
-   "status": "verified",
-   "price": 5999,
-   "method": "json_ld"
-  },
-  {
-   "part": "DeepCool Spartacus 420 CPU Liquid Cooler With LCD Display",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 19600,
-   "status": "verified",
-   "price": 19600,
-   "method": "json_ld"
-  },
-  {
-   "part": "EVM 16GB DDR4-3200 CL19",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 8860,
-   "status": "verified",
-   "price": 8630,
-   "method": "json_ld"
-  },
-  {
-   "part": "EVM 256GB M.2 NVMe SSD",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 4390,
-   "status": "verified",
-   "price": 4390,
-   "method": "json_ld"
-  },
-  {
-   "part": "Elite Gold 850W",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 9100,
-   "status": "verified",
-   "price": 9100,
-   "method": "json_ld"
   },
   {
    "part": "FSP VITA GM 850W Gold",
@@ -2016,60 +1257,6 @@
    "seen_price": 70000
   },
   {
-   "part": "Gamer Storm PN1200M",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 15500,
-   "status": "verified",
-   "price": 15500,
-   "method": "json_ld"
-  },
-  {
-   "part": "Gamer Storm PN1200M White",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 16000,
-   "status": "verified",
-   "price": 16000,
-   "method": "json_ld"
-  },
-  {
-   "part": "Gamer Storm PN850M White",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 10910,
-   "status": "verified",
-   "price": 10910,
-   "method": "json_ld"
-  },
-  {
-   "part": "Gigabyte GS27F16I 27in FHD 165Hz",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 11450,
-   "status": "verified",
-   "price": 11450,
-   "method": "json_ld"
-  },
-  {
-   "part": "HYTE Y70 Touch Infinite E-ATX Mid Tower Cabinet (Black)",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 42699,
-   "status": "verified",
-   "price": 42699,
-   "method": "json_ld"
-  },
-  {
-   "part": "INNO3D RTX 5060 Twin X2 OC White SFF 8GB GDDR7",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 55866,
-   "status": "verified",
-   "price": 55866,
-   "method": "json_ld"
-  },
-  {
    "part": "Inno3D RTX 5060 Twin X2 OC V2 8GB GDDR7 SFF Graphics Card",
    "source": "MDComputers",
    "last_day": "2026-12-29",
@@ -2078,96 +1265,6 @@
    "reason": "out_of_stock",
    "method": "json_ld",
    "seen_price": 57069
-  },
-  {
-   "part": "Intel Core Ultra 5 225 Processor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 18800,
-   "status": "verified",
-   "price": 18800,
-   "method": "json_ld"
-  },
-  {
-   "part": "Intel Core Ultra 5 245K Processor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 21800,
-   "status": "verified",
-   "price": 21800,
-   "method": "json_ld"
-  },
-  {
-   "part": "Intel Core Ultra 5 250KF Plus Processor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 21750,
-   "status": "verified",
-   "price": 21750,
-   "method": "json_ld"
-  },
-  {
-   "part": "Intel Core Ultra 7 270K Plus Processor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 33500,
-   "status": "verified",
-   "price": 33500,
-   "method": "json_ld"
-  },
-  {
-   "part": "Intel Core Ultra 9 285K Processor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 55000,
-   "status": "verified",
-   "price": 55000,
-   "method": "json_ld"
-  },
-  {
-   "part": "Intel Core i3-10105F Processor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 8999,
-   "status": "verified",
-   "price": 8999,
-   "method": "json_ld"
-  },
-  {
-   "part": "Intel Core i5-10400F Processor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 13240,
-   "status": "verified",
-   "price": 13240,
-   "method": "json_ld"
-  },
-  {
-   "part": "Intel Core i5-12400",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 19050,
-   "status": "verified",
-   "price": 19050,
-   "method": "json_ld"
-  },
-  {
-   "part": "Intel Core i5-12400F",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 13700,
-   "status": "verified",
-   "price": 13700,
-   "method": "json_ld"
-  },
-  {
-   "part": "Intel Core i5-13400 Processor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 19700,
-   "status": "verified",
-   "price": 19700,
-   "method": "json_ld"
   },
   {
    "part": "Intel Core i5-13500",
@@ -2190,33 +1287,6 @@
    "seen_price": 23950
   },
   {
-   "part": "Intel Core i5-14500 Processor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 24100,
-   "status": "verified",
-   "price": 24100,
-   "method": "json_ld"
-  },
-  {
-   "part": "Intel Core i7-12700K",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 31700,
-   "status": "verified",
-   "price": 31700,
-   "method": "json_ld"
-  },
-  {
-   "part": "Intel Core i7-12700KF Processor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 30700,
-   "status": "verified",
-   "price": 30700,
-   "method": "json_ld"
-  },
-  {
    "part": "Intel Core i7-13700",
    "source": "MDComputers",
    "last_day": "2026-12-29",
@@ -2225,15 +1295,6 @@
    "reason": "out_of_stock",
    "method": "json_ld",
    "seen_price": 35100
-  },
-  {
-   "part": "Intel Core i7-14700KF Processor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 38500,
-   "status": "verified",
-   "price": 38500,
-   "method": "json_ld"
   },
   {
    "part": "Intel Core i9-13900K",
@@ -2266,96 +1327,6 @@
    "seen_price": 51860
   },
   {
-   "part": "Intel Core i9-14900KF",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 44800,
-   "status": "verified",
-   "price": 44800,
-   "method": "json_ld"
-  },
-  {
-   "part": "Intel Core i9-14900KF Processor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 44800,
-   "status": "verified",
-   "price": 44800,
-   "method": "json_ld"
-  },
-  {
-   "part": "LG 32U721SB-W 32-inch 4K UHD Smart Monitor AI U7s White",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 32000,
-   "status": "verified",
-   "price": 32000,
-   "method": "json_ld"
-  },
-  {
-   "part": "LG UltraGear 27GX790A-B 27-inch QHD 480Hz OLED Gaming Monitor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 79500,
-   "status": "verified",
-   "price": 79500,
-   "method": "json_ld"
-  },
-  {
-   "part": "LG UltraGear 32G600A-B 32in QHD 180Hz",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 23000,
-   "status": "verified",
-   "price": 23000,
-   "method": "json_ld"
-  },
-  {
-   "part": "LG UltraGear 39GX900A-B 39-inch WQHD 240Hz OLED Curved Gaming Monitor",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 99990,
-   "status": "verified",
-   "price": 99990,
-   "method": "json_ld"
-  },
-  {
-   "part": "LG UltraGear G5 27G523B-B 27in FHD 200Hz",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 13150,
-   "status": "verified",
-   "price": 13150,
-   "method": "json_ld"
-  },
-  {
-   "part": "Lexar NM610PRO 500GB NVMe Gen3 SSD",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 9280,
-   "status": "verified",
-   "price": 9280,
-   "method": "json_ld"
-  },
-  {
-   "part": "Lexar Professional NM1090 PRO 1TB NVMe Gen5 SSD",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 33530,
-   "status": "verified",
-   "price": 33530,
-   "method": "json_ld"
-  },
-  {
-   "part": "Lian Li Hydroshift II LCD-C 360TL Flex CPU Liquid Cooler",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 19910,
-   "status": "verified",
-   "price": 19910,
-   "method": "json_ld"
-  },
-  {
    "part": "Lian Li Hydroshift II LCD-C 360TL White CPU Liquid Cooler",
    "source": "MDComputers",
    "last_day": "2026-12-29",
@@ -2366,86 +1337,21 @@
    "seen_price": 19200
   },
   {
-   "part": "Lian Li Hydroshift II LCD-S 360 CL RGB CPU Liquid Cooler",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 16450,
-   "status": "verified",
-   "price": 16450,
-   "method": "json_ld"
-  },
-  {
-   "part": "Lian Li Hydroshift II LCD-S 360 TL Flex CPU Liquid Cooler",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 20330,
-   "status": "verified",
-   "price": 20330,
-   "method": "json_ld"
-  },
-  {
    "part": "Lian Li O11 Dynamic Mini V2 Flow Black Cabinet",
    "source": "MDComputers",
    "last_day": "2026-12-29",
    "last_price": 10100,
-   "status": "skipped",
-   "reason": "out_of_stock",
-   "method": "json_ld",
-   "seen_price": 10100
+   "status": "verified",
+   "price": 10100,
+   "method": "json_ld"
   },
   {
    "part": "Lian Li O11 Dynamic Mini V2 Flow White ATX Mid Tower Case",
    "source": "MDComputers",
    "last_day": "2026-12-29",
    "last_price": 10200,
-   "status": "skipped",
-   "reason": "out_of_stock",
-   "method": "json_ld",
-   "seen_price": 10200
-  },
-  {
-   "part": "Lian Li O11 Vision-M M-ATX Mini Tower Case",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 7150,
    "status": "verified",
-   "price": 7150,
-   "method": "json_ld"
-  },
-  {
-   "part": "Lian Li SX Platinum 1200W ATX 3.1 Fully Modular",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 17500,
-   "status": "verified",
-   "price": 17500,
-   "method": "json_ld"
-  },
-  {
-   "part": "Lian Li Vector V150 INF ARGB M-ATX Mini Tower Case",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 7950,
-   "status": "verified",
-   "price": 7950,
-   "method": "json_ld"
-  },
-  {
-   "part": "MSI MAG Coreliquid A13 360mm ARGB CPU Liquid Cooler",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 7100,
-   "status": "verified",
-   "price": 7100,
-   "method": "json_ld"
-  },
-  {
-   "part": "MSI PRO A650BN 650W Bronze",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 4900,
-   "status": "verified",
-   "price": 4900,
+   "price": 10100,
    "method": "json_ld"
   },
   {
@@ -2489,24 +1395,6 @@
    "seen_price": 10000
   },
   {
-   "part": "NVIDIA RTX Pro 4500 Blackwell 32GB GDDR7",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 548999,
-   "status": "verified",
-   "price": 548999,
-   "method": "json_ld"
-  },
-  {
-   "part": "NZXT C1200 Gold Fully Modular ATX 3.1 (PA-2G2BB-UK)",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 19700,
-   "status": "verified",
-   "price": 19700,
-   "method": "json_ld"
-  },
-  {
    "part": "NeoECO NE1300G M Gold",
    "source": "MDComputers",
    "last_day": "2026-12-29",
@@ -2525,33 +1413,6 @@
    "reason": "out_of_stock",
    "method": "json_ld",
    "seen_price": 9350
-  },
-  {
-   "part": "Noctua NH-D12L 120mm CPU Air Cooler",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 9480,
-   "status": "verified",
-   "price": 9480,
-   "method": "json_ld"
-  },
-  {
-   "part": "Noctua NH-D15 Chromax Black CPU Air Cooler",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 10999,
-   "status": "verified",
-   "price": 10999,
-   "method": "json_ld"
-  },
-  {
-   "part": "Noctua NH-L9a-AM5 92mm CPU Air Cooler",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 5100,
-   "status": "verified",
-   "price": 5100,
-   "method": "json_ld"
   },
   {
    "part": "Noctua NH-U9 TR4-SP3 92mm CPU Air Cooler",
@@ -2574,15 +1435,6 @@
    "seen_price": 5400
   },
   {
-   "part": "Noctua NH-U9S Chromax Black CPU Air Cooler",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 7350,
-   "status": "verified",
-   "price": 7350,
-   "method": "json_ld"
-  },
-  {
    "part": "PowerColor Hellhound RX 7800 XT OC 16GB GDDR6",
    "source": "MDComputers",
    "last_day": "2026-12-29",
@@ -2601,15 +1453,6 @@
    "reason": "out_of_stock",
    "method": "json_ld",
    "seen_price": 13151
-  },
-  {
-   "part": "ProLab Design XPower XP-1250P ATX 3.1 Platinum Fully Modular",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 12350,
-   "status": "verified",
-   "price": 12350,
-   "method": "json_ld"
   },
   {
    "part": "ROG Strix 550G Gold",
@@ -2642,60 +1485,6 @@
    "seen_price": 11630
   },
   {
-   "part": "ROG Thor 1000W Platinum III",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 35549,
-   "status": "verified",
-   "price": 35549,
-   "method": "json_ld"
-  },
-  {
-   "part": "Samsung 870 EVO 1TB SATA SSD",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 31760,
-   "status": "verified",
-   "price": 31760,
-   "method": "json_ld"
-  },
-  {
-   "part": "Samsung 870 EVO 250GB SATA SSD",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 14770,
-   "status": "verified",
-   "price": 14770,
-   "method": "json_ld"
-  },
-  {
-   "part": "Samsung 870 EVO 500GB SATA SSD",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 19880,
-   "status": "verified",
-   "price": 19880,
-   "method": "json_ld"
-  },
-  {
-   "part": "Samsung 990 EVO Plus 1TB NVMe",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 22340,
-   "status": "verified",
-   "price": 22340,
-   "method": "json_ld"
-  },
-  {
-   "part": "Samsung 990 PRO 1TB NVMe",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 24980,
-   "status": "verified",
-   "price": 24499,
-   "method": "json_ld"
-  },
-  {
    "part": "Samsung 990 PRO 2TB NVMe Gen4",
    "source": "MDComputers",
    "last_day": "2026-12-29",
@@ -2704,24 +1493,6 @@
    "reason": "out_of_stock",
    "method": "json_ld",
    "seen_price": 49940
-  },
-  {
-   "part": "Samsung G3 G31H LS24HG310EWXXL 24in FHD 144Hz",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 8000,
-   "status": "verified",
-   "price": 8000,
-   "method": "json_ld"
-  },
-  {
-   "part": "SanDisk 520 500GB SATA SSD",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 10280,
-   "status": "verified",
-   "price": 10280,
-   "method": "json_ld"
   },
   {
    "part": "Sapphire Nitro+ RX 9060 XT OC 16GB GDDR6 Graphics Card",
@@ -2734,60 +1505,6 @@
    "seen_price": 55680
   },
   {
-   "part": "Super Flower Leadex VII Platinum Pro 1200W ATX 3.1 Modular",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 17800,
-   "status": "verified",
-   "price": 17800,
-   "method": "json_ld"
-  },
-  {
-   "part": "TUF Gaming 750B Bronze",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 10450,
-   "status": "verified",
-   "price": 10450,
-   "method": "json_ld"
-  },
-  {
-   "part": "TUF Gaming EVO Bronze 750W ATX 3.1",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 9399,
-   "status": "verified",
-   "price": 9399,
-   "method": "json_ld"
-  },
-  {
-   "part": "TUF Gaming EVO Gold 750W",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 13210,
-   "status": "verified",
-   "price": 13210,
-   "method": "json_ld"
-  },
-  {
-   "part": "TeamGroup T-Create Classic 32GB DDR5-5600 CL46 SODIMM Laptop RAM",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 44680,
-   "status": "verified",
-   "price": 44680,
-   "method": "json_ld"
-  },
-  {
-   "part": "TeamGroup T-Create Expert 96GB (2x48GB) DDR5-6400 CL32",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 173499,
-   "status": "verified",
-   "price": 173499,
-   "method": "json_ld"
-  },
-  {
    "part": "TeamGroup T-Create Expert Black 32GB (2x16GB) DDR5-6000 CL38",
    "source": "MDComputers",
    "last_day": "2026-12-29",
@@ -2796,15 +1513,6 @@
    "reason": "out_of_stock",
    "method": "json_ld",
    "seen_price": 53260
-  },
-  {
-   "part": "TeamGroup T-Create Expert White 32GB DDR5-6000 CL30 Kit",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 60799,
-   "status": "verified",
-   "price": 60799,
-   "method": "json_ld"
   },
   {
    "part": "TeamGroup T-Force Delta RGB 32GB (2x16GB) DDR4-3200 CL16 Black",
@@ -2827,24 +1535,6 @@
    "seen_price": 80740
   },
   {
-   "part": "TeamGroup T-Force Vulcan 16GB DDR5-6000",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 27880,
-   "status": "verified",
-   "price": 27880,
-   "method": "json_ld"
-  },
-  {
-   "part": "Thermaltake Smart BX3 550W Bronze",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 3870,
-   "status": "verified",
-   "price": 3870,
-   "method": "json_ld"
-  },
-  {
    "part": "Thermaltake TH360 V2 Ultra EX ARGB Sync Snow White CPU Liquid Cooler",
    "source": "MDComputers",
    "last_day": "2026-12-29",
@@ -2863,87 +1553,6 @@
    "reason": "out_of_stock",
    "method": "json_ld",
    "seen_price": 24463
-  },
-  {
-   "part": "Thermaltake Toughpower GT 850W Gold ATX 3.1 Fully Modular",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 9050,
-   "status": "verified",
-   "price": 9050,
-   "method": "json_ld"
-  },
-  {
-   "part": "Toughpower GF3 1350W TT Premium Edition",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 20150,
-   "status": "verified",
-   "price": 20150,
-   "method": "json_ld"
-  },
-  {
-   "part": "Toughpower GF3 1650W TT Premium Edition",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 29900,
-   "status": "verified",
-   "price": 29900,
-   "method": "json_ld"
-  },
-  {
-   "part": "Toughpower GT 750W",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 7850,
-   "status": "verified",
-   "price": 7850,
-   "method": "json_ld"
-  },
-  {
-   "part": "Toughpower i2000W Platinum ATX 3.1",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 45400,
-   "status": "verified",
-   "price": 45400,
-   "method": "json_ld"
-  },
-  {
-   "part": "V750 SFX Gold ATX 3.1",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 13750,
-   "status": "verified",
-   "price": 13750,
-   "method": "json_ld"
-  },
-  {
-   "part": "ViewSonic VX2479A-HD-PRO 24in FHD 240Hz",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 10400,
-   "status": "verified",
-   "price": 10400,
-   "method": "json_ld"
-  },
-  {
-   "part": "XPower XP-850",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 8200,
-   "status": "verified",
-   "price": 8200,
-   "method": "json_ld"
-  },
-  {
-   "part": "be quiet! Dark Rock 6 135mm CPU Air Cooler",
-   "source": "MDComputers",
-   "last_day": "2026-12-29",
-   "last_price": 10550,
-   "status": "verified",
-   "price": 10550,
-   "method": "json_ld"
   },
   {
    "part": "be quiet! Dark Rock Elite 135mm CPU Air Cooler",
@@ -2974,35 +1583,6 @@
    "method": "shopify_json"
   },
   {
-   "part": "Zotac RTX 5080 Solid OC Edition 16GB GDDR7 Graphics Card (White)",
-   "source": "Mehta Brothers",
-   "last_day": "2026-12-29",
-   "last_price": 250000,
-   "status": "skipped",
-   "reason": "title_mismatch",
-   "method": "shopify_json",
-   "seen_price": 250000,
-   "page_title": "ZOTAC GAMING GEFORCE RTX 5080 SOLID OC WHITE EDITION"
-  },
-  {
-   "part": "AARVEX Radeon RX 580 8GB GDDR5 Graphics Card",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 14690,
-   "status": "verified",
-   "price": 14765,
-   "method": "json_ld"
-  },
-  {
-   "part": "ADATA XPG Gammix S60 1TB NVMe",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 15670,
-   "status": "verified",
-   "price": 15590,
-   "method": "json_ld"
-  },
-  {
    "part": "ADATA XPG Lancer Blade 8GB DDR5-5600 CL46",
    "source": "ModxComputers",
    "last_day": "2026-12-29",
@@ -3019,15 +1599,6 @@
    "last_price": 21990,
    "status": "skipped",
    "reason": "no_product_url"
-  },
-  {
-   "part": "ASRock Intel Arc B570 Challenger 10GB OC",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 34290,
-   "status": "verified",
-   "price": 34465,
-   "method": "json_ld"
   },
   {
    "part": "ASRock RX 7600 Challenger 8GB OC GDDR6 Graphics Card",
@@ -3070,93 +1641,12 @@
    "reason": "no_product_url"
   },
   {
-   "part": "Ant Esports 411 Air ARGB (Black) Cabinet",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 4694,
-   "status": "verified",
-   "price": 4718,
-   "method": "json_ld"
-  },
-  {
-   "part": "Ant Esports AQUA 360 4F, 4 ARGB Fans, E-ATX Mid-Tower Cabinet (Black)",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 4890,
-   "status": "verified",
-   "price": 4915,
-   "method": "json_ld"
-  },
-  {
-   "part": "Ant Esports Box C Air V2, 1 ARGB Fan, M-ATX Mini Tower Portable Cabinet (Black)",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 3910,
-   "status": "verified",
-   "price": 3930,
-   "method": "json_ld"
-  },
-  {
    "part": "Ant Esports Crystal ARC ARGB (Black) Cabinet",
    "source": "ModxComputers",
    "last_day": "2026-12-29",
    "last_price": 7490,
    "status": "skipped",
    "reason": "no_product_url"
-  },
-  {
-   "part": "Ant Esports Crystal ARC Pro ARGB, 5 ARGB Fans, ATX Mid Tower Cabinet (Black)",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 9300,
-   "status": "verified",
-   "price": 9348,
-   "method": "json_ld"
-  },
-  {
-   "part": "Ant Esports Dynamic GT ARGB Cabinet",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 5380,
-   "status": "verified",
-   "price": 5408,
-   "method": "json_ld"
-  },
-  {
-   "part": "Ant Esports FG550 V2 550W Gold",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 4400,
-   "status": "verified",
-   "price": 4423,
-   "method": "json_ld"
-  },
-  {
-   "part": "Ant Esports ICE-C400 CPU Air Cooler",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 1264,
-   "status": "verified",
-   "price": 1271,
-   "method": "json_ld"
-  },
-  {
-   "part": "Ant Esports ICE-C612 Digital CPU Air Cooler",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 2146,
-   "status": "verified",
-   "price": 2157,
-   "method": "json_ld"
-  },
-  {
-   "part": "Ant Value CV100 (Black)",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 2636,
-   "status": "verified",
-   "price": 2650,
-   "method": "json_ld"
   },
   {
    "part": "Antec CX800 ARGB with 3 Fans ATX Cabinet (Black)",
@@ -3173,24 +1663,6 @@
    "last_price": 25990,
    "status": "skipped",
    "reason": "no_product_url"
-  },
-  {
-   "part": "Colorful Battle AX 16GB DDR5-6000",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 25470,
-   "status": "verified",
-   "price": 25340,
-   "method": "json_ld"
-  },
-  {
-   "part": "Colorful Battle-AX B450M-T",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 5086,
-   "status": "verified",
-   "price": 5112,
-   "method": "json_ld"
   },
   {
    "part": "Colorful RTX 3050 6GB V4-V Graphics Card",
@@ -3217,15 +1689,6 @@
    "reason": "no_product_url"
   },
   {
-   "part": "Colorful RTX 5060 Ti Gaming DUO 8GB GDDR7 Graphics Card",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 60750,
-   "status": "verified",
-   "price": 61060,
-   "method": "json_ld"
-  },
-  {
    "part": "Colorful iGame RTX 5060 Ti Ultra W DUO OC 16GB GDDR7 Graphics Card (White)",
    "source": "ModxComputers",
    "last_day": "2026-12-29",
@@ -3236,24 +1699,6 @@
    "seen_price": 93565
   },
   {
-   "part": "Colorful iGame RTX 5060 Ti Ultra W DUO OC 8GB GDDR7 Graphics Card",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 59770,
-   "status": "verified",
-   "price": 60075,
-   "method": "json_ld"
-  },
-  {
-   "part": "Colorful iGame RTX 5070 Ultra OC 12GB GDDR7 Graphics Card",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 114650,
-   "status": "verified",
-   "price": 115235,
-   "method": "json_ld"
-  },
-  {
    "part": "Colorful iGame RTX 5080 Ultra OC 16GB V2-V GDDR7 Graphics Card",
    "source": "ModxComputers",
    "last_day": "2026-12-29",
@@ -3262,24 +1707,6 @@
    "reason": "out_of_stock",
    "method": "json_ld",
    "seen_price": 246240
-  },
-  {
-   "part": "Cooler Master MWE 450 V2 450W Bronze",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 3910,
-   "status": "verified",
-   "price": 3930,
-   "method": "json_ld"
-  },
-  {
-   "part": "Cooler Master MWE Bronze 550 V3 550W Bronze",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 4498,
-   "status": "verified",
-   "price": 4521,
-   "method": "json_ld"
   },
   {
    "part": "Cooler Master MasterLiquid 240 Core II ARGB Liquid Cooler (Black)",
@@ -3306,15 +1733,6 @@
    "reason": "no_product_url"
   },
   {
-   "part": "Corsair CX650 650W Bronze",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 5282,
-   "status": "verified",
-   "price": 5309,
-   "method": "json_ld"
-  },
-  {
    "part": "Corsair Frame 4000D RS ARGB (White) Cabinet",
    "source": "ModxComputers",
    "last_day": "2026-12-29",
@@ -3333,39 +1751,12 @@
    "seen_price": 54590
   },
   {
-   "part": "Corsair Vengeance 8GB DDR5-5200 CL40",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 13318,
-   "status": "verified",
-   "price": 13250,
-   "method": "json_ld"
-  },
-  {
-   "part": "Corsair Vengeance RGB 8GB DDR5-5200 CL40",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 14200,
-   "status": "verified",
-   "price": 14128,
-   "method": "json_ld"
-  },
-  {
    "part": "Crucial Pro 16GB DDR5-5600",
    "source": "ModxComputers",
    "last_day": "2026-12-29",
    "last_price": 25990,
    "status": "skipped",
    "reason": "no_product_url"
-  },
-  {
-   "part": "Crucial Pro OC 32GB (2x16GB) DDR5-6000 CL36 Black",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 50950,
-   "status": "verified",
-   "price": 50690,
-   "method": "json_ld"
   },
   {
    "part": "DeepCool CC310, 1 Fan, M-ATX Cabinet (Black)",
@@ -3448,69 +1839,6 @@
    "last_price": 7090,
    "status": "skipped",
    "reason": "no_product_url"
-  },
-  {
-   "part": "DeepCool PL550D 550W Bronze",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 4106,
-   "status": "verified",
-   "price": 4127,
-   "method": "json_ld"
-  },
-  {
-   "part": "Deepcool PL650D 650W Bronze",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 4890,
-   "status": "verified",
-   "price": 4915,
-   "method": "json_ld"
-  },
-  {
-   "part": "EVM 128GB NVMe SSD",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 2636,
-   "status": "verified",
-   "price": 2623,
-   "method": "json_ld"
-  },
-  {
-   "part": "G.Skill Flare X5 16GB DDR5-6000 CL36",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 26450,
-   "status": "verified",
-   "price": 26315,
-   "method": "json_ld"
-  },
-  {
-   "part": "G.Skill Ripjaws S5 16GB DDR5-6000 CL36",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 26450,
-   "status": "verified",
-   "price": 26315,
-   "method": "json_ld"
-  },
-  {
-   "part": "G.Skill Ripjaws V 8GB DDR4-3200 CL16",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 6850,
-   "status": "verified",
-   "price": 6815,
-   "method": "json_ld"
-  },
-  {
-   "part": "Gamer Storm PN750D Gold",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 6850,
-   "status": "verified",
-   "price": 6885,
-   "method": "json_ld"
   },
   {
    "part": "Gigabyte B650 Eagle AX",
@@ -3611,66 +1939,12 @@
    "reason": "no_product_url"
   },
   {
-   "part": "Gigabyte P550SS ICE ATX 3.0 550 Watt 80 Plus Silver (White)",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 3910,
-   "status": "verified",
-   "price": 3930,
-   "method": "json_ld"
-  },
-  {
    "part": "Gigabyte RTX 3050 Windforce OC V2 6GB Graphics Card",
    "source": "ModxComputers",
    "last_day": "2026-12-29",
    "last_price": 29490,
    "status": "skipped",
    "reason": "no_product_url"
-  },
-  {
-   "part": "Gigabyte RTX 3060 Windforce OC 12GB GDDR6 Graphics Card",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 52910,
-   "status": "verified",
-   "price": 53180,
-   "method": "json_ld"
-  },
-  {
-   "part": "Gigabyte RTX 5070 Aero OC 12GB GDDR7 Graphics Card (White)",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 117590,
-   "status": "verified",
-   "price": 118190,
-   "method": "json_ld"
-  },
-  {
-   "part": "Gigabyte RTX 5070 Ti Aero OC 16GB GDDR7 Graphics Card (White)",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 173450,
-   "status": "verified",
-   "price": 174335,
-   "method": "json_ld"
-  },
-  {
-   "part": "Gigabyte RTX 5070 Ti Eagle OC ICE SFF 16GB GDDR7 Graphics Card (White)",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 170510,
-   "status": "verified",
-   "price": 171380,
-   "method": "json_ld"
-  },
-  {
-   "part": "Gigabyte Z790 Eagle AX WiFi",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 20570,
-   "status": "verified",
-   "price": 20675,
-   "method": "json_ld"
   },
   {
    "part": "HP V10 RGB 16GB (2x8GB) DDR4-3200 CL14 Black",
@@ -3681,33 +1955,6 @@
    "reason": "out_of_stock",
    "method": "json_ld",
    "seen_price": 13640
-  },
-  {
-   "part": "Kingston Fury Beast 16GB DDR5-5200",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 24980,
-   "status": "verified",
-   "price": 24853,
-   "method": "json_ld"
-  },
-  {
-   "part": "Lexar NF100 500GB SATA III SSD",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 6556,
-   "status": "verified",
-   "price": 6523,
-   "method": "json_ld"
-  },
-  {
-   "part": "MAG A1000GLS PCIE5 Gold",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 14690,
-   "status": "verified",
-   "price": 14765,
-   "method": "json_ld"
   },
   {
    "part": "MSI B860 Gaming Plus WiFi",
@@ -3724,15 +1971,6 @@
    "last_price": 14990,
    "status": "skipped",
    "reason": "no_product_url"
-  },
-  {
-   "part": "MSI MAG A750GL 750W Gold",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 8810,
-   "status": "verified",
-   "price": 8855,
-   "method": "json_ld"
   },
   {
    "part": "MSI MAG B860M Mortar WiFi",
@@ -3773,15 +2011,6 @@
    "last_price": 3990,
    "status": "skipped",
    "reason": "no_product_url"
-  },
-  {
-   "part": "MSI MAG PANO 100R PZ ARGB (Black) Cabinet",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 12338,
-   "status": "verified",
-   "price": 12401,
-   "method": "json_ld"
   },
   {
    "part": "MSI MAG PANO 130R PZ, 4 ARGB Fans, ATX Mid-Tower Cabinet (Black)",
@@ -3864,24 +2093,6 @@
    "reason": "no_product_url"
   },
   {
-   "part": "MSI RTX 5060 Ti Shadow 2X OC Plus 8GB GDDR7 Graphics Card",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 60750,
-   "status": "verified",
-   "price": 61060,
-   "method": "json_ld"
-  },
-  {
-   "part": "MSI RTX 5070 Shadow 2X OC 12GB GDDR7 Graphics Card",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 113670,
-   "status": "verified",
-   "price": 114250,
-   "method": "json_ld"
-  },
-  {
    "part": "NZXT H3 Flow Cabinet (White)",
    "source": "ModxComputers",
    "last_day": "2026-12-29",
@@ -3914,24 +2125,6 @@
    "reason": "no_product_url"
   },
   {
-   "part": "NZXT Kraken Elite 420 RGB with IPS LCD Display Liquid Cooler (Black)",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 29390,
-   "status": "verified",
-   "price": 29540,
-   "method": "json_ld"
-  },
-  {
-   "part": "PNY RTX 5060 Ti OC RGB 8GB GDDR7 Triple Fan Graphics Card",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 60750,
-   "status": "verified",
-   "price": 61060,
-   "method": "json_ld"
-  },
-  {
    "part": "Patriot 1TB P400 Lite NVMe PCIe 4.0 M.2 2280 Internal SSD",
    "source": "ModxComputers",
    "last_day": "2026-12-29",
@@ -3941,15 +2134,6 @@
    "method": "json_ld",
    "seen_price": 15980,
    "page_title": "Patriot 1TB P400 Lite M.2 NVMe Gen4 3500MB/s Internal SSD"
-  },
-  {
-   "part": "RM750e",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 9790,
-   "status": "verified",
-   "price": 9840,
-   "method": "json_ld"
   },
   {
    "part": "Sapphire Nitro+ RX 7700 XT 12GB GDDR6 Graphics Card",
@@ -3962,24 +2146,6 @@
    "seen_price": 44611
   },
   {
-   "part": "Stark Z3 Panoramic Glass, Infinity aRGB (ATX) Mid Tower Gaming Cabinet",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 3420,
-   "status": "verified",
-   "price": 3438,
-   "method": "json_ld"
-  },
-  {
-   "part": "T-Force Delta RGB 32GB (2x16GB) DDR5-6000 CL30 White",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 65650,
-   "status": "verified",
-   "price": 65315,
-   "method": "json_ld"
-  },
-  {
    "part": "TAG Gamerz Aurora-Mesh, 6 ARGB Fans, ATX Mid-Tower Cabinet (White)",
    "source": "ModxComputers",
    "last_day": "2026-12-29",
@@ -3988,57 +2154,12 @@
    "reason": "no_product_url"
   },
   {
-   "part": "TAG Gamerz Nebula, 4 ARGB Fans, ATX Mid-Tower Cabinet (White)",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 4400,
-   "status": "verified",
-   "price": 4423,
-   "method": "json_ld"
-  },
-  {
    "part": "TAG Gamerz Orion, 7 ARGB Fans, ATX Mid-Tower Cabinet (Black)",
    "source": "ModxComputers",
    "last_day": "2026-12-29",
    "last_price": 6990,
    "status": "skipped",
    "reason": "no_product_url"
-  },
-  {
-   "part": "TAG Gamerz Starlight, 3 ARGB Fans, M-ATX Cabinet (Black)",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 3714,
-   "status": "verified",
-   "price": 3733,
-   "method": "json_ld"
-  },
-  {
-   "part": "TAG Gamerz Stellar Elite, 4 ARGB Fans, ATX Cabinet (Black)",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 3910,
-   "status": "verified",
-   "price": 3930,
-   "method": "json_ld"
-  },
-  {
-   "part": "TeamGroup T-Force Delta RGB 32GB (1x32GB) DDR5-6000 CL38 White RAM",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 58790,
-   "status": "verified",
-   "price": 58490,
-   "method": "json_ld"
-  },
-  {
-   "part": "ViewSonic VA2432-H 24-inch Full-HD 100Hz IPS Panel Monitor",
-   "source": "ModxComputers",
-   "last_day": "2026-12-29",
-   "last_price": 6850,
-   "status": "verified",
-   "price": 6885,
-   "method": "json_ld"
   },
   {
    "part": "Zotac RTX 5060 Ti Twin Edge 16GB GDDR7 Graphics Card",
@@ -4089,14 +2210,6 @@
    "reason": "domain_circuit_open"
   },
   {
-   "part": "Crucial T705 2TB NVMe Gen5 with Heatsink",
-   "source": "PCStudio",
-   "last_day": "2026-12-29",
-   "last_price": 49900,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
    "part": "DeepCool CH260 Micro-ATX Mini Tower White Cabinet",
    "source": "PCStudio",
    "last_day": "2026-12-29",
@@ -4133,14 +2246,6 @@
    "source": "PCStudio",
    "last_day": "2026-12-29",
    "last_price": 38700,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
-   "part": "Patriot Viper Venom 32GB (2x16GB) DDR5-6000 CL30 Black RAM",
-   "source": "PCStudio",
-   "last_day": "2026-12-29",
-   "last_price": 52750,
    "status": "failed",
    "reason": "domain_circuit_open"
   },
@@ -4361,26 +2466,10 @@
    "reason": "domain_circuit_open"
   },
   {
-   "part": "ADATA Legend 970 Pro 1TB NVMe Gen5",
-   "source": "SCL Gaming",
-   "last_day": "2026-12-29",
-   "last_price": 29950,
-   "status": "failed",
-   "reason": "http_403"
-  },
-  {
    "part": "ADATA XPG Core Reactor 750W Gold",
    "source": "SCL Gaming",
    "last_day": "2026-12-29",
    "last_price": 7440,
-   "status": "failed",
-   "reason": "http_403"
-  },
-  {
-   "part": "ADATA XPG Lancer RGB 16GB (1x16GB) DDR5-6000 CL30 Black",
-   "source": "SCL Gaming",
-   "last_day": "2026-12-29",
-   "last_price": 30450,
    "status": "failed",
    "reason": "http_403"
   },
@@ -4390,7 +2479,7 @@
    "last_day": "2026-12-29",
    "last_price": 16950,
    "status": "failed",
-   "reason": "domain_circuit_open"
+   "reason": "http_403"
   },
   {
    "part": "ASUS Prime B650EM-A WiFi-CSM",
@@ -4398,7 +2487,7 @@
    "last_day": "2026-12-29",
    "last_price": 15650,
    "status": "failed",
-   "reason": "domain_circuit_open"
+   "reason": "http_403"
   },
   {
    "part": "ASUS Prime B650M-A WiFi II",
@@ -4406,7 +2495,7 @@
    "last_day": "2026-12-29",
    "last_price": 15550,
    "status": "failed",
-   "reason": "domain_circuit_open"
+   "reason": "http_403"
   },
   {
    "part": "ASUS ProArt PA279CRV 27-inch 4K UHD 60Hz IPS Monitor",
@@ -4537,22 +2626,6 @@
    "reason": "domain_circuit_open"
   },
   {
-   "part": "Corsair Vengeance RGB Grey 16GB (1x16GB) DDR5-6000 CL38",
-   "source": "SCL Gaming",
-   "last_day": "2026-12-29",
-   "last_price": 28750,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
-   "part": "Crucial Pro 32GB (2x16GB) DDR5-5600 CL46",
-   "source": "SCL Gaming",
-   "last_day": "2026-12-29",
-   "last_price": 41000,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
    "part": "Crucial T500 4TB NVMe Gen4 SSD",
    "source": "SCL Gaming",
    "last_day": "2026-12-29",
@@ -4625,34 +2698,10 @@
    "reason": "domain_circuit_open"
   },
   {
-   "part": "G.Skill Ripjaws S5 32GB (1x32GB) DDR5-5200 CL40 Black",
-   "source": "SCL Gaming",
-   "last_day": "2026-12-29",
-   "last_price": 47400,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
-   "part": "G.Skill Ripjaws S5 64GB (2x32GB) DDR5-6000 CL36",
-   "source": "SCL Gaming",
-   "last_day": "2026-12-29",
-   "last_price": 110950,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
    "part": "G.Skill Trident Z5 RGB 64GB (2x32GB) DDR5-6000 CL36 Matte Black",
    "source": "SCL Gaming",
    "last_day": "2026-12-29",
    "last_price": 92500,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
-   "part": "GALAX GeForce RTX 5050 (1-Click OC) V2 8GB",
-   "source": "SCL Gaming",
-   "last_day": "2026-12-29",
-   "last_price": 46150,
    "status": "failed",
    "reason": "domain_circuit_open"
   },
@@ -4705,14 +2754,6 @@
    "reason": "domain_circuit_open"
   },
   {
-   "part": "Gigabyte RTX 5060 Windforce Max OC 8GB GDDR7 Graphics Card",
-   "source": "SCL Gaming",
-   "last_day": "2026-12-29",
-   "last_price": 61450,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
    "part": "Gigabyte RTX 5070 Eagle OC ICE SFF 12GB GDDR7 Graphics Card (White)",
    "source": "SCL Gaming",
    "last_day": "2026-12-29",
@@ -4749,22 +2790,6 @@
    "source": "SCL Gaming",
    "last_day": "2026-12-29",
    "last_price": 20949,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
-   "part": "Intel Core i3-12100F",
-   "source": "SCL Gaming",
-   "last_day": "2026-12-29",
-   "last_price": 10520,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
-   "part": "KLEVV CRAS V RGB 32GB (2x16GB) DDR5-6400 CL30 Black",
-   "source": "SCL Gaming",
-   "last_day": "2026-12-29",
-   "last_price": 59950,
    "status": "failed",
    "reason": "domain_circuit_open"
   },
@@ -4961,26 +2986,10 @@
    "reason": "domain_circuit_open"
   },
   {
-   "part": "Patriot Viper Venom RGB 64GB (2x32GB) DDR5-6000 CL30",
-   "source": "SCL Gaming",
-   "last_day": "2026-12-29",
-   "last_price": 129750,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
    "part": "PowerColor Reaper RX 9070 XT 16GB GDDR6 Graphics Card",
    "source": "SCL Gaming",
    "last_day": "2026-12-29",
    "last_price": 112000,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
-   "part": "PowerColor Red Devil AMD Radeon RX 9070 XT 16GB GDDR6 Graphics Card",
-   "source": "SCL Gaming",
-   "last_day": "2026-12-29",
-   "last_price": 123850,
    "status": "failed",
    "reason": "domain_circuit_open"
   },
@@ -5065,14 +3074,6 @@
    "reason": "domain_circuit_open"
   },
   {
-   "part": "Sapphire Pulse Radeon RX 9070 XT 16GB",
-   "source": "SCL Gaming",
-   "last_day": "2026-12-29",
-   "last_price": 113450,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
    "part": "Sapphire Pure Radeon RX 7700 XT 12GB GDDR6",
    "source": "SCL Gaming",
    "last_day": "2026-12-29",
@@ -5089,38 +3090,6 @@
    "reason": "domain_circuit_open"
   },
   {
-   "part": "TeamGroup T-Create Classic 32GB (1x32GB) DDR5-6000 CL48 Black",
-   "source": "SCL Gaming",
-   "last_day": "2026-12-29",
-   "last_price": 50950,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
-   "part": "TeamGroup T-Create Expert White 32GB (2x16GB) DDR5-6000 CL38",
-   "source": "SCL Gaming",
-   "last_day": "2026-12-29",
-   "last_price": 53650,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
-   "part": "TeamGroup T-Force Delta RGB Black 32GB (2x16GB) DDR5-6000 CL30",
-   "source": "SCL Gaming",
-   "last_day": "2026-12-29",
-   "last_price": 63450,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
-   "part": "TeamGroup T-Force Delta RGB Black 32GB (2x16GB) DDR5-6000 CL38",
-   "source": "SCL Gaming",
-   "last_day": "2026-12-29",
-   "last_price": 55950,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
    "part": "TeamGroup T-Force Delta RGB White 16GB (2x8GB) DDR4-3200 CL16",
    "source": "SCL Gaming",
    "last_day": "2026-12-29",
@@ -5133,14 +3102,6 @@
    "source": "SCL Gaming",
    "last_day": "2026-12-29",
    "last_price": 54450,
-   "status": "failed",
-   "reason": "domain_circuit_open"
-  },
-  {
-   "part": "TeamGroup T-Force Xtreem ARGB DDR4-3200 CL14 16GB Dual Kit White",
-   "source": "SCL Gaming",
-   "last_day": "2026-12-29",
-   "last_price": 15450,
    "status": "failed",
    "reason": "domain_circuit_open"
   },
@@ -5291,14 +3252,6 @@
    "reason": "no_structured_price"
   },
   {
-   "part": "Intel Core i7-14700F",
-   "source": "The Value Store",
-   "last_day": "2026-12-29",
-   "last_price": 32025,
-   "status": "failed",
-   "reason": "no_structured_price"
-  },
-  {
    "part": "AMD Ryzen 9 7950X",
    "source": "TheITDepot",
    "last_day": "2026-12-29",
@@ -5399,116 +3352,2821 @@
    "reason": "http_404"
   },
   {
-   "part": "AMD Ryzen 5 8500G",
-   "source": "Vedant Computers",
-   "last_day": "2026-12-29",
-   "last_price": 14600,
-   "status": "failed",
-   "reason": "http_403"
-  },
-  {
    "part": "AMD Ryzen 7 5700X OEM Processor",
    "source": "Vedant Computers",
    "last_day": "2026-12-29",
    "last_price": 16940,
-   "status": "failed",
-   "reason": "http_403"
+   "status": "verified",
+   "price": 16940,
+   "method": "json_ld"
   },
   {
    "part": "AMD Ryzen 7 7700X Processor with Radeon Graphics",
    "source": "Vedant Computers",
    "last_day": "2026-12-29",
    "last_price": 25089,
-   "status": "failed",
-   "reason": "http_403"
+   "status": "verified",
+   "price": 25089,
+   "method": "json_ld"
   },
   {
    "part": "ASRock RX 9070 XT Challenger 16GB GDDR6 Graphics Card",
    "source": "Vedant Computers",
    "last_day": "2026-12-29",
    "last_price": 107500,
-   "status": "failed",
-   "reason": "http_403"
+   "status": "verified",
+   "price": 107500,
+   "method": "json_ld"
   },
   {
    "part": "Corsair Carbide Series Spec-01 LED Mid-Tower Gaming Case (Red)",
    "source": "Vedant Computers",
    "last_day": "2026-12-29",
    "last_price": 2965,
-   "status": "failed",
-   "reason": "domain_circuit_open"
+   "status": "skipped",
+   "reason": "out_of_stock",
+   "method": "json_ld",
+   "seen_price": 2965
   },
   {
    "part": "Corsair Obsidian Series 750D Airflow Edition Full Tower ATX Case (Black)",
    "source": "Vedant Computers",
    "last_day": "2026-12-29",
    "last_price": 13190,
-   "status": "failed",
-   "reason": "domain_circuit_open"
+   "status": "skipped",
+   "reason": "out_of_stock",
+   "method": "json_ld",
+   "seen_price": 13190
   },
   {
    "part": "Corsair Vengeance LPX 8GB (1x8GB) DDR4-3200 CL16 Black",
    "source": "Vedant Computers",
    "last_day": "2026-12-29",
    "last_price": 6930,
-   "status": "failed",
-   "reason": "domain_circuit_open"
+   "status": "verified",
+   "price": 6930,
+   "method": "json_ld"
   },
   {
    "part": "DeepCool LE720 360mm Liquid CPU Cooler",
    "source": "Vedant Computers",
    "last_day": "2026-12-29",
    "last_price": 6620,
-   "status": "failed",
-   "reason": "domain_circuit_open"
+   "status": "skipped",
+   "reason": "out_of_stock",
+   "method": "json_ld",
+   "seen_price": 6620
   },
   {
    "part": "Intel Arc A770 16GB GDDR6 Graphics Card",
    "source": "Vedant Computers",
    "last_day": "2026-12-29",
    "last_price": 30890,
-   "status": "failed",
-   "reason": "domain_circuit_open"
+   "status": "skipped",
+   "reason": "out_of_stock",
+   "method": "json_ld",
+   "seen_price": 30890
   },
   {
    "part": "Lian Li Lancool 207 Cabinet - White",
    "source": "Vedant Computers",
    "last_day": "2026-12-29",
    "last_price": 8630,
-   "status": "failed",
-   "reason": "domain_circuit_open"
+   "status": "verified",
+   "price": 8630,
+   "method": "json_ld"
   },
   {
    "part": "MSI B550 Gaming WiFi6E",
    "source": "Vedant Computers",
    "last_day": "2026-12-29",
    "last_price": 15640,
-   "status": "failed",
-   "reason": "domain_circuit_open"
+   "status": "verified",
+   "price": 15640,
+   "method": "json_ld"
   },
   {
    "part": "Noctua NH-P1 CPU Cooler",
    "source": "Vedant Computers",
    "last_day": "2026-12-29",
    "last_price": 8790,
+   "status": "skipped",
+   "reason": "out_of_stock",
+   "method": "json_ld",
+   "seen_price": 8790
+  },
+  {
+   "part": "AOC PD49 49-inch DQHD 240Hz QD-OLED Curved Gaming Monitor",
+   "source": "Bitkart",
+   "last_day": "2026-12-30",
+   "last_price": 119900,
+   "status": "skipped",
+   "reason": "title_mismatch",
+   "method": "shopify_json",
+   "seen_price": 119900,
+   "page_title": "AOC PD49 Super Ultra-Wide Gaming Monitor"
+  },
+  {
+   "part": "ASRock RX 9070 XT Steel Legend White 16GB GDDR6 Graphics Card",
+   "source": "Bitkart",
+   "last_day": "2026-12-30",
+   "last_price": 109990,
+   "status": "skipped",
+   "reason": "title_mismatch",
+   "method": "shopify_json",
+   "seen_price": 109990,
+   "page_title": "RX 9070XT Steel Legend White Triple Fan"
+  },
+  {
+   "part": "Samsung Odyssey G9 49-inch DQHD Curved Gaming Monitor",
+   "source": "Bitkart",
+   "last_day": "2026-12-30",
+   "last_price": 82990,
+   "status": "skipped",
+   "reason": "title_mismatch",
+   "method": "shopify_json",
+   "seen_price": 82990,
+   "page_title": "Samsung Odyssey G9 DQHD Gaming Monitor"
+  },
+  {
+   "part": "ASUS Prime RTX 5060 Ti 16GB GDDR7 Graphics Card",
+   "source": "Clarion Computers",
+   "last_day": "2026-12-30",
+   "last_price": 119990,
+   "status": "skipped",
+   "reason": "out_of_stock",
+   "method": "json_ld",
+   "seen_price": 119990
+  },
+  {
+   "part": "Gigabyte RTX 5060 Ti Windforce Max OC 16GB GDDR7 Graphics Card",
+   "source": "Clarion Computers",
+   "last_day": "2026-12-30",
+   "last_price": 109999,
+   "status": "skipped",
+   "reason": "out_of_stock",
+   "method": "json_ld",
+   "seen_price": 109999
+  },
+  {
+   "part": "Intel Core i9-14900KS LGA1700 Desktop Processor (6.2 GHz / 24 Cores / 32 Threads)",
+   "source": "Computech Store",
+   "last_day": "2026-12-30",
+   "last_price": 61489,
+   "status": "skipped",
+   "reason": "out_of_stock",
+   "method": "json_ld",
+   "seen_price": 61489
+  },
+  {
+   "part": "Lexar Thor G2 OC 8GB DDR5-6000 CL38",
+   "source": "Easyshoppi",
+   "last_day": "2026-12-30",
+   "last_price": 16199,
+   "status": "skipped",
+   "reason": "title_mismatch",
+   "method": "json_ld",
+   "seen_price": 16199,
+   "page_title": "Lexar THOR 2nd Gen DDR5 6000MT/s CL38 8GB (1x8) Desktop RAM Black"
+  },
+  {
+   "part": "Noctua NH-U14S 140mm CPU Air Cooler",
+   "source": "EliteHubs",
+   "last_day": "2026-12-30",
+   "last_price": 8395,
+   "status": "skipped",
+   "reason": "title_mismatch",
+   "method": "shopify_json",
+   "seen_price": 8395,
+   "page_title": "NOCTUA NH-U14S Single Tower CPU Air Cooler"
+  },
+  {
+   "part": "ZOTAC Gaming GeForce RTX 5050 Twin Edge OC 8GB GDDR6 Graphics Card",
+   "source": "EliteHubs",
+   "last_day": "2026-12-30",
+   "last_price": 43997,
+   "status": "skipped",
+   "reason": "out_of_stock",
+   "method": "shopify_json"
+  },
+  {
+   "part": "ASRock RX 9070 Steel Legend 16GB OC Graphics Card",
+   "source": "Green Apple Compunet",
+   "last_day": "2026-12-30",
+   "last_price": 79000,
+   "status": "skipped",
+   "reason": "out_of_stock",
+   "method": "json_ld",
+   "seen_price": 79000
+  },
+  {
+   "part": "Corsair iCUE H150i Elite Capellix CPU Liquid Cooler (White) - non-XT",
+   "source": "Green Apple Compunet",
+   "last_day": "2026-12-30",
+   "last_price": 15499,
+   "status": "skipped",
+   "reason": "title_mismatch",
+   "method": "json_ld",
+   "seen_price": 15499,
+   "page_title": "Corsair ICUE H150i Elite Capellix CPU Liquid Cooler (White)"
+  },
+  {
+   "part": "Corsair iCUE LINK Titan 420 RX RGB CPU Liquid Cooler (Black) CW-9061019-WW",
+   "source": "Green Apple Compunet",
+   "last_day": "2026-12-30",
+   "last_price": 19619,
+   "status": "skipped",
+   "reason": "title_mismatch",
+   "method": "json_ld",
+   "seen_price": 19619,
+   "page_title": "CORSAIR iCUE LINK Titan 420 RX RGB CPU Liquid Cooler"
+  },
+  {
+   "part": "Intel Core i7-13700F Desktop Processor",
+   "source": "Green Apple Compunet",
+   "last_day": "2026-12-30",
+   "last_price": 27385,
+   "status": "skipped",
+   "reason": "out_of_stock",
+   "method": "json_ld",
+   "seen_price": 27385
+  },
+  {
+   "part": "NZXT S5 RGB Deluxe Mid-Tower ATX Cabinet (Black) CC-S51FB-D1",
+   "source": "Green Apple Compunet",
+   "last_day": "2026-12-30",
+   "last_price": 6599,
+   "status": "skipped",
+   "reason": "title_mismatch",
+   "method": "json_ld",
+   "seen_price": 6599,
+   "page_title": "NZXT S5 RGB Deluxe Mid-Tower ATX Cabinet with 5 Pre-Installed RGB Fans, Dual Tempered Glass and 415 mm GPU Clearance (Bl"
+  },
+  {
+   "part": "Thermaltake MAGFloe 360 Ultra ARGB Sync Snow Edition CPU Liquid Cooler CL-W433-PL12SW-A",
+   "source": "Green Apple Compunet",
+   "last_day": "2026-12-30",
+   "last_price": 17589,
+   "status": "skipped",
+   "reason": "title_mismatch",
+   "method": "json_ld",
+   "seen_price": 17589,
+   "page_title": "Thermaltake Magfloe 360 Ultra ARGB Sync Snow Edition CPU Liquid Cooler"
+  },
+  {
+   "part": "AMD Ryzen 9 7900 Processor",
+   "source": "ITGadgetsOnline",
+   "last_day": "2026-12-30",
+   "last_price": 36385,
+   "status": "skipped",
+   "reason": "out_of_stock",
+   "method": "json_ld",
+   "seen_price": 36385
+  },
+  {
+   "part": "Intel Core i5-12600KF Processor",
+   "source": "ITGadgetsOnline",
+   "last_day": "2026-12-30",
+   "last_price": 15320,
+   "status": "skipped",
+   "reason": "out_of_stock",
+   "method": "json_ld",
+   "seen_price": 15320
+  },
+  {
+   "part": "3200D RS ARGB",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 6350,
+   "status": "verified",
+   "price": 6350,
+   "method": "json_ld"
+  },
+  {
+   "part": "ADATA Legend 800 2TB NVMe Gen4 SSD",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 28640,
+   "status": "verified",
+   "price": 28640,
+   "method": "json_ld"
+  },
+  {
+   "part": "ADATA Legend 960 2TB NVMe Gen4",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 36140,
+   "status": "verified",
+   "price": 36140,
+   "method": "json_ld"
+  },
+  {
+   "part": "ADATA Legend 960 Max 1TB NVMe Gen4 SSD",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 21980,
+   "status": "verified",
+   "price": 21980,
+   "method": "json_ld"
+  },
+  {
+   "part": "ADATA Ultimate SU800 512GB SATA SSD",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 9380,
+   "status": "verified",
+   "price": 9380,
+   "method": "json_ld"
+  },
+  {
+   "part": "ADATA XPG Spectrix S65G 1000GB NVMe Gen4 SSD",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 19890,
+   "status": "verified",
+   "price": 19890,
+   "method": "json_ld"
+  },
+  {
+   "part": "ADATA XPG Spectrix S65G 500GB NVMe Gen4 SSD",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 11190,
+   "status": "verified",
+   "price": 11190,
+   "method": "json_ld"
+  },
+  {
+   "part": "AMD Ryzen 5 3400G Processor with Radeon RX Vega 11 Graphics",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 8849,
+   "status": "verified",
+   "price": 8700,
+   "method": "json_ld"
+  },
+  {
+   "part": "AMD Ryzen 5 5500F Processor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 10000,
+   "status": "verified",
+   "price": 10000,
+   "method": "json_ld"
+  },
+  {
+   "part": "AMD Ryzen 5 5600",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 13079,
+   "status": "verified",
+   "price": 13079,
+   "method": "json_ld"
+  },
+  {
+   "part": "AMD Ryzen 5 5600GT Processor with Radeon Graphics",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 21350,
+   "status": "verified",
+   "price": 21299,
+   "method": "json_ld"
+  },
+  {
+   "part": "AMD Ryzen 5 7500X3D Open Box OEM Processor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 24899,
+   "status": "verified",
+   "price": 24899,
+   "method": "json_ld"
+  },
+  {
+   "part": "AMD Ryzen 7 7700X3D Processor with Radeon Graphics",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 35600,
+   "status": "verified",
+   "price": 35600,
+   "method": "json_ld"
+  },
+  {
+   "part": "AMD Ryzen 7 7800X3D",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 38600,
+   "status": "verified",
+   "price": 38600,
+   "method": "json_ld"
+  },
+  {
+   "part": "AMD Ryzen 7 9800X3D",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 45600,
+   "status": "verified",
+   "price": 45600,
+   "method": "json_ld"
+  },
+  {
+   "part": "AMD Ryzen 9 9950X3D2 Processor with Radeon Graphics",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 97600,
+   "status": "verified",
+   "price": 97600,
+   "method": "json_ld"
+  },
+  {
+   "part": "AOC 22P2T 22-inch FHD Touchscreen Monitor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 18300,
+   "status": "verified",
+   "price": 18300,
+   "method": "json_ld"
+  },
+  {
+   "part": "AOC 27G50Z 27-inch FHD Gaming Monitor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 12400,
+   "status": "verified",
+   "price": 12400,
+   "method": "json_ld"
+  },
+  {
+   "part": "AOC Agon AG493UCX2 49-inch DQHD 165Hz VA Curved Gaming Monitor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 72300,
+   "status": "verified",
+   "price": 72300,
+   "method": "json_ld"
+  },
+  {
+   "part": "ASUS Prime B850-Plus WiFi-CSM DDR5 Motherboard",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 18200,
+   "status": "verified",
+   "price": 18200,
+   "method": "json_ld"
+  },
+  {
+   "part": "ASUS Prime H610M-CS-D4",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 6400,
+   "status": "verified",
+   "price": 6400,
+   "method": "json_ld"
+  },
+  {
+   "part": "ASUS Prime RTX 5060 Ti OC 16GB GDDR7 Graphics Card",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 113638,
+   "status": "verified",
+   "price": 113638,
+   "method": "json_ld"
+  },
+  {
+   "part": "ASUS Prime RTX 5080 EVO OC 16GB GDDR7 Graphics Card",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 249999,
+   "status": "verified",
+   "price": 249999,
+   "method": "json_ld"
+  },
+  {
+   "part": "ASUS Prime RX 9060 XT OC Edition 16GB GDDR6",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 76327,
+   "status": "verified",
+   "price": 76327,
+   "method": "json_ld"
+  },
+  {
+   "part": "ASUS ROG Astral RTX 5090 OC Edition 20 32GB GDDR7",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 774786,
+   "status": "verified",
+   "price": 903200,
+   "method": "json_ld"
+  },
+  {
+   "part": "ASUS ROG Strix XG27ACMES 27-inch QHD 255Hz Fast IPS Gaming Monitor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 24499,
+   "status": "verified",
+   "price": 24499,
+   "method": "json_ld"
+  },
+  {
+   "part": "ASUS ROG Thor 1200W Platinum III ATX 3.1 Fully Modular",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 40000,
+   "status": "verified",
+   "price": 40000,
+   "method": "json_ld"
+  },
+  {
+   "part": "Ant Esports Crystal X6 Mini Cabinet",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 4100,
+   "status": "verified",
+   "price": 4100,
+   "method": "json_ld"
+  },
+  {
+   "part": "Ant Esports Elite 1100 Mid Tower Cabinet",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 2850,
+   "status": "skipped",
+   "reason": "out_of_stock",
+   "method": "json_ld",
+   "seen_price": 2850
+  },
+  {
+   "part": "Ant Esports FG650 V2 650W Gold Fully Modular",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 4470,
+   "status": "verified",
+   "price": 4470,
+   "method": "json_ld"
+  },
+  {
+   "part": "Ant Esports FG850 V2 850W Gold ATX 3.1 Fully Modular",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 6500,
+   "status": "verified",
+   "price": 6500,
+   "method": "json_ld"
+  },
+  {
+   "part": "Ant Esports ICE-Glow 240 ARGB CPU Liquid Cooler (White)",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 6600,
+   "status": "verified",
+   "price": 6600,
+   "method": "json_ld"
+  },
+  {
+   "part": "Ant Esports ICE-Glow 360 ARGB CPU Liquid Cooler (White)",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 8270,
+   "status": "verified",
+   "price": 8270,
+   "method": "json_ld"
+  },
+  {
+   "part": "Ant Esports ICEStorm-240 ARGB CPU Liquid Cooler with Temperature Display",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 4400,
+   "status": "verified",
+   "price": 4400,
+   "method": "json_ld"
+  },
+  {
+   "part": "Antec G750 750W Gold Semi-Modular",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 5749,
+   "status": "verified",
+   "price": 5749,
+   "method": "json_ld"
+  },
+  {
+   "part": "Arctic Liquid Freezer III 280mm ARGB White CPU Liquid Cooler",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 9324,
+   "status": "verified",
+   "price": 9324,
+   "method": "json_ld"
+  },
+  {
+   "part": "BenQ EW270Q 27in QHD 200Hz",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 18285,
+   "status": "verified",
+   "price": 18285,
+   "method": "json_ld"
+  },
+  {
+   "part": "BenQ MA320UP 32-inch 4K UHD Nano Gloss Monitor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 56145,
+   "status": "verified",
+   "price": 56145,
+   "method": "json_ld"
+  },
+  {
+   "part": "BenQ MOBIUZ EX271UZ 27-inch 4K 240Hz QD-OLED Gaming Monitor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 87000,
+   "status": "verified",
+   "price": 87000,
+   "method": "json_ld"
+  },
+  {
+   "part": "C1200 Gold ATX 3.1",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 19700,
+   "status": "verified",
+   "price": 19700,
+   "method": "json_ld"
+  },
+  {
+   "part": "Cooler Master HAF 500 White E-ATX Mid Tower Case",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 10900,
+   "status": "verified",
+   "price": 10900,
+   "method": "json_ld"
+  },
+  {
+   "part": "Cooler Master HAF II 500 E-ATX Full Tower Workstation Case",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 17500,
+   "status": "verified",
+   "price": 17500,
+   "method": "json_ld"
+  },
+  {
+   "part": "Cooler Master MasterLiquid 360L Core ARGB White 360mm CPU Liquid Cooler",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 6240,
+   "status": "verified",
+   "price": 6240,
+   "method": "json_ld"
+  },
+  {
+   "part": "Cooler Master V Platinum 1300W V2 ATX 3.1 Fully Modular",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 26000,
+   "status": "verified",
+   "price": 26000,
+   "method": "json_ld"
+  },
+  {
+   "part": "Corsair Vengeance 16GB DDR5-6000",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 27999,
+   "status": "verified",
+   "price": 27999,
+   "method": "json_ld"
+  },
+  {
+   "part": "Cougar OmnyX ARGB ATX Mid Tower Case",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 13299,
+   "status": "verified",
+   "price": 13299,
+   "method": "json_ld"
+  },
+  {
+   "part": "Cougar OmnyX ARGB White ATX Mid Tower Case",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 13860,
+   "status": "verified",
+   "price": 13860,
+   "method": "json_ld"
+  },
+  {
+   "part": "Crucial P310 2TB NVMe Gen4 SSD",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 29640,
+   "status": "verified",
+   "price": 29640,
+   "method": "json_ld"
+  },
+  {
+   "part": "Crucial P510 2TB NVMe Gen5 SSD",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 37899,
+   "status": "skipped",
+   "reason": "out_of_stock",
+   "method": "json_ld",
+   "seen_price": 37899
+  },
+  {
+   "part": "Dawg P1000G Gold ATX 3.1 Fully Modular",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 11999,
+   "status": "verified",
+   "price": 11999,
+   "method": "json_ld"
+  },
+  {
+   "part": "DeepCool AK620 CPU Air Cooler",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 5300,
+   "status": "verified",
+   "price": 5300,
+   "method": "json_ld"
+  },
+  {
+   "part": "DeepCool CG530 4F White ARGB ATX Mid Tower Case",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 6000,
+   "status": "verified",
+   "price": 6000,
+   "method": "json_ld"
+  },
+  {
+   "part": "DeepCool CH160 Plus White M-ATX Mini Tower Case",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 5625,
+   "status": "verified",
+   "price": 5625,
+   "method": "json_ld"
+  },
+  {
+   "part": "DeepCool LD240 WH ARGB 240mm CPU Liquid Cooler (White)",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 5999,
+   "status": "verified",
+   "price": 5999,
+   "method": "json_ld"
+  },
+  {
+   "part": "DeepCool Spartacus 420 CPU Liquid Cooler With LCD Display",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 19600,
+   "status": "verified",
+   "price": 19600,
+   "method": "json_ld"
+  },
+  {
+   "part": "EVM 16GB DDR4-3200 CL19",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 8630,
+   "status": "verified",
+   "price": 8630,
+   "method": "json_ld"
+  },
+  {
+   "part": "EVM 256GB M.2 NVMe SSD",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 4390,
+   "status": "verified",
+   "price": 4390,
+   "method": "json_ld"
+  },
+  {
+   "part": "Elite Gold 850W",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 9100,
+   "status": "verified",
+   "price": 9100,
+   "method": "json_ld"
+  },
+  {
+   "part": "GALAX GeForce RTX 5070 EX Gamer 1-Click OC 12GB GDDR7 Graphics Card",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 114845,
+   "status": "verified",
+   "price": 114845,
+   "method": "json_ld"
+  },
+  {
+   "part": "Gamdias Helios P2-850G 850W Gold ATX 3.0 Non-Modular",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 8550,
+   "status": "verified",
+   "price": 8550,
+   "method": "json_ld"
+  },
+  {
+   "part": "Gamer Storm PN1200M",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 15500,
+   "status": "verified",
+   "price": 15500,
+   "method": "json_ld"
+  },
+  {
+   "part": "Gamer Storm PN1200M White",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 16000,
+   "status": "verified",
+   "price": 16000,
+   "method": "json_ld"
+  },
+  {
+   "part": "Gamer Storm PN850M White",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 10910,
+   "status": "verified",
+   "price": 10910,
+   "method": "json_ld"
+  },
+  {
+   "part": "Gigabyte GS27F16I 27in FHD 165Hz",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 11450,
+   "status": "verified",
+   "price": 11450,
+   "method": "json_ld"
+  },
+  {
+   "part": "Gigabyte UD1000GM PG5 V2 1000W Gold ATX 3.1 Fully Modular",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 12950,
+   "status": "verified",
+   "price": 12950,
+   "method": "json_ld"
+  },
+  {
+   "part": "Gigabyte UD750GM PG5 V2 750W Gold ATX 3.1 Fully Modular",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 7900,
+   "status": "verified",
+   "price": 7900,
+   "method": "json_ld"
+  },
+  {
+   "part": "HYTE Y70 Touch Infinite E-ATX Mid Tower Cabinet (Black)",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 42699,
+   "status": "verified",
+   "price": 42699,
+   "method": "json_ld"
+  },
+  {
+   "part": "INNO3D RTX 5060 Twin X2 OC White SFF 8GB GDDR7",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 55866,
+   "status": "verified",
+   "price": 55866,
+   "method": "json_ld"
+  },
+  {
+   "part": "Intel Core Ultra 5 225 Processor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 18800,
+   "status": "verified",
+   "price": 18800,
+   "method": "json_ld"
+  },
+  {
+   "part": "Intel Core Ultra 5 245K Processor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 21800,
+   "status": "verified",
+   "price": 21800,
+   "method": "json_ld"
+  },
+  {
+   "part": "Intel Core Ultra 5 250KF Plus Processor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 21750,
+   "status": "verified",
+   "price": 21750,
+   "method": "json_ld"
+  },
+  {
+   "part": "Intel Core Ultra 7 270K Plus Processor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 33500,
+   "status": "verified",
+   "price": 33500,
+   "method": "json_ld"
+  },
+  {
+   "part": "Intel Core Ultra 9 285K Processor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 55000,
+   "status": "verified",
+   "price": 55000,
+   "method": "json_ld"
+  },
+  {
+   "part": "Intel Core i3-10105F Processor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 8999,
+   "status": "verified",
+   "price": 8999,
+   "method": "json_ld"
+  },
+  {
+   "part": "Intel Core i5-10400F Processor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 13240,
+   "status": "verified",
+   "price": 13240,
+   "method": "json_ld"
+  },
+  {
+   "part": "Intel Core i5-12400",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 19050,
+   "status": "verified",
+   "price": 19050,
+   "method": "json_ld"
+  },
+  {
+   "part": "Intel Core i5-12400F",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 13700,
+   "status": "verified",
+   "price": 13700,
+   "method": "json_ld"
+  },
+  {
+   "part": "Intel Core i5-12600 Desktop Processor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 21849,
+   "status": "skipped",
+   "reason": "out_of_stock",
+   "method": "json_ld",
+   "seen_price": 21849
+  },
+  {
+   "part": "Intel Core i5-13400 Processor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 19700,
+   "status": "verified",
+   "price": 19700,
+   "method": "json_ld"
+  },
+  {
+   "part": "Intel Core i5-14500 Processor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 24100,
+   "status": "verified",
+   "price": 24100,
+   "method": "json_ld"
+  },
+  {
+   "part": "Intel Core i7-12700K",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 31700,
+   "status": "verified",
+   "price": 31700,
+   "method": "json_ld"
+  },
+  {
+   "part": "Intel Core i7-12700KF Processor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 30700,
+   "status": "verified",
+   "price": 30700,
+   "method": "json_ld"
+  },
+  {
+   "part": "Intel Core i7-14700KF Processor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 38500,
+   "status": "verified",
+   "price": 38500,
+   "method": "json_ld"
+  },
+  {
+   "part": "Intel Core i9-14900KF",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 44800,
+   "status": "verified",
+   "price": 44800,
+   "method": "json_ld"
+  },
+  {
+   "part": "Intel Core i9-14900KF Processor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 44800,
+   "status": "verified",
+   "price": 44800,
+   "method": "json_ld"
+  },
+  {
+   "part": "KLEVV FIT V 16GB DDR5-5600 CL30 Black",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 24825,
+   "status": "verified",
+   "price": 26625,
+   "method": "json_ld"
+  },
+  {
+   "part": "KLEVV FIT V 32GB (2x16GB) DDR5-6000 CL28 Black",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 57320,
+   "status": "verified",
+   "price": 59750,
+   "method": "json_ld"
+  },
+  {
+   "part": "KLEVV Urbane V RGB 32GB (2x16GB) DDR5-6000 CL30 Black",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 56120,
+   "status": "verified",
+   "price": 58699,
+   "method": "json_ld"
+  },
+  {
+   "part": "LG 32U721SB-W 32-inch 4K UHD Smart Monitor AI U7s White",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 32000,
+   "status": "verified",
+   "price": 32000,
+   "method": "json_ld"
+  },
+  {
+   "part": "LG UltraGear 27GX790A-B 27-inch QHD 480Hz OLED Gaming Monitor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 79500,
+   "status": "verified",
+   "price": 79500,
+   "method": "json_ld"
+  },
+  {
+   "part": "LG UltraGear 32G600A-B 32in QHD 180Hz",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 23000,
+   "status": "verified",
+   "price": 23000,
+   "method": "json_ld"
+  },
+  {
+   "part": "LG UltraGear 39GX900A-B 39-inch WQHD 240Hz OLED Curved Gaming Monitor",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 99990,
+   "status": "verified",
+   "price": 99990,
+   "method": "json_ld"
+  },
+  {
+   "part": "LG UltraGear G5 27G523B-B 27in FHD 200Hz",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 13150,
+   "status": "verified",
+   "price": 13150,
+   "method": "json_ld"
+  },
+  {
+   "part": "Lexar NM610PRO 500GB NVMe Gen3 SSD",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 9280,
+   "status": "verified",
+   "price": 9280,
+   "method": "json_ld"
+  },
+  {
+   "part": "Lexar Professional NM1090 PRO 1TB NVMe Gen5 SSD",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 33530,
+   "status": "verified",
+   "price": 33530,
+   "method": "json_ld"
+  },
+  {
+   "part": "Lexar THOR 2nd Gen 32GB (2x16GB) DDR5-6000 CL38 Black",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 52060,
+   "status": "verified",
+   "price": 52060,
+   "method": "json_ld"
+  },
+  {
+   "part": "Lexar THOR RGB 2nd Gen 32GB (2x16GB) DDR5-6000 CL38 Black",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 54340,
+   "status": "verified",
+   "price": 54340,
+   "method": "json_ld"
+  },
+  {
+   "part": "Lian Li Hydroshift II LCD-C 360TL Flex CPU Liquid Cooler",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 19910,
+   "status": "verified",
+   "price": 19910,
+   "method": "json_ld"
+  },
+  {
+   "part": "Lian Li Hydroshift II LCD-S 360 CL RGB CPU Liquid Cooler",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 16450,
+   "status": "verified",
+   "price": 16450,
+   "method": "json_ld"
+  },
+  {
+   "part": "Lian Li Hydroshift II LCD-S 360 TL Flex CPU Liquid Cooler",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 20330,
+   "status": "verified",
+   "price": 20330,
+   "method": "json_ld"
+  },
+  {
+   "part": "Lian Li O11 Vision-M M-ATX Mini Tower Case",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 7150,
+   "status": "verified",
+   "price": 7150,
+   "method": "json_ld"
+  },
+  {
+   "part": "Lian Li SX Platinum 1200W ATX 3.1 Fully Modular",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 17500,
+   "status": "verified",
+   "price": 17500,
+   "method": "json_ld"
+  },
+  {
+   "part": "Lian Li Vector V150 INF ARGB M-ATX Mini Tower Case",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 7950,
+   "status": "verified",
+   "price": 7950,
+   "method": "json_ld"
+  },
+  {
+   "part": "MSI MAG Coreliquid A13 360mm ARGB CPU Liquid Cooler",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 7100,
+   "status": "verified",
+   "price": 7100,
+   "method": "json_ld"
+  },
+  {
+   "part": "MSI PRO A650BN 650W Bronze",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 4900,
+   "status": "verified",
+   "price": 4900,
+   "method": "json_ld"
+  },
+  {
+   "part": "NVIDIA RTX Pro 4500 Blackwell 32GB GDDR7",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 548999,
+   "status": "verified",
+   "price": 548999,
+   "method": "json_ld"
+  },
+  {
+   "part": "NZXT C1200 Gold Fully Modular ATX 3.1 (PA-2G2BB-UK)",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 19700,
+   "status": "verified",
+   "price": 19700,
+   "method": "json_ld"
+  },
+  {
+   "part": "Noctua NH-D12L 120mm CPU Air Cooler",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 9480,
+   "status": "verified",
+   "price": 9480,
+   "method": "json_ld"
+  },
+  {
+   "part": "Noctua NH-D15 Chromax Black CPU Air Cooler",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 10999,
+   "status": "verified",
+   "price": 10999,
+   "method": "json_ld"
+  },
+  {
+   "part": "Noctua NH-L9a-AM5 92mm CPU Air Cooler",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 5100,
+   "status": "verified",
+   "price": 5100,
+   "method": "json_ld"
+  },
+  {
+   "part": "Noctua NH-U9S Chromax Black CPU Air Cooler",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 7350,
+   "status": "verified",
+   "price": 7350,
+   "method": "json_ld"
+  },
+  {
+   "part": "Noctua NL-LC1-36 360mm AIO CPU Liquid Cooler",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 27950,
+   "status": "verified",
+   "price": 27950,
+   "method": "json_ld"
+  },
+  {
+   "part": "P1000G Gold ATX 3.1",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 11999,
+   "status": "verified",
+   "price": 11999,
+   "method": "json_ld"
+  },
+  {
+   "part": "Patriot Viper Elite 5 Ultra 16GB DDR5-6000 CL36 Black",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 24999,
+   "status": "verified",
+   "price": 24999,
+   "method": "json_ld"
+  },
+  {
+   "part": "Patriot Viper Elite 5 Ultra 32GB (2x16GB) DDR5-6000 CL36 Black",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 49780,
+   "status": "verified",
+   "price": 49780,
+   "method": "json_ld"
+  },
+  {
+   "part": "ProLab Design XPower XP-1250P ATX 3.1 Platinum Fully Modular",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 12350,
+   "status": "verified",
+   "price": 12350,
+   "method": "json_ld"
+  },
+  {
+   "part": "ROG Thor 1000W Platinum III",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 35549,
+   "status": "verified",
+   "price": 35549,
+   "method": "json_ld"
+  },
+  {
+   "part": "Samsung 870 EVO 1TB SATA SSD",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 31760,
+   "status": "verified",
+   "price": 31760,
+   "method": "json_ld"
+  },
+  {
+   "part": "Samsung 870 EVO 250GB SATA SSD",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 14770,
+   "status": "verified",
+   "price": 14770,
+   "method": "json_ld"
+  },
+  {
+   "part": "Samsung 870 EVO 500GB SATA SSD",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 19880,
+   "status": "verified",
+   "price": 19880,
+   "method": "json_ld"
+  },
+  {
+   "part": "Samsung 990 EVO Plus 1TB NVMe",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 22340,
+   "status": "verified",
+   "price": 22340,
+   "method": "json_ld"
+  },
+  {
+   "part": "Samsung 990 PRO 1TB NVMe",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 24499,
+   "status": "verified",
+   "price": 24499,
+   "method": "json_ld"
+  },
+  {
+   "part": "Samsung G3 G31H LS24HG310EWXXL 24in FHD 144Hz",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 8000,
+   "status": "verified",
+   "price": 8000,
+   "method": "json_ld"
+  },
+  {
+   "part": "SanDisk 520 500GB SATA SSD",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 10280,
+   "status": "verified",
+   "price": 10280,
+   "method": "json_ld"
+  },
+  {
+   "part": "Super Flower Leadex VII Platinum Pro 1200W ATX 3.1 Modular",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 17800,
+   "status": "verified",
+   "price": 17800,
+   "method": "json_ld"
+  },
+  {
+   "part": "TUF Gaming 750B Bronze",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 10450,
+   "status": "verified",
+   "price": 10450,
+   "method": "json_ld"
+  },
+  {
+   "part": "TUF Gaming EVO Bronze 750W ATX 3.1",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 9399,
+   "status": "verified",
+   "price": 9399,
+   "method": "json_ld"
+  },
+  {
+   "part": "TUF Gaming EVO Gold 750W",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 13210,
+   "status": "verified",
+   "price": 13210,
+   "method": "json_ld"
+  },
+  {
+   "part": "TeamGroup T-Create Classic 32GB DDR5-5600 CL46 SODIMM Laptop RAM",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 44680,
+   "status": "verified",
+   "price": 44680,
+   "method": "json_ld"
+  },
+  {
+   "part": "TeamGroup T-Create Expert 96GB (2x48GB) DDR5-6400 CL32",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 173499,
+   "status": "verified",
+   "price": 173499,
+   "method": "json_ld"
+  },
+  {
+   "part": "TeamGroup T-Create Expert White 32GB DDR5-6000 CL30 Kit",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 60799,
+   "status": "verified",
+   "price": 60799,
+   "method": "json_ld"
+  },
+  {
+   "part": "TeamGroup T-Force Vulcan 16GB DDR5-6000",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 27880,
+   "status": "verified",
+   "price": 27880,
+   "method": "json_ld"
+  },
+  {
+   "part": "Thermaltake Smart BX3 550W Bronze",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 3870,
+   "status": "verified",
+   "price": 3870,
+   "method": "json_ld"
+  },
+  {
+   "part": "Thermaltake Toughpower GT 850W Gold ATX 3.1 Fully Modular",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 9050,
+   "status": "verified",
+   "price": 9050,
+   "method": "json_ld"
+  },
+  {
+   "part": "Toughpower GF3 1350W TT Premium Edition",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 20150,
+   "status": "verified",
+   "price": 20150,
+   "method": "json_ld"
+  },
+  {
+   "part": "Toughpower GF3 1650W TT Premium Edition",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 29900,
+   "status": "verified",
+   "price": 29900,
+   "method": "json_ld"
+  },
+  {
+   "part": "Toughpower GT 750W",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 7850,
+   "status": "verified",
+   "price": 7850,
+   "method": "json_ld"
+  },
+  {
+   "part": "Toughpower i2000W Platinum ATX 3.1",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 45400,
+   "status": "verified",
+   "price": 45400,
+   "method": "json_ld"
+  },
+  {
+   "part": "V750 SFX Gold ATX 3.1",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 13750,
+   "status": "verified",
+   "price": 13750,
+   "method": "json_ld"
+  },
+  {
+   "part": "ViewSonic VX2479A-HD-PRO 24in FHD 240Hz",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 10400,
+   "status": "verified",
+   "price": 10400,
+   "method": "json_ld"
+  },
+  {
+   "part": "XPower XP-850",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 8200,
+   "status": "verified",
+   "price": 8200,
+   "method": "json_ld"
+  },
+  {
+   "part": "be quiet! Dark Rock 6 135mm CPU Air Cooler",
+   "source": "MDComputers",
+   "last_day": "2026-12-30",
+   "last_price": 10550,
+   "status": "verified",
+   "price": 10550,
+   "method": "json_ld"
+  },
+  {
+   "part": "AMD Ryzen 7 5700X3D Processor",
+   "source": "ModxComputers",
+   "last_day": "2026-12-30",
+   "last_price": 20570,
+   "status": "skipped",
+   "reason": "out_of_stock",
+   "method": "json_ld",
+   "seen_price": 20675
+  },
+  {
+   "part": "Samsung 990 PRO 4TB NVMe Gen4",
+   "source": "PCStudio",
+   "last_day": "2026-12-30",
+   "last_price": 80000,
    "status": "failed",
    "reason": "domain_circuit_open"
   },
   {
-   "part": "PowerColor Fighter RX 7600 V2 8GB",
-   "source": "Vedant Computers",
-   "last_day": "2026-12-29",
-   "last_price": 44950,
+   "part": "990 1TB",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 20862,
    "status": "failed",
    "reason": "domain_circuit_open"
+  },
+  {
+   "part": "ADATA Legend 900 Pro 2TB M.2 NVMe Gen4 SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 32521,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "ADATA Premier 16GB (1x16GB) DDR4-3200 Desktop RAM",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 13499,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "ADATA Ultimate SU650 1TB M.2 SATA SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 16260,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "ADATA Ultimate SU650 1TB SATA SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 16567,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "ADATA Ultimate SU660 512GB M.2 SATA SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 7505,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "ADATA Ultimate SU800 1TB SATA III 2.5-inch SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 19763,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "ADATA XPG Lancer Blade 32GB (2x16GB) DDR5-6000 CL30 Black",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 68062,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "ADATA XPG Pylon 550W Bronze",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 4030,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "ADATA XPG Pylon 750W Bronze",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 5518,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "AMD Ryzen 5 5500",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 10540,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "AMD Ryzen 5 5600G",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 20212,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "AMD Ryzen 5 5600X",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 14384,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "AMD Ryzen 7 3700X",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 15699,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "AMD Ryzen 7 5800XT Processor 100-100001582BOX",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 24845,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "AMD Ryzen 9 5900X Desktop Processor (12 Cores/24 Threads/3.7GHz)",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 23299,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "AMD Ryzen 9 5900XT Processor 100-100001581WOF",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 31895,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "AOC 27G4 27-inch FHD 180Hz IPS Gaming Monitor",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 12272,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "AOC 27G4E 27-inch FHD 180Hz IPS Gaming Monitor",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 11336,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "AOC CQ27G4 27-inch QHD 180Hz Curved VA Gaming Monitor",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 15872,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "ASRock Z890 Pro RS WiFi",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 26262,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "ASUS Prime AP201 MicroATX Black Cabinet",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 6076,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "ASUS ROG Ryujin III 360 ARGB Extreme White CPU Liquid Cooler",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 34390,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "ASUS ROG Strix X870-I GAMING WiFi",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 55180,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "ASUS ROG Thor 850P 850W 80 Plus Platinum (ROG-THOR-850P)",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 16740,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "ASUS TUF Gaming 750G 750W Gold",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 11499,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "ASUS TUF Gaming B850-Plus WiFi Motherboard",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 31310,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "ASUS TUF Gaming B850M-Plus WiFi Motherboard",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 25999,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Acer Predator Vesta II RGB 64GB (2x32GB) DDR5-6000 CL30 (BL.9BWWR.334)",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 134697,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Ant Esports 200 Air Mini Mesh White M-ATX Cabinet",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 3172,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Antec G850 850W 80 Plus Gold (G850-GB)",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 7161,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Antec HCG1200 PRO Platinum 1200W ATX 3.1 Fully Modular PSU",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 21080,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Arctic Liquid Freezer III 240 ARGB CPU Liquid Cooler Black",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 8723,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Asus Prime 750W Bronze",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 6138,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "BenQ GW2790T 27-inch FHD 100Hz IPS Monitor",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 13356,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Colorful GeForce RTX 5060 Ti Battle AX DUO 16GB-V GDDR7 Graphics Card",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 66882,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Cooler Master MasterBox 520 Mesh ARGB White Mid Tower Cabinet",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 7400,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Cooler Master MasterBox 600 ARGB E-ATX White Cabinet",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 8200,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Cooler Master Q300L V3 M-ATX Mini Tower Cabinet (Black) Q300LV3-KGNN-S00",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 3658,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Corsair FRAME 5000D RS ARGB E-ATX Mid Tower Case (White) CC-9011310-WW",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 17399,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Corsair MP600 Elite 1TB NVMe Gen4 SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 18960,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Corsair MP600 Elite 1TB NVMe Gen4 SSD with Heatsink",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 19797,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Corsair MP600 Elite 2TB NVMe Gen4 SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 31907,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Corsair MP700 Elite 1TB NVMe Gen5 SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 30099,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Corsair RM1000x Gold ATX 3.1 1000W Fully Modular",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 15500,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Corsair RM850e 850W Gold",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 10640,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Corsair RM850x 850W Gold",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 11160,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Corsair SF1000 Platinum ATX 3.1 SFX 1000W Fully Modular",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 20799,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Corsair SF1000L 1000W Gold SFX",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 19499,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Crucial BX500 500GB SATA SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 11780,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Crucial Basics 8GB DDR4-3200 Desktop RAM",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 6572,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Crucial T710 1TB NVMe Gen5 SSD with Heatsink",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 47860,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "DeepCool Gamer Storm PN850M 850W Gold",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 9176,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Dell Alienware AW2725DF 27-inch QHD 360Hz QD-OLED Gaming Monitor",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 72912,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Dell Alienware AW2725Q 27-inch 4K 240Hz QD-OLED Gaming Monitor",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 87131,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Dell Alienware AW3425DW 34-inch WQHD 240Hz QD-OLED Curved Gaming Monitor",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 78541,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "EVM 1TB 2.5-inch SATA SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 9697,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "EVM 1TB M.2 SATA SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 12713,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "EVM 512GB M.2 SATA SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 5522,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Fractal Design North Charcoal Black TG Dark Case Cabinet FD-C-NOR1C-02",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 20190,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "G.Skill Aegis 16GB DDR4-3200",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 12028,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "G.Skill Trident Z5 Neo RGB 32GB (2x16GB) DDR5-6000 CL30",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 66532,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Gigabyte Aorus Elite P1000W 80 Plus Platinum Fully Modular PCIe 5.0 (GP-AE1000PM PG5)",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 18312,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Gigabyte Aorus Elite P850W 80 Plus Platinum Fully Modular PCIe 5.0 (GP-AE850PM-PG5)",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 13312,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Gigabyte B850 AI TOP",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 48360,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Gigabyte B860M Aorus Elite WiFi6E ICE Motherboard",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 20817,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Gigabyte H610M K DDR4",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 6133,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Gigabyte P650SS ICE 650W Silver White",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 4750,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Gigabyte P750GM 750W Gold",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 7316,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Gigabyte RTX 5060 Ti Windforce OC 8GB",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 64480,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Gigabyte RTX 5080 Gaming OC 16GB Graphics Card GV-N5080GAMING OC-16GD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 278221,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Gigabyte X870 Aorus Tachyon ICE",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 47496,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Gigabyte Z890 Aorus Elite WiFi7 Ice",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 33709,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "HX1200i Platinum ATX 3.1",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 25420,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "HYTE Y40 ATX White Cabinet",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 12999,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "INNO3D GeForce RTX 5060 Ti Twin X2 OC 16GB GDDR7 Graphics Card",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 67496,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Intel 10th Gen Comet Lake Core i5-10500 Processor 12M Cache, up to 4.50 GHz",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 14649,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Intel 10th Gen Comet Lake Core i5-10600 Processor 12M Cache, up to 4.80 GHz",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 19300,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Intel 10th Gen Comet Lake Core i5-10600K Processor 12M Cache, up to 4.80 GHz",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 18975,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Intel 10th Gen Comet Lake Core i7-10700 Processor 16M Cache, up to 4.80 GHz",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 20799,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Intel 10th Gen Comet Lake Core i7-10700F Processor 16M Cache, up to 4.80 GHz",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 18049,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Intel Core i3-13100 3.4 GHz Quad-Core LGA 1700 Processor BX8071513100",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 12550,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Intel Core i5-11500 11th Generation Rocket Lake Processor",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 16580,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Intel Core i5-13600K 3.5 GHz 14-Core LGA 1700 Processor OEM Pack",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 23650,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Intel Core i5-14600K",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 30380,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Intel Core i5-14600KF 3.5 GHz 14-Core LGA 1700 Processor BX8071514600KF",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 21179,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Intel Core i7-11700F 11th Generation Rocket Lake Processor",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 20089,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Intel Core i7-12700 (BX8071512700)",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 35099,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Intel Core i9-11900F 11th Generation Rocket Lake Processor OEM Pack no Stock Cooler",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 19249,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Intel Core i9-14900K",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 46128,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Kingston A400 480GB SATA SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 8713,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Kingston A400 960GB SATA SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 14632,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Kingston FURY Beast EXPO 64GB (2x32GB) DDR5-6000 CL36 Black",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 138305,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Kingston NV3 1TB NVMe",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 15190,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "LG 27QN880-B 27-inch QHD Ergo 75Hz IPS Monitor",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 23560,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "LG UltraGear 25G523B-B 25in FHD 200Hz",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 9672,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Legend 960 1TB",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 21999,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Lexar NQ100 256GB SATA SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 4750,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Lian Li Lancool 217 INF ARGB E-ATX Mid Tower Cabinet",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 13020,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Lian Li O11 Dynamic EVO RGB E-ATX Black Cabinet",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 18600,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "MSI B850 Gaming Plus WiFi6E",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 17980,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "MSI MAG Forge 320R Airflow ATX Cabinet",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 5456,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "MSI RTX 5070 Ti Ventus 3X OC 16GB GDDR7 Graphics Card",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 184760,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "NZXT C850 850W Gold",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 16099,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Samsung 9100 PRO 8TB NVMe Gen5 SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 241800,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Samsung Odyssey G6 27in QHD 240Hz Curved (LS27BG650EWXXL)",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 37365,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Samsung Odyssey G7 27in 4K IPS 144Hz (LS27DG700EWXXL)",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 46110,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Sapphire PULSE AMD Radeon RX 9060 XT 16GB Graphic Card 11350-03-20G",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 68899,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Sapphire Pulse AMD Radeon RX 9070 XT Graphic Card 11348-03-20G",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 114130,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Super Flower Zillion DB 650W Bronze (SF-650Z12DB)",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 4753,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "TeamGroup MP33 Pro 1TB NVMe SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 18231,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "TeamGroup T-Create Expert Black 32GB (2x16GB) DDR5-6000 CL30",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 63201,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "TeamGroup T-Force Elite 16GB (1x16GB) DDR4-3200 CL22",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 10209,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "TeamGroup T-Force Vulcan 32GB (1x32GB) DDR5-5200 CL40 Black",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 48616,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Verbatim Vi550 S3 1TB SATA SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 13500,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Verbatim Vi550 S3 256GB SATA SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 5800,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Verbatim Vi7000 1TB NVMe Gen4 SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 18650,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "WD Black SN850X 2TB NVMe PCIe Gen4 SSD",
+   "source": "PrimeABGB",
+   "last_day": "2026-12-30",
+   "last_price": 40920,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Gigabyte GeForce RTX 5070 Windforce SFF 12GB GDDR7 Graphics Card",
+   "source": "SCL Gaming",
+   "last_day": "2026-12-30",
+   "last_price": 111111,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Inno3D GeForce RTX 5060 Twin X2 V2 8GB GDDR7 Graphics Card",
+   "source": "SCL Gaming",
+   "last_day": "2026-12-30",
+   "last_price": 55850,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Intel Core I5-11400 6 Cores Desktop Processor",
+   "source": "SCL Gaming",
+   "last_day": "2026-12-30",
+   "last_price": 16990,
+   "status": "failed",
+   "reason": "domain_circuit_open"
+  },
+  {
+   "part": "Intel Celeron G6900 12th Generation Processor - LGA1700 Socket (Dual Core/ 3.40 GHz/ 4MB Cache/ Intel UHD Graphics 710)",
+   "source": "The Value Store",
+   "last_day": "2026-12-30",
+   "last_price": 4900,
+   "status": "failed",
+   "reason": "no_structured_price"
+  },
+  {
+   "part": "MSI MPG B650 Carbon WiFi",
+   "source": "TheITDepot",
+   "last_day": "2026-12-30",
+   "last_price": 34300,
+   "status": "verified",
+   "price": 34300,
+   "method": "json_ld"
+  },
+  {
+   "part": "MSI MPG B650 Edge WiFi",
+   "source": "TheITDepot",
+   "last_day": "2026-12-30",
+   "last_price": 24915,
+   "status": "verified",
+   "price": 24915,
+   "method": "json_ld"
+  },
+  {
+   "part": "MSI MPG B650I Edge WiFi",
+   "source": "TheITDepot",
+   "last_day": "2026-12-30",
+   "last_price": 25167,
+   "status": "verified",
+   "price": 25167,
+   "method": "json_ld"
+  },
+  {
+   "part": "MSI PRO B650-P WiFi",
+   "source": "TheITDepot",
+   "last_day": "2026-12-30",
+   "last_price": 16250,
+   "status": "verified",
+   "price": 16250,
+   "method": "json_ld"
+  },
+  {
+   "part": "MSI PRO B650-S WiFi",
+   "source": "TheITDepot",
+   "last_day": "2026-12-30",
+   "last_price": 14565,
+   "status": "verified",
+   "price": 14565,
+   "method": "json_ld"
+  },
+  {
+   "part": "MSI PRO B650M-B",
+   "source": "TheITDepot",
+   "last_day": "2026-12-30",
+   "last_price": 8425,
+   "status": "verified",
+   "price": 8425,
+   "method": "json_ld"
+  },
+  {
+   "part": "MWE Gold 850 V2",
+   "source": "TheITDepot",
+   "last_day": "2026-12-30",
+   "last_price": 10445,
+   "status": "verified",
+   "price": 10445,
+   "method": "json_ld"
+  },
+  {
+   "part": "Toughpower PF3 1200W Platinum TT Premium Edition",
+   "source": "TheITDepot",
+   "last_day": "2026-12-30",
+   "last_price": 18465,
+   "status": "verified",
+   "price": 18465,
+   "method": "json_ld"
+  },
+  {
+   "part": "ADATA Legend 860 500GB NVMe Gen4 SSD",
+   "source": "Uniq InfoTech",
+   "last_day": "2026-12-30",
+   "last_price": 10890,
+   "status": "verified",
+   "price": 10890,
+   "method": "json_ld"
+  },
+  {
+   "part": "ADATA XPG Lancer Blade 16GB DDR5-6000 CL30 White",
+   "source": "Uniq InfoTech",
+   "last_day": "2026-12-30",
+   "last_price": 33930,
+   "status": "verified",
+   "price": 33930,
+   "method": "json_ld"
+  },
+  {
+   "part": "AMD Ryzen 7 5800X3D",
+   "source": "Uniq InfoTech",
+   "last_day": "2026-12-30",
+   "last_price": 36800,
+   "status": "verified",
+   "price": 36800,
+   "method": "json_ld"
+  },
+  {
+   "part": "ASUS TUF GAMING B760M-PLUS WIFI II",
+   "source": "Uniq InfoTech",
+   "last_day": "2026-12-30",
+   "last_price": 16249,
+   "status": "verified",
+   "price": 16249,
+   "method": "json_ld"
+  },
+  {
+   "part": "Acer Nitro XV272K V5 27in 4K IPS 160Hz",
+   "source": "Uniq InfoTech",
+   "last_day": "2026-12-30",
+   "last_price": 29949,
+   "status": "verified",
+   "price": 29949,
+   "method": "json_ld"
+  },
+  {
+   "part": "Acer Nitro XZ306CX 29.5in UW-FHD 200Hz Curved",
+   "source": "Uniq InfoTech",
+   "last_day": "2026-12-30",
+   "last_price": 16949,
+   "status": "verified",
+   "price": 16949,
+   "method": "json_ld"
+  },
+  {
+   "part": "Gigabyte B650 UD AC WiFi",
+   "source": "Uniq InfoTech",
+   "last_day": "2026-12-30",
+   "last_price": 12900,
+   "status": "verified",
+   "price": 12900,
+   "method": "json_ld"
+  },
+  {
+   "part": "Lenovo Legion R27fc-30 27in FHD VA 240Hz Curved",
+   "source": "Uniq InfoTech",
+   "last_day": "2026-12-30",
+   "last_price": 17050,
+   "status": "verified",
+   "price": 17050,
+   "method": "json_ld"
+  },
+  {
+   "part": "MSI B450M-A PRO MAX II",
+   "source": "Uniq InfoTech",
+   "last_day": "2026-12-30",
+   "last_price": 6143,
+   "status": "verified",
+   "price": 6143,
+   "method": "json_ld"
+  },
+  {
+   "part": "MSI B550M PRO-VDH WiFi",
+   "source": "Uniq InfoTech",
+   "last_day": "2026-12-30",
+   "last_price": 10056,
+   "status": "verified",
+   "price": 10056,
+   "method": "json_ld"
+  },
+  {
+   "part": "MSI PRO H610M-E DDR4",
+   "source": "Uniq InfoTech",
+   "last_day": "2026-12-30",
+   "last_price": 6060,
+   "status": "verified",
+   "price": 6060,
+   "method": "json_ld"
+  },
+  {
+   "part": "MSI PRO H610M-S DDR4",
+   "source": "Uniq InfoTech",
+   "last_day": "2026-12-30",
+   "last_price": 6100,
+   "status": "verified",
+   "price": 6100,
+   "method": "json_ld"
+  },
+  {
+   "part": "ADATA XPG Mars 980 Blade 1TB NVMe Gen5 SSD",
+   "source": "Vedant Computers",
+   "last_day": "2026-12-30",
+   "last_price": 20750,
+   "status": "verified",
+   "price": 20750,
+   "method": "json_ld"
+  },
+  {
+   "part": "Cooler Master V SFX Gold 850W ATX 3.1 Fully Modular PSU",
+   "source": "Vedant Computers",
+   "last_day": "2026-12-30",
+   "last_price": 15100,
+   "status": "verified",
+   "price": 15100,
+   "method": "json_ld"
+  },
+  {
+   "part": "Corsair Vengeance LPX 16GB DDR4-3200",
+   "source": "Vedant Computers",
+   "last_day": "2026-12-30",
+   "last_price": 11100,
+   "status": "verified",
+   "price": 11100,
+   "method": "json_ld"
+  },
+  {
+   "part": "ASRock Z890 Taichi Aqua WiFi Motherboard",
+   "source": "Vishal Peripherals",
+   "last_day": "2026-12-30",
+   "last_price": 87988,
+   "status": "verified",
+   "price": 87988,
+   "method": "shopify_json"
+  },
+  {
+   "part": "ASUS ProArt LC 420 CPU Liquid Cooler",
+   "source": "Vishal Peripherals",
+   "last_day": "2026-12-30",
+   "last_price": 26350,
+   "status": "verified",
+   "price": 26350,
+   "method": "shopify_json"
   },
   {
    "part": "BenQ MOBIUZ EX321UZ 31.5-inch 4K UHD 240Hz QD-OLED Gaming Monitor",
    "source": "Vishal Peripherals",
-   "last_day": "2026-12-29",
+   "last_day": "2026-12-30",
    "last_price": 114800,
    "status": "verified",
    "price": 114800,
+   "method": "shopify_json"
+  },
+  {
+   "part": "Lian Li A4-H2O Mini-ITX Cabinet (Silver) G99.A4H2OA4.IN",
+   "source": "Vishal Peripherals",
+   "last_day": "2026-12-30",
+   "last_price": 15100,
+   "status": "verified",
+   "price": 15100,
+   "method": "shopify_json"
+  },
+  {
+   "part": "Noctua NH-U14S TR5-SP6 140mm CPU Air Cooler",
+   "source": "Vishal Peripherals",
+   "last_day": "2026-12-30",
+   "last_price": 12650,
+   "status": "verified",
+   "price": 12650,
+   "method": "shopify_json"
+  },
+  {
+   "part": "Noctua NL-LC1-42 420mm AIO CPU Liquid Cooler",
+   "source": "Vishal Peripherals",
+   "last_day": "2026-12-30",
+   "last_price": 30588,
+   "status": "verified",
+   "price": 30588,
    "method": "shopify_json"
   }
  ]

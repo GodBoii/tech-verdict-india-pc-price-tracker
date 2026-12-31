@@ -265,15 +265,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/gpu/asrock-radeon-rx9070xt-cl-16g",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 107500,
    "highest_recorded_inr": 107500,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 107500,
-     "day": "2026-12-29",
+     "day": "2026-12-31",
      "url": "https://www.vedantcomputers.com/gpu/asrock-radeon-rx9070xt-cl-16g",
      "stock": "in stock"
     }
@@ -750,15 +750,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5060ti-o16g?tracking=c3f87542b8",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 113638,
    "highest_recorded_inr": 113638,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 113638,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5060ti-o16g?tracking=c3f87542b8",
      "stock": "in stock"
     }
@@ -822,15 +822,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5080-o16g-evo",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 236840,
    "highest_recorded_inr": 253256,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 249999,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5080-o16g-evo",
      "stock": "in stock"
     }
@@ -852,15 +852,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-prime-graphics-card-rx9060xt-o16g",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 76327,
    "highest_recorded_inr": 76327,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 76327,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rx9060xt-o16g",
      "stock": "in stock"
     }
@@ -970,19 +970,19 @@
    "brand": "ASUS",
    "specs": "GeForce RTX 5090 ROG Astral OC Edition 20, 32GB GDDR7",
    "image": "https://www.alternate.de/p/1200x630/8/4/ASUS_GeForce_RTX_5090_ROG_ASTRAL_Edition_20__Grafikkarte@@100208148_15.jpg",
-   "cheapest_inr": 774786,
+   "cheapest_inr": 903200,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-rog-astral-graphics-card-rtx5090-p32g-edition-20",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 763799,
-   "highest_recorded_inr": 774786,
-   "records": 10,
+   "highest_recorded_inr": 903200,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 774786,
-     "day": "2026-12-30",
+     "price_inr": 903200,
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/asus-rog-astral-graphics-card-rtx5090-p32g-edition-20",
      "stock": "in stock"
     }
@@ -1485,15 +1485,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/galax-rtx-5070-ex-gamer-1-click-oc-graphics-card-57non7mdbuex/graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 114845,
    "highest_recorded_inr": 114845,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 114845,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/galax-rtx-5070-ex-gamer-1-click-oc-graphics-card-57non7mdbuex/graphics-card",
      "stock": "in stock"
     }
@@ -2502,15 +2502,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/inno3d-rtx5060-twin-x2-oc-graphics-card-n50602-08d7x-195070w",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 55866,
    "highest_recorded_inr": 55866,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 55866,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/inno3d-rtx5060-twin-x2-oc-graphics-card-n50602-08d7x-195070w",
      "stock": "in stock"
     }
@@ -3217,15 +3217,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/nvidia-workstation-gpu-rtx-pro-4500-blackwell-900-5g147-2550-000",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 548999,
    "highest_recorded_inr": 572210,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 548999,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/nvidia-workstation-gpu-rtx-pro-4500-blackwell-900-5g147-2550-000",
      "stock": "in stock"
     }
@@ -4288,10 +4288,10 @@
    ]
   }
  ],
- "records": 11761,
+ "records": 11937,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 814,
+  "checked_today": 990,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "GPU"

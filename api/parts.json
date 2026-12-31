@@ -37,15 +37,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/corsair-3200d-rs-argb-mid-tower-cabinet-cc-9011344-ww",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 6350,
    "highest_recorded_inr": 7899,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 6350,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/corsair-3200d-rs-argb-mid-tower-cabinet-cc-9011344-ww",
      "stock": "in stock"
     }
@@ -450,15 +450,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/adata-legend-800-2000gb-nvme-ssd-aleg-800-2000gcs",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 28640,
    "highest_recorded_inr": 31899,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 28640,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/adata-legend-800-2000gb-nvme-ssd-aleg-800-2000gcs",
      "stock": "in stock"
     }
@@ -474,15 +474,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/adata-legend-860-500gb-m-2-pcie-gen4-nvme-internal-ssd-sleg-860-500gcs/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 10890,
    "highest_recorded_inr": 10990,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 10890,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://uniqinfotech.in/adata-legend-860-500gb-m-2-pcie-gen4-nvme-internal-ssd-sleg-860-500gcs/",
      "stock": "in stock"
     }
@@ -641,15 +641,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/adata-legend-960-2tb-nvme-ssd-aleg-960-2tcs",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 35999,
    "highest_recorded_inr": 36140,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 36140,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/adata-legend-960-2tb-nvme-ssd-aleg-960-2tcs",
      "stock": "in stock"
     }
@@ -699,15 +699,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/adata-legend-960-max-1tb-nvme-ssd-aleg-960m-1tcs",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 21599,
    "highest_recorded_inr": 21980,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 21980,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/adata-legend-960-max-1tb-nvme-ssd-aleg-960m-1tcs",
      "stock": "in stock"
     }
@@ -964,15 +964,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product&product_id=10085",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 9199,
    "highest_recorded_inr": 9380,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 9380,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product&product_id=10085",
      "stock": "in stock"
     }
@@ -1177,15 +1177,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/adata-xpg-lancer-blade-16gb-ddr5-6000mhz-cl30-desktop-ram-white-ax5u6000c3016g-slabwh/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 33930,
    "highest_recorded_inr": 33930,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 33930,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://uniqinfotech.in/adata-xpg-lancer-blade-16gb-ddr5-6000mhz-cl30-desktop-ram-white-ax5u6000c3016g-slabwh/",
      "stock": "in stock"
     }
@@ -1464,15 +1464,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/adata-xpg-mars-980-blade-1tb-smar-980b-1tcs",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 20750,
    "highest_recorded_inr": 20750,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 20750,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://www.vedantcomputers.com/adata-xpg-mars-980-blade-1tb-smar-980b-1tcs",
      "stock": "in stock"
     }
@@ -1662,15 +1662,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/adata-xpg-spectrix-s65g-1000gb-nvme-ssd-sspectrixs65g-1000g-ci",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 19599,
    "highest_recorded_inr": 19899,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 19890,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/adata-xpg-spectrix-s65g-1000gb-nvme-ssd-sspectrixs65g-1000g-ci",
      "stock": "in stock"
     }
@@ -1692,15 +1692,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/adata-xpg-spectrix-s65g-500gb-nvme-ssd-sspectrixs65g-500g-ci",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 11150,
    "highest_recorded_inr": 11199,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 11190,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/adata-xpg-spectrix-s65g-500gb-nvme-ssd-sspectrixs65g-500g-ci",
      "stock": "in stock"
     }
@@ -1808,19 +1808,19 @@
    "brand": "AMD",
    "specs": "4 cores/8 threads, AM4, up to 4.2 GHz boost, 6MB cache (2MB L2 + 4MB L3), 65W TDP, Radeon RX Vega 11 iGPU",
    "image": "https://bizweb.dktcdn.net/100/492/434/products/5882-cpu-amd-ryzen-5-3400g-tray.jpg?v=1760781350323",
-   "cheapest_inr": 8849,
+   "cheapest_inr": 8700,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-5-3400g-yd3400c5fhbox-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
-   "lowest_recorded_inr": 8849,
+   "last_checked": "2026-12-31",
+   "lowest_recorded_inr": 8700,
    "highest_recorded_inr": 8849,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 8849,
-     "day": "2026-12-30",
+     "price_inr": 8700,
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/amd-ryzen-5-3400g-yd3400c5fhbox-desktop-processor",
      "stock": "in stock"
     }
@@ -1932,15 +1932,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-5-5500f-100-100001905box-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 10000,
    "highest_recorded_inr": 10000,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 10000,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/amd-ryzen-5-5500f-100-100001905box-desktop-processor",
      "stock": "in stock"
     }
@@ -1980,15 +1980,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-5-5600-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 12772,
    "highest_recorded_inr": 13690,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 13079,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/amd-ryzen-5-5600-desktop-processor",
      "stock": "in stock"
     }
@@ -2076,19 +2076,19 @@
    "brand": "AMD",
    "specs": "6 cores/12 threads, AM4, up to 4.6 GHz boost, 19MB cache (3MB L2 + 16MB L3), 65W TDP, Radeon Graphics iGPU (7 CU)",
    "image": "https://acdn-us.mitiendanube.com/stores/003/504/278/products/6331-5-fb990cf89afbc7ac4f17177874552022-640-0.webp",
-   "cheapest_inr": 21350,
+   "cheapest_inr": 21299,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-5-5600gt-100-100001488box-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 20800,
    "highest_recorded_inr": 21350,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 21350,
-     "day": "2026-12-30",
+     "price_inr": 21299,
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/amd-ryzen-5-5600gt-100-100001488box-desktop-processor",
      "stock": "in stock"
     }
@@ -2212,15 +2212,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-5-7500x3d-oem-desktop-processor-100-000001904",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 24899,
    "highest_recorded_inr": 24899,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 24899,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/amd-ryzen-5-7500x3d-oem-desktop-processor-100-000001904",
      "stock": "in stock"
     }
@@ -2523,15 +2523,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/amd-ryzen-7-5700x-oem-100-000000926",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 16940,
    "highest_recorded_inr": 16940,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 16940,
-     "day": "2026-12-29",
+     "day": "2026-12-31",
      "url": "https://www.vedantcomputers.com/amd-ryzen-7-5700x-oem-100-000000926",
      "stock": "in stock"
     }
@@ -2597,15 +2597,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/amd-ryzen-7-5800x3d-processor-10th-anniversary-edition-with-carbice-ice-pad/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 36800,
    "highest_recorded_inr": 36800,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 36800,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://uniqinfotech.in/amd-ryzen-7-5800x3d-processor-10th-anniversary-edition-with-carbice-ice-pad/",
      "stock": "in stock"
     }
@@ -2671,15 +2671,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/amd-ryzen-7-7700x-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 25089,
    "highest_recorded_inr": 25089,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 25089,
-     "day": "2026-12-29",
+     "day": "2026-12-31",
      "url": "https://www.vedantcomputers.com/amd-ryzen-7-7700x-processor",
      "stock": "in stock"
     }
@@ -2695,15 +2695,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-7-7700x3d-100-100002235wof-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 35600,
    "highest_recorded_inr": 36400,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 35600,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/amd-ryzen-7-7700x3d-100-100002235wof-desktop-processor",
      "stock": "in stock"
     }
@@ -2721,15 +2721,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-7-7800x3d-100-100000910wof-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 38600,
    "highest_recorded_inr": 39680,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 38600,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/amd-ryzen-7-7800x3d-100-100000910wof-desktop-processor",
      "stock": "in stock"
     }
@@ -2900,15 +2900,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-7-9800x3d-100-1000001084wof-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 45600,
    "highest_recorded_inr": 48295,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 45600,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/amd-ryzen-7-9800x3d-100-1000001084wof-desktop-processor",
      "stock": "in stock"
     }
@@ -3299,15 +3299,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-9-9950x3d2-100-100001978wof-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 97600,
    "highest_recorded_inr": 97600,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 97600,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/amd-ryzen-9-9950x3d2-100-100001978wof-desktop-processor",
      "stock": "in stock"
     }
@@ -3697,15 +3697,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/aoc-22-inch-monitor-22p2t",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 18300,
    "highest_recorded_inr": 18300,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 18300,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/aoc-22-inch-monitor-22p2t",
      "stock": "in stock"
     }
@@ -3880,15 +3880,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/aoc-27-inch-gaming-monitor-27g50z",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 12400,
    "highest_recorded_inr": 12400,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 12400,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/aoc-27-inch-gaming-monitor-27g50z",
      "stock": "in stock"
     }
@@ -3938,15 +3938,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/aoc-49-inch-curved-gaming-monitor-ag493ucx2",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 72300,
    "highest_recorded_inr": 72300,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 72300,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/aoc-49-inch-curved-gaming-monitor-ag493ucx2",
      "stock": "in stock"
     }
@@ -4466,15 +4466,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/gpu/asrock-radeon-rx9070xt-cl-16g",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 107500,
    "highest_recorded_inr": 107500,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 107500,
-     "day": "2026-12-29",
+     "day": "2026-12-31",
      "url": "https://www.vedantcomputers.com/gpu/asrock-radeon-rx9070xt-cl-16g",
      "stock": "in stock"
     }
@@ -4873,15 +4873,15 @@
    "cheapest_store": "Vishal Peripherals",
    "cheapest_url": "https://vishalperipherals.com/products/asrock-z890-taichi-aqua-wifi-ddr5-intel-motherboard",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 87988,
    "highest_recorded_inr": 87988,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Vishal Peripherals",
      "price_inr": 87988,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://vishalperipherals.com/products/asrock-z890-taichi-aqua-wifi-ddr5-intel-motherboard",
      "stock": "in stock"
     }
@@ -5447,15 +5447,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-prime-b850-plus-wifi-csm-motherboard",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 18200,
    "highest_recorded_inr": 18200,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 18200,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/asus-prime-b850-plus-wifi-csm-motherboard",
      "stock": "in stock"
     }
@@ -5604,15 +5604,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-prime-h610m-cs-d4-motherboard",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 6400,
    "highest_recorded_inr": 7405,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 6400,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/asus-prime-h610m-cs-d4-motherboard",
      "stock": "in stock"
     }
@@ -5750,15 +5750,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5060ti-o16g?tracking=c3f87542b8",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 113638,
    "highest_recorded_inr": 113638,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 113638,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5060ti-o16g?tracking=c3f87542b8",
      "stock": "in stock"
     }
@@ -5822,15 +5822,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5080-o16g-evo",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 236840,
    "highest_recorded_inr": 253256,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 249999,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5080-o16g-evo",
      "stock": "in stock"
     }
@@ -5852,15 +5852,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-prime-graphics-card-rx9060xt-o16g",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 76327,
    "highest_recorded_inr": 76327,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 76327,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rx9060xt-o16g",
      "stock": "in stock"
     }
@@ -6028,15 +6028,15 @@
    "cheapest_store": "Vishal Peripherals",
    "cheapest_url": "https://vishalperipherals.com/products/asus-proart-lc-420-140mm-all-in-one-cpu-liquid-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 26350,
    "highest_recorded_inr": 26350,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Vishal Peripherals",
      "price_inr": 26350,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://vishalperipherals.com/products/asus-proart-lc-420-140mm-all-in-one-cpu-liquid-cooler",
      "stock": "in stock"
     }
@@ -6130,19 +6130,19 @@
    "brand": "ASUS",
    "specs": "GeForce RTX 5090 ROG Astral OC Edition 20, 32GB GDDR7",
    "image": "https://www.alternate.de/p/1200x630/8/4/ASUS_GeForce_RTX_5090_ROG_ASTRAL_Edition_20__Grafikkarte@@100208148_15.jpg",
-   "cheapest_inr": 774786,
+   "cheapest_inr": 903200,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-rog-astral-graphics-card-rtx5090-p32g-edition-20",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 763799,
-   "highest_recorded_inr": 774786,
-   "records": 10,
+   "highest_recorded_inr": 903200,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 774786,
-     "day": "2026-12-30",
+     "price_inr": 903200,
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/asus-rog-astral-graphics-card-rtx5090-p32g-edition-20",
      "stock": "in stock"
     }
@@ -6597,15 +6597,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-rog-strix-27-inch-gaming-monitor-xg27acmes",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 24499,
    "highest_recorded_inr": 24499,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 24499,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/asus-rog-strix-27-inch-gaming-monitor-xg27acmes",
      "stock": "in stock"
     }
@@ -6803,15 +6803,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-rog-thor-1200p3-gaming-platinum-modular-smps/smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 40000,
    "highest_recorded_inr": 40000,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 40000,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/asus-rog-thor-1200p3-gaming-platinum-modular-smps/smps",
      "stock": "in stock"
     }
@@ -6875,15 +6875,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/asus-tuf-gaming-b760m-plus-wifi-ii-micro-atx-motherboard-lga1700-ddr5-wi-fi-6e/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 16249,
    "highest_recorded_inr": 16249,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 16249,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://uniqinfotech.in/asus-tuf-gaming-b760m-plus-wifi-ii-micro-atx-motherboard-lga1700-ddr5-wi-fi-6e/",
      "stock": "in stock"
     }
@@ -7861,15 +7861,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/acer-nitro-xv272k-v5-27-inch-4k-uhd-ips-160hz-gaming-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 29949,
    "highest_recorded_inr": 29949,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 29949,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://uniqinfotech.in/acer-nitro-xv272k-v5-27-inch-4k-uhd-ips-160hz-gaming-monitor/",
      "stock": "in stock"
     }
@@ -7933,15 +7933,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/acer-xz306cx-29-5-inch-uw-fhd-va-200hz-curved-gaming-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 16949,
    "highest_recorded_inr": 16949,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 16949,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://uniqinfotech.in/acer-xz306cx-29-5-inch-uw-fhd-va-200hz-curved-gaming-monitor/",
      "stock": "in stock"
     }
@@ -8664,15 +8664,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/ant-esports-crystal-x6-mini-argb-cabinet",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 4100,
    "highest_recorded_inr": 4192,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 4100,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/ant-esports-crystal-x6-mini-argb-cabinet",
      "stock": "in stock"
     }
@@ -8894,15 +8894,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/ant-esports-fg650-v2-gold-modular-smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 4470,
    "highest_recorded_inr": 4470,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 4470,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/ant-esports-fg650-v2-gold-modular-smps",
      "stock": "in stock"
     }
@@ -8974,15 +8974,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/ant-esports-fg850-v2-gold-modular-smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 6500,
    "highest_recorded_inr": 6500,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 6500,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/ant-esports-fg850-v2-gold-modular-smps",
      "stock": "in stock"
     }
@@ -9299,15 +9299,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/ant-esports-ice-glow-240mm-white-liquid-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 6600,
    "highest_recorded_inr": 6600,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 6600,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/ant-esports-ice-glow-240mm-white-liquid-cooler",
      "stock": "in stock"
     }
@@ -9323,15 +9323,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/ant-esports-ice-glow-360mm-white-liquid-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 8270,
    "highest_recorded_inr": 8270,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 8270,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/ant-esports-ice-glow-360mm-white-liquid-cooler",
      "stock": "in stock"
     }
@@ -9347,15 +9347,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/ant-esports-icestorm-240mm-argb-liquid-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 4400,
    "highest_recorded_inr": 4400,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 4400,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/ant-esports-icestorm-240mm-argb-liquid-cooler",
      "stock": "in stock"
     }
@@ -9681,15 +9681,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/antec-g750-gold-smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 5749,
    "highest_recorded_inr": 5749,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 5749,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/antec-g750-gold-smps",
      "stock": "in stock"
     }
@@ -10282,15 +10282,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product&product_id=25673",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 9324,
    "highest_recorded_inr": 9324,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 9324,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product&product_id=25673",
      "stock": "in stock"
     }
@@ -10576,15 +10576,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/benq-27-inch-2k-gaming-monitor-ew270q",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 18285,
    "highest_recorded_inr": 18285,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 18285,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/benq-27-inch-2k-gaming-monitor-ew270q",
      "stock": "in stock"
     }
@@ -10894,15 +10894,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/benq-32-inch-monitor-ma320up",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 56145,
    "highest_recorded_inr": 56145,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 56145,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/benq-32-inch-monitor-ma320up",
      "stock": "in stock"
     }
@@ -11029,15 +11029,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/benq-mobiuz-27-inch-gaming-monitor-ex271uz",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 87000,
    "highest_recorded_inr": 87000,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 87000,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/benq-mobiuz-27-inch-gaming-monitor-ex271uz",
      "stock": "in stock"
     }
@@ -11058,15 +11058,15 @@
    "cheapest_store": "Vishal Peripherals",
    "cheapest_url": "https://vishalperipherals.com/products/benq-mobiuz-ex321uz-32-inch-4k-uhd-4th-gen-qd-oled-240hz-gaming-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 112800,
    "highest_recorded_inr": 114800,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Vishal Peripherals",
      "price_inr": 114800,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://vishalperipherals.com/products/benq-mobiuz-ex321uz-32-inch-4k-uhd-4th-gen-qd-oled-240hz-gaming-monitor",
      "stock": "in stock"
     }
@@ -11424,15 +11424,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/nzxt-c1200-gold-modular-smps-pa-2g2bb-uk",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 19700,
    "highest_recorded_inr": 19700,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 19700,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/nzxt-c1200-gold-modular-smps-pa-2g2bb-uk",
      "stock": "in stock"
     }
@@ -11965,15 +11965,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/cooler-master-haf-mid-tower-cabinet-h500-wgnn-s00",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 10900,
    "highest_recorded_inr": 10900,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 10900,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/cooler-master-haf-mid-tower-cabinet-h500-wgnn-s00",
      "stock": "in stock"
     }
@@ -11992,15 +11992,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/cooler-master-hafII-500-full-tower-cabinet-h500g2-kgnn-s00",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 17500,
    "highest_recorded_inr": 17620,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 17500,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/cooler-master-hafII-500-full-tower-cabinet-h500g2-kgnn-s00",
      "stock": "in stock"
     }
@@ -12416,15 +12416,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product&product_id=20151",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 6240,
    "highest_recorded_inr": 6240,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 6240,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product&product_id=20151",
      "stock": "in stock"
     }
@@ -12586,15 +12586,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/cooler-master-v-platinum-1300-v2-modular-smps-mpz-d002-afap-bin/smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 26000,
    "highest_recorded_inr": 26200,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 26000,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/cooler-master-v-platinum-1300-v2-modular-smps-mpz-d002-afap-bin/smps",
      "stock": "in stock"
     }
@@ -12612,15 +12612,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/cooler-master-mpy-8501-sfhagv-3ein",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 15100,
    "highest_recorded_inr": 15100,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 15100,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://www.vedantcomputers.com/cooler-master-mpy-8501-sfhagv-3ein",
      "stock": "in stock"
     }
@@ -13805,15 +13805,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/corsair-ram-vengeance-16gb-cmk16gx5m1e6000z36",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 27999,
    "highest_recorded_inr": 27999,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 27999,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/corsair-ram-vengeance-16gb-cmk16gx5m1e6000z36",
      "stock": "in stock"
     }
@@ -13949,15 +13949,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-16gb-16gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk16gx4m1e3200c16",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 10850,
    "highest_recorded_inr": 12517,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 11100,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-16gb-16gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk16gx4m1e3200c16",
      "stock": "in stock"
     }
@@ -14003,15 +14003,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-8gb-8gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk8gx4m1e3200c16",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 6930,
    "highest_recorded_inr": 6930,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 6930,
-     "day": "2026-12-29",
+     "day": "2026-12-31",
      "url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-8gb-8gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk8gx4m1e3200c16",
      "stock": "in stock"
     }
@@ -14385,15 +14385,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/cougar-omnyx-mid-tower-cabinet-cgr-2wa3b-rgb",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 12880,
    "highest_recorded_inr": 13299,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 13299,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/cougar-omnyx-mid-tower-cabinet-cgr-2wa3b-rgb",
      "stock": "in stock"
     }
@@ -14414,15 +14414,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/cougar-omnyx-wh-mid-tower-cabinet-cgr-2wa3w-rgb",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 13150,
    "highest_recorded_inr": 13860,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 13860,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/cougar-omnyx-wh-mid-tower-cabinet-cgr-2wa3w-rgb",
      "stock": "in stock"
     }
@@ -14796,15 +14796,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/crucial-p310-2tb-nvme-ssd-ct2000p310ssd8",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 29640,
    "highest_recorded_inr": 29999,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 29640,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/crucial-p310-2tb-nvme-ssd-ct2000p310ssd8",
      "stock": "in stock"
     }
@@ -15192,15 +15192,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/dawg-p1000g-gold-modular-smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 10699,
    "highest_recorded_inr": 11999,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 11999,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/dawg-p1000g-gold-modular-smps",
      "stock": "in stock"
     }
@@ -15603,15 +15603,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/deepcool-ak-series-cpu-air-cooler-r-ak620-bknnmt-g",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 5300,
    "highest_recorded_inr": 5550,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 5300,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/deepcool-ak-series-cpu-air-cooler-r-ak620-bknnmt-g",
      "stock": "in stock"
     }
@@ -15963,15 +15963,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/deepcool-cg-series-4f-mid-tower-cabinet-r-cg530-whada4-g-1",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 5950,
    "highest_recorded_inr": 6000,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 6000,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/deepcool-cg-series-4f-mid-tower-cabinet-r-cg530-whada4-g-1",
      "stock": "in stock"
     }
@@ -16094,15 +16094,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/deepcool-ch160-plus-white-mini-tower-cabinet-r-ch160-whngm0-g",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 5625,
    "highest_recorded_inr": 6999,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 5625,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/deepcool-ch160-plus-white-mini-tower-cabinet-r-ch160-whngm0-g",
      "stock": "in stock"
     }
@@ -16324,15 +16324,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/deepcool-ld-240mm-liquid-cooler-r-ld240-whdmmn-g-1",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 5999,
    "highest_recorded_inr": 5999,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 5999,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/deepcool-ld-240mm-liquid-cooler-r-ld240-whdmmn-g-1",
      "stock": "in stock"
     }
@@ -16550,15 +16550,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/deepcool-spartacus-420mm-liquid-cooler-r-spt420-bkdsmp-g-1",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 19600,
    "highest_recorded_inr": 19600,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 19600,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/deepcool-spartacus-420mm-liquid-cooler-r-spt420-bkdsmp-g-1",
      "stock": "in stock"
     }
@@ -17170,15 +17170,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/evm-ram-16gb-ddr4-evmt16g3200u88p",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 8630,
    "highest_recorded_inr": 9295,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 8630,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/evm-ram-16gb-ddr4-evmt16g3200u88p",
      "stock": "in stock"
     }
@@ -17265,15 +17265,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/evm-256gb-nvme-ssd",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 4390,
    "highest_recorded_inr": 4399,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 4390,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/evm-256gb-nvme-ssd",
      "stock": "in stock"
     }
@@ -17374,15 +17374,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/cooler-master-elite-gold-850-modular-smps-mpx-8505-afag",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 9100,
    "highest_recorded_inr": 9200,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 9100,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/cooler-master-elite-gold-850-modular-smps-mpx-8505-afag",
      "stock": "in stock"
     }
@@ -18299,15 +18299,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/galax-rtx-5070-ex-gamer-1-click-oc-graphics-card-57non7mdbuex/graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 114845,
    "highest_recorded_inr": 114845,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 114845,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/galax-rtx-5070-ex-gamer-1-click-oc-graphics-card-57non7mdbuex/graphics-card",
      "stock": "in stock"
     }
@@ -18500,15 +18500,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/gamdias-helios-p2-850g-gold-modular-smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 8550,
    "highest_recorded_inr": 8550,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 8550,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/gamdias-helios-p2-850g-gold-modular-smps",
      "stock": "in stock"
     }
@@ -18581,15 +18581,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/deepcool-pn1200m-gold-modular-smps-r-pnc00m-fc0b-jgin",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 15500,
    "highest_recorded_inr": 15500,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 15500,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/deepcool-pn1200m-gold-modular-smps-r-pnc00m-fc0b-jgin",
      "stock": "in stock"
     }
@@ -18609,15 +18609,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/deepcool-gamer-storm-pn1200m-modular-smps-r-pnc00m-fc0w-jgin",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 16000,
    "highest_recorded_inr": 16000,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 16000,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/deepcool-gamer-storm-pn1200m-modular-smps-r-pnc00m-fc0w-jgin",
      "stock": "in stock"
     }
@@ -18693,15 +18693,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/deepcool-gamer-storm-850w-modular-smps-r-pn850m-fc0w-jgin",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 10910,
    "highest_recorded_inr": 10910,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 10910,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/deepcool-gamer-storm-850w-modular-smps-r-pn850m-fc0w-jgin",
      "stock": "in stock"
     }
@@ -19185,15 +19185,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/gigabyte-b650-ud-ac-atx-motherboard-am5-ddr5-wi-fi-5/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 12900,
    "highest_recorded_inr": 13000,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 12900,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://uniqinfotech.in/gigabyte-b650-ud-ac-atx-motherboard-am5-ddr5-wi-fi-5/",
      "stock": "in stock"
     }
@@ -19732,15 +19732,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/gigabyte-27-inch-gaming-monitor-gs27f16i",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 11450,
    "highest_recorded_inr": 11450,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 11450,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/gigabyte-27-inch-gaming-monitor-gs27f16i",
      "stock": "in stock"
     }
@@ -20811,15 +20811,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/gigabyte-gp-ud1000gm-pg5-v2-gold-modular-smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 12950,
    "highest_recorded_inr": 12950,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 12950,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/gigabyte-gp-ud1000gm-pg5-v2-gold-modular-smps",
      "stock": "in stock"
     }
@@ -20892,15 +20892,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/gigabyte-gp-ud750gm-pg5-v2-gold-modular-smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 7900,
    "highest_recorded_inr": 7900,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 7900,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/gigabyte-gp-ud750gm-pg5-v2-gold-modular-smps",
      "stock": "in stock"
     }
@@ -21624,15 +21624,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/hyte-y70-touch-infinite-mid-tower-cabinet",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 38000,
    "highest_recorded_inr": 42699,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 42699,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/hyte-y70-touch-infinite-mid-tower-cabinet",
      "stock": "in stock"
     }
@@ -21748,15 +21748,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/inno3d-rtx5060-twin-x2-oc-graphics-card-n50602-08d7x-195070w",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 55866,
    "highest_recorded_inr": 55866,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 55866,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/inno3d-rtx5060-twin-x2-oc-graphics-card-n50602-08d7x-195070w",
      "stock": "in stock"
     }
@@ -22111,15 +22111,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-ultra-5-225-bx80768225-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 18800,
    "highest_recorded_inr": 18900,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 18800,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/intel-ultra-5-225-bx80768225-desktop-processor",
      "stock": "in stock"
     }
@@ -22159,15 +22159,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-ultra-5-245k-bx80768245k-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 21800,
    "highest_recorded_inr": 21900,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 21800,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/intel-ultra-5-245k-bx80768245k-desktop-processor",
      "stock": "in stock"
     }
@@ -22238,15 +22238,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-ultra-5-250kf-plus-bx80768250kf-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 21750,
    "highest_recorded_inr": 21900,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 21750,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/intel-ultra-5-250kf-plus-bx80768250kf-desktop-processor",
      "stock": "in stock"
     }
@@ -22334,15 +22334,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-ultra-7-270k-plus-bx80768270k-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 33500,
    "highest_recorded_inr": 33500,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 33500,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/intel-ultra-7-270k-plus-bx80768270k-desktop-processor",
      "stock": "in stock"
     }
@@ -22358,15 +22358,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-ultra-9-285k-bx80768285k-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 55000,
    "highest_recorded_inr": 55300,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 55000,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/intel-ultra-9-285k-bx80768285k-desktop-processor",
      "stock": "in stock"
     }
@@ -22462,15 +22462,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-i3-10105f-bx8070110105f-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 8999,
    "highest_recorded_inr": 9100,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 8999,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/intel-i3-10105f-bx8070110105f-desktop-processor",
      "stock": "in stock"
     }
@@ -22658,15 +22658,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-i5-10400f-bx8070110400f-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 13240,
    "highest_recorded_inr": 13250,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 13240,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/intel-i5-10400f-bx8070110400f-desktop-processor",
      "stock": "in stock"
     }
@@ -22763,15 +22763,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-core-i5-12400-bx8071512400-desktop-processor/processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 16190,
    "highest_recorded_inr": 19200,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 19050,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/intel-core-i5-12400-bx8071512400-desktop-processor/processor",
      "stock": "in stock"
     }
@@ -22787,15 +22787,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-i5-12400f-bx8071512400f-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 13700,
    "highest_recorded_inr": 14490,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 13700,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/intel-i5-12400f-bx8071512400f-desktop-processor",
      "stock": "in stock"
     }
@@ -22885,15 +22885,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-i5-13400-bx8071513400-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 19700,
    "highest_recorded_inr": 19700,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 19700,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/intel-i5-13400-bx8071513400-desktop-processor",
      "stock": "in stock"
     }
@@ -23134,15 +23134,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-i5-14500-bx8071514500-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 24100,
    "highest_recorded_inr": 24100,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 24100,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/intel-i5-14500-bx8071514500-desktop-processor",
      "stock": "in stock"
     }
@@ -23326,15 +23326,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-i7-12700k-bx8071512700k-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 31700,
    "highest_recorded_inr": 32000,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 31700,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/intel-i7-12700k-bx8071512700k-desktop-processor",
      "stock": "in stock"
     }
@@ -23350,15 +23350,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-i7-12700kf-bx8071512700kf-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 30700,
    "highest_recorded_inr": 31000,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 30700,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/intel-i7-12700kf-bx8071512700kf-desktop-processor",
      "stock": "in stock"
     }
@@ -23551,15 +23551,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-i7-14700kf-bx8071514700kf-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 38500,
    "highest_recorded_inr": 38900,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 38500,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/intel-i7-14700kf-bx8071514700kf-desktop-processor",
      "stock": "in stock"
     }
@@ -23935,15 +23935,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-i9-14900kf-bx8071514900kf-desktop-processor?tracking=tp9iegdVNj0TfXxOaJLHSIRxwVzmeCPjANGR24kEcYcJGKDYhbPK3ay6CXI7XlkE",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 44800,
    "highest_recorded_inr": 45100,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 44800,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/intel-i9-14900kf-bx8071514900kf-desktop-processor?tracking=tp9iegdVNj0TfXxOaJLHSIRxwVzmeCPjANGR24kEcYcJGKDYhbPK3ay6CXI7XlkE",
      "stock": "in stock"
     }
@@ -23959,15 +23959,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-i9-14900kf-bx8071514900kf-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 44800,
    "highest_recorded_inr": 44800,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 44800,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/intel-i9-14900kf-bx8071514900kf-desktop-processor",
      "stock": "in stock"
     }
@@ -24190,19 +24190,19 @@
     "warranty": "Limited lifetime"
    },
    "image": "https://techcureindia.com/cdn/shop/files/klevv-fit-v-16gb-5600mhz-cl30-ddr5-ram-model-kd5agu880-56k300k-techcure-india.webp?v=1791174093&width=3840",
-   "cheapest_inr": 24825,
+   "cheapest_inr": 26625,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/klevv-fit-v-16gb-ddr5-kd5agu880-56k300k/ram/desktop-ram",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 24825,
-   "highest_recorded_inr": 24825,
-   "records": 1,
+   "highest_recorded_inr": 26625,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 24825,
-     "day": "2026-12-30",
+     "price_inr": 26625,
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/klevv-fit-v-16gb-ddr5-kd5agu880-56k300k/ram/desktop-ram",
      "stock": "in stock"
     }
@@ -24223,19 +24223,19 @@
     "warranty": "Limited lifetime"
    },
    "image": "https://files.pccasegear.com/images/KD5AGU880-60B280L-add1.jpg",
-   "cheapest_inr": 57320,
+   "cheapest_inr": 59750,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/klevv-fit-v-32gb-ddr5-kd5agu880-60b280l/ram/desktop-ram",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 57320,
-   "highest_recorded_inr": 57320,
-   "records": 1,
+   "highest_recorded_inr": 59750,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 57320,
-     "day": "2026-12-30",
+     "price_inr": 59750,
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/klevv-fit-v-32gb-ddr5-kd5agu880-60b280l/ram/desktop-ram",
      "stock": "in stock"
     }
@@ -24256,19 +24256,19 @@
     "warranty": "Limited lifetime"
    },
    "image": "https://p1.akcdn.net/full/1633183414.essencore-klevv-urbane-v-rgb-32gb-2x16gb-ddr5-6000mhz-kd5agua80-60a300v.jpg",
-   "cheapest_inr": 56120,
+   "cheapest_inr": 58699,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/klevv-urbane-v-rgb-32gb-ddr5-kd5agua80-60a300v/ram/desktop-ram",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 56120,
-   "highest_recorded_inr": 56120,
-   "records": 1,
+   "highest_recorded_inr": 58699,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 56120,
-     "day": "2026-12-30",
+     "price_inr": 58699,
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/klevv-urbane-v-rgb-32gb-ddr5-kd5agua80-60a300v/ram/desktop-ram",
      "stock": "in stock"
     }
@@ -25145,15 +25145,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lg-32-inch-white-ai-smart-monitor-32u721sb-w",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 32000,
    "highest_recorded_inr": 32000,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 32000,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/lg-32-inch-white-ai-smart-monitor-32u721sb-w",
      "stock": "in stock"
     }
@@ -25414,15 +25414,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lg-ultragear-27-inch-gaming-monitor-27gx790a-b",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 79500,
    "highest_recorded_inr": 79500,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 79500,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/lg-ultragear-27-inch-gaming-monitor-27gx790a-b",
      "stock": "in stock"
     }
@@ -25445,15 +25445,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lg-ultragear-32-inch-gaming-monitor-32g600a-b",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 23000,
    "highest_recorded_inr": 23000,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 23000,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/lg-ultragear-32-inch-gaming-monitor-32g600a-b",
      "stock": "in stock"
     }
@@ -25498,15 +25498,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lg-ultragear-39-inch-curved-gaming-monitor-39gx900a-b",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 99990,
    "highest_recorded_inr": 99990,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 99990,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/lg-ultragear-39-inch-curved-gaming-monitor-39gx900a-b",
      "stock": "in stock"
     }
@@ -25529,15 +25529,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lg-ultragear-g5-27-inch-monitor-27g523b-b",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 13150,
    "highest_recorded_inr": 13150,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 13150,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/lg-ultragear-g5-27-inch-monitor-27g523b-b",
      "stock": "in stock"
     }
@@ -25806,15 +25806,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/lenovo-legion-r27fc-30-27-inch-fhd-va-240hz-curved-gaming-monitor/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 17050,
    "highest_recorded_inr": 17050,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 17050,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://uniqinfotech.in/lenovo-legion-r27fc-30-27-inch-fhd-va-240hz-curved-gaming-monitor/",
      "stock": "in stock"
     }
@@ -26063,15 +26063,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lexar-nm610pro-500gb-nvme-ssd-lnm610p500g-rnnng",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 9280,
    "highest_recorded_inr": 9280,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 9280,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/lexar-nm610pro-500gb-nvme-ssd-lnm610p500g-rnnng",
      "stock": "in stock"
     }
@@ -26368,15 +26368,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lexar-professional-nm1090-pro-1tb-nvme-ssd-lnm109p001t-rnnng",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 33530,
    "highest_recorded_inr": 33530,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 33530,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/lexar-professional-nm1090-pro-1tb-nvme-ssd-lnm109p001t-rnnng",
      "stock": "in stock"
     }
@@ -26401,15 +26401,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lexar-ram-thor-2nd-gen-32gb-ddr5-ld5u16g60c380v-rgd/ram/desktop-ram",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 52060,
    "highest_recorded_inr": 52060,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 52060,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/lexar-ram-thor-2nd-gen-32gb-ddr5-ld5u16g60c380v-rgd/ram/desktop-ram",
      "stock": "in stock"
     }
@@ -26458,15 +26458,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lexar-ram-thor-2nd-gen-32gb-ddr5-ld5u16g60c38bv-rgd/ram/desktop-ram",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 54340,
    "highest_recorded_inr": 54340,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 54340,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/lexar-ram-thor-2nd-gen-32gb-ddr5-ld5u16g60c38bv-rgd/ram/desktop-ram",
      "stock": "in stock"
     }
@@ -26582,15 +26582,15 @@
    "cheapest_store": "Vishal Peripherals",
    "cheapest_url": "https://vishalperipherals.com/products/lian-li-a4-h2o-a4-m-itx-cabinet-silver",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 15100,
    "highest_recorded_inr": 15100,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Vishal Peripherals",
      "price_inr": 15100,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://vishalperipherals.com/products/lian-li-a4-h2o-a4-m-itx-cabinet-silver",
      "stock": "in stock"
     }
@@ -26752,15 +26752,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-c-360tl-flex-cpu-cooler-ghs2lcd36tfb",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 19910,
    "highest_recorded_inr": 20210,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 19910,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-c-360tl-flex-cpu-cooler-ghs2lcd36tfb",
      "stock": "in stock"
     }
@@ -26804,15 +26804,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-s-360cl-liquid-cooler-ghs2lcds36cb",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 16450,
    "highest_recorded_inr": 16700,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 16450,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-s-360cl-liquid-cooler-ghs2lcds36cb",
      "stock": "in stock"
     }
@@ -26828,15 +26828,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-s-360-tl-flex-cpu-cooler-ghs2lcds36tfb",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 20330,
    "highest_recorded_inr": 20630,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 20330,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-s-360-tl-flex-cpu-cooler-ghs2lcds36tfb",
      "stock": "in stock"
     }
@@ -26876,15 +26876,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/lian-li-lancool-207-g99-lan207rw-in",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 8630,
    "highest_recorded_inr": 8630,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 8630,
-     "day": "2026-12-29",
+     "day": "2026-12-31",
      "url": "https://www.vedantcomputers.com/lian-li-lancool-207-g99-lan207rw-in",
      "stock": "in stock"
     }
@@ -26974,18 +26974,18 @@
    "cheapest_inr": 10100,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-o11-dynamic-mini-v2-flow-mid-tower-cabinet",
-   "stock": "out of stock",
-   "last_checked": "2026-12-29",
+   "stock": "in stock",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 10100,
    "highest_recorded_inr": 10100,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 10100,
-     "day": "2026-12-29",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/lian-li-o11-dynamic-mini-v2-flow-mid-tower-cabinet",
-     "stock": "out of stock"
+     "stock": "in stock"
     }
    ]
   },
@@ -26995,21 +26995,21 @@
    "brand": "Lian Li",
    "specs": "ATX/M-ATX/Mini-ITX + ATX back-connect, white pillar-less tempered glass, 5 reverse-blade PWM fans, GPU up to 400mm, top 360mm radiator support",
    "image": "https://www.caseking.de/on/demandware.static/-/Sites-master-catalog-caseking/default/dwd6605b4b/images/data/product/GELI/GELI-980/GELI-980_bb3d9734018f89654dd925fad3d1bfa77475b795.jpg",
-   "cheapest_inr": 10200,
+   "cheapest_inr": 10100,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-o11-dynamic-mini-v2-flow-white-mid-tower-cabinet",
-   "stock": "out of stock",
-   "last_checked": "2026-12-29",
-   "lowest_recorded_inr": 10200,
+   "stock": "in stock",
+   "last_checked": "2026-12-31",
+   "lowest_recorded_inr": 10100,
    "highest_recorded_inr": 10200,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 10200,
-     "day": "2026-12-29",
+     "price_inr": 10100,
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/lian-li-o11-dynamic-mini-v2-flow-white-mid-tower-cabinet",
-     "stock": "out of stock"
+     "stock": "in stock"
     }
    ]
   },
@@ -27028,15 +27028,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-o11-vision-m-mini-tower-cabinet-g99-o11vmx-in",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 7150,
    "highest_recorded_inr": 7500,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 7150,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/lian-li-o11-vision-m-mini-tower-cabinet-g99-o11vmx-in",
      "stock": "in stock"
     }
@@ -27052,15 +27052,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-sx-platinum-1200w-atx-3-1-smps/smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 17500,
    "highest_recorded_inr": 17500,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 17500,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/lian-li-sx-platinum-1200w-atx-3-1-smps/smps",
      "stock": "in stock"
     }
@@ -27079,15 +27079,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-vector-v150-inf-mini-tower-cabinet-g99-v150infx-in",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 7950,
    "highest_recorded_inr": 8300,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 7950,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/lian-li-vector-v150-inf-mini-tower-cabinet-g99-v150infx-in",
      "stock": "in stock"
     }
@@ -27284,15 +27284,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/msi-b450m-a-pro-max-ii-micro-atx-motherboard-am4-ddr4/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 6143,
    "highest_recorded_inr": 6143,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 6143,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://uniqinfotech.in/msi-b450m-a-pro-max-ii-micro-atx-motherboard-am4-ddr4/",
      "stock": "in stock"
     }
@@ -27308,15 +27308,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/msi-b550-gaming-wifi6e?search=MSI%20B550%20Gaming%20WiFi6E",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 15640,
    "highest_recorded_inr": 15800,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 15640,
-     "day": "2026-12-29",
+     "day": "2026-12-31",
      "url": "https://www.vedantcomputers.com/msi-b550-gaming-wifi6e?search=MSI%20B550%20Gaming%20WiFi6E",
      "stock": "in stock"
     }
@@ -27332,15 +27332,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/msi-b550m-pro-vdh-wifi-micro-atx-motherboard-am4-ddr4-wi-fi-5/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 10056,
    "highest_recorded_inr": 10056,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 10056,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://uniqinfotech.in/msi-b550m-pro-vdh-wifi-micro-atx-motherboard-am4-ddr4-wi-fi-5/",
      "stock": "in stock"
     }
@@ -28693,15 +28693,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/msi-mag-coreliquid-360mm-liquid-cooler-a13-360",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 7100,
    "highest_recorded_inr": 7100,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 7100,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/msi-mag-coreliquid-360mm-liquid-cooler-a13-360",
      "stock": "in stock"
     }
@@ -29175,15 +29175,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mpg_b650_carbon_wifi_ddr5_amd_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 34300,
    "highest_recorded_inr": 34300,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 34300,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mpg_b650_carbon_wifi_ddr5_amd_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -29199,15 +29199,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mpg_b650_edge_wifi_ddr5_amd_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 24915,
    "highest_recorded_inr": 24915,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 24915,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mpg_b650_edge_wifi_ddr5_amd_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -29223,15 +29223,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mpg_b650i_edge_wifi_ddr5_amd_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 25167,
    "highest_recorded_inr": 25167,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 25167,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/msi_mpg_b650i_edge_wifi_ddr5_amd_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -29483,15 +29483,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/msi-pro-a650bn-bronze-smps/smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 4900,
    "highest_recorded_inr": 4900,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 4900,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/msi-pro-a650bn-bronze-smps/smps",
      "stock": "in stock"
     }
@@ -29531,15 +29531,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/msi_pro_b650-p_wifi_ddr5_amd_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 16250,
    "highest_recorded_inr": 16250,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 16250,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/msi_pro_b650-p_wifi_ddr5_amd_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -29555,15 +29555,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/msi_pro_b650-s_wifi_ddr5_amd_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 14565,
    "highest_recorded_inr": 14565,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 14565,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/msi_pro_b650-s_wifi_ddr5_amd_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -29579,15 +29579,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard/msi_pro_b650m-b_ddr5_amd_motherboard?limit=50",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 8425,
    "highest_recorded_inr": 8425,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 8425,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://www.theitdepot.com/Hardware/Motherboard/msi_pro_b650m-b_ddr5_amd_motherboard?limit=50",
      "stock": "in stock"
     }
@@ -29899,15 +29899,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/msi-pro-h610m-e-ddr4-micro-atx-motherboard-lga1700-ddr4/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 6060,
    "highest_recorded_inr": 6060,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 6060,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://uniqinfotech.in/msi-pro-h610m-e-ddr4-micro-atx-motherboard-lga1700-ddr4/",
      "stock": "in stock"
     }
@@ -29947,15 +29947,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/msi-pro-h610m-s-ddr4-micro-atx-motherboard-lga1700-ddr4/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 6100,
    "highest_recorded_inr": 6100,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 6100,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://uniqinfotech.in/msi-pro-h610m-s-ddr4-micro-atx-motherboard-lga1700-ddr4/",
      "stock": "in stock"
     }
@@ -30611,15 +30611,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/cooler_master_mwe_gold_850_-_v2_850w_full_modular_power_supply_mpe-8501-afaag-in",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 10445,
    "highest_recorded_inr": 10445,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 10445,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://www.theitdepot.com/cooler_master_mwe_gold_850_-_v2_850w_full_modular_power_supply_mpe-8501-afaag-in",
      "stock": "in stock"
     }
@@ -30829,15 +30829,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/nvidia-workstation-gpu-rtx-pro-4500-blackwell-900-5g147-2550-000",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 548999,
    "highest_recorded_inr": 572210,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 548999,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/nvidia-workstation-gpu-rtx-pro-4500-blackwell-900-5g147-2550-000",
      "stock": "in stock"
     }
@@ -30879,15 +30879,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/nzxt-c1200-gold-modular-smps-pa-2g2bb-uk",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 19700,
    "highest_recorded_inr": 19700,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 19700,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/nzxt-c1200-gold-modular-smps-pa-2g2bb-uk",
      "stock": "in stock"
     }
@@ -31411,15 +31411,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/noctua-nh-d12l-cpu-air-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 9480,
    "highest_recorded_inr": 9480,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 9480,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/noctua-nh-d12l-cpu-air-cooler",
      "stock": "in stock"
     }
@@ -31459,15 +31459,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/noctua-nh-d15-chromax-black-cpu-air-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 10999,
    "highest_recorded_inr": 10999,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 10999,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/noctua-nh-d15-chromax-black-cpu-air-cooler",
      "stock": "in stock"
     }
@@ -31555,15 +31555,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/noctua-nh-l9a-am5-cpu-air-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 5100,
    "highest_recorded_inr": 5100,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 5100,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/noctua-nh-l9a-am5-cpu-air-cooler",
      "stock": "in stock"
     }
@@ -31777,15 +31777,15 @@
    "cheapest_store": "Vishal Peripherals",
    "cheapest_url": "https://vishalperipherals.com/products/noctua-nh-u14s-tr5-sp6-140mm-cpu-air-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 12650,
    "highest_recorded_inr": 12650,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Vishal Peripherals",
      "price_inr": 12650,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://vishalperipherals.com/products/noctua-nh-u14s-tr5-sp6-140mm-cpu-air-cooler",
      "stock": "in stock"
     }
@@ -31873,15 +31873,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/noctua-nh-u9s-chromax-black-cpu-air-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 7350,
    "highest_recorded_inr": 7350,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 7350,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/noctua-nh-u9s-chromax-black-cpu-air-cooler",
      "stock": "in stock"
     }
@@ -31897,15 +31897,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/noctua-nl-lc1-36-360mm-cpu-liquid-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 27950,
    "highest_recorded_inr": 27950,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 27950,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/noctua-nl-lc1-36-360mm-cpu-liquid-cooler",
      "stock": "in stock"
     }
@@ -31923,15 +31923,15 @@
    "cheapest_store": "Vishal Peripherals",
    "cheapest_url": "https://vishalperipherals.com/products/noctua-nl-lc1-42-420mm-all-in-one-liquid-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 30588,
    "highest_recorded_inr": 30588,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Vishal Peripherals",
      "price_inr": 30588,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://vishalperipherals.com/products/noctua-nl-lc1-42-420mm-all-in-one-liquid-cooler",
      "stock": "in stock"
     }
@@ -31951,15 +31951,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/dawg-p1000g-gold-modular-smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 10680,
    "highest_recorded_inr": 11999,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 11999,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/dawg-p1000g-gold-modular-smps",
      "stock": "in stock"
     }
@@ -32273,15 +32273,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/patriot-ram-viper-elite-5-ultra-16gb-ddr5-veu516g6036/ram/desktop-ram",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 24999,
    "highest_recorded_inr": 24999,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 24999,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/patriot-ram-viper-elite-5-ultra-16gb-ddr5-veu516g6036/ram/desktop-ram",
      "stock": "in stock"
     }
@@ -32306,15 +32306,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/patriot-ram-viper-elite-5-ultra-32gb-ddr5-veu532g6036k/ram/desktop-ram",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 49780,
    "highest_recorded_inr": 49780,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 49780,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/patriot-ram-viper-elite-5-ultra-32gb-ddr5-veu532g6036k/ram/desktop-ram",
      "stock": "in stock"
     }
@@ -32704,15 +32704,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/prolab-design-xpower-modular-smps-xp-1250p-platinum/smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 12350,
    "highest_recorded_inr": 12350,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 12350,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/prolab-design-xpower-modular-smps-xp-1250p-platinum/smps",
      "stock": "in stock"
     }
@@ -32864,15 +32864,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-rog-thor-1000p3-gaming-platinum-modular-smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 35549,
    "highest_recorded_inr": 35770,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 35549,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/asus-rog-thor-1000p3-gaming-platinum-modular-smps",
      "stock": "in stock"
     }
@@ -33080,15 +33080,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/samsung-870-evo-1tb-ssd-mz-77e1t0bw",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 31599,
    "highest_recorded_inr": 35340,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 31760,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/samsung-870-evo-1tb-ssd-mz-77e1t0bw",
      "stock": "in stock"
     }
@@ -33109,15 +33109,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/samsung-870-evo-250gb-ssd-mz-77e250bw",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 14770,
    "highest_recorded_inr": 14770,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 14770,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/samsung-870-evo-250gb-ssd-mz-77e250bw",
      "stock": "in stock"
     }
@@ -33133,15 +33133,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/samsung-870-evo-500gb-ssd-mz-77e500bw",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 19780,
    "highest_recorded_inr": 19880,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 19880,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/samsung-870-evo-500gb-ssd-mz-77e500bw",
      "stock": "in stock"
     }
@@ -33297,15 +33297,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/samsung-990-evo-plus-1tb-nvme-ssd-mz-v9s1t0bw",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 22100,
    "highest_recorded_inr": 23560,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 22340,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/samsung-990-evo-plus-1tb-nvme-ssd-mz-v9s1t0bw",
      "stock": "in stock"
     }
@@ -33369,15 +33369,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/samsung-990-pro-1tb-nvme-ssd-mz-v9p1t0bw",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 24499,
    "highest_recorded_inr": 26040,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 24499,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/samsung-990-pro-1tb-nvme-ssd-mz-v9p1t0bw",
      "stock": "in stock"
     }
@@ -33554,15 +33554,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/samsung-g3-g31h-24-inch-essential-monitor-ls24hg310ewxxl",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 8000,
    "highest_recorded_inr": 8000,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 8000,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/samsung-g3-g31h-24-inch-essential-monitor-ls24hg310ewxxl",
      "stock": "in stock"
     }
@@ -34069,15 +34069,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/sandisk-520-500gb-sata-ssd-sdss51500gab-000g0",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 10150,
    "highest_recorded_inr": 10280,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 10280,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/sandisk-520-500gb-sata-ssd-sdss51500gab-000g0",
      "stock": "in stock"
     }
@@ -34667,15 +34667,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/smps/super-flower-leadex-vii-platinum-pro-smps-sf-1200f14xp-atx-3-1",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 17800,
    "highest_recorded_inr": 17800,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 17800,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/smps/super-flower-leadex-vii-platinum-pro-smps-sf-1200f14xp-atx-3-1",
      "stock": "in stock"
     }
@@ -34935,15 +34935,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-tuf-gaming-750b-bronze-smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 10099,
    "highest_recorded_inr": 10450,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 10450,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/asus-tuf-gaming-750b-bronze-smps",
      "stock": "in stock"
     }
@@ -34987,15 +34987,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-tuf-gaming-evo-750w-bronze-modular-smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 9399,
    "highest_recorded_inr": 9550,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 9399,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/asus-tuf-gaming-evo-750w-bronze-modular-smps",
      "stock": "in stock"
     }
@@ -35015,15 +35015,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-tuf-gaming-750g-evo-gold-modular-smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 13210,
    "highest_recorded_inr": 13210,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 13210,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/asus-tuf-gaming-750g-evo-gold-modular-smps",
      "stock": "in stock"
     }
@@ -35116,15 +35116,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-laptop-ram-classic-32gb-ctccd532g5600hc46a-s01",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 44680,
    "highest_recorded_inr": 44680,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 44680,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/teamgroup-laptop-ram-classic-32gb-ctccd532g5600hc46a-s01",
      "stock": "in stock"
     }
@@ -35188,15 +35188,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-t-create-expert-ram-96gb-ctced596g6400hc32adc01",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 173499,
    "highest_recorded_inr": 176499,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 173499,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/teamgroup-t-create-expert-ram-96gb-ctced596g6400hc32adc01",
      "stock": "in stock"
     }
@@ -35289,15 +35289,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-white-ctcwd532g6000hc30dc01?page=500",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 60799,
    "highest_recorded_inr": 61299,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 60799,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-white-ctcwd532g6000hc30dc01?page=500",
      "stock": "in stock"
     }
@@ -35611,15 +35611,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-ram-t-force-vulcan-flbd516g6000hc38a01?sort=p.sort_order&order=ASC&page=494",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 27880,
    "highest_recorded_inr": 28839,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 27880,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/teamgroup-ram-t-force-vulcan-flbd516g6000hc38a01?sort=p.sort_order&order=ASC&page=494",
      "stock": "in stock"
     }
@@ -36002,15 +36002,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/smps/thermaltake-smart-bx3-550w-bronze-smps-ps-spd-0550nnfabd-3",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 3870,
    "highest_recorded_inr": 3870,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 3870,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/smps/thermaltake-smart-bx3-550w-bronze-smps-ps-spd-0550nnfabd-3",
      "stock": "in stock"
     }
@@ -36275,15 +36275,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/thermaltake-toughpower-gt-850w-atx-3-1-gold-smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 9050,
    "highest_recorded_inr": 9050,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 9050,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/thermaltake-toughpower-gt-850w-atx-3-1-gold-smps",
      "stock": "in stock"
     }
@@ -36555,15 +36555,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/thermaltake-toughpower-gold-modular-smps-ps-tpd-1350fnfagd-4",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 20150,
    "highest_recorded_inr": 20150,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 20150,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/thermaltake-toughpower-gold-modular-smps-ps-tpd-1350fnfagd-4",
      "stock": "in stock"
     }
@@ -36583,15 +36583,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/thermaltake-toughpower-gold-modular-smps-ps-tpd1650fnfagd-4",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 29900,
    "highest_recorded_inr": 35000,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 29900,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/thermaltake-toughpower-gold-modular-smps-ps-tpd1650fnfagd-4",
      "stock": "in stock"
     }
@@ -36611,15 +36611,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/thermaltake-toughpower-gt-750w-gold-atx-3-1-smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 7850,
    "highest_recorded_inr": 7850,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 7850,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/thermaltake-toughpower-gt-750w-gold-atx-3-1-smps",
      "stock": "in stock"
     }
@@ -36667,15 +36667,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/index.php?route=product/product&manufacturer_id=163&product_id=8054&page=7",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 18465,
    "highest_recorded_inr": 18465,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 18465,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://www.theitdepot.com/index.php?route=product/product&manufacturer_id=163&product_id=8054&page=7",
      "stock": "in stock"
     }
@@ -36695,15 +36695,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/thermaltake-toughpower-i2000w-platinum-smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 45400,
    "highest_recorded_inr": 45400,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 45400,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/thermaltake-toughpower-i2000w-platinum-smps",
      "stock": "in stock"
     }
@@ -36723,15 +36723,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/cooler-master-v-750-sfx-gold-moular-smps",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 13750,
    "highest_recorded_inr": 14000,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 13750,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/cooler-master-v-750-sfx-gold-moular-smps",
      "stock": "in stock"
     }
@@ -36990,15 +36990,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/viewsonic-24-inch-monitor-vx2479a-hd-pro",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 10400,
    "highest_recorded_inr": 10400,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 10400,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/viewsonic-24-inch-monitor-vx2479a-hd-pro",
      "stock": "in stock"
     }
@@ -37574,15 +37574,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/prolab-xpower-modular-smps-xp-850-gold",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 8200,
    "highest_recorded_inr": 8200,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 8200,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/prolab-xpower-modular-smps-xp-850-gold",
      "stock": "in stock"
     }
@@ -38154,15 +38154,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/bequiet-dark-rock-6-135mm-cpu-air-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 10550,
    "highest_recorded_inr": 10550,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 10550,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/bequiet-dark-rock-6-135mm-cpu-air-cooler",
      "stock": "in stock"
     }
@@ -38245,10 +38245,10 @@
    ]
   }
  ],
- "records": 11761,
+ "records": 11937,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 814,
+  "checked_today": 990,
   "oldest_last_checked": "2026-12-19"
  }
 }

@@ -204,15 +204,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/adata-xpg-lancer-blade-16gb-ddr5-6000mhz-cl30-desktop-ram-white-ax5u6000c3016g-slabwh/",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 33930,
    "highest_recorded_inr": 33930,
-   "records": 12,
+   "records": 13,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 33930,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://uniqinfotech.in/adata-xpg-lancer-blade-16gb-ddr5-6000mhz-cl30-desktop-ram-white-ax5u6000c3016g-slabwh/",
      "stock": "in stock"
     }
@@ -1281,15 +1281,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/corsair-ram-vengeance-16gb-cmk16gx5m1e6000z36",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 27999,
    "highest_recorded_inr": 27999,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 27999,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/corsair-ram-vengeance-16gb-cmk16gx5m1e6000z36",
      "stock": "in stock"
     }
@@ -1425,15 +1425,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-16gb-16gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk16gx4m1e3200c16",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 10850,
    "highest_recorded_inr": 12517,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 11100,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-16gb-16gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk16gx4m1e3200c16",
      "stock": "in stock"
     }
@@ -1479,15 +1479,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-8gb-8gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk8gx4m1e3200c16",
    "stock": "in stock",
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 6930,
    "highest_recorded_inr": 6930,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 6930,
-     "day": "2026-12-29",
+     "day": "2026-12-31",
      "url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-8gb-8gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk8gx4m1e3200c16",
      "stock": "in stock"
     }
@@ -1821,15 +1821,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/evm-ram-16gb-ddr4-evmt16g3200u88p",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 8630,
    "highest_recorded_inr": 9295,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 8630,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/evm-ram-16gb-ddr4-evmt16g3200u88p",
      "stock": "in stock"
     }
@@ -2524,19 +2524,19 @@
     "warranty": "Limited lifetime"
    },
    "image": "https://techcureindia.com/cdn/shop/files/klevv-fit-v-16gb-5600mhz-cl30-ddr5-ram-model-kd5agu880-56k300k-techcure-india.webp?v=1791174093&width=3840",
-   "cheapest_inr": 24825,
+   "cheapest_inr": 26625,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/klevv-fit-v-16gb-ddr5-kd5agu880-56k300k/ram/desktop-ram",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 24825,
-   "highest_recorded_inr": 24825,
-   "records": 1,
+   "highest_recorded_inr": 26625,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 24825,
-     "day": "2026-12-30",
+     "price_inr": 26625,
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/klevv-fit-v-16gb-ddr5-kd5agu880-56k300k/ram/desktop-ram",
      "stock": "in stock"
     }
@@ -2557,19 +2557,19 @@
     "warranty": "Limited lifetime"
    },
    "image": "https://files.pccasegear.com/images/KD5AGU880-60B280L-add1.jpg",
-   "cheapest_inr": 57320,
+   "cheapest_inr": 59750,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/klevv-fit-v-32gb-ddr5-kd5agu880-60b280l/ram/desktop-ram",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 57320,
-   "highest_recorded_inr": 57320,
-   "records": 1,
+   "highest_recorded_inr": 59750,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 57320,
-     "day": "2026-12-30",
+     "price_inr": 59750,
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/klevv-fit-v-32gb-ddr5-kd5agu880-60b280l/ram/desktop-ram",
      "stock": "in stock"
     }
@@ -2590,19 +2590,19 @@
     "warranty": "Limited lifetime"
    },
    "image": "https://p1.akcdn.net/full/1633183414.essencore-klevv-urbane-v-rgb-32gb-2x16gb-ddr5-6000mhz-kd5agua80-60a300v.jpg",
-   "cheapest_inr": 56120,
+   "cheapest_inr": 58699,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/klevv-urbane-v-rgb-32gb-ddr5-kd5agua80-60a300v/ram/desktop-ram",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 56120,
-   "highest_recorded_inr": 56120,
-   "records": 1,
+   "highest_recorded_inr": 58699,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 56120,
-     "day": "2026-12-30",
+     "price_inr": 58699,
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/klevv-urbane-v-rgb-32gb-ddr5-kd5agua80-60a300v/ram/desktop-ram",
      "stock": "in stock"
     }
@@ -2973,15 +2973,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lexar-ram-thor-2nd-gen-32gb-ddr5-ld5u16g60c380v-rgd/ram/desktop-ram",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 52060,
    "highest_recorded_inr": 52060,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 52060,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/lexar-ram-thor-2nd-gen-32gb-ddr5-ld5u16g60c380v-rgd/ram/desktop-ram",
      "stock": "in stock"
     }
@@ -3030,15 +3030,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lexar-ram-thor-2nd-gen-32gb-ddr5-ld5u16g60c38bv-rgd/ram/desktop-ram",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 54340,
    "highest_recorded_inr": 54340,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 54340,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/lexar-ram-thor-2nd-gen-32gb-ddr5-ld5u16g60c38bv-rgd/ram/desktop-ram",
      "stock": "in stock"
     }
@@ -3168,15 +3168,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/patriot-ram-viper-elite-5-ultra-16gb-ddr5-veu516g6036/ram/desktop-ram",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 24999,
    "highest_recorded_inr": 24999,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 24999,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/patriot-ram-viper-elite-5-ultra-16gb-ddr5-veu516g6036/ram/desktop-ram",
      "stock": "in stock"
     }
@@ -3201,15 +3201,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/patriot-ram-viper-elite-5-ultra-32gb-ddr5-veu532g6036k/ram/desktop-ram",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 49780,
    "highest_recorded_inr": 49780,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 49780,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/patriot-ram-viper-elite-5-ultra-32gb-ddr5-veu532g6036k/ram/desktop-ram",
      "stock": "in stock"
     }
@@ -3369,15 +3369,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-laptop-ram-classic-32gb-ctccd532g5600hc46a-s01",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 44680,
    "highest_recorded_inr": 44680,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 44680,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/teamgroup-laptop-ram-classic-32gb-ctccd532g5600hc46a-s01",
      "stock": "in stock"
     }
@@ -3441,15 +3441,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-t-create-expert-ram-96gb-ctced596g6400hc32adc01",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 173499,
    "highest_recorded_inr": 176499,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 173499,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/teamgroup-t-create-expert-ram-96gb-ctced596g6400hc32adc01",
      "stock": "in stock"
     }
@@ -3542,15 +3542,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-white-ctcwd532g6000hc30dc01?page=500",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 60799,
    "highest_recorded_inr": 61299,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 60799,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-white-ctcwd532g6000hc30dc01?page=500",
      "stock": "in stock"
     }
@@ -3864,15 +3864,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-ram-t-force-vulcan-flbd516g6000hc38a01?sort=p.sort_order&order=ASC&page=494",
    "stock": "in stock",
-   "last_checked": "2026-12-30",
+   "last_checked": "2026-12-31",
    "lowest_recorded_inr": 27880,
    "highest_recorded_inr": 28839,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 27880,
-     "day": "2026-12-30",
+     "day": "2026-12-31",
      "url": "https://mdcomputers.in/product/teamgroup-ram-t-force-vulcan-flbd516g6000hc38a01?sort=p.sort_order&order=ASC&page=494",
      "stock": "in stock"
     }
@@ -4119,10 +4119,10 @@
    ]
   }
  ],
- "records": 11761,
+ "records": 11937,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 814,
+  "checked_today": 990,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "RAM"
